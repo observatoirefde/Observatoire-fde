@@ -467,7 +467,7 @@ async function demarrerObservatoire() {
       else if(v==='rep-cfde'||v==='cafe'||v==='sen'){ renderDir(v); }
       else if(v==='legislatif'){ const frame=document.getElementById('legislatifFrame'); if(!frame.getAttribute('src')) frame.src=frame.dataset.src; }
       else if(rt.r==='veille'){ if(window.VEILLE) VEILLE.render(v); }
-      else if(v==='home'){ renderHomePanel(); setTimeout(()=>{ if(!HOME_INITIALIZED){ HOME_INITIALIZED=true; setHomeMode('3d'); } renderMapHome(); chartHome&&chartHome.resize(); },0); }
+      else if(v==='home'){ if(!document.body.classList.contains('home-played')) setTimeout(()=>document.body.classList.add('home-played'),800); renderHomePanel(); setTimeout(()=>{ if(!HOME_INITIALIZED){ HOME_INITIALIZED=true; setHomeMode('3d'); } renderMapHome(); chartHome&&chartHome.resize(); },0); }
     }
     document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button'); if(!b) return; const r=b.dataset.r; showTab(ROUTE[CUR_ROUTE].r===r ? CUR_ROUTE : (r==='accueil'?'home':r==='elections'?'cfde':r==='veille'?'veille':r==='legislatif'?'legislatif':'rep-cfde'));});
     document.getElementById('subtabs').addEventListener('click',e=>{const b=e.target.closest('button'); if(!b) return; showTab(b.dataset.v);});
@@ -708,6 +708,7 @@ async function demarrerObservatoire() {
         <div class="hc-body"><div class="hc-stage">${svg}<div class="hc-tip" role="tooltip" hidden></div></div><div class="hc-legend" aria-label="Groupes de l'AFE">${leg}</div></div>
         <p class="small hc-note">Survolez une pastille pour identifier l'élu ; cliquez pour ouvrir sa fiche, ou sur un groupe pour mettre ses élus en évidence. Groupes et effectifs : ${esc(RAF.source)}, consulté le ${fmtDate(RAF.maj)}. Ordre de gauche à droite : position moyenne des listes CFDE sur lesquelles les membres de chaque groupe ont été élus, selon le classement politique de l'Observatoire (listes indépendantes non prises en compte) ; les non-inscrits figurent à droite par convention. Ce classement est indicatif : les groupes de l'AFE n'ont pas d'étiquette partisane officielle.</p>`;
       document.querySelector('#v-cafe .sec-head').insertAdjacentElement('afterend', card);
+      setTimeout(()=>card.classList.add('hc-played'), N*11+600);   // apparition des sièges jouée une seule fois
       const tip = card.querySelector('.hc-tip'), stage = card.querySelector('.hc-stage');
       const show = el => { const a = afeById[+el.dataset.id]; if(!a) return; const gr = G.find(x=>x.g===a.groupe)||{};
         tip.innerHTML = `<span class="avatar" style="--a:${gr.col}">${ini(a.prenom,a.nom)}</span><span><b>${fullName(a)}</b><span>${esc(a.circ_afe)}</span><span class="hc-tg"><span class="sw" style="background:${gr.col}"></span>${esc(a.groupe==='NI'?'Non-inscrit':nomG(a.groupe))}</span></span>`;
@@ -765,6 +766,22 @@ async function demarrerObservatoire() {
       document.getElementById('seGrid').innerHTML = L.length ? L.map(s=>senCard(s,false)).join('') : '<div class="glass notes">Aucun sénateur ne correspond à ces critères.</div>';
     }
 
+    // --- Retours visuels (ergonomie des interactions) ---
+    // Pulsation brève qui confirme un choix ; rien si « réduire les animations » est demandé (règle CSS).
+    function pulse(el){ if(!el||!el.classList) return; el.classList.remove('is-pulse'); void el.offsetWidth; el.classList.add('is-pulse');
+      el.addEventListener('animationend',()=>el.classList.remove('is-pulse'),{once:true}); }
+    document.addEventListener('click',e=>{ const b=e.target.closest && e.target.closest('.seg button,.hc-leg,.hm-legend button,.hm-switch button,#copyOv'); if(b) pulse(b); });
+    // Dernier élément touché ou cliqué : point de départ de l'ouverture des fiches.
+    let PTR={el:null,t:0}; document.addEventListener('pointerdown',e=>{ PTR={el:e.target,t:Date.now()}; },true);
+    const NO_MOTION = window.matchMedia ? matchMedia('(prefers-reduced-motion: reduce)') : {matches:false};
+    // La fiche s'agrandit depuis l'élément cliqué au lieu d'apparaître à sa place (fondu simple à défaut).
+    function growFrom(src){
+      const card=modal.querySelector('.modal-card'); if(!card||!card.animate||NO_MOTION.matches||!src||src===document.body||!src.getBoundingClientRect) return;
+      const r=src.getBoundingClientRect(), c=card.getBoundingClientRect(); if(!r.width||!r.height||!c.width) return;
+      const dx=(r.left+r.width/2)-(c.left+c.width/2), dy=(r.top+r.height/2)-(c.top+c.height/2), sc=Math.max(.2,Math.min(.85,r.width/c.width));
+      card.animate([{transform:`translate(${dx}px,${dy}px) scale(${sc})`,opacity:.2},{transform:'none',opacity:1}],{duration:260,easing:'cubic-bezier(.2,.7,.2,1)'});
+    }
+
     // --- Fiche individuelle (fenêtre) ---
     const modal=document.getElementById('fiche'), mbody=document.getElementById('ficheBody'); let lastFocus=null;
     function openFiche(k, id){
@@ -775,8 +792,11 @@ async function demarrerObservatoire() {
       else if(k==='dep' && DEP){ const d=DEP.deputes.find(x=>x.g===+id); if(d) h=depCard(d,true).replace('glass depcard','depcard').replace('<h4>','<h4 id="ficheTitle">'); }
       else if(k==='veille' && window.VEILLE) h=VEILLE.fiche(id);
       if(!h) return;
-      if(modal.hidden) lastFocus=document.activeElement;
+      const opening=modal.hidden;
+      if(opening) lastFocus=document.activeElement;
       mbody.innerHTML=h; modal.hidden=false; document.body.classList.add('modal-open'); mbody.scrollTop=0;
+      if(opening){ const p=Date.now()-PTR.t<1500 && PTR.el && PTR.el.isConnected ? PTR.el : lastFocus;
+        growFrom(p && p.closest ? (p.closest('button,a,[role=button],.depcard,.rcard,.hp,.hc-seat,.glass')||p) : p); }
       document.getElementById('ficheClose').focus();
       if(k==='veille') VEILLE.ficheMounted(id);
       else if(/^#veille\//.test(location.hash)) try{ history.replaceState(null,'','#'+CUR_ROUTE); }catch(e){}
@@ -1367,7 +1387,7 @@ async function demarrerObservatoire() {
       k.innerHTML = h.k.map(x=>`<div class="kpi"><b>${x[0]}</b><span>${x[1]}</span></div>`).join('');
       k.hidden = !h.k.length;
     }
-    if(window.VEILLE) VEILLE.init({DEP, SEN, RSE, LEG, ORD, photoHTML, senPhoto, grpColor, SGRP_COL, openFiche, closeFiche, showTab,
+    if(window.VEILLE) VEILLE.init({DEP, SEN, RSE, LEG, ORD, photoHTML, senPhoto, grpColor, SGRP_COL, openFiche, closeFiche, showTab, pulse,
       refreshHero:()=>{ if(ROUTE[CUR_ROUTE] && ROUTE[CUR_ROUTE].r==='veille') updateHero(CUR_ROUTE); }});
     const veilleLink = h => { const m=/^veille\/(.+)$/.exec(h); if(!m||!window.VEILLE) return false; const id=decodeURIComponent(m[1]);
       if(CUR_ROUTE!=='veille-comptes'&&!/^veille/.test(CUR_ROUTE)) showTab('veille-comptes');

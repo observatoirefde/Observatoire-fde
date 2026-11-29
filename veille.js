@@ -590,7 +590,7 @@ function initFilters(){
   const v = $('v-veille');
   v.addEventListener('click',e=>{
     const l = e.target.closest('.vload'); if(l){ loadFrame(l); return; }
-    const t = e.target.closest('.vtheme'); if(t){ F.theme = t.dataset.theme; $('vTheme').value = F.theme; SHOWN=30; renderFeed(); $('vTools').scrollIntoView({behavior:'smooth',block:'start'}); return; }
+    const t = e.target.closest('.vtheme'); if(t){ F.theme = t.dataset.theme; $('vTheme').value = F.theme; SHOWN=30; renderFeed(); $('vTools').scrollIntoView({behavior:'smooth',block:'start'}); if(OBS.pulse) OBS.pulse($('vTheme')); return; }
     const w = e.target.closest('[data-k="veille"]'); if(w){ OBS.openFiche('veille', w.dataset.i); return; }
     const g = e.target.closest('[data-go]'); if(g) OBS.showTab(g.dataset.go);
   });
@@ -599,7 +599,7 @@ function setFilters(o){ Object.assign(F, o); ['q','role','pid','grp','circ','net
 function renderFeed(){
   initFilters(); paintStatus();
   const all = filtered(), list = all.slice(0, SHOWN), h = horizon();
-  const loading = ACCS.some(a=>ST[a.key].state==='en cours') && !POSTS.size;
+  const loading = (LOADING || ACCS.some(a=>ST[a.key].state==='en cours')) && !POSTS.size;   // historique en cours de lecture inclus
   const sel = F.pid && BYID[F.pid];
   let note = '';
   const noAcc = !ACCS.some(accMatches) && !MAN.some(accMatches);
@@ -608,7 +608,7 @@ function renderFeed(){
   else if(F.circ && F.role!=='dep' && !F.pid) note = `<div class="small vnote">Le filtre par circonscription ne retient que des députés : les sénateurs représentent l'ensemble des Français établis hors de France.</div>`;
   $('vCount').textContent = loading ? 'Chargement des publications…' : `${plural(all.length,'publication')}${h>-Infinity?` depuis le ${fmtD(h)} (plus anciennes : « Charger plus »)`:''}`;
   $('vFeed').innerHTML = note + (list.length ? list.map(p=>postHTML(p)).join('')
-    : loading ? '<div class="glass notes">Chargement des publications en cours…</div>'
+    : loading ? '<div class="vskel" role="status" aria-label="Chargement des publications en cours">'+'<div class="glass vpost" aria-hidden="true"><span class="skel s-head"></span><span class="skel"></span><span class="skel"></span><span class="skel s-short"></span></div>'.repeat(3)+'</div>'
     : ((!sel || hasSource(sel)) && !noAcc) ? (!POSTS.size && ACCS.length && ACCS.every(a=>ST[a.key].state==='erreur')
         ? '<div class="glass notes">Les sources sont momentanément indisponibles : aucune publication ne peut être affichée. Réessayez plus tard avec « Actualiser ».</div>'
         : '<div class="glass notes">Aucune publication ne correspond à ces critères parmi les publications chargées.</div>') : '');
@@ -741,10 +741,11 @@ window.VEILLE = {
     const target = {veille:'vFeed','veille-comptes':'vDir'}[v];
     if(!target)return;
     try{ await READY; }catch(e){ $(target).innerHTML = '<div class="glass notes">Les fichiers data/veille/comptes.json et data/veille/themes.json sont introuvables.</div>'; return; }
-    if(v==='veille') renderFeed(); else renderDirectory();
-    OBS.refreshHero && OBS.refreshHero();
+    // collecte lancée avant l'affichage : le fil montre aussitôt l'état de chargement (squelette)
     if(!FETCHED_AT && !LOADING) syncAll(false);
     else if(FETCHED_AT && Date.now()-FETCHED_AT > CACHE_TTL) syncAll(true);
+    if(v==='veille') renderFeed(); else renderDirectory();
+    OBS.refreshHero && OBS.refreshHero();
   },
   hero, socialBlock,
   fiche(id){ return REG ? ficheHTML(id) : ''; },
