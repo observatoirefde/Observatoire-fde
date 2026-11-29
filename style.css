@@ -64,8 +64,7 @@ h1{font-size:28px;line-height:1.2;margin:0 0 8px;font-weight:800;letter-spacing:
 .kpi span{display:block;margin-top:4px;color:var(--muted);font-size:12.5px}
 
 main{max-width:1480px;margin:0 auto;padding:6px 28px 40px}
-.view{animation:fade .35s var(--ease)}
-@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.view{animation:viewIn .16s ease-out}
 
 /* barres d'outils et contrôles */
 .toolbar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;padding:10px 12px;margin:16px 0 14px;border-radius:16px}
@@ -851,3 +850,55 @@ body.is-veille #methode{display:none}
 .vi-err{color:#9b2c3a}
 .vi-notes{margin-top:18px}
 @media (max-width:640px){ .vi-item{padding:11px 13px} .vi-search .seg{width:100%} .vi-search .seg button{flex:1 0 auto} }
+
+/* ---------- Ergonomie des interactions (29/11/2026) ----------
+   7. Action fréquente = animation discrète : changement d'onglet en fondu court (règle .view ci-dessus) ;
+      entrées de l'accueil et sièges de l'hémicycle jouées une seule fois par visite.
+   6. Un seul point focal à l'accueil : la carte apparaît en mouvement, le reste en simple fondu.
+   1. Pulsation brève pour confirmer un choix (classe .is-pulse posée par app.js).
+   10. Seuil de Doherty : squelettes de chargement affichés immédiatement.
+   8. Loi de Fitts : cibles tactiles d'au moins 32 px (WCAG 2.2 : 24 px minimum).
+   Le réglage « réduire les animations » du système désactive tout (règle prefers-reduced-motion). */
+@keyframes viewIn{from{opacity:0}to{opacity:1}}
+@keyframes softIn{from{opacity:0}to{opacity:1}}
+.home-head,.home-people,.home-panel{animation:softIn .3s ease-out both}
+.home-panel{animation-delay:0s}
+.home-map{animation:homeIn .5s var(--ease) both}
+.hp,.hpn-dep{animation:softIn .25s ease-out both;animation-delay:0s}
+.home-played .home-head,.home-played .home-people,.home-played .home-panel,.home-played .home-map,
+.home-played .hp,.home-played .hpn-dep{animation:none}
+.hc-played .hc-seat{animation:none}
+
+@keyframes pulse{0%{transform:scale(1)}40%{transform:scale(1.06)}100%{transform:scale(1)}}
+.is-pulse{animation:pulse .24s var(--ease)}
+
+@keyframes skel{from{background-position:-60% 0,0 0}to{background-position:160% 0,0 0}}
+.skel,#ctRecours:empty::before,#viJoList:empty::before,#viBiList:empty::before,
+#v-contentieux:empty::before,#v-institutionnel:empty::before{
+  background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.7),rgba(255,255,255,0)) no-repeat,
+    linear-gradient(rgba(226,233,241,.75),rgba(226,233,241,.75));
+  background-size:40% 100%,100% 100%;animation:skel 1.3s linear infinite;border-radius:var(--radius)}
+#ctRecours:empty::before,#viJoList:empty::before,#viBiList:empty::before{content:"";display:block;height:150px}
+#v-contentieux:empty::before,#v-institutionnel:empty::before{content:"";display:block;height:260px;margin-top:16px}
+.vskel{display:flex;flex-direction:column;gap:12px}
+.vskel .vpost{gap:10px}
+.vskel .skel{display:block;height:12px;border-radius:6px}
+.vskel .skel.s-head{height:40px;width:55%;border-radius:12px}
+.vskel .skel.s-short{width:62%}
+
+@media (pointer:coarse){
+  .hm-legend{gap:6px}
+  .hm-legend button{min-height:34px;padding:6px 9px;font-size:11px}
+  .hm-switch button{min-height:36px}
+  .vtheme{min-height:34px;padding:6px 12px;font-size:12px}
+  .vthemes{gap:6px}
+  .vchip{min-height:34px;align-items:center;padding:6px 11px}
+  .vchips{gap:6px}
+  .vfoot .dep-link,.dep-link{min-height:36px;display:inline-flex;align-items:center}
+  .chip{min-height:34px}
+  .ct-card summary{padding:8px 0}
+  td select,.candtbl .cbloc{min-height:34px}
+  .repin,.simnum,.candtbl .cname{min-height:34px}
+  .candtbl .cdel{width:36px;height:36px}
+  input[type=range]{height:32px}
+}
