@@ -391,7 +391,9 @@ async function demarrerObservatoire() {
         {k:'leg24', l:'Législatives 2024'},
         {k:'cfde',  l:'Élections des conseillers des Français de l\'étranger 2026', short:'CFDE 2026'},
         {k:'sim',   l:'Simulateur 2027'},
-        {k:'contentieux', l:'Contentieux électoral', short:'Contentieux'}]},
+        {k:'contentieux', l:'Contentieux électoral', short:'Contentieux'}],
+        // page indépendante, ouverte par un lien distinct des sous-onglets
+        lien:{href:'./vote-internet.html', l:'Vote par internet : quelle incidence ?', short:'Vote par internet'}},
       representants:{label:'Les représentants des Français de l\'étranger', items:[
         {k:'rep-cfde', l:'Conseillers des Français de l\'étranger (CFDE)', short:'CFDE'},
         {k:'cafe',     l:'Conseillers à l\'AFE (CAFE)', short:'CAFE'},
@@ -441,7 +443,7 @@ async function demarrerObservatoire() {
     function renderSubtabs(r){
       const el=document.getElementById('subtabs');
       const activeRoute=CUR_ROUTE==='veille-comptes'?'veille':CUR_ROUTE;
-      el.innerHTML = `<span class="sub-label">${NAV[r].label}</span><div class="subtabs-row">`+NAV[r].items.map(it=>`<button data-v="${it.k}" class="${it.k===activeRoute?'on':''}" title="${it.l}">${it.short?`<span class="full">${it.l}</span><span class="short">${it.short}</span>`:it.l}${it.soon?' <span class="soon-dot" aria-label="à venir"></span>':''}</button>`).join('')+'</div>';
+      el.innerHTML = `<span class="sub-label">${NAV[r].label}</span><div class="subtabs-row">`+NAV[r].items.map(it=>`<button data-v="${it.k}" class="${it.k===activeRoute?'on':''}" title="${it.l}">${it.short?`<span class="full">${it.l}</span><span class="short">${it.short}</span>`:it.l}${it.soon?' <span class="soon-dot" aria-label="à venir"></span>':''}</button>`).join('')+(NAV[r].lien?`<a class="sub-special" href="${NAV[r].lien.href}" title="${NAV[r].lien.l} (analyse de l'Observatoire)"><span class="sub-special-tag">Analyse</span><span class="full">${NAV[r].lien.l}</span><span class="short">${NAV[r].lien.short}</span><span aria-hidden="true">→</span></a>`:'')+'</div>';
     }
     function showTab(v){
       if(v==='scen'){ showTab('cfde'); return; }
