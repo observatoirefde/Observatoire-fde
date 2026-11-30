@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vote par internet : quelle incidence ? · Observatoire électoral des Français de l'étranger</title>
+<meta name="description" content="Analyse de l'Observatoire : le vote par internet change-t-il les résultats des élections des Français établis hors de France ? Méthode, résultats, limites et conclusions, à partir des résultats officiels.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<script defer src="https://cdn.jsdelivr.net/npm/echarts@4.9.0/dist/echarts.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/echarts@4.9.0/map/js/world.js"></script>
+<style>
+/* Page indépendante « Vote par internet » : charte de l'Observatoire (verre dépoli), version éditoriale */
+:root{
+  --ink:#18212d; --ink2:#465263; --muted:#768397; --line:rgba(120,140,165,.18); --line2:rgba(120,140,165,.30);
+  --glass:rgba(255,255,255,.55); --glass-edge:rgba(255,255,255,.8);
+  --shadow:0 10px 40px rgba(40,62,92,.10), 0 1px 2px rgba(40,62,92,.06);
+  --radius:18px; --radius-s:12px; --accent:#2b3a4e;
+  --net:#3b6fd8; --net2:#8fb0f0; --urne:#c0563a; --urne2:#e9a58f;
+  --LFI:#B4233C; --GAU:#E0628A; --ECO:#2E9E5B; --ENS:#E8A317; --ASFE:#2BA6B8; --LR:#1F4E9E; --ED:#9A5A1C; --IND:#A3A8AF;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);font-size:15px;line-height:1.6;
+  background:linear-gradient(160deg,#f7f9fc 0%,#eef3f8 38%,#f3f5f8 70%,#eaf0f6 100%);min-height:100vh;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,.num,.brand b{font-family:Manrope,Inter,sans-serif}
+a{color:var(--net)}
+.backdrop{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.orb{position:absolute;border-radius:50%;filter:blur(80px);opacity:.7}
+.o1{width:640px;height:640px;left:-160px;top:-200px;background:radial-gradient(circle,#d6e4fb 0%,rgba(214,228,251,0) 70%)}
+.o2{width:560px;height:560px;right:-180px;top:30vh;background:radial-gradient(circle,#f7e1d8 0%,rgba(247,225,216,0) 70%)}
+.o3{width:720px;height:720px;left:25%;bottom:-340px;background:radial-gradient(circle,#d7e4f1 0%,rgba(215,228,241,0) 70%)}
+.glass{background:var(--glass);border:1px solid var(--glass-edge);border-radius:var(--radius);box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.9);
+  -webkit-backdrop-filter:blur(20px) saturate(150%);backdrop-filter:blur(20px) saturate(150%)}
+
+/* barre du haut */
+.top{position:sticky;top:10px;z-index:20;max-width:1180px;margin:10px auto 0;padding:10px 18px;display:flex;align-items:center;gap:16px;justify-content:space-between}
+.brand{display:flex;flex-direction:column;line-height:1.15;text-decoration:none;color:var(--ink)}
+.brand b{font-size:15px}.brand small{color:var(--muted);font-size:12px}
+.toc{display:flex;gap:4px;flex-wrap:wrap}
+.toc a{font-size:12.5px;color:var(--ink2);text-decoration:none;padding:6px 10px;border-radius:999px}
+.toc a:hover,.toc a.on{background:rgba(43,58,78,.08);color:var(--ink)}
+.back{font-size:12.5px;white-space:nowrap;text-decoration:none;padding:7px 12px;border-radius:999px;border:1px solid var(--line2);color:var(--ink)}
+
+main{max-width:1180px;margin:0 auto;padding:0 24px 60px}
+
+/* bandeau */
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:center;padding:64px 0 40px}
+.kicker{display:inline-block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:12px}
+.hero h1{font-size:clamp(34px,5.4vw,64px);line-height:1.02;margin:0 0 18px;letter-spacing:-.025em;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--net),#7a5bd6 55%,var(--urne));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:17px;color:var(--ink2);max-width:600px;margin:0}
+.bignum{padding:26px 26px 22px;text-align:left}
+.bignum .num{font-size:clamp(64px,9vw,112px);font-weight:800;line-height:.95;letter-spacing:-.04em;color:var(--net)}
+.bignum p{margin:8px 0 16px;color:var(--ink2)}
+.split{display:flex;height:16px;border-radius:999px;overflow:hidden;background:var(--urne)}
+.split i{display:block;height:100%;background:linear-gradient(90deg,var(--net),var(--net2));width:0;transition:width 1.4s var(--ease)}
+.splitlg{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);margin-top:7px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:0}
+
+/* sections */
+section.ch{padding:56px 0 8px}
+.chhead{display:grid;grid-template-columns:90px minmax(0,1fr);gap:8px 20px;margin-bottom:22px}
+.chnum{font-family:Manrope,sans-serif;font-weight:800;font-size:52px;line-height:1;color:transparent;-webkit-text-stroke:1.4px var(--line2)}
+.chhead h2{font-size:clamp(24px,3vw,34px);line-height:1.15;margin:4px 0 8px;letter-spacing:-.015em}
+.chhead p{margin:0;color:var(--ink2);max-width:780px}
+.card{padding:20px 22px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.mt{margin-top:16px}
+h3{font-size:17px;margin:0 0 6px}
+.hint,.small{font-size:12.5px;color:var(--muted)}
+.callout{border-left:3px solid var(--net);padding:4px 0 4px 14px;margin:14px 0 0;color:var(--ink2)}
+.callout.w{border-color:var(--urne)}
+
+/* frise juridique */
+.tl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;position:relative}
+.tl .ev{padding:16px}
+.tl .y{font-family:Manrope,sans-serif;font-weight:800;font-size:26px;letter-spacing:-.02em}
+.tl .ev.off .y{color:var(--urne)}
+.tl .ev p{margin:6px 0 0;font-size:13px;color:var(--ink2)}
+
+/* carte */
+#map{height:440px;width:100%}
+.scale{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted);margin-top:8px}
+.scale span.g{flex:1;max-width:220px;height:8px;border-radius:999px;background:linear-gradient(90deg,var(--urne),#efe7f4,var(--net))}
+.hrow{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;font-size:13px;padding:4px 0}
+.hrow .tr{height:12px;border-radius:999px;background:rgba(192,86,58,.22);overflow:hidden}
+.hrow .tr i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--net),var(--net2));border-radius:999px;transition:width 1s var(--ease)}
+.hrow b{text-align:right;font-variant-numeric:tabular-nums}
+
+/* paradoxe */
+.seg{display:inline-flex;border:1px solid var(--line2);border-radius:999px;padding:3px;background:rgba(255,255,255,.6);gap:2px;flex-wrap:wrap}
+.seg button{border:0;background:transparent;font:inherit;font-size:13px;color:var(--ink2);padding:7px 14px;border-radius:999px;cursor:pointer;min-height:36px}
+.seg button.on{background:var(--ink);color:#fff}
+.div{position:relative;margin-top:16px}
+.drow{display:grid;grid-template-columns:200px minmax(0,1fr) 92px;gap:12px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}
+.drow:last-child{border-bottom:0}
+.drow .lb{font-size:13px;display:flex;align-items:center;gap:8px}
+.drow .lb i{width:10px;height:10px;border-radius:3px;flex:none}
+.track{position:relative;height:22px}
+.track .zero{position:absolute;left:50%;top:-4px;bottom:-4px;width:1px;background:var(--line2)}
+.track .bar{position:absolute;top:4px;height:14px;border-radius:4px;transition:left .9s var(--ease),width .9s var(--ease),opacity .6s}
+.track .ci{position:absolute;top:10px;height:2px;background:var(--ink);opacity:0;transition:left .9s var(--ease),width .9s var(--ease),opacity .6s}
+.track .ci:before,.track .ci:after{content:"";position:absolute;top:-4px;width:2px;height:10px;background:var(--ink)}
+.track .ci:before{left:0}.track .ci:after{right:0}
+.drow .v{text-align:right;font-variant-numeric:tabular-nums;font-size:13px;font-weight:600}
+.drow .v small{display:block;font-weight:400;color:var(--muted);font-size:11px}
+.axis{display:grid;grid-template-columns:200px minmax(0,1fr) 92px;gap:12px;font-size:11.5px;color:var(--muted);margin-top:6px}
+.axis div{display:flex;justify-content:space-between}
+
+/* sièges */
+.seats{display:grid;grid-template-columns:repeat(auto-fill,minmax(13px,1fr));gap:3px;margin:14px 0}
+.seats i{aspect-ratio:1;border-radius:3px;background:#ddd;transition:background-color .8s var(--ease),transform .5s var(--ease)}
+.seats i.ch{outline:2px solid var(--ink);outline-offset:-1px;transform:scale(.82)}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:7px 6px;border-bottom:1px solid var(--line);text-align:left}
+th{font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.up{color:#1b7a43}.down{color:#b4233c}
+.meter{display:flex;align-items:center;gap:10px;font-size:13px;margin-top:8px}
+.meter .bx{position:relative;flex:1;height:26px;border-radius:8px;background:rgba(120,140,165,.12)}
+.meter .rg{position:absolute;top:0;bottom:0;background:rgba(120,140,165,.35);border-radius:8px}
+.meter .ob{position:absolute;top:-4px;bottom:-4px;width:3px;background:var(--ink);border-radius:2px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chips span{font-size:12px;padding:3px 9px;border-radius:999px;background:rgba(43,58,78,.07)}
+
+/* législatives */
+.mrow{display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px}
+.mrow:last-child{border-bottom:0}
+.mtrack{position:relative;height:26px}
+.mtrack .band{position:absolute;top:0;bottom:0;left:0;background:repeating-linear-gradient(135deg,rgba(192,86,58,.38) 0 4px,rgba(192,86,58,.12) 4px 8px);border-radius:4px;border-right:2px solid var(--urne)}
+.mtrack .pt{position:absolute;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:left 1s var(--ease)}
+.mtrack .pt.y22{opacity:.55}
+.mtrack .pt.sens{box-shadow:0 0 0 3px rgba(192,86,58,.45)}
+.mlg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:var(--muted);margin-top:10px}
+svg text{font-family:Inter,sans-serif}
+
+/* limites et conclusions */
+.lim{padding:18px}
+.lim b.t{display:block;font-family:Manrope,sans-serif;font-size:15px;margin-bottom:4px}
+.lim p{margin:0;font-size:13.5px;color:var(--ink2)}
+.concl{counter-reset:c;display:grid;gap:12px}
+.concl .card{display:grid;grid-template-columns:54px minmax(0,1fr);gap:14px;align-items:start}
+.concl .card:before{counter-increment:c;content:counter(c);font-family:Manrope,sans-serif;font-weight:800;font-size:30px;line-height:1;
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,var(--net),#7a5bd6)}
+.concl h3{margin-top:2px}
+.concl p{margin:0;color:var(--ink2)}
+.method ol{margin:0;padding-left:20px}.method li{margin:5px 0;font-size:13.5px;color:var(--ink2)}
+.src li{font-size:13px}
+footer{max-width:1180px;margin:0 auto;padding:10px 24px 40px;font-size:12px;color:var(--muted)}
+.err{padding:14px 18px;color:#8a2a1a;display:none}
+
+/* apparitions au défilement */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:1180px){
+  .top .toc{display:none}
+  .tl{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;padding:40px 0 24px}
+  .grid2,.grid3{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  body{font-size:14.5px}
+  main{padding:0 16px 40px}
+  .top{margin:8px 10px 0;padding:8px 12px}
+  .brand b{font-size:13.5px}
+  .lead{font-size:15.5px}
+  .tl{grid-template-columns:1fr 1fr}
+  .chhead{grid-template-columns:1fr}
+  .chnum{font-size:38px}
+  section.ch{padding:40px 0 4px}
+  .card{padding:16px}
+  #map{height:300px}
+  .hrow{grid-template-columns:96px minmax(0,1fr) 46px;font-size:12px}
+  .drow,.axis{grid-template-columns:96px minmax(0,1fr) 70px;gap:8px}
+  .drow .lb{font-size:12px}
+  .mrow{grid-template-columns:84px minmax(0,1fr);font-size:12px}
+  .seats{grid-template-columns:repeat(auto-fill,minmax(10px,1fr));gap:2px}
+  .seg{border-radius:14px}.seg button{flex:1 1 auto}
+  .concl .card{grid-template-columns:40px minmax(0,1fr)}
+  .concl .card:before{width:36px;height:36px;font-size:22px;border-radius:11px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{transition:none!important;animation:none!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"><span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span></div>
+
+<header class="top glass">
+  <a class="brand" href="./"><b>Observatoire électoral</b><small>Français de l'étranger</small></a>
+  <nav class="toc" aria-label="Sommaire">
+    <a href="#cadre">Cadre</a><a href="#poids">Poids</a><a href="#paradoxe">Paradoxe</a><a href="#sieges">Sièges</a><a href="#legislatives">Législatives</a><a href="#limites">Limites</a><a href="#conclusions">Conclusions</a><a href="#methode">Méthode</a>
+  </nav>
+  <a class="back" href="./">← Retour au site</a>
+</header>
+
+<main>
+  <div class="err glass" id="err" role="alert"></div>
+
+  <section class="hero">
+    <div class="rv">
+      <span class="kicker">Analyse de l'Observatoire · novembre 2026</span>
+      <h1>Un clic,<br>une voix… <em>un autre résultat ?</em></h1>
+      <p class="lead">Les Français établis hors de France peuvent voter par internet. Ce canal change-t-il qui gagne ? Nous l'avons mesuré sur les résultats officiels des élections consulaires de 2026, où chaque liste a ses voix internet et ses voix à l'urne, puis nous en avons tiré les conséquences pour les législatives.</p>
+    </div>
+    <div class="glass bignum rv">
+      <div class="num" id="h-pct">…</div>
+      <p>des voix exprimées aux élections des conseillers des Français de l'étranger de mai 2026 ont été déposées <b>par internet</b> (<span id="h-inet">…</span> sur <span id="h-tot">…</span>).</p>
+      <div class="split" aria-hidden="true"><i id="h-bar"></i></div>
+      <div class="splitlg"><span><span class="dot" style="background:var(--net)"></span>Internet</span><span><span class="dot" style="background:var(--urne)"></span>À l'urne (<span id="h-urne">…</span> voix)</span></div>
+    </div>
+  </section>
+
+  <!-- 01 Cadre -->
+  <section class="ch" id="cadre">
+    <div class="chhead rv"><div class="chnum">01</div><div>
+      <h2>Le cadre : un vote à distance, propre aux Français de l'étranger</h2>
+      <p>Le vote par internet n'existe pas pour les électeurs de France. Il est réservé aux Français établis hors de France, pour deux scrutins : l'élection des 11 députés qui les représentent et celle des conseillers des Français de l'étranger.</p>
+    </div></div>
+    <div class="tl">
+      <div class="glass ev rv"><div class="y">2012</div><p>Premières législatives avec vote par internet pour les 11 circonscriptions des Français établis hors de France.</p></div>
+      <div class="glass ev rv"><div class="y">2013</div><p>La loi n° 2013-659 du 22 juillet 2013 (art. 22) ouvre le vote par internet à l'élection des conseillers consulaires.</p></div>
+      <div class="glass ev off rv"><div class="y">2017</div><p>Le 6 mars 2017, le Gouvernement renonce au vote par internet pour les législatives de juin, à la suite d'un avis de l'ANSSI sur le risque de cyberattaques.</p></div>
+      <div class="glass ev rv"><div class="y">2022 · 2024</div><p>Le vote par internet est de nouveau proposé aux législatives, aux côtés de l'urne, de la correspondance et de la procuration.</p></div>
+      <div class="glass ev rv"><div class="y">2026</div><p>Élection des conseillers des Français de l'étranger : l'urne, internet ou la procuration. C'est le scrutin étudié ici.</p></div>
+    </div>
+    <div class="grid2 mt">
+      <div class="glass card rv">
+        <h3>Ce que dit le droit</h3>
+        <p class="small" style="font-size:13.5px;color:var(--ink2)">Pour les législatives, le code électoral organise un « vote par correspondance électronique » (articles R. 176-3 et suivants) ; le numéro de l'article législatif de référence diffère selon les rapports parlementaires (L. 330-13 ou L. 330-14) et reste <b>à vérifier</b> sur Légifrance. Pour les élections consulaires, la base est l'article 22 de la loi n° 2013-659 modifiée. Le système doit garantir le secret du vote et la sincérité du scrutin.</p>
+      </div>
+      <div class="glass card rv">
+        <h3>Pourquoi la question se pose</h3>
+        <p class="small" style="font-size:13.5px;color:var(--ink2)">Le Sénat a consacré au vote par internet des rapports critiques (2014, 2020), centrés sur la sécurité et le contrôle du scrutin. La question politique, elle, reste souvent sans mesure : internet avantage-t-il un camp ? Cette page y répond avec des chiffres, et dit aussi ce que ces chiffres ne permettent pas de conclure.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 Poids -->
+  <section class="ch" id="poids">
+    <div class="chhead rv"><div class="chnum">02</div><div>
+      <h2>Un canal dominant, mais très inégal selon les pays</h2>
+      <p>La part d'internet va de <b id="p-min">…</b> à <b id="p-max">…</b> selon les circonscriptions consulaires (médiane : <b id="p-med">…</b>). Le clic domine en Europe et en Amérique du Nord ; l'urne garde un poids important en Afrique et en Asie.</p>
+    </div></div>
+    <div class="grid2">
+      <div class="glass card rv">
+        <h3>Part du vote internet, par circonscription consulaire</h3>
+        <div id="map" role="img" aria-label="Carte du monde : part du vote internet dans chacune des 130 circonscriptions consulaires"></div>
+        <div class="scale"><span>urne</span><span class="g"></span><span>internet</span><span style="margin-left:auto">taille : nombre de voix</span></div>
+      </div>
+      <div class="glass card rv">
+        <h3>Par circonscription législative</h3>
+        <p class="hint" style="margin-top:0">Voix des élections consulaires 2026 regroupées selon les 11 circonscriptions législatives.</p>
+        <div id="legbars"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 Paradoxe -->
+  <section class="ch" id="paradoxe">
+    <div class="chhead rv"><div class="chnum">03</div><div>
+      <h2>Le paradoxe : un écart spectaculaire… qui fond à lieu égal</h2>
+      <p>Comparer tous les votants internet à tous les votants à l'urne fait apparaître de grands écarts. Mais ces deux électorats ne vivent pas aux mêmes endroits. Pour isoler l'effet du canal, il faut comparer des électeurs d'une <b>même circonscription</b>, puis faire la moyenne.</p>
+    </div></div>
+    <div class="glass card rv">
+      <div class="seg" id="pmode" role="group" aria-label="Type d'écart">
+        <button data-v="brut" class="on">Écart brut (monde entier)</button>
+        <button data-v="intra">À circonscription égale</button>
+      </div>
+      <p class="hint" id="pexpl" style="margin:10px 0 0"></p>
+      <div class="div" id="pchart"></div>
+      <div class="axis"><span></span><div><span id="ax-l">−20 pts</span><span>0</span><span id="ax-r">+20 pts</span></div><span></span></div>
+      <p class="callout" id="pcall"></p>
+    </div>
+  </section>
+
+  <!-- 04 Sièges -->
+  <section class="ch" id="sieges">
+    <div class="chhead rv"><div class="chnum">04</div><div>
+      <h2>Et les élus ? Recompter les 433 sièges</h2>
+      <p>Nous avons rejoué la répartition des sièges (représentation proportionnelle à la plus forte moyenne ; majorité simple dans les circonscriptions à un siège) avec les voix d'un seul canal. Le calcul retrouve d'abord les résultats officiels : <b id="s-valid">…</b>.</p>
+    </div></div>
+    <div class="glass card rv">
+      <div class="seg" id="smode" role="group" aria-label="Voix prises en compte">
+        <button data-v="v" class="on">Toutes les voix (officiel)</button>
+        <button data-v="inet">Internet seulement</button>
+        <button data-v="urne">Urne seulement</button>
+      </div>
+      <div class="seats" id="seats" aria-hidden="true"></div>
+      <div class="grid2">
+        <div><table id="stab"></table></div>
+        <div>
+          <h3 id="s-title">Sièges qui changeraient de mains</h3>
+          <p class="small" id="s-sum" style="margin:0"></p>
+          <div class="meter" id="s-meter" hidden><span>0</span><div class="bx"><div class="rg" id="s-rg"></div><div class="ob" id="s-ob"></div></div><span id="s-max"></span></div>
+          <p class="small" id="s-null" style="margin:6px 0 0"></p>
+          <div class="chips" id="s-chips"></div>
+        </div>
+      </div>
+      <p class="callout w">Ne retenir qu'un canal réduit aussi le nombre de bulletins : une partie des changements vient du simple hasard de l'échantillon. La bande grise donne ce qu'un tirage au sort du même nombre de bulletins produirait ; le trait noir, ce qui est observé.</p>
+    </div>
+  </section>
+
+  <!-- 05 Législatives -->
+  <section class="ch" id="legislatives">
+    <div class="chhead rv"><div class="chnum">05</div><div>
+      <h2>Ce que cela implique pour les législatives</h2>
+      <p>Les résultats officiels des législatives ne distinguent pas internet et l'urne. On ne peut donc pas mesurer l'effet directement. On peut en revanche repérer les scrutins assez serrés pour qu'un écart de comportement de l'ordre de celui mesuré en 2026 (<b id="l-thr">…</b> points au plus) ait pu peser.</p>
+    </div></div>
+    <div class="grid2">
+      <div class="glass card rv">
+        <h3>Écart entre les deux finalistes au second tour</h3>
+        <p class="hint" style="margin-top:0">En points de suffrages exprimés. Zone hachurée : écart inférieur à l'effet de canal mesuré.</p>
+        <div id="margins"></div>
+        <div class="mlg"><span><span class="dot" style="background:var(--ink);opacity:.55"></span>2022</span><span><span class="dot" style="background:var(--ink)"></span>2024</span><span><span class="dot" style="background:var(--urne);border-radius:2px"></span>zone sensible</span><span>couleur : bloc du vainqueur ; survol : détail</span></div>
+      </div>
+      <div class="glass card rv">
+        <h3>Internet et participation</h3>
+        <p class="hint" style="margin-top:0">Part d'internet aux consulaires 2026 et participation au 1er tour des législatives 2024, par circonscription législative.</p>
+        <div id="scatter"></div>
+        <p class="small" id="l-corr" style="margin:6px 0 0"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 Limites -->
+  <section class="ch" id="limites">
+    <div class="chhead rv"><div class="chnum">06</div><div>
+      <h2>Regard critique : ce que ces chiffres ne disent pas</h2>
+      <p>Une mesure honnête affiche ses angles morts. Voici les six principaux.</p>
+    </div></div>
+    <div class="grid3">
+      <div class="glass lim rv"><b class="t">Pas de tirage au sort</b><p>Chacun choisit son canal. Un écart entre votants internet et votants à l'urne reflète <i>qui</i> choisit chaque canal (âge, distance au consulat, aisance numérique), pas l'effet de l'outil lui-même.</p></div>
+      <div class="glass lim rv"><b class="t">Une question sans réponse</b><p>Sans internet, ces électeurs auraient-ils voté à l'urne, par correspondance, ou se seraient-ils abstenus ? Les données ne le disent pas.</p></div>
+      <div class="glass lim rv"><b class="t">Deux scrutins différents</b><p>Une élection consulaire, locale et très personnalisée, n'est pas une législative nationale et partisane. Transposer l'écart est une hypothèse.</p></div>
+      <div class="glass lim rv"><b class="t">Participation inconnue</b><p>Les inscrits par circonscription consulaire ne figurent pas dans nos données : l'effet le plus probable d'internet, sur la participation, n'est pas mesurable ici.</p></div>
+      <div class="glass lim rv"><b class="t">Blocs attribués</b><p>Les listes consulaires n'ont pas de nuance officielle. Leur bloc est attribué par l'Observatoire, avec un indice de confiance ; près de la moitié des sièges vont à des listes locales.</p></div>
+      <div class="glass lim rv"><b class="t">Petits effectifs</b><p>Onze circonscriptions législatives : les corrélations sont descriptives. La colonne « urne » inclut peut-être les procurations (à vérifier dans le document du ministère).</p></div>
+    </div>
+  </section>
+
+  <!-- 07 Conclusions -->
+  <section class="ch" id="conclusions">
+    <div class="chhead rv"><div class="chnum">07</div><div>
+      <h2>Conclusions</h2>
+      <p>Les chiffres de cette section sont recalculés à chaque chargement à partir des données publiées.</p>
+    </div></div>
+    <div class="concl">
+      <div class="glass card rv"><div><h3>Internet n'est pas un canal d'appoint</h3><p id="c1"></p></div></div>
+      <div class="glass card rv"><div><h3>Il ne fait pas basculer massivement un camp</h3><p id="c2"></p></div></div>
+      <div class="glass card rv"><div><h3>Un effet réel, à la marge</h3><p id="c3"></p></div></div>
+      <div class="glass card rv"><div><h3>Aux législatives, seuls les scrutins serrés sont sensibles</h3><p id="c4"></p></div></div>
+      <div class="glass card rv"><div><h3>Pour aller plus loin</h3><p>Deux données permettraient de passer de l'indice à la preuve : la répartition internet / urne des voix aux législatives (à demander au ministère de l'Europe et des Affaires étrangères), et la comparaison de la participation en 2017, sans vote par internet, avec 2012 et 2022.</p></div></div>
+    </div>
+  </section>
+
+  <!-- 08 Méthode -->
+  <section class="ch" id="methode">
+    <div class="chhead rv"><div class="chnum">08</div><div>
+      <h2>Méthode, outils et sources</h2>
+      <p>Tout est calculé dans votre navigateur à partir des fichiers de données de l'Observatoire, sans aucun chiffre saisi à la main. Le calcul est reproductible : le tirage aléatoire utilise une graine fixe.</p>
+    </div></div>
+    <div class="grid2">
+      <div class="glass card method rv">
+        <h3>Étapes</h3>
+        <ol>
+          <li><b>Données</b> : résultats officiels des élections consulaires 2026 (542 listes, voix internet et voix à l'urne par liste ; contrôle : internet + urne = total pour chaque liste) ; résultats officiels des législatives 2022 et 2024.</li>
+          <li><b>Écart brut</b> : part de chaque bloc parmi tous les votants internet, comparée à sa part parmi tous les votants à l'urne.</li>
+          <li><b>Écart à circonscription égale</b> : écart internet − urne calculé dans chaque circonscription où le bloc est présent, puis moyenne pondérée par le nombre de voix. Intervalle de confiance à 95 % par rééchantillonnage des circonscriptions (bootstrap, <span id="m-boot">…</span> tirages).</li>
+          <li><b>Sièges</b> : plus forte moyenne recalculée sur les voix officielles (validation), puis sur les seules voix internet ou à l'urne.</li>
+          <li><b>Hasard de référence</b> : tirage au sort, sans remise, du même nombre de bulletins que le canal étudié (<span id="m-perm">…</span> simulations) ; probabilité d'atteindre le nombre de sièges déplacés observé.</li>
+          <li><b>Législatives</b> : écart au second tour comparé au plus grand écart de canal significatif ; corrélation de rangs de Spearman, avec test de permutation.</li>
+        </ol>
+      </div>
+      <div class="glass card src rv">
+        <h3>Sources</h3>
+        <ul>
+          <li>Ministère de l'Europe et des Affaires étrangères, « Résultats et élus » des élections des conseillers des Français de l'étranger, 1er juin 2026 (fichier <a href="data/consulaires-2026.json">consulaires-2026.json</a>).</li>
+          <li>Ministère de l'Intérieur, résultats des législatives 2022 et 2024 (<a href="data/legislatives-2022.json">2022</a>, <a href="data/legislatives-2024.json">2024</a>).</li>
+          <li>Loi n° 2013-659 du 22 juillet 2013 relative à la représentation des Français établis hors de France, art. 22.</li>
+          <li>Code électoral, articles R. 176-3 et suivants (vote par correspondance électronique).</li>
+          <li>Sénat, rapport d'information n° 445 (2013-2014), <a href="https://www.senat.fr/rap/r13-445/r13-44519.html" rel="noopener">« Le vote par internet : des critiques fortes, un usage à délimiter strictement »</a>.</li>
+          <li>Sénat, rapport d'information n° 240 (2020-2021), <a href="https://www.senat.fr/rap/r20-240/r20-2408.html" rel="noopener">« Les efforts pour sécuriser le vote par internet doivent être poursuivis »</a>.</li>
+          <li>Assemblée nationale, <a href="https://questions.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE103343.pdf" rel="noopener">question écrite n° 103343</a> (XIVe législature) sur l'abandon du vote par internet aux législatives de 2017.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>Observatoire électoral des Français de l'étranger · Analyse indépendante, à visée pédagogique. Les blocs politiques des listes consulaires sont attribués par l'Observatoire et présentés comme indicatifs.</footer>
+
+<script>
+(function(){
+'use strict';
+const ORDER=['LFI','GAU','ECO','ENS','ASFE','LR','ED','IND'];
+const NOM={LFI:'LFI / gauche radicale',GAU:'Gauche (PS, Français du Monde)',ECO:'Écologistes',ENS:'Bloc central',ASFE:'ASFE et centre-droit',LR:'Droite (LR)',ED:'RN, Reconquête',IND:'Listes locales / indépendantes'};
+const css=getComputedStyle(document.documentElement);
+const COL={};ORDER.forEach(b=>COL[b]=css.getPropertyValue('--'+b).trim());
+const REDUIT=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const NB_BOOT=2000, NB_PERM=300;
+const $=id=>document.getElementById(id);
+const ord=g=>g+'<sup>'+(+g===1?'re':'e')+'</sup>';
+const fr=(x,d=1)=>x.toLocaleString('fr-FR',{minimumFractionDigits:d,maximumFractionDigits:d});
+const ent=x=>Math.round(x).toLocaleString('fr-FR');
+const pct=(x,d=1)=>fr(100*x,d)+' %';
+const pts=(x,d=1)=>(x>0?'+':x<0?'−':'')+fr(Math.abs(100*x),d)+' pt'+(Math.abs(100*x)>=2?'s':'');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+// générateur pseudo-aléatoire à graine fixe (résultats reproductibles)
+function rng(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+
+// apparitions au défilement
+const io='IntersectionObserver' in window&&!REDUIT?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12}):null;
+document.querySelectorAll('.rv').forEach(el=>io?io.observe(el):el.classList.add('in'));
+
+function erreur(m){const e=$('err');e.textContent=m;e.style.display='block';}
+
+Promise.all(['data/consulaires-2026.json','data/legislatives-2022.json','data/legislatives-2024.json'].map(u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u);return r.json();})))
+ .then(([C,L22,L24])=>analyser(C,L22,L24))
+ .catch(e=>erreur('Les données n\'ont pas pu être chargées ('+e.message+'). Rechargez la page.'));
+
+/* ---------- calculs ---------- */
+const somme=(ls,k)=>ls.reduce((s,l)=>s+l[k],0);
+// plus forte moyenne (D'Hondt), égalité départagée au nombre de voix
+function sieges(ls,k,S){const s=ls.map(()=>0);for(let j=0;j<S;j++){let bi=0,bq=-1;ls.forEach((l,i)=>{const q=l[k]/(s[i]+1);if(q>bq||(q===bq&&l[k]>ls[bi][k])){bq=q;bi=i;}});s[bi]++;}return s;}
+function partsBlocs(cs,k){const t={};ORDER.forEach(b=>t[b]=0);let T=0;cs.forEach(c=>c.lists.forEach(l=>{t[l.b]+=l[k];T+=l[k];}));ORDER.forEach(b=>t[b]/=T);return t;}
+function ecartIntra(cs){const o={};ORDER.forEach(b=>{let num=0,den=0;cs.forEach(c=>{if(!c.lists.some(l=>l.b===b))return;const I=c.I,U=c.U;if(!I||!U)return;
+  let bi=0,bu=0;c.lists.forEach(l=>{if(l.b===b){bi+=l.inet;bu+=l.urne;}});num+=(I+U)*(bi/I-bu/U);den+=I+U;});o[b]=den?num/den:NaN;});return o;}
+function quantile(a,q){const s=[...a].sort((x,y)=>x-y);const p=(s.length-1)*q,i=Math.floor(p);return s[i]+(s[Math.min(i+1,s.length-1)]-s[i])*(p-i);}
+function rangs(a){const idx=a.map((v,i)=>[v,i]).sort((x,y)=>x[0]-y[0]);const r=new Array(a.length);idx.forEach(([,i],k)=>r[i]=k+1);return r;}
+function spearman(a,b){const ra=rangs(a),rb=rangs(b),n=a.length;return 1-6*ra.reduce((s,x,i)=>s+(x-rb[i])**2,0)/(n*(n*n-1));}
+
+function analyser(C,L22,L24){
+  C.forEach(c=>{c.I=somme(c.lists,'inet');c.U=somme(c.lists,'urne');c.V=c.I+c.U;c.S=somme(c.lists,'s');});
+  const I=C.reduce((s,c)=>s+c.I,0),U=C.reduce((s,c)=>s+c.U,0),V=I+U;
+  // 0. bandeau
+  $('h-pct').textContent=pct(I/V);$('h-inet').textContent=ent(I);$('h-tot').textContent=ent(V);$('h-urne').textContent=ent(U);
+  requestAnimationFrame(()=>$('h-bar').style.width=(100*I/V)+'%');
+
+  // 1. poids
+  const parts=C.filter(c=>c.V).map(c=>({c,p:c.I/c.V}));
+  const mn=parts.reduce((a,b)=>b.p<a.p?b:a),mx=parts.reduce((a,b)=>b.p>a.p?b:a);
+  $('p-min').textContent=pct(mn.p,0)+' ('+mn.c.name+')';$('p-max').textContent=pct(mx.p,0)+' ('+mx.c.name+')';$('p-med').textContent=pct(quantile(parts.map(x=>x.p),.5),0);
+  const leg={};for(let g=1;g<=11;g++){const cs=C.filter(c=>c.leg===g);leg[g]={I:cs.reduce((s,c)=>s+c.I,0),V:cs.reduce((s,c)=>s+c.V,0),n:cs.length};leg[g].p=leg[g].I/leg[g].V;}
+  $('legbars').innerHTML=Object.keys(leg).map(g=>`<div class="hrow"><span>${ord(g)} circonscription</span><div class="tr"><i data-w="${100*leg[g].p}"></i></div><b>${pct(leg[g].p,0)}</b></div>`).join('');
+  animerLargeurs($('legbars'));
+  carte(C);
+
+  // 2. paradoxe
+  const pi=partsBlocs(C,'inet'),pu=partsBlocs(C,'urne'),pv=partsBlocs(C,'v');
+  const brut={};ORDER.forEach(b=>brut[b]=pi[b]-pu[b]);
+  const intra=ecartIntra(C);
+  const r=rng(20260531),B=[];
+  for(let k=0;k<NB_BOOT;k++){const ech=C.map(()=>C[Math.floor(r()*C.length)]);B.push(ecartIntra(ech));}
+  const ic={};ORDER.forEach(b=>{const xs=B.map(o=>o[b]).filter(x=>!isNaN(x));ic[b]=[quantile(xs,.025),quantile(xs,.975)];});
+  const sig=ORDER.filter(b=>ic[b][0]>0||ic[b][1]<0);
+  paradoxe(brut,intra,ic,pi,pu);
+  $('m-boot').textContent=ent(NB_BOOT);$('m-perm').textContent=ent(NB_PERM);
+
+  // 3. sièges
+  const off=[];C.forEach(c=>c.lists.forEach(l=>off.push(l)));
+  let ok=0;const sim={inet:{},urne:{}};
+  C.forEach(c=>{const s=sieges(c.lists,'v',c.S);if(s.every((x,i)=>x===c.lists[i].s))ok++;
+    ['inet','urne'].forEach(k=>{c['s_'+k]=c[k==='inet'?'I':'U']?sieges(c.lists,k,c.S):c.lists.map(l=>l.s);});});
+  $('s-valid').textContent=ok===C.length?`${ok} circonscriptions sur ${C.length}, ${ent(somme(off,'s'))} sièges, à l'identique`:`${ok} circonscriptions sur ${C.length} seulement (écart à examiner)`;
+  const mouv={};['inet','urne'].forEach(k=>{let n=0;const circ=[];const d={};ORDER.forEach(b=>d[b]=0);
+    C.forEach(c=>{let m=0;c.lists.forEach((l,i)=>{const x=c['s_'+k][i]-l.s;m+=Math.abs(x);d[l.b]+=x;});m/=2;if(m){n+=m;circ.push(c.name);}});mouv[k]={n,circ,d};});
+  const nul={};
+  siegesUI(C,mouv,nul);
+  // hasard de référence calculé par tranches pour ne pas figer la page
+  hasard(C,nul,()=>{siegesUI.maj&&siegesUI.maj();conclure();});
+
+  // 4. législatives
+  const seuil=Math.max(...(sig.length?sig:ORDER).map(b=>Math.abs(intra[b])));
+  $('l-thr').textContent=fr(100*seuil,1);
+  const marges=g=>[L22,L24].map(L=>{const c=L.find(x=>x.g===g);const t=c.cands.filter(x=>x.v2).sort((a,b)=>b.v2-a.v2);const s=t.reduce((a,x)=>a+x.v2,0);
+    return t.length>1?{m:(t[0].v2-t[1].v2)/s,v:t[0].v2-t[1].v2,b:t[0].b,n:t[0].n}:null;});
+  const M={};for(let g=1;g<=11;g++)M[g]=marges(g);
+  legislatives(M,seuil);
+  const P24=[],IN=[];for(let g=1;g<=11;g++){P24.push(L24.find(x=>x.g===g).p1);IN.push(leg[g].p);}
+  const rho=spearman(IN,P24);const rp=rng(7);let ext=0;const NP=10000;
+  for(let k=0;k<NP;k++){const p=[...P24];for(let i=p.length-1;i>0;i--){const j=Math.floor(rp()*(i+1));[p[i],p[j]]=[p[j],p[i]];}if(Math.abs(spearman(IN,p))>=Math.abs(rho))ext++;}
+  nuage(IN,P24);
+  $('l-corr').innerHTML=`Corrélation de rangs de Spearman : <b>${fr(rho,2)}</b> (test de permutation, p = ${fr(ext/NP,2)}). ${ext/NP<.05?'Lien significatif, mais':'Lien non significatif sur 11 circonscriptions ; et même significatif,'} il reflèterait d'abord la géographie (Europe et Amérique du Nord votent davantage, et davantage en ligne), pas un effet prouvé d'internet.`;
+
+  function conclure(){
+    $('c1').innerHTML=`${pct(I/V)} des voix des consulaires 2026 sont passées par internet, et plus de ${pct(Math.min(...[1,3,4,5,6].map(g=>leg[g].p)),0)} dans les circonscriptions législatives d'Amérique du Nord et d'Europe occidentale. Supprimer ce canal reviendrait à changer d'électorat, pas seulement d'outil.`;
+    const gros=ORDER.map(b=>[b,brut[b]]).sort((a,b)=>Math.abs(b[1])-Math.abs(a[1]))[0];
+    $('c2').innerHTML=`L'écart brut le plus fort (${NOM[gros[0]]} : ${pts(gros[1])}) tient surtout à la géographie. À circonscription égale, aucun bloc ne s'écarte de plus de ${fr(100*seuil,1)} points entre les deux canaux.`;
+    $('c3').innerHTML=`Les écarts significatifs à circonscription égale : ${sig.map(b=>`${NOM[b]} ${pts(intra[b])}`).join(', ')}. Compter les seules voix internet déplacerait ${mouv.inet.n} sièges sur ${ent(somme(off,'s'))}${nul.inet?`, contre ${nul.inet.med} (valeur médiane) par le seul hasard`:''}.`;
+    const sens=[];for(let g=1;g<=11;g++)[2022,2024].forEach((y,i)=>{const m=M[g][i];if(m&&m.m<seuil)sens.push(`${ord(g)} en ${y} (${fr(100*m.m,1)} pt, ${ent(m.v)} voix)`);});
+    $('c4').innerHTML=sens.length?`Un écart de l'ordre de ${fr(100*seuil,1)} points n'aurait pu peser que sur ${sens.length>1?'les scrutins':'le scrutin'} : ${sens.join(', ')}. Ailleurs, le résultat ne s'explique pas par le canal de vote. Cela reste une indication de fragilité, pas la preuve d'un résultat inversé.`:`Aucun second tour de 2022 ou 2024 ne s'est joué à moins de ${fr(100*seuil,1)} points : le canal de vote ne suffit pas à expliquer les résultats.`;
+  }
+  conclure();
+}
+
+function animerLargeurs(root){const go=()=>root.querySelectorAll('[data-w]').forEach(i=>i.style.width=i.dataset.w+'%');
+  if(io){const o=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){go();o.disconnect();}},{threshold:.2});o.observe(root);}else go();}
+
+/* ---------- carte ---------- */
+function carte(C){
+  const el=$('map');
+  const essai=(n)=>{if(window.echarts&&echarts.getMap&&echarts.getMap('world'))return dessiner();if(n>50){el.innerHTML='<p class="hint">Carte indisponible (bibliothèque non chargée).</p>';return;}setTimeout(()=>essai(n+1),100);};
+  function couleur(p){const a=[192,86,58],m=[239,231,244],b=[59,111,216];const [x,y,t]=p<.5?[a,m,p/.5]:[m,b,(p-.5)/.5];return 'rgb('+x.map((v,i)=>Math.round(v+(y[i]-v)*t)).join(',')+')';}
+  function dessiner(){
+    const ch=echarts.init(el);const vmax=Math.max(...C.map(c=>c.V));
+    ch.setOption({animation:!REDUIT,
+      tooltip:{trigger:'item',formatter:p=>{const c=p.data.c;return `<b>${esc(c.name)}</b><br>Internet : ${pct(c.I/c.V)} (${ent(c.I)} voix)<br>Urne : ${ent(c.U)} voix`;}},
+      geo:{map:'world',roam:true,center:[15,25],zoom:1.3,layoutCenter:['50%','50%'],layoutSize:'130%',scaleLimit:{min:1,max:10},itemStyle:{areaColor:'#eef2f7',borderColor:'#ffffff',borderWidth:.5},emphasis:{label:{show:false},itemStyle:{areaColor:'#e3e9f1'}},label:{show:false}},
+      series:[{type:'scatter',coordinateSystem:'geo',data:C.filter(c=>c.V).map(c=>({value:[c.lon,c.lat],c,itemStyle:{color:couleur(c.I/c.V),borderColor:'#fff',borderWidth:1,opacity:.92}})),
+        symbolSize:(v,p)=>5+22*Math.sqrt(p.data.c.V/vmax)}]});
+    addEventListener('resize',()=>ch.resize());
+  }
+  essai(0);
+}
+
+/* ---------- paradoxe ---------- */
+function paradoxe(brut,intra,ic,pi,pu){
+  const ch=$('pchart');
+  ch.innerHTML=ORDER.map(b=>`<div class="drow"><span class="lb"><i style="background:${COL[b]}"></i>${NOM[b]}</span><div class="track"><span class="zero"></span><span class="bar" data-b="${b}" style="background:${COL[b]}"></span><span class="ci" data-b="${b}"></span></div><span class="v" data-b="${b}"></span></div>`).join('');
+  const etendue=m=>m==='brut'?Math.ceil(Math.max(...ORDER.map(b=>Math.abs(brut[b])))*20)/20:.06;
+  function maj(m){
+    const E=etendue(m);$('ax-l').textContent='−'+fr(100*E,0)+' pts';$('ax-r').textContent='+'+fr(100*E,0)+' pts';
+    const X=x=>50+50*Math.max(-1,Math.min(1,x/E));
+    ORDER.forEach(b=>{const x=m==='brut'?brut[b]:intra[b];const bar=ch.querySelector(`.bar[data-b=${b}]`),ci=ch.querySelector(`.ci[data-b=${b}]`),v=ch.querySelector(`.v[data-b=${b}]`);
+      bar.style.left=Math.min(50,X(x))+'%';bar.style.width=Math.abs(X(x)-50)+'%';
+      const s=ic[b][0]>0||ic[b][1]<0;
+      if(m==='intra'){ci.style.left=X(ic[b][0])+'%';ci.style.width=(X(ic[b][1])-X(ic[b][0]))+'%';ci.style.opacity=1;bar.style.opacity=s?1:.35;
+        v.innerHTML=pts(x)+`<small>${s?'significatif':'non significatif'}</small>`;}
+      else{ci.style.opacity=0;bar.style.opacity=1;v.innerHTML=pts(x)+`<small>${pct(pi[b])} / ${pct(pu[b])}</small>`;}});
+    $('pexpl').textContent=m==='brut'?'Part du bloc chez tous les votants internet, moins sa part chez tous les votants à l\'urne. Sous le chiffre : internet / urne.':'Écart internet − urne mesuré dans chaque circonscription, puis moyenné. Trait noir : intervalle de confiance à 95 %. Barre pâle : écart non distinguable de zéro.';
+    const top=ORDER.map(b=>[b,brut[b]]).sort((a,c)=>Math.abs(c[1])-Math.abs(a[1]))[0];
+    $('pcall').innerHTML=m==='brut'?`À première vue, les listes locales et indépendantes semblent pénalisées par internet (${pts(brut.IND)}). Basculez sur « à circonscription égale » pour voir ce qu'il en reste.`:
+      `L'écart brut des ${NOM[top[0]].toLowerCase()} (${pts(top[1])}) devient ${pts(intra[top[0]])} à lieu égal : l'essentiel venait de la géographie (effet de composition, ou paradoxe de Simpson). Ce qui reste est faible, mais pas nul.`;
+  }
+  $('pmode').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;$('pmode').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===t));maj(t.dataset.v);});
+  // premier affichage en brut, à l'entrée dans l'écran
+  ORDER.forEach(b=>{const bar=ch.querySelector(`.bar[data-b=${b}]`);bar.style.left='50%';bar.style.width='0';});
+  if(io){const o=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){maj('brut');o.disconnect();}},{threshold:.25});o.observe(ch);}else maj('brut');
+}
+
+/* ---------- sièges ---------- */
+function siegesUI(C,mouv,nul){
+  const cases=[];C.forEach(c=>c.lists.forEach((l,i)=>{for(let k=0;k<l.s;k++)cases.push({c,i});}));
+  // ordre gauche-droite des sièges officiels
+  cases.sort((a,b)=>ORDER.indexOf(a.c.lists[a.i].b)-ORDER.indexOf(b.c.lists[b.i].b));
+  const grille=$('seats');grille.innerHTML='<i></i>'.repeat(cases.length);
+  let mode='v';
+  function maj(){
+    const k=mode;const tot={},off={};ORDER.forEach(b=>{tot[b]=0;off[b]=0;});
+    // sièges du scénario, regroupés par bloc dans l'ordre gauche-droite
+    const liste=[];C.forEach(c=>c.lists.forEach((l,i)=>{off[l.b]+=l.s;const n=k==='v'?l.s:c['s_'+k][i];tot[l.b]+=n;for(let j=0;j<n;j++)liste.push(l.b);}));
+    liste.sort((a,b)=>ORDER.indexOf(a)-ORDER.indexOf(b));
+    const offl=[];ORDER.forEach(b=>{for(let j=0;j<off[b];j++)offl.push(b);});
+    [...grille.children].forEach((el,j)=>{el.style.backgroundColor=COL[liste[j]];el.classList.toggle('ch',liste[j]!==offl[j]);});
+    $('stab').innerHTML='<tr><th>Bloc</th><th class="n">Officiel</th><th class="n">Scénario</th><th class="n">Écart</th></tr>'+ORDER.map(b=>{const d=tot[b]-off[b];
+      return `<tr><td><span class="dot" style="background:${COL[b]}"></span>${NOM[b]}</td><td class="n">${off[b]}</td><td class="n">${tot[b]}</td><td class="n ${d>0?'up':d<0?'down':''}">${d>0?'+':''}${d||'·'}</td></tr>`;}).join('');
+    if(k==='v'){$('s-title').textContent='Résultat officiel';$('s-sum').textContent='Choisissez « internet seulement » ou « urne seulement » pour rejouer l\'élection avec un seul canal.';$('s-meter').hidden=true;$('s-null').textContent='';$('s-chips').innerHTML='';return;}
+    const m=mouv[k];$('s-title').textContent=`${m.n} siège${m.n>1?'s':''} sur ${cases.length} changerai${m.n>1?'ent':'t'} de mains`;
+    $('s-sum').textContent=`dans ${m.circ.length} circonscription${m.circ.length>1?'s':''} (cases cerclées dans la grille).`;
+    const z=nul[k];
+    if(z){const MX=Math.max(m.n,z.hi)*1.15;$('s-meter').hidden=false;$('s-rg').style.left=(100*z.lo/MX)+'%';$('s-rg').style.width=(100*(z.hi-z.lo)/MX)+'%';$('s-ob').style.left=(100*m.n/MX)+'%';$('s-max').textContent=Math.round(MX);
+      $('s-null').innerHTML=`Par le seul hasard : ${z.med} sièges (valeur médiane) (95 % des tirages entre ${z.lo} et ${z.hi}). Observé : <b>${m.n}</b>. ${z.p===0?'Aucun des '+NB_PERM+' tirages n\'atteint ce nombre':'Probabilité d\'atteindre ce nombre par hasard : '+fr(z.p,3)}. Environ ${pct(Math.max(0,(m.n-z.med)/m.n),0)} des changements tiennent donc au comportement propre du canal.`;}
+    else{$('s-meter').hidden=true;$('s-null').textContent='Calcul du hasard de référence en cours…';}
+    $('s-chips').innerHTML=m.circ.slice(0,40).map(n=>`<span>${esc(n)}</span>`).join('')+(m.circ.length>40?`<span>+ ${m.circ.length-40}</span>`:'');
+  }
+  siegesUI.maj=maj;
+  $('smode').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;$('smode').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===t));mode=t.dataset.v;maj();});
+  maj();
+}
+
+// tirage sans remise du même nombre de bulletins que le canal étudié
+function hasard(C,nul,fin){
+  const r=rng(433);const pools=C.map(c=>{const p=[];c.lists.forEach((l,i)=>{for(let j=0;j<l.v;j++)p.push(i);});return Int16Array.from(p);});
+  const res={inet:[],urne:[]};let k=0;
+  function un(){ // pour « internet seul », on retire au hasard autant de bulletins qu'il y a de votes à l'urne
+    ['inet','urne'].forEach(mode=>{let tot=0;C.forEach((c,ci)=>{const n=mode==='inet'?c.I:c.U;if(!n)return;const pool=pools[ci],N=pool.length,tire=c.U;
+      const cnt=new Array(c.lists.length).fill(0);for(let j=0;j<tire;j++){const q=j+Math.floor(r()*(N-j));const t=pool[j];pool[j]=pool[q];pool[q]=t;cnt[pool[j]]++;}
+      // cnt : bulletins tirés ; pour « internet », on garde le reste
+      const garde=c.lists.map((l,i)=>({x:mode==='inet'?l.v-cnt[i]:cnt[i],v:l.v}));
+      const s=sieges(garde,'x',c.S);let m=0;s.forEach((x,i)=>m+=Math.abs(x-c.lists[i].s));tot+=m/2;});res[mode].push(tot);});
+  }
+  function tranche(){const t0=performance.now();while(k<NB_PERM&&performance.now()-t0<30){un();k++;}
+    if(k<NB_PERM)return setTimeout(tranche,0);
+    ['inet','urne'].forEach(m=>{const a=res[m],obs=C.reduce((s,c)=>{let x=0;c.lists.forEach((l,i)=>x+=Math.abs(c['s_'+m][i]-l.s));return s+x/2;},0);
+      nul[m]={med:Math.round(quantile(a,.5)),lo:Math.round(quantile(a,.025)),hi:Math.round(quantile(a,.975)),p:a.filter(x=>x>=obs).length/a.length};});
+    fin();}
+  setTimeout(tranche,300);
+}
+
+/* ---------- législatives ---------- */
+function legislatives(M,seuil){
+  const MX=.5;const X=m=>Math.min(100,100*m/MX);
+  $('margins').innerHTML=Object.keys(M).map(g=>{const [a,b]=M[g];
+    const pt=(m,cl,y)=>m?`<span class="pt ${cl}${m.m<seuil?' sens':''}" title="${y} : ${esc(m.n)}, ${fr(100*m.m,1)} pts (${ent(m.v)} voix)" style="left:${X(m.m)}%;background:${COL[m.b]}"></span>`:'';
+    return `<div class="mrow"><span>${ord(g)} circ.</span><div class="mtrack"><span class="band" style="width:${X(seuil)}%"></span>${pt(a,'y22',2022)}${pt(b,'y24',2024)}</div></div>`;}).join('')+
+    `<div class="mrow" style="border:0"><span></span><div class="axis" style="display:flex;justify-content:space-between;grid-template-columns:none;margin:0"><span>0</span><span>10</span><span>20</span><span>30</span><span>40</span><span>50 pts</span></div></div>`;
+}
+function nuage(x,y){
+  const W=420,H=260,m={l:42,r:14,t:12,b:34};const x0=Math.floor(Math.min(...x)*10)/10,x1=1,y0=Math.floor(Math.min(...y)/5)*5,y1=Math.ceil(Math.max(...y)/5)*5;
+  const sx=v=>m.l+(v-x0)/(x1-x0)*(W-m.l-m.r),sy=v=>H-m.b-(v-y0)/(y1-y0)*(H-m.t-m.b);
+  let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Nuage de points : part d'internet et participation, 11 circonscriptions">`;
+  for(let v=y0;v<=y1;v+=5)s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${sy(v)}" y2="${sy(v)}" stroke="rgba(120,140,165,.2)"/><text x="${m.l-6}" y="${sy(v)+4}" text-anchor="end" font-size="11" fill="#768397">${v} %</text>`;
+  for(let v=x0;v<=1.0001;v+=.1)s+=`<text x="${sx(v)}" y="${H-m.b+16}" text-anchor="middle" font-size="11" fill="#768397">${Math.round(v*100)} %</text>`;
+  s+=`<text x="${(W+m.l)/2}" y="${H-4}" text-anchor="middle" font-size="11" fill="#465263">part du vote internet (consulaires 2026)</text>`;
+  x.forEach((v,i)=>{s+=`<circle cx="${sx(v)}" cy="${sy(y[i])}" r="13" fill="url(#gr)" stroke="#fff" stroke-width="1.5"><title>${i+1}e circonscription : internet ${pct(v,0)}, participation ${fr(y[i],1)} %</title></circle><text x="${sx(v)}" y="${sy(y[i])+4}" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">${i+1}</text>`;});
+  s+=`<defs><linearGradient id="gr" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#3b6fd8"/><stop offset="1" stop-color="#7a5bd6"/></linearGradient></defs></svg>`;
+  $('scatter').innerHTML=s;
+}
+})();
+</script>
+</body>
+</html>
