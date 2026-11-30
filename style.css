@@ -902,3 +902,14 @@ body.is-veille #methode{display:none}
   .candtbl .cdel{width:36px;height:36px}
   input[type=range]{height:32px}
 }
+
+/* ---------- Élections : lien vers l'analyse « Vote par internet » (bouton distinct des sous-onglets) ---------- */
+.sub-special{display:inline-flex;align-items:center;gap:8px;margin-left:6px;padding:6px 14px 6px 6px;border-radius:999px;font-size:13px;font-weight:600;white-space:nowrap;text-decoration:none;color:#fff;
+  background:linear-gradient(90deg,#3b6fd8,#7a5bd6 60%,#c0563a);box-shadow:0 4px 14px rgba(59,111,216,.28);transition:transform .2s var(--ease),box-shadow .2s var(--ease)}
+.sub-special:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(122,91,214,.35)}
+.sub-special:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.sub-special-tag{font-size:10px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.45);padding:2px 8px;border-radius:999px}
+@media (max-width:640px){ .sub-special{margin-left:0;font-size:12.5px;justify-content:center} }
+@media (prefers-reduced-motion:reduce){ .sub-special{transition:none} .sub-special:hover{transform:none} }
+.subtabs .sub-special .full{display:none} .subtabs .sub-special .short{display:inline}
+@media (min-width:1500px){ .subtabs .sub-special .full{display:inline} .subtabs .sub-special .short{display:none} }
