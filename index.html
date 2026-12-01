@@ -16,7 +16,6 @@
 <style>.brand-logo{width:48px;height:48px;object-fit:contain;flex:none}</style>
 </head>
 <body>
-<div class="backdrop" aria-hidden="true"><span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span></div>
 
 <header class="topbar glass">
   <div class="brand">
@@ -42,9 +41,9 @@
 <section class="hero" aria-live="polite">
   <div class="hero-band glass">
     <div class="hero-txt">
-      <div class="hero-rub" id="heroRub">Élections</div>
-      <h1 id="heroTitle">Consulaires 2026</h1>
-      <p class="sub" id="heroSub">Résultats des élections des conseillers des Français de l'étranger de mai 2026, couleur politique des listes et rapports de force par circonscription législative.</p>
+      <div class="hero-rub" id="heroRub"></div>
+      <h1 id="heroTitle"></h1>
+      <p class="sub" id="heroSub"></p>
     </div>
     <div class="kpis" id="kpis"></div>
   </div>
@@ -53,15 +52,13 @@
 <main>
 <div id="v-home" class="view" hidden>
   <section class="home">
-    <div class="home-geo" aria-hidden="true"></div>
     <div class="home-head">
-      <div class="home-eyebrow">Observatoire des Français de l'étranger</div>
       <h1 class="home-title">Élections et représentants des Français établis hors de France</h1>
-      <p class="home-lead">Onze circonscriptions législatives, cent trente circonscriptions consulaires : résultats officiels, élus et simulations réunis sur une même carte.</p>
+      <p class="home-lead">Résultats officiels des élections, annuaire des élus et suivi de leur activité pour les 11 circonscriptions législatives et les 130 circonscriptions consulaires.</p>
       <div class="home-entries">
         <button type="button" data-go="leg24">Élections <small>Législatives 2022 et 2024, consulaires 2026</small></button>
         <button type="button" data-go="rep-cfde">Les représentants <small>CFDE, AFE, députés, sénateurs</small></button>
-        <button type="button" data-go="sim">Simulateur 2027 <small>11 sièges, vos hypothèses</small></button>
+        <button type="button" data-go="sim">Simulateur 2027 <small>Législatives dans les 11 circonscriptions</small></button>
         <button type="button" data-go="veille">Veille <small>Réseaux sociaux, activité législative et veille institutionnelle</small></button>
       </div>
     </div>
@@ -93,7 +90,7 @@
           </div>
         </div>
         <div class="hm-legend" id="homeMapLegend" aria-label="Légende des circonscriptions"></div>
-        <div class="home-maphint" id="homeMapHint">Cliquez sur un territoire · faites glisser pour déplacer, molette pour zoomer</div>
+        <div class="home-maphint" id="homeMapHint">Cliquez sur un territoire pour afficher ses informations. Faites glisser pour déplacer la carte, utilisez la molette pour zoomer.</div>
       </div>
       <aside class="glass home-panel" id="homePanel" aria-live="polite"></aside>
     </div>
@@ -131,7 +128,7 @@
   <section>
     <div class="sec-head"><h3>Toutes les circonscriptions consulaires</h3>
       <div class="sec-tools"><label class="ctl"><span>Trier par</span> <select id="sortBy"><option value="name">nom</option><option value="seats">sièges</option><option value="votes">votants</option><option value="leg">circ. législative</option></select></label>
-      <button class="lnk" id="copyOv">Copier mes reclassements (JSON)</button><span class="small" id="ovInfo"></span></div>
+      <button class="lnk" id="copyOv" hidden>Copier mes reclassements</button><span class="small" id="ovInfo"></span></div>
     </div>
     <div class="glass tbl-wrap"><table id="tbl"></table></div>
   </section>
@@ -224,7 +221,6 @@
       <p class="hint">Point de départ : résultats <b>historiques</b> du 1er tour 2024. Toute modification produit une <b>simulation</b> fondée sur vos hypothèses, et non une prévision.</p></div>
       <div class="seg" id="simMode"><button data-v="simple" class="on">Mode simple</button><button data-v="adv">Mode avancé</button></div>
     </div>
-    <div class="glass simbanner">Simulation : ces résultats découlent uniquement des hypothèses saisies (scores, participation, désistements, reports). Ils ne constituent en aucun cas une prévision.</div>
 
     <div class="simtop">
       <div class="glass simsum">
