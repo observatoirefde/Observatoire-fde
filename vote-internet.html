@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vote par internet : quelle incidence ? · Observatoire des Français de l'étranger</title>
-<meta name="description" content="Analyse de l'Observatoire : le vote par internet change-t-il les résultats des élections des Français établis hors de France ? Méthode, résultats, limites et conclusions, à partir des résultats officiels.">
+<title>Vote par internet et résultats électoraux · Observatoire des Français de l'étranger</title>
+<meta name="description" content="Étude de l'Observatoire sur le vote par internet aux élections des Français établis hors de France : comparaison des voix exprimées par internet et à l'urne, à partir des résultats officiels.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
 <script defer src="https://cdn.jsdelivr.net/npm/echarts@4.9.0/dist/echarts.min.js"></script>
@@ -26,11 +26,6 @@ body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;co
   background:linear-gradient(160deg,#f7f9fc 0%,#eef3f8 38%,#f3f5f8 70%,#eaf0f6 100%);min-height:100vh;-webkit-font-smoothing:antialiased}
 h1,h2,h3,h4,.num,.brand b{font-family:Manrope,Inter,sans-serif}
 a{color:var(--net)}
-.backdrop{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.orb{position:absolute;border-radius:50%;filter:blur(80px);opacity:.7}
-.o1{width:640px;height:640px;left:-160px;top:-200px;background:radial-gradient(circle,#d6e4fb 0%,rgba(214,228,251,0) 70%)}
-.o2{width:560px;height:560px;right:-180px;top:30vh;background:radial-gradient(circle,#f7e1d8 0%,rgba(247,225,216,0) 70%)}
-.o3{width:720px;height:720px;left:25%;bottom:-340px;background:radial-gradient(circle,#d7e4f1 0%,rgba(215,228,241,0) 70%)}
 .glass{background:var(--glass);border:1px solid var(--glass-edge);border-radius:var(--radius);box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.9);
   -webkit-backdrop-filter:blur(20px) saturate(150%);backdrop-filter:blur(20px) saturate(150%)}
 
@@ -47,9 +42,8 @@ main{max-width:1180px;margin:0 auto;padding:0 24px 60px}
 
 /* bandeau */
 .hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:center;padding:64px 0 40px}
-.kicker{display:inline-block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:12px}
-.hero h1{font-size:clamp(34px,5.4vw,64px);line-height:1.02;margin:0 0 18px;letter-spacing:-.025em;font-weight:800}
-.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--net),#7a5bd6 55%,var(--urne));-webkit-background-clip:text;background-clip:text;color:transparent}
+.kicker{display:inline-block;font-size:13px;color:var(--muted);margin-bottom:10px}
+.hero h1{font-size:clamp(28px,3.6vw,42px);line-height:1.15;margin:0 0 16px;letter-spacing:-.015em;font-weight:800}
 .lead{font-size:17px;color:var(--ink2);max-width:600px;margin:0}
 .bignum{padding:26px 26px 22px;text-align:left}
 .bignum .num{font-size:clamp(64px,9vw,112px);font-weight:800;line-height:.95;letter-spacing:-.04em;color:var(--net)}
@@ -61,8 +55,7 @@ main{max-width:1180px;margin:0 auto;padding:0 24px 60px}
 
 /* sections */
 section.ch{padding:56px 0 8px}
-.chhead{display:grid;grid-template-columns:90px minmax(0,1fr);gap:8px 20px;margin-bottom:22px}
-.chnum{font-family:Manrope,sans-serif;font-weight:800;font-size:52px;line-height:1;color:transparent;-webkit-text-stroke:1.4px var(--line2)}
+.chhead{margin-bottom:22px}
 .chhead h2{font-size:clamp(24px,3vw,34px);line-height:1.15;margin:4px 0 8px;letter-spacing:-.015em}
 .chhead p{margin:0;color:var(--ink2);max-width:780px}
 .card{padding:20px 22px}
@@ -172,7 +165,6 @@ footer{max-width:1180px;margin:0 auto;padding:10px 24px 40px;font-size:12px;colo
   .lead{font-size:15.5px}
   .tl{grid-template-columns:1fr 1fr}
   .chhead{grid-template-columns:1fr}
-  .chnum{font-size:38px}
   section.ch{padding:40px 0 4px}
   .card{padding:16px}
   #map{height:300px}
@@ -193,12 +185,11 @@ footer{max-width:1180px;margin:0 auto;padding:10px 24px 40px;font-size:12px;colo
 </style>
 </head>
 <body>
-<div class="backdrop" aria-hidden="true"><span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span></div>
 
 <header class="top glass">
   <a class="brand" href="./"><b>Observatoire des Français de l'étranger</b></a>
   <nav class="toc" aria-label="Sommaire">
-    <a href="#cadre">Cadre</a><a href="#poids">Poids</a><a href="#paradoxe">Paradoxe</a><a href="#sieges">Sièges</a><a href="#legislatives">Législatives</a><a href="#limites">Limites</a><a href="#conclusions">Conclusions</a><a href="#methode">Méthode</a>
+    <a href="#cadre">Cadre</a><a href="#poids">Poids</a><a href="#paradoxe">Écarts</a><a href="#sieges">Sièges</a><a href="#legislatives">Législatives</a><a href="#limites">Limites</a><a href="#conclusions">Conclusions</a><a href="#methode">Méthode</a>
   </nav>
   <a class="back" href="./">← Retour au site</a>
 </header>
@@ -208,9 +199,9 @@ footer{max-width:1180px;margin:0 auto;padding:10px 24px 40px;font-size:12px;colo
 
   <section class="hero">
     <div class="rv">
-      <span class="kicker">Analyse de l'Observatoire · novembre 2026</span>
-      <h1>Un clic,<br>une voix… <em>un autre résultat ?</em></h1>
-      <p class="lead">Les Français établis hors de France peuvent voter par internet. Ce canal change-t-il qui gagne ? Nous l'avons mesuré sur les résultats officiels des élections consulaires de 2026, où chaque liste a ses voix internet et ses voix à l'urne, puis nous en avons tiré les conséquences pour les législatives.</p>
+      <span class="kicker">Étude de l'Observatoire, novembre 2026</span>
+      <h1>Le vote par internet et les résultats des élections des Français de l'étranger</h1>
+      <p class="lead">Les Français établis hors de France peuvent voter par internet aux élections législatives et à celles des conseillers des Français de l'étranger. Cette étude compare, liste par liste, les voix exprimées par internet et à l'urne lors des élections consulaires de 2026 (résultats officiels), puis examine les conséquences possibles pour les législatives.</p>
     </div>
     <div class="glass bignum rv">
       <div class="num" id="h-pct">…</div>
@@ -220,9 +211,9 @@ footer{max-width:1180px;margin:0 auto;padding:10px 24px 40px;font-size:12px;colo
     </div>
   </section>
 
-  <!-- 01 Cadre -->
+  <!-- Cadre -->
   <section class="ch" id="cadre">
-    <div class="chhead rv"><div class="chnum">01</div><div>
+    <div class="chhead rv"><div>
       <h2>Le cadre : un vote à distance, propre aux Français de l'étranger</h2>
       <p>Le vote par internet n'existe pas pour les électeurs de France. Il est réservé aux Français établis hors de France, pour deux scrutins : l'élection des 11 députés qui les représentent et celle des conseillers des Français de l'étranger.</p>
     </div></div>
@@ -236,18 +227,18 @@ footer{max-width:1180px;margin:0 auto;padding:10px 24px 40px;font-size:12px;colo
     <div class="grid2 mt">
       <div class="glass card rv">
         <h3>Ce que dit le droit</h3>
-        <p class="small" style="font-size:13.5px;color:var(--ink2)">Pour les législatives, le code électoral organise un « vote par correspondance électronique » (articles R. 176-3 et suivants) ; le numéro de l'article législatif de référence diffère selon les rapports parlementaires (L. 330-13 ou L. 330-14) et reste <b>à vérifier</b> sur Légifrance. Pour les élections consulaires, la base est l'article 22 de la loi n° 2013-659 modifiée. Le système doit garantir le secret du vote et la sincérité du scrutin.</p>
+        <p class="small" style="font-size:13.5px;color:var(--ink2)">Pour les législatives, le code électoral organise un « vote par correspondance électronique » (articles R. 176-3 et suivants). Pour les élections consulaires, la base est l'article 22 de la loi n° 2013-659 modifiée. Le système doit garantir le secret du vote et la sincérité du scrutin.</p>
       </div>
       <div class="glass card rv">
-        <h3>Pourquoi la question se pose</h3>
-        <p class="small" style="font-size:13.5px;color:var(--ink2)">Le Sénat a consacré au vote par internet des rapports critiques (2014, 2020), centrés sur la sécurité et le contrôle du scrutin. La question politique, elle, reste souvent sans mesure : internet avantage-t-il un camp ? Cette page y répond avec des chiffres, et dit aussi ce que ces chiffres ne permettent pas de conclure.</p>
+        <h3>Objet de l'étude</h3>
+        <p class="small" style="font-size:13.5px;color:var(--ink2)">Les rapports du Sénat sur le vote par internet (2014, 2020) portent sur la sécurité et le contrôle du scrutin. Cette étude examine une autre question : les voix exprimées par internet se répartissent-elles entre les listes autrement que les voix exprimées à l'urne ? Ses limites sont présentées plus bas.</p>
       </div>
     </div>
   </section>
 
-  <!-- 02 Poids -->
+  <!-- Poids -->
   <section class="ch" id="poids">
-    <div class="chhead rv"><div class="chnum">02</div><div>
+    <div class="chhead rv"><div>
       <h2>Un canal dominant, mais très inégal selon les pays</h2>
       <p>La part d'internet va de <b id="p-min">…</b> à <b id="p-max">…</b> selon les circonscriptions consulaires (médiane : <b id="p-med">…</b>). Le clic domine en Europe et en Amérique du Nord ; l'urne garde un poids important en Afrique et en Asie.</p>
     </div></div>
@@ -265,10 +256,10 @@ footer{max-width:1180px;margin:0 auto;padding:10px 24px 40px;font-size:12px;colo
     </div>
   </section>
 
-  <!-- 03 Paradoxe -->
+  <!-- Paradoxe -->
   <section class="ch" id="paradoxe">
-    <div class="chhead rv"><div class="chnum">03</div><div>
-      <h2>Le paradoxe : un écart spectaculaire… qui fond à lieu égal</h2>
+    <div class="chhead rv"><div>
+      <h2>Un écart brut entre canaux, fortement réduit à circonscription égale</h2>
       <p>Comparer tous les votants internet à tous les votants à l'urne fait apparaître de grands écarts. Mais ces deux électorats ne vivent pas aux mêmes endroits. Pour isoler l'effet du canal, il faut comparer des électeurs d'une <b>même circonscription</b>, puis faire la moyenne.</p>
     </div></div>
     <div class="glass card rv">
@@ -283,10 +274,10 @@ footer{max-width:1180px;margin:0 auto;padding:10px 24px 40px;font-size:12px;colo
     </div>
   </section>
 
-  <!-- 04 Sièges -->
+  <!-- Sièges -->
   <section class="ch" id="sieges">
-    <div class="chhead rv"><div class="chnum">04</div><div>
-      <h2>Et les élus ? Recompter les 433 sièges</h2>
+    <div class="chhead rv"><div>
+      <h2>Les 433 sièges recalculés canal par canal</h2>
       <p>Nous avons rejoué la répartition des sièges (représentation proportionnelle à la plus forte moyenne ; majorité simple dans les circonscriptions à un siège) avec les voix d'un seul canal. Le calcul retrouve d'abord les résultats officiels : <b id="s-valid">…</b>.</p>
     </div></div>
     <div class="glass card rv">
@@ -310,9 +301,9 @@ footer{max-width:1180px;margin:0 auto;padding:10px 24px 40px;font-size:12px;colo
     </div>
   </section>
 
-  <!-- 05 Législatives -->
+  <!-- Législatives -->
   <section class="ch" id="legislatives">
-    <div class="chhead rv"><div class="chnum">05</div><div>
+    <div class="chhead rv"><div>
       <h2>Ce que cela implique pour les législatives</h2>
       <p>Les résultats officiels des législatives ne distinguent pas internet et l'urne. On ne peut donc pas mesurer l'effet directement. On peut en revanche repérer les scrutins assez serrés pour qu'un écart de comportement de l'ordre de celui mesuré en 2026 (<b id="l-thr">…</b> points au plus) ait pu peser.</p>
     </div></div>
@@ -332,11 +323,11 @@ footer{max-width:1180px;margin:0 auto;padding:10px 24px 40px;font-size:12px;colo
     </div>
   </section>
 
-  <!-- 06 Limites -->
+  <!-- Limites -->
   <section class="ch" id="limites">
-    <div class="chhead rv"><div class="chnum">06</div><div>
-      <h2>Regard critique : ce que ces chiffres ne disent pas</h2>
-      <p>Une mesure honnête affiche ses angles morts. Voici les six principaux.</p>
+    <div class="chhead rv"><div>
+      <h2>Limites de l'analyse</h2>
+      <p>Six limites principales conditionnent la lecture des résultats.</p>
     </div></div>
     <div class="grid3">
       <div class="glass lim rv"><b class="t">Pas de tirage au sort</b><p>Chacun choisit son canal. Un écart entre votants internet et votants à l'urne reflète <i>qui</i> choisit chaque canal (âge, distance au consulat, aisance numérique), pas l'effet de l'outil lui-même.</p></div>
@@ -348,9 +339,9 @@ footer{max-width:1180px;margin:0 auto;padding:10px 24px 40px;font-size:12px;colo
     </div>
   </section>
 
-  <!-- 07 Conclusions -->
+  <!-- Conclusions -->
   <section class="ch" id="conclusions">
-    <div class="chhead rv"><div class="chnum">07</div><div>
+    <div class="chhead rv"><div>
       <h2>Conclusions</h2>
       <p>Les chiffres de cette section sont recalculés à chaque chargement à partir des données publiées.</p>
     </div></div>
@@ -363,9 +354,9 @@ footer{max-width:1180px;margin:0 auto;padding:10px 24px 40px;font-size:12px;colo
     </div>
   </section>
 
-  <!-- 08 Méthode -->
+  <!-- Méthode -->
   <section class="ch" id="methode">
-    <div class="chhead rv"><div class="chnum">08</div><div>
+    <div class="chhead rv"><div>
       <h2>Méthode, outils et sources</h2>
       <p>Tout est calculé dans votre navigateur à partir des fichiers de données de l'Observatoire, sans aucun chiffre saisi à la main. Le calcul est reproductible : le tirage aléatoire utilise une graine fixe.</p>
     </div></div>
@@ -396,7 +387,7 @@ footer{max-width:1180px;margin:0 auto;padding:10px 24px 40px;font-size:12px;colo
     </div>
   </section>
 </main>
-<footer>Observatoire des Français de l'étranger · Analyse indépendante, à visée pédagogique. Les blocs politiques des listes consulaires sont attribués par l'Observatoire et présentés comme indicatifs.</footer>
+<footer>Observatoire des Français de l'étranger. Étude à visée pédagogique. Les blocs politiques des listes consulaires sont attribués par l'Observatoire et présentés comme indicatifs.</footer>
 
 <script>
 (function(){

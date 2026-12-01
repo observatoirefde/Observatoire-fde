@@ -27,7 +27,7 @@ async function demarrerObservatoire() {
     let OV = {};
     try{ OV = JSON.parse(localStorage.getItem('cfde_ov')||'{}'); }catch(e){}
     const blocOf = (c,l) => OV[c.id+'-'+l.n] || l.b;
-    function saveOv(){ try{ localStorage.setItem('cfde_ov', JSON.stringify(OV)); }catch(e){} document.getElementById('ovInfo').textContent = Object.keys(OV).length ? Object.keys(OV).length+' reclassement(s) actif(s)' : ''; }
+    function saveOv(){ try{ localStorage.setItem('cfde_ov', JSON.stringify(OV)); }catch(e){} document.getElementById('ovInfo').textContent = Object.keys(OV).length ? Object.keys(OV).length+' reclassement(s) actif(s)' : ''; document.getElementById('copyOv').hidden = !Object.keys(OV).length; }
 
     function circAgg(c){
       const s={}, v={}; ORDER.forEach(b=>{s[b]=0;v[b]=0});
@@ -393,7 +393,7 @@ async function demarrerObservatoire() {
         {k:'sim',   l:'Simulateur 2027'},
         {k:'contentieux', l:'Contentieux électoral', short:'Contentieux'}],
         // page indépendante, ouverte par un lien distinct des sous-onglets
-        lien:{href:'./vote-internet.html', l:'Vote par internet : quelle incidence ?', short:'Vote par internet'}},
+        lien:{href:'./vote-internet.html', l:'Étude : vote par internet et résultats', short:'Étude : vote par internet'}},
       representants:{label:'Les représentants des Français de l\'étranger', items:[
         {k:'rep-cfde', l:'Conseillers des Français de l\'étranger (CFDE)', short:'CFDE'},
         {k:'cafe',     l:'Conseillers à l\'AFE (CAFE)', short:'CAFE'},
@@ -443,7 +443,7 @@ async function demarrerObservatoire() {
     function renderSubtabs(r){
       const el=document.getElementById('subtabs');
       const activeRoute=CUR_ROUTE==='veille-comptes'?'veille':CUR_ROUTE;
-      el.innerHTML = `<span class="sub-label">${NAV[r].label}</span><div class="subtabs-row">`+NAV[r].items.map(it=>`<button data-v="${it.k}" class="${it.k===activeRoute?'on':''}" title="${it.l}">${it.short?`<span class="full">${it.l}</span><span class="short">${it.short}</span>`:it.l}${it.soon?' <span class="soon-dot" aria-label="à venir"></span>':''}</button>`).join('')+(NAV[r].lien?`<a class="sub-special" href="${NAV[r].lien.href}" title="${NAV[r].lien.l} (analyse de l'Observatoire)"><span class="sub-special-tag">Analyse</span><span class="full">${NAV[r].lien.l}</span><span class="short">${NAV[r].lien.short}</span><span aria-hidden="true">→</span></a>`:'')+'</div>';
+      el.innerHTML = `<span class="sub-label">${NAV[r].label}</span><div class="subtabs-row">`+NAV[r].items.map(it=>`<button data-v="${it.k}" class="${it.k===activeRoute?'on':''}" title="${it.l}">${it.short?`<span class="full">${it.l}</span><span class="short">${it.short}</span>`:it.l}${it.soon?' <span class="soon-dot" aria-label="à venir"></span>':''}</button>`).join('')+(NAV[r].lien?`<a class="sub-special" href="${NAV[r].lien.href}" title="${NAV[r].lien.l}"><span class="full">${NAV[r].lien.l}</span><span class="short">${NAV[r].lien.short}</span></a>`:'')+'</div>';
     }
     function showTab(v){
       if(v==='scen'){ showTab('cfde'); return; }
@@ -937,7 +937,7 @@ async function demarrerObservatoire() {
     let SIM = defaultState();
     let SAVED = {}; try{ SAVED = JSON.parse(localStorage.getItem('obs_sim_scen')||'{}'); Object.values(SAVED).forEach(migrateState); }catch(e){}
     let chartSim=null;
-    (function(){ const h=document.querySelector('#v-sim .sec-head .hint'); if(h) h.innerHTML='Scénario de référence : résultats <b>officiels</b> des législatives de 2024 (1er et 2nd tours), soit 10 sièges pour le bloc central et 1 pour la gauche. Toute modification produit une <b>simulation</b> fondée sur vos hypothèses, et non une prévision.';
+    (function(){ const h=document.querySelector('#v-sim .sec-head .hint'); if(h) h.innerHTML='Scénario de référence : résultats <b>officiels</b> des législatives de 2024 (1er et 2nd tours), soit 10 sièges pour le bloc central et 1 pour la gauche. Toute modification produit une <b>simulation</b> fondée sur les hypothèses saisies.';
       document.querySelectorAll('#v-sim .notes').forEach(n=>{ n.innerHTML=n.innerHTML.replace(/<b>Calibrage :<\/b>[^<]*/, '<b>Scénario de référence :</b> tant qu\'aucune hypothèse n\'est modifiée, chaque circonscription reprend les résultats officiels des deux tours de 2024 (10 sièges pour le bloc central, 1 pour la gauche dans la 9e circonscription ; dans la 8e, Caroline Yadan, Ensemble, l\'a emporté au 2nd tour face à Meyer Habib, LR). Dès qu\'une hypothèse est modifiée (scores, participation, blancs, désistements ou reports), le 2nd tour est recalculé selon les reports choisis. Les reports sont modifiables en mode avancé.'); });
       const sh=document.querySelector('#v-sim .simsum-head'); if(sh&&!document.getElementById('simScen')) sh.insertAdjacentHTML('afterend','<div class="simscen small" id="simScen"></div>'); })();
     try{ const s=JSON.parse(localStorage.getItem('obs_sim_state')||'null'); if(s&&s.circ&&s.rep) SIM=migrateState(s); }catch(e){}
@@ -1278,7 +1278,7 @@ async function demarrerObservatoire() {
       document.getElementById('homeGlobe').hidden=mode!=='3d';
       document.querySelector('.hm-lift').hidden=mode==='3d';
       document.querySelectorAll('.hm-switch button').forEach(b=>{const active=b.dataset.mode===mode;b.classList.toggle('on',active);b.setAttribute('aria-pressed',String(active));});
-      document.getElementById('homeMapHint').textContent=mode==='3d'?'Faites glisser pour tourner · molette pour zoomer · cliquez sur un territoire':'Cliquez sur un territoire · faites glisser pour déplacer, molette pour zoomer';
+      document.getElementById('homeMapHint').textContent=mode==='3d'?'Faites glisser pour faire tourner le globe, utilisez la molette pour zoomer. Cliquez sur un territoire pour afficher ses informations.':'Cliquez sur un territoire pour afficher ses informations. Faites glisser pour déplacer la carte, utilisez la molette pour zoomer.';
       if(mode==='3d') globe.draw();
       else {renderMapHome();if(chartHome) chartHome.resize();}
     }
@@ -1309,7 +1309,7 @@ async function demarrerObservatoire() {
     function renderHomePanel(){
       const el=document.getElementById('homePanel'), g=HOME_SEL;
       if(!g){
-        el.innerHTML = `<div class="hpn-eyebrow">Vue d'ensemble</div><h2 class="hpn-title">Le monde en 11 circonscriptions</h2>
+        el.innerHTML = `<div class="hpn-eyebrow">Vue d'ensemble</div><h2 class="hpn-title">Les 11 circonscriptions législatives</h2>
           <p class="hpn-lead">Sélectionnez un territoire sur la carte pour découvrir son député, ses conseils consulaires et ses derniers résultats.</p>
           <div class="hstats">${homeStat('11','circonscriptions législatives')}${homeStat('130','circonscriptions consulaires')}${homeStat(fmt(CF.length||433),'conseillers des Français de l\'étranger')}${homeStat(String(AF.length||90),'conseillers à l\'AFE')}${homeStat(String(DEP?DEP.deputes.length:11),'députés')}${homeStat(String(SEN.length||12),'sénateurs')}</div>
           <button type="button" class="hbtn" data-go="leg24">Explorer les résultats <span aria-hidden="true">→</span></button>`;
@@ -1361,8 +1361,7 @@ async function demarrerObservatoire() {
         k: L22 ? legKpis(L22).slice(0,4).concat([[String(L22.filter(d=>d.partielle).length),"élections annulées puis rejouées"]]) : []}),
       leg24:()=>({t:"Législatives 2024", p:"Résultats officiels des législatives anticipées de juin-juillet 2024 : carte par tour, voix des candidats et comparaison avec le vote consulaire de 2026.", k:legKpis(L24)}),
       cfde:()=>({t:"Élections des conseillers des Français de l'étranger 2026", p:"Résultats des élections des conseillers des Français de l'étranger de mai 2026, couleur politique des listes et rapports de force par circonscription législative.", k:KPI_CFDE}),
-      sim:()=>({t:"Simulateur législatif 2027", p:"Simulation des 11 sièges à partir des résultats officiels de 2024 : modifiez scores, participation, désistements et reports. Les résultats sont des hypothèses, pas des prévisions.",
-        k:[["11","sièges à pourvoir"],["2024","1er tour, point de départ"],["12,5 %","des inscrits pour le 2nd tour"],["50 % + 25 %","exprimés et inscrits : élu au 1er tour"]]}),
+      sim:()=>({t:"Simulateur législatif 2027", p:"Simulation des 11 sièges à partir des résultats officiels de 2024 : scores, participation, désistements et reports de voix sont modifiables.", k:[]}),
       institutionnel:()=>({t:"Veille institutionnelle", p:"Textes du Journal officiel et documents publics (Sénat, Assemblée des Français de l'étranger, Gouvernement…) concernant les Français établis hors de France, collectés chaque jour depuis les sources officielles.",
         k: window.INSTITUTIONNEL ? INSTITUTIONNEL.kpis() : []}),
       contentieux:()=>({t:"Contentieux électoral", p:"Recours contre les élections de 2026 des conseillers des Français de l'étranger et des conseillers à l'AFE, jugés par le Conseil d'État : recours vérifiés et suivi quotidien des décisions publiées.",
