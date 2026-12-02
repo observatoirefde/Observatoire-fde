@@ -1,8 +1,23 @@
 {
  "note": "Produit par collecteur/institutionnel.mjs. Entrées manuelles : bibliotheque-editoriale.json.",
- "derniere_verification": "2026-12-01",
+ "derniere_verification": "2026-12-02",
  "avertissements": [],
  "documents": [
+  {
+   "id": "senat:/rap/a26-158-1/a26-158-1.html",
+   "titre": "Budget 2027 : Action extérieure de l'État : Action de la France en Europe et dans le monde - avis n° 158 tome I",
+   "institution": "Sénat",
+   "type": "Avis budgétaire",
+   "date": "2026-12-01",
+   "annee": "2026",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "resume": "Avis n° 158 tome I de MM. Jean-Luc RUELLE et Édouard COURTIAL, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi de finances pour 2027 : Action extérieure de l'État : Action de la France en Europe et dans le monde (19 novembre 2026)",
+   "source": "https://www.senat.fr/rap/a26-158-1/a26-158-1.html",
+   "origine": "Flux RSS du Sénat",
+   "collecte_le": "2026-12-02"
+  },
   {
    "id": "senat:/rap/l26-156-31/l26-156-31.html",
    "titre": "Budget 2027 : Action extérieure de l'État - rapport spécial n° 156 annexe 1 tome III",
