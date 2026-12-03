@@ -1,7 +1,7 @@
 {
  "note": "Fichier produit automatiquement par collecteur/contentieux.mjs (workflow « Veille contentieux »). Ne pas modifier à la main : les décisions confirmées vont dans recours.json, les décisions hors sujet dans ecartees.json.",
  "source": "https://opendata.justice-administrative.fr/DCE/",
- "derniere_verification": "2026-12-02T06:46:13.817Z",
+ "derniere_verification": "2026-12-03T07:04:09.166Z",
  "ecartees_masquees": 0,
  "archives": {
   "202605": 469,
@@ -10,13 +10,119 @@
   "202608": 217,
   "202609": 380,
   "202610": 792,
-  "202611": 641,
-  "202612": null
+  "202611": 648,
+  "202612": 34
  },
- "avertissements": [
-  "Archive 202612 pas encore publiée."
- ],
+ "avertissements": [],
  "decisions": [
+  {
+   "numero": "517548",
+   "numeros": [
+    "517548"
+   ],
+   "date": "2026-12-01",
+   "type": "Décision",
+   "solution": "Rejet",
+   "formation": "3ème chambre jugeant seule",
+   "ecli": "ECLI:FR:CECHS:2026:517548.20261201",
+   "scrutin": "CFDE",
+   "circonscriptions": [
+    "Etats-Unis (circonscription à préciser)"
+   ],
+   "score": 5,
+   "extrait": "O..., qui conduisait la liste « Liste de Rassemblement des patriotes » pour les élections des conseillers des Français de l’étranger et d’un délégué consulaire dans la 7ème circonscription des Etats-Unis, dont les opérations se sont déroulées du 22 au 27 mai 2026 par vote par correspondance électronique et le 31 mai…",
+   "recours": null,
+   "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-01/517548",
+   "archive": "202612",
+   "premiere_detection": "2026-12-03"
+  },
+  {
+   "numero": "517489",
+   "numeros": [
+    "517489"
+   ],
+   "date": "2026-12-01",
+   "type": "Décision",
+   "solution": "Rejet",
+   "formation": "3ème chambre jugeant seule",
+   "ecli": "ECLI:FR:CECHS:2026:517489.20261201",
+   "scrutin": "CFDE ou AFE",
+   "circonscriptions": [
+    "Irlande",
+    "Europe du Nord"
+   ],
+   "score": 6,
+   "extrait": "demande au Conseil d’Etat d’annuler les opérations électorales qui se sont déroulées le 28 juin 2026 dans la circonscription de l’Europe du Nord pour la désignation des conseillers à l’Assemblée des Français de l’étranger.",
+   "recours": null,
+   "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-01/517489",
+   "archive": "202612",
+   "premiere_detection": "2026-12-03"
+  },
+  {
+   "numero": "516739",
+   "numeros": [
+    "516739"
+   ],
+   "date": "2026-12-01",
+   "type": "Décision",
+   "solution": "Rejet",
+   "formation": "3ème chambre jugeant seule",
+   "ecli": "ECLI:FR:CECHS:2026:516739.20261201",
+   "scrutin": "CFDE",
+   "circonscriptions": [
+    "Maroc (circonscription à préciser)"
+   ],
+   "score": 6,
+   "extrait": "demande au Conseil d’Etat d’annuler les opérations électorales qui se sont déroulées entre les 22 et 27 mai et le 31 mai 2026 en vue de l’élection des conseillers des Français de l’étranger dans la 4ème circonscription du Maroc (Marrakech).",
+   "recours": null,
+   "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-01/516739",
+   "archive": "202612",
+   "premiere_detection": "2026-12-03"
+  },
+  {
+   "numero": "516728",
+   "numeros": [
+    "516728"
+   ],
+   "date": "2026-12-01",
+   "type": "Décision",
+   "solution": "Rejet",
+   "formation": "3ème chambre jugeant seule",
+   "ecli": "ECLI:FR:CECHS:2026:516728.20261201",
+   "scrutin": "CFDE ou AFE",
+   "circonscriptions": [
+    "Argentine",
+    "Paraguay"
+   ],
+   "score": 6,
+   "extrait": "demande au Conseil d’Etat d’annuler les opérations électorales qui se sont déroulées du 22 au 27 mai et le 30 mai 2026 en vue de l’élection des conseillers des Français de l’étranger dans la circonscription du Paraguay et à ce que soit enjoint au ministre de l’Europe et des affaires étrangères, d’une part, d’organis…",
+   "recours": null,
+   "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-01/516728",
+   "archive": "202612",
+   "premiere_detection": "2026-12-03"
+  },
+  {
+   "numero": "516527",
+   "numeros": [
+    "516527",
+    "516678"
+   ],
+   "date": "2026-12-01",
+   "type": "Décision",
+   "solution": "Rejet",
+   "formation": "3ème chambre jugeant seule",
+   "ecli": "ECLI:FR:CECHS:2026:516527.20261201",
+   "scrutin": "CFDE",
+   "circonscriptions": [
+    "Irlande"
+   ],
+   "score": 6,
+   "extrait": "en qualité de conseillère des Français de l’étranger à l’issue des opérations électorales qui se sont déroulées du 22 au 27 mai et le 31 mai 2026 dans la circonscription de l’Irlande.",
+   "recours": null,
+   "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-01/516527",
+   "archive": "202612",
+   "premiere_detection": "2026-12-03"
+  },
   {
    "numero": "516536",
    "numeros": [
