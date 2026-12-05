@@ -49,6 +49,8 @@ Navigation (`app.js`, objet `NAV`) : un onglet principal par rubrique, des sous-
 
 Rubrique « Élections » : textes de présentation des scrutins dans `data/elections-presentations.json` (modifiables sans code).
 
+Page « À propos et mentions légales » (route `#apropos`, hors onglets, lien ajouté au pied de page par `app.js`) : texte dans `data/a-propos.json` (modifiable sans code). Éditeur : particulier, anonyme (LCEN) ; contact `observatoirefde@gmail.com` ; hébergeur GitHub, Inc. (adresse tirée de la déclaration de confidentialité de GitHub, qui ne fournit pas d'assistance téléphonique).
+
 ## Données (`data/`)
 
 - `consulaires-2026.json` : résultats CFDE 2026 (130 circonscriptions, listes, voix, sièges ; bloc politique `b` attribué par l'Observatoire, avec indice de confiance).
