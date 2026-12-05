@@ -1374,7 +1374,7 @@ async function demarrerObservatoire() {
     const VEILLE_HERO = v => window.VEILLE ? VEILLE.hero(v) : {t:'Veille parlementaire', p:'', k:[]};
     const HERO = {
       home:()=>({t:'Accueil', p:'', k:[]}),
-      apropos:()=>({t:"À propos et mentions légales", p:"Qui publie l'Observatoire, d'où viennent les données, mentions légales et données personnelles.", k:[]}),
+      apropos:()=>({t:"À propos et mentions légales", p:"Éditeur et hébergeur du site, origine des données et protection des données personnelles.", k:[]}),
       leg22:()=>({t:"Législatives 2022", p:"Résultats officiels des deux tours de juin 2022 dans les 11 circonscriptions des Français de l'étranger : carte, voix par candidat et comparaison avec 2024.",
         k: L22 ? legKpis(L22).slice(0,4).concat([[String(L22.filter(d=>d.partielle).length),"élections annulées puis rejouées"]]) : []}),
       leg24:()=>({t:"Législatives 2024", p:"Résultats officiels des législatives anticipées de juin-juillet 2024 : carte par tour, voix des candidats et comparaison avec le vote consulaire de 2026.", k:legKpis(L24)}),
@@ -1391,7 +1391,7 @@ async function demarrerObservatoire() {
       dep:()=>({t:"Députés des Français de l'étranger", p:"Onze députés élus au scrutin uninominal majoritaire à deux tours, un par circonscription législative, représentent les Français établis hors de France à l'Assemblée nationale.",
         k: DEP ? [[String(DEP.deputes.length),"députés en fonction"],[String(new Set(DEP.deputes.map(d=>d.groupe)).size),"groupes parlementaires"],[String(DEP.deputes.filter(d=>/^Suppléant/.test(d.mode)).length),"suppléants devenus députés"],(n=>[String(n),n>1?"députés élus en législative partielle":"député élu en législative partielle"])(DEP.deputes.filter(d=>d.partielle).length),[fmtDate(DEP.maj).replace(/ \d{4}$/,''),"dernière vérification"]] : []}),
       veille:()=>VEILLE_HERO('veille'), 'veille-comptes':()=>VEILLE_HERO('veille-comptes'),
-      legislatif:()=>({t:'Activité législative',p:"Suivez les propositions de loi portées par les parlementaires des Français de l’étranger, leur parcours législatif et les prochaines échéances connues.",k:[]}),
+      legislatif:()=>({t:'Activité législative',p:"Suivez les propositions de loi portées par les parlementaires des Français de l'étranger, leur parcours législatif et les prochaines échéances connues.",k:[]}),
       sen:()=>({t:"Sénateurs des Français de l'étranger", p:"Douze sénateurs élus pour six ans au scrutin indirect par les élus des Français de l'étranger ; le Sénat est renouvelé par moitié tous les trois ans.",
         k: RSE ? [[String(SEN.length),"sénateurs"],[String(SEN.filter(x=>x.serie===2).length),"élus ou réélus en septembre 2026"],[String(new Set(SEN.map(x=>x.groupe)).size),"groupes politiques"],[String(SEN.filter(x=>x.civ==='Mme').length),"sénatrices"]] : []})
     };
