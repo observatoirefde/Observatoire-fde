@@ -1,10 +1,7 @@
 {
  "note": "Produit par collecteur/institutionnel.mjs. Entrées manuelles : bibliotheque-editoriale.json.",
- "derniere_verification": "2026-12-05",
- "avertissements": [
-  "Sénat : https://www.senat.fr/rss/rapports.rss : fetch failed",
-  "Sénat : https://www.senat.fr/themes/rss/therss4.rss : fetch failed"
- ],
+ "derniere_verification": "2026-12-06",
+ "avertissements": [],
  "documents": [
   {
    "id": "senat:/rap/a26-158-1/a26-158-1.html",
