@@ -14,7 +14,7 @@
    "erreur": "Jeton Instagram invalide ou expiré : générez un nouveau jeton de page et mettez à jour le secret IG_TOKEN. [Meta : code 190/460 — Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.]",
    "derniere_collecte": "2026-11-29T18:04:13.852Z",
    "publications": 25,
-   "derniere_erreur_le": "2026-12-10T18:46:29.730Z",
+   "derniere_erreur_le": "2026-12-11T18:40:15.865Z",
    "verifie": true
   },
   "anne_genetet": {
@@ -251,6 +251,21 @@
   "2026-02": 2
  },
  "journal": [
+  {
+   "date": "2026-12-11T18:40:15.865Z",
+   "ok": false,
+   "nouveaux_comptes": [],
+   "nouvelles": 0,
+   "mises_a_jour": 0,
+   "supprimees": 0,
+   "comptes_lus": 0,
+   "comptes": 16,
+   "requetes": 1,
+   "erreurs": [
+    "@amelia_lakrafi : Jeton Instagram invalide ou expiré : générez un nouveau jeton de page et mettez à jour le secret IG_TOKEN. [Meta : code 190/460 — Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.]"
+   ],
+   "arret": "Jeton Instagram invalide ou expiré : générez un nouveau jeton de page et mettez à jour le secret IG_TOKEN. [Meta : code 190/460 — Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.]"
+  },
   {
    "date": "2026-12-10T18:46:29.730Z",
    "ok": false,
@@ -919,10 +934,10 @@
  ],
  "a_recapituler": [],
  "comptes_a_signaler": [],
- "dernier_recap_precedent": "2026-12-09T18:33:53.960Z",
- "dernier_recap": "2026-12-10T18:46:29.730Z",
+ "dernier_recap_precedent": "2026-12-10T18:46:29.730Z",
+ "dernier_recap": "2026-12-11T18:40:15.865Z",
  "total": 713,
  "absents": {},
- "derniere_synchro": "2026-12-10T18:46:29.730Z",
+ "derniere_synchro": "2026-12-11T18:40:15.865Z",
  "derniere_synchro_reussie": "2026-11-29T18:04:13.852Z"
 }
