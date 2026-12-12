@@ -895,3 +895,14 @@ body.is-veille #methode{display:none}
 @media (max-width:640px){ .sub-special{margin-left:0;font-size:12.5px;border-left:0} }
 .subtabs .sub-special .full{display:none} .subtabs .sub-special .short{display:inline}
 @media (min-width:1500px){ .subtabs .sub-special .full{display:inline} .subtabs .sub-special .short{display:none} }
+
+/* ---------- À propos et mentions légales (route #apropos, texte dans data/a-propos.json) ---------- */
+body.is-apropos #subtabs, body.is-apropos #methode{display:none}
+.apropos{max-width:860px}
+.apropos .notes{margin-bottom:14px}
+.apropos .notes h3{margin:0 0 8px}
+.apropos .notes p{margin:0 0 10px}
+.apropos .notes ul{margin:0 0 10px;padding-left:20px}
+.apropos a{color:#2f5a86;overflow-wrap:anywhere}
+.apropos-maj{color:var(--muted)}
+.foot a{color:inherit}

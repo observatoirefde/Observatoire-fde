@@ -1,0 +1,42 @@
+{
+ "note": "Texte de la page « À propos et mentions légales » (route #apropos, lien en pied de page). Pour modifier un texte, éditez ce fichier (aucun code à changer). Chaque section a un titre et des blocs : une chaîne de caractères forme un paragraphe, {\"liste\": [...]} une liste à puces. Les adresses électroniques et les liens https:// deviennent cliquables automatiquement. Rédaction : voir CONSIGNES-REDACTION.md.",
+ "maj": "5 décembre 2026",
+ "sections": [
+  {
+   "titre": "À propos",
+   "blocs": [
+    "L'Observatoire des Français de l'étranger publie les résultats électoraux et des informations sur les élus des Français établis hors de France. Il est édité par un particulier, à titre non professionnel.",
+    "Le site contient :",
+    {
+     "liste": [
+      "les résultats des élections législatives de 2022 et de 2024 dans les onze circonscriptions des Français établis hors de France ;",
+      "les résultats des élections des conseillers des Français de l'étranger de 2026 ;",
+      "les annuaires des conseillers des Français de l'étranger, des conseillers à l'Assemblée des Français de l'étranger, des députés et des sénateurs ;",
+      "un simulateur des élections législatives ;",
+      "une veille des textes officiels, des recours électoraux et des publications des parlementaires sur les réseaux sociaux."
+     ]
+    },
+    "Les données proviennent du ministère de l'Europe et des Affaires étrangères, du ministère de l'Intérieur, de l'Assemblée nationale, du Sénat, de l'Assemblée des Français de l'étranger, du Journal officiel et des décisions du Conseil d'État. Chaque rubrique indique ses sources.",
+    "Les listes candidates aux élections des conseillers des Français de l'étranger n'ont pas de nuance politique officielle. L'Observatoire les rattache à un bloc politique, à titre indicatif, avec un indice de confiance.",
+    "Pour signaler une erreur ou demander une correction, écrivez à observatoirefde@gmail.com."
+   ]
+  },
+  {
+   "titre": "Mentions légales",
+   "blocs": [
+    "Le site est édité par un particulier à titre non professionnel, qui ne souhaite pas être nommé, comme le permet la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique. L'hébergeur détient les éléments permettant de l'identifier. L'éditeur répond à l'adresse observatoirefde@gmail.com.",
+    "Le site est hébergé par GitHub, Inc. (service GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. GitHub n'assure pas d'assistance par téléphone et se contacte par le formulaire https://support.github.com/contact.",
+    "Les données publiques sont réutilisées selon les conditions fixées par chaque source. Les portraits des députés et des sénateurs proviennent de l'Assemblée nationale et du Sénat, crédités sous chaque photo."
+   ]
+  },
+  {
+   "titre": "Données personnelles",
+   "blocs": [
+    "Le site publie des informations sur des élus : nom, mandat, circonscription, groupe, portrait officiel et publications publiques sur les réseaux sociaux. Elles proviennent de sources publiques et servent à informer les électeurs sur leur représentation.",
+    "L'éditeur est responsable de ce traitement, fondé sur l'intérêt légitime (article 6, paragraphe 1, point f, du règlement général sur la protection des données). Les informations relatives à un mandat restent publiées après sa fin, comme archive des élections.",
+    "Toute personne concernée peut demander l'accès à ses données, leur rectification ou s'opposer à leur publication en écrivant à observatoirefde@gmail.com. Elle peut aussi adresser une réclamation à la Commission nationale de l'informatique et des libertés (https://www.cnil.fr).",
+    "Le site ne demande aucune inscription et ne mesure pas l'audience. Les choix faits dans le simulateur et les reclassements de listes restent dans le navigateur du visiteur. Les polices de caractères sont chargées depuis les serveurs de Google, qui reçoivent donc l'adresse IP des visiteurs."
+   ]
+  }
+ ]
+}
