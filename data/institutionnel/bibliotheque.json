@@ -1,67 +1,83 @@
 {
  "note": "Produit par collecteur/institutionnel.mjs. Entrées manuelles : bibliotheque-editoriale.json.",
- "derniere_verification": "2026-12-11",
+ "derniere_verification": "2026-12-12",
  "avertissements": [],
  "documents": [
   {
-   "id": "senat:/rap/a26-158-1/a26-158-1.html",
-   "titre": "Budget 2027 : Action extérieure de l'État : Action de la France en Europe et dans le monde - avis n° 158 tome I",
-   "institution": "Sénat",
-   "type": "Avis budgétaire",
-   "date": "2026-12-01",
+   "id": "afe:afe audition dg morois commission enseignement cr 24 novembre 2026",
+   "titre": "AFE-Audition-DG Morois-Commission Enseignement-CR-24 novembre 2026",
+   "institution": "AFE",
+   "type": "Auditions",
+   "session": null,
+   "commission": "Commission de l'enseignement",
+   "date": "2026-12",
    "annee": "2026",
    "themes": [
-    "Budget et finances publiques"
+    "Enseignement et jeunesse"
    ],
-   "resume": "Avis n° 158 tome I de MM. Jean-Luc RUELLE et Édouard COURTIAL, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi de finances pour 2027 : Action extérieure de l'État : Action de la France en Europe et dans le monde (19 novembre 2026)",
-   "source": "https://www.senat.fr/rap/a26-158-1/a26-158-1.html",
-   "origine": "Flux RSS du Sénat",
-   "collecte_le": "2026-12-02"
+   "source": "https://www.assemblee-afe.fr/wp-content/uploads/2026/12/AFE-Audition-DG-Morois-Commission-Enseignement-CR-24-novembre-2026.pdf",
+   "origine": "Site de l'AFE (API publique)",
+   "collecte_le": "2026-12-12"
   },
   {
    "id": "senat:/rap/l26-156-31/l26-156-31.html",
-   "titre": "Budget 2027 : Action extérieure de l'État - rapport spécial n° 156 annexe 1 tome III",
+   "titre": "Budget 2027 : Action extérieure de l'État - Rapport spécial n° 156 annexe 1 tome III",
    "institution": "Sénat",
    "type": "Rapport spécial (budget)",
-   "date": "2026-11-26",
+   "date": "2026-11-11",
    "annee": "2026",
    "themes": [
     "Budget et finances publiques"
    ],
-   "resume": "Rapport spécial n° 156 annexe 1 tome III de MM. Grégory BLANC et Rémi FÉRAUD, fait au nom de la commission des finances, sur le projet de loi de finances pour 2027 : Action extérieure de l'État (19 novembre 2026)",
+   "resume": "Rapport général",
    "source": "https://www.senat.fr/rap/l26-156-31/l26-156-31.html",
    "origine": "Flux RSS du Sénat",
    "collecte_le": "2026-11-27"
   },
   {
-   "id": "senat:/rap/a26-158-2/a26-158-2.html",
-   "titre": "Budget 2027 : Action extérieure de l'État : Diplomatie culturelle et d'influence - Français à l'étranger et affaires consulaires - avis n° 158 tome II",
+   "id": "senat:/rap/a26-158-1/a26-158-1.html",
+   "titre": "Budget 2027 : Action extérieure de l'État : Action de la France en Europe et dans le monde - Avis n° 158 tome I",
    "institution": "Sénat",
    "type": "Avis budgétaire",
-   "date": "2026-11-26",
+   "date": "2026-11-11",
+   "annee": "2026",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "resume": "Avis",
+   "source": "https://www.senat.fr/rap/a26-158-1/a26-158-1.html",
+   "origine": "Flux RSS du Sénat",
+   "collecte_le": "2026-12-02"
+  },
+  {
+   "id": "senat:/rap/a26-158-2/a26-158-2.html",
+   "titre": "Budget 2027 : Action extérieure de l'État : Diplomatie culturelle et d'influence - Français à l'étranger et affaires consulaires - Avis n° 158 tome II",
+   "institution": "Sénat",
+   "type": "Avis budgétaire",
+   "date": "2026-11-11",
    "annee": "2026",
    "themes": [
     "Administration consulaire et état civil",
     "Enseignement et jeunesse",
     "Budget et finances publiques"
    ],
-   "resume": "Avis n° 158 tome II de Mme Catherine DUMAS et M. Akli MELLOULI, fait au nom de la commission des affaires étrangères, de la défense et des forces armées, sur le projet de loi de finances pour 2027 : Action extérieure de l'État : Diplomatie culturelle et d'influence - Français à l'étranger et affaire",
+   "resume": "Avis",
    "source": "https://www.senat.fr/rap/a26-158-2/a26-158-2.html",
    "origine": "Flux RSS du Sénat",
    "collecte_le": "2026-11-27"
   },
   {
    "id": "senat:/rap/a26-161-1/a26-161-1.html",
-   "titre": "Budget 2027 : Diplomatie culturelle et d'influence - avis n° 161 tome I",
+   "titre": "Budget 2027 : Diplomatie culturelle et d'influence - Avis n° 161 tome I",
    "institution": "Sénat",
    "type": "Avis budgétaire",
-   "date": "2026-11-19",
+   "date": "2026-11-11",
    "annee": "2026",
    "themes": [
     "Enseignement et jeunesse",
     "Budget et finances publiques"
    ],
-   "resume": "Avis n° 161 tome I de Mme Mathilde OLLIVIER, fait au nom de la commission de la culture, de l'éducation, de la communication et du sport, sur le projet de loi de finances pour 2027 : Diplomatie culturelle et d'influence (19 novembre 2026)",
+   "resume": "Avis",
    "source": "https://www.senat.fr/rap/a26-161-1/a26-161-1.html",
    "origine": "Flux RSS du Sénat",
    "collecte_le": "2026-11-23"
