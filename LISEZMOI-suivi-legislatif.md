@@ -29,4 +29,12 @@ Depuis la racine du projet, exécuter `python3 scripts/refresh_legislatif.py`. L
 - Les dates absentes ne sont pas inventées. Le dossier officiel lié reste la référence.
 - Une rupture dans une source empêche la réécriture du corpus. Le navigateur conserve le dernier instantané intégré si le JSON distant est inaccessible.
 
+## Amendements des parlementaires FDE
+
+L'onglet « Amendements des élus FDE » liste les amendements déposés depuis le 8 juillet 2024 dont le premier signataire est l'un des 11 députés ou des 12 sénateurs FDE en fonction (`data/deputes-2026.json`, `data/senateurs-2026.json`). Pour chaque amendement : texte visé, article, commission ou séance, date de dépôt, sort officiel (adopté, rejeté, irrecevable avec son motif, tombé, non soutenu, retiré), avis de la commission et du Gouvernement (Sénat seulement : l'archive de l'Assemblée ne les publie pas), extrait de l'exposé sommaire et liens officiels. Un bilan par parlementaire donne aussi le nombre d'amendements cosignés.
+
+« Sans sort enregistré » signifie qu'aucun sort ne figure dans les données officielles : l'examen peut être à venir, ou le texte a pu être adopté sans examen de l'amendement (article 49, alinéa 3, de la Constitution, par exemple). La mention « Sujet FDE repéré » vient d'une recherche de mots-clés dans l'exposé et le dispositif ; elle n'est pas exhaustive.
+
+Collecte : `python3 scripts/refresh_amendements.py` (bibliothèque standard Python, environ 660 Mo téléchargés puis lus en flux), lancée par le même workflow quotidien ; `--cache dossier` relit des archives déjà téléchargées. Tests : `python3 tests/amendements_test.py`. Sources : [archive des amendements de l'Assemblée nationale](https://data.assemblee-nationale.fr/travaux-parlementaires/amendements), [base Ameli du Sénat](https://data.senat.fr/ameli/).
+
 Sources : [Assemblée nationale – dossiers législatifs](https://data.assemblee-nationale.fr/travaux-parlementaires/dossiers-legislatifs), [députés actifs](https://data.assemblee-nationale.fr/acteurs/deputes-en-exercice), [Sénat – DOSLEG](https://data.senat.fr/dosleg/), [sénateurs FDE](https://www.senat.fr/senateurs/senateurs_representant_les_francais_etablis_hors_de_france.html).

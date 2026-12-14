@@ -2,7 +2,9 @@
 # Lit uniquement des données ouvertes officielles (dossiers législatifs et députés de l'Assemblée
 # nationale, propositions de loi du Sénat) et la liste des sénateurs FDE du dépôt.
 # Met à jour legislatif-data.json et l'instantané intégré à suivi-legislatif-fde.html.
-# En cas de rupture d'une source, le script échoue sans rien réécrire.
+# Collecte aussi les amendements des parlementaires FDE (archive des amendements de l'Assemblée,
+# base Ameli du Sénat) dans data/legislatif/amendements.json.
+# En cas de rupture d'une source, le script concerné échoue sans rien réécrire.
 # Gratuit pour un dépôt public. Aucun secret nécessaire.
 name: Actualiser le suivi législatif FDE
 
@@ -21,7 +23,7 @@ concurrency:
 jobs:
   actualisation:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
@@ -32,11 +34,18 @@ jobs:
       - name: Collecte des données ouvertes
         run: python3 scripts/refresh_legislatif.py
 
+      - name: Tests du collecteur des amendements
+        run: python3 tests/amendements_test.py
+
+      - name: Collecte des amendements des parlementaires FDE
+        continue-on-error: true     # une panne de cette source n'empêche pas d'enregistrer les propositions de loi
+        run: python3 scripts/refresh_amendements.py
+
       - name: Enregistrement
         run: |
           git config user.name "suivi-legislatif[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add legislatif-data.json suivi-legislatif-fde.html
+          git add legislatif-data.json suivi-legislatif-fde.html data/legislatif/amendements.json
           if git diff --cached --quiet; then echo "Aucun changement."; exit 0; fi
           git commit -q -m "Suivi législatif : actualisation du $(date -u +'%Y-%m-%d')"
           for i in 1 2 3 4; do
