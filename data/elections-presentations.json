@@ -83,7 +83,7 @@
  },
  "sim": {
   "titre": "Les prochaines élections législatives : simulation",
-  "chapeau": "Les prochaines élections législatives sont prévues en 2029, sauf dissolution de l’Assemblée nationale. Le simulateur retient l’hypothèse d’un scrutin anticipé en 2027 et permet de modifier, circonscription par circonscription, les scores, la participation et les reports de voix.",
+  "chapeau": "Les prochaines élections législatives sont prévues en 2029, sauf dissolution de l'Assemblée nationale. Le simulateur retient l'hypothèse d'un scrutin anticipé en 2027 et permet de modifier, circonscription par circonscription, les scores, la participation et les reports de voix.",
   "texte": "Le simulateur applique aux 11 circonscriptions des Français établis hors de France les règles des élections législatives, à partir des résultats du 1er tour de 2024. Le mandat des députés élus en juillet 2024 expire en principe en 2029 ; des élections anticipées peuvent toutefois avoir lieu en cas de dissolution de l'Assemblée nationale (article 12 de la Constitution). Les résultats affichés découlent des hypothèses saisies : ce sont des simulations, non des prévisions.",
   "faits": [
    [

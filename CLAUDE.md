@@ -11,6 +11,7 @@ En ligne : https://observatoirefde.github.io/Observatoire-fde/ (GitHub Pages, br
 - **Coût nul** : aucun service payant, aucune clé dans le code public, aucune aspiration de pages (scraping). API officielles uniquement.
 - **Charte graphique** : thème « verre dépoli » (`.glass`), polices Manrope (titres) et Inter (texte), couleurs de blocs politiques en variables CSS (`--LFI`, `--GAU`, `--ECO`, `--ENS`, `--ASFE`, `--LR`, `--ED`, `--IND`), points de rupture 1180 px et 640 px, `prefers-reduced-motion` respecté.
 - **Langue** : interface, commentaires et messages en français.
+- **Rédaction** (demande de l'éditeur du 05/12/2026) : appliquer systématiquement `CONSIGNES-REDACTION.md` à tout texte du site (pages, fichiers JSON éditoriaux, boutons, `title`, `meta description`, textes alternatifs) et aux demandes de fusion : faits précis et sources nommées, aucune formule du tableau des expressions à proscrire, pas de liste « Titre : explication », typographie française (espace insécable avant « : ; ! ? % », guillemets « », une seule forme d'apostrophe, `'` sur ce site). Mentions légales et textes juridiques : signaler à chaque livraison qu'ils restent à faire valider par un professionnel. S'il manque une information, poser la question plutôt que d'écrire une généralité.
 
 ## Mise à jour du site par l'éditeur (important)
 
@@ -48,6 +49,8 @@ Site statique sans compilation : HTML, CSS et JavaScript, bibliothèques par CDN
 Navigation (`app.js`, objet `NAV`) : un onglet principal par rubrique, des sous-onglets par section ; route = `#clé` (`home`, `leg22`, `leg24`, `cfde`, `sim`, `contentieux`, `rep-cfde`, `cafe`, `dep`, `sen`, `veille`, `legislatif`, `institutionnel`). `showTab(v)` affiche la vue et appelle son rendu ; `HERO` définit le bandeau d'en-tête ; `openFiche(type, id)` ouvre la fenêtre de fiche.
 
 Rubrique « Élections » : textes de présentation des scrutins dans `data/elections-presentations.json` (modifiables sans code).
+
+Page « À propos et mentions légales » (route `#apropos`, hors onglets, lien ajouté au pied de page par `app.js`) : texte dans `data/a-propos.json` (modifiable sans code). Éditeur : particulier, anonyme (LCEN) ; contact `observatoirefde@gmail.com` ; hébergeur GitHub, Inc. (adresse tirée de la déclaration de confidentialité de GitHub, qui ne fournit pas d'assistance téléphonique).
 
 ## Données (`data/`)
 

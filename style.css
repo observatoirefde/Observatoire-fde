@@ -893,5 +893,18 @@ body.is-veille #methode{display:none}
 .sub-special:hover{color:var(--ink)}
 .sub-special:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:6px}
 @media (max-width:640px){ .sub-special{margin-left:0;font-size:12.5px;border-left:0} }
+/* entre 1181 et 1300 px environ, la rangée des sous-onglets « Élections » dépassait la barre et coupait le lien : elle passe désormais à la ligne quand la place manque, à toutes les largeurs */
+#subtabs .subtabs-row.subtabs-row{min-width:0;flex-shrink:1;flex-wrap:wrap}
 .subtabs .sub-special .full{display:none} .subtabs .sub-special .short{display:inline}
 @media (min-width:1500px){ .subtabs .sub-special .full{display:inline} .subtabs .sub-special .short{display:none} }
+
+/* ---------- À propos et mentions légales (route #apropos, texte dans data/a-propos.json) ---------- */
+body.is-apropos #subtabs, body.is-apropos #methode{display:none}
+.apropos{max-width:860px}
+.apropos .notes{margin-bottom:14px}
+.apropos .notes h3{margin:0 0 8px}
+.apropos .notes p{margin:0 0 10px}
+.apropos .notes ul{margin:0 0 10px;padding-left:20px}
+.apropos a{color:#2f5a86;overflow-wrap:anywhere}
+.apropos-maj{color:var(--muted)}
+.foot a{color:inherit}

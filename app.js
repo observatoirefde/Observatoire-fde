@@ -422,8 +422,23 @@ async function demarrerObservatoire() {
     fetch('./data/elections-presentations.json').then(r=>r.ok?r.json():null).then(j=>{ ELEC_INTRO = j; if(j && j[CUR_ROUTE]) renderElecIntro(CUR_ROUTE); }).catch(()=>{});
     const ROUTE = {}; Object.entries(NAV).forEach(([r,o])=>o.items.forEach(it=>ROUTE[it.k]=Object.assign({r},it)));
     ROUTE['veille-comptes']={r:'veille',k:'veille-comptes',l:'Parlementaires et comptes'};
+    // page « À propos et mentions légales » : hors des onglets, ouverte par le lien du pied de page ; texte dans data/a-propos.json
+    ROUTE['apropos']={r:'accueil',k:'apropos',l:'À propos et mentions légales'};
+    { const f=document.querySelector('footer.foot'); if(f) f.insertAdjacentHTML('beforeend',' · <a href="#apropos">À propos et mentions légales</a>'); }
+    let AP_LOAD=null;
+    function renderApropos(){
+      const el=document.getElementById('v-apropos'); if(el.dataset.ok) return;
+      const e = s => String(s==null?'':s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+      // texte échappé, puis adresses électroniques et liens https rendus cliquables (point final exclu)
+      const lier = s => e(s).replace(/https:\/\/[^\s<)]+?(?=[.,;)]*(\s|$))/g,u=>`<a href="${u}" rel="noopener">${u}</a>`).replace(/[\w.+-]+@[\w-]+\.[\w.]*\w/g,m=>`<a href="mailto:${m}">${m}</a>`);
+      AP_LOAD = AP_LOAD || fetch('./data/a-propos.json').then(r=>{ if(!r.ok) throw 0; return r.json(); });
+      AP_LOAD.then(j=>{
+        el.dataset.ok='1';
+        el.innerHTML='<section class="first apropos">'+j.sections.map(s=>`<div class="glass notes"><h3>${e(s.titre)}</h3>`+s.blocs.map(b=>typeof b==='string'?`<p>${lier(b)}</p>`:`<ul>${(b.liste||[]).map(x=>`<li>${lier(x)}</li>`).join('')}</ul>`).join('')+'</div>').join('')+(j.maj?`<p class="small apropos-maj">Dernière mise à jour : ${e(j.maj)}.</p>`:'')+'</section>';
+      }).catch(()=>{ AP_LOAD=null; el.innerHTML='<section class="first"><div class="glass notes">La page n\'a pas pu être chargée. Rechargez la page.</div></section>'; });
+    }
     // vue « Contentieux électoral » : créée ici pour ne pas alourdir index.html ; contenu rendu par contentieux.js (chargé à la demande)
-    document.getElementById('v-soon').insertAdjacentHTML('beforebegin','<div id="v-contentieux" class="view" hidden></div><div id="v-institutionnel" class="view" hidden></div>');
+    document.getElementById('v-soon').insertAdjacentHTML('beforebegin','<div id="v-contentieux" class="view" hidden></div><div id="v-institutionnel" class="view" hidden></div><div id="v-apropos" class="view" hidden></div>');
     let CT_LOAD=null, VI_LOAD=null;
     // vue « Veille institutionnelle » : même principe, contenu rendu par institutionnel.js
     function renderInstitutionnel(){
@@ -438,7 +453,7 @@ async function demarrerObservatoire() {
       CT_LOAD = CT_LOAD || new Promise((ok,ko)=>{ const sc=document.createElement('script'); sc.src='./contentieux.js'; sc.onload=ok; sc.onerror=ko; document.head.appendChild(sc); });
       CT_LOAD.then(go).catch(()=>{ CT_LOAD=null; document.getElementById('v-contentieux').innerHTML='<section class="first"><div class="glass notes">La rubrique n\'a pas pu être chargée. Rechargez la page.</div></section>'; });
     }
-    const VIEWS_ALL = ['home','leg22','cfde','leg24','scen','dep','sim','contentieux','rep-cfde','cafe','sen','veille','veille-comptes','legislatif','institutionnel','soon'];
+    const VIEWS_ALL = ['home','leg22','cfde','leg24','scen','dep','sim','contentieux','rep-cfde','cafe','sen','veille','veille-comptes','legislatif','institutionnel','apropos','soon'];
     let CUR_ROUTE = 'cfde';
     function renderSubtabs(r){
       const el=document.getElementById('subtabs');
@@ -450,6 +465,7 @@ async function demarrerObservatoire() {
       const rt = ROUTE[v] || ROUTE.cfde; v = rt.k; CUR_ROUTE = v;
       updateHero(v);
       document.body.classList.toggle('is-home', v==='home');
+      document.body.classList.toggle('is-apropos', v==='apropos');
       document.body.classList.toggle('is-veille', rt.r==='veille'||rt.r==='legislatif');
       document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x.dataset.r===rt.r));
       renderSubtabs(rt.r);
@@ -465,6 +481,7 @@ async function demarrerObservatoire() {
       else if(v==='sim'){ setTimeout(()=>{ renderSim(); chartSim&&chartSim.resize(); },0); }
       else if(v==='contentieux'){ renderContentieux(); }
       else if(v==='institutionnel'){ renderInstitutionnel(); }
+      else if(v==='apropos'){ renderApropos(); window.scrollTo(0,0); }
       else if(v==='cfde'){ renderProj(); setTimeout(()=>{ if(MAP_DIRTY||!chart) renderMap(MAP_KEEP); chart&&chart.resize(); },0); }
       else if(v==='rep-cfde'||v==='cafe'||v==='sen'){ renderDir(v); }
       else if(v==='legislatif'){ const frame=document.getElementById('legislatifFrame'); if(!frame.getAttribute('src')) frame.src=frame.dataset.src; }
@@ -1357,6 +1374,7 @@ async function demarrerObservatoire() {
     const VEILLE_HERO = v => window.VEILLE ? VEILLE.hero(v) : {t:'Veille parlementaire', p:'', k:[]};
     const HERO = {
       home:()=>({t:'Accueil', p:'', k:[]}),
+      apropos:()=>({t:"À propos et mentions légales", p:"Éditeur et hébergeur du site, origine des données et protection des données personnelles.", k:[]}),
       leg22:()=>({t:"Législatives 2022", p:"Résultats officiels des deux tours de juin 2022 dans les 11 circonscriptions des Français de l'étranger : carte, voix par candidat et comparaison avec 2024.",
         k: L22 ? legKpis(L22).slice(0,4).concat([[String(L22.filter(d=>d.partielle).length),"élections annulées puis rejouées"]]) : []}),
       leg24:()=>({t:"Législatives 2024", p:"Résultats officiels des législatives anticipées de juin-juillet 2024 : carte par tour, voix des candidats et comparaison avec le vote consulaire de 2026.", k:legKpis(L24)}),
@@ -1373,7 +1391,7 @@ async function demarrerObservatoire() {
       dep:()=>({t:"Députés des Français de l'étranger", p:"Onze députés élus au scrutin uninominal majoritaire à deux tours, un par circonscription législative, représentent les Français établis hors de France à l'Assemblée nationale.",
         k: DEP ? [[String(DEP.deputes.length),"députés en fonction"],[String(new Set(DEP.deputes.map(d=>d.groupe)).size),"groupes parlementaires"],[String(DEP.deputes.filter(d=>/^Suppléant/.test(d.mode)).length),"suppléants devenus députés"],(n=>[String(n),n>1?"députés élus en législative partielle":"député élu en législative partielle"])(DEP.deputes.filter(d=>d.partielle).length),[fmtDate(DEP.maj).replace(/ \d{4}$/,''),"dernière vérification"]] : []}),
       veille:()=>VEILLE_HERO('veille'), 'veille-comptes':()=>VEILLE_HERO('veille-comptes'),
-      legislatif:()=>({t:'Activité législative',p:"Suivez les propositions de loi portées par les parlementaires des Français de l’étranger, leur parcours législatif et les prochaines échéances connues.",k:[]}),
+      legislatif:()=>({t:'Activité législative',p:"Suivez les propositions de loi portées par les parlementaires des Français de l'étranger, leur parcours législatif et les prochaines échéances connues.",k:[]}),
       sen:()=>({t:"Sénateurs des Français de l'étranger", p:"Douze sénateurs élus pour six ans au scrutin indirect par les élus des Français de l'étranger ; le Sénat est renouvelé par moitié tous les trois ans.",
         k: RSE ? [[String(SEN.length),"sénateurs"],[String(SEN.filter(x=>x.serie===2).length),"élus ou réélus en septembre 2026"],[String(new Set(SEN.map(x=>x.groupe)).size),"groupes politiques"],[String(SEN.filter(x=>x.civ==='Mme').length),"sénatrices"]] : []})
     };

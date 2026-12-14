@@ -37,7 +37,7 @@ const nrm = s => String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/
 const safeUrl = u => /^https:\/\//i.test(String(u||'')) ? String(u) : '';
 const $ = id => document.getElementById(id);
 const fmtDT = d => new Date(d).toLocaleString('fr-FR',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'});
-const fmtD = d => new Date(d).toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'});
+const fmtD = d => new Date(d).toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'}).replace(/^1 /,'1er ');
 const fmtT = d => new Date(d).toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'});
 const sleep = ms => new Promise(r=>setTimeout(r,ms));
 const plural = (n,s,p) => n+' '+(n>1?(p||s+'s'):s);
@@ -549,8 +549,15 @@ function chipsHTML(P, withPending){
   if(withPending && P.pending.length) h += `<span class="small vpend">À vérifier : ${P.pending.map(x=>esc(PLATFORMS[x.reseau].label)).join(', ')}</span>`;
   return `<div class="vchips">${h}</div>`;
 }
+// Collecte Instagram sans succès depuis plus de 30 heures (deux passages par jour) : date de la dernière collecte réussie, sinon null
+function igInterrompue(){
+  const d = IG && IG.derniere_synchro_reussie;
+  return d && Date.now() - new Date(d) > 30*3600e3 ? d : null;
+}
 function coverageBanner(){
-  return `<p class="small">Ce fil n'est pas exhaustif : il regroupe les publications publiques disponibles sur les réseaux collectés et les sélections manuelles.</p>`;
+  const ig = igInterrompue();
+  return `<p class="small">Ce fil n'est pas exhaustif : il regroupe les publications publiques disponibles sur les réseaux collectés et les sélections manuelles.</p>`
+    + (ig && (!F.net || F.net==='instagram') ? `<p class="small vnote">La collecte Instagram est interrompue depuis le ${fmtD(ig)} : les publications Instagram plus récentes ne figurent pas dans ce fil.</p>` : '');
 }
 function paintStatus(){
   const b = $('vCov'); if(b && CUR_VIEW==='veille') b.innerHTML = coverageBanner();
@@ -706,7 +713,7 @@ function hero(v){
   if(!REG) return {t, p, k:[]};
   const nAcc = PEOPLE.reduce((n,x)=>n+x.accounts.length,0);
   const nets = new Set(ACCS.map(a=>a.reseau)).size;
-  return {t, p, k:[[String(PEOPLE.length),"parlementaires suivis"],[String(nAcc),"comptes publics vérifiés"],[String(ACCS.length),"collecté(s) automatiquement"],[`${nets} / ${PORDER.length}`,"réseaux collectés"],[String(POSTS.size),"publications chargées"]]};
+  return {t, p, k:[[String(PEOPLE.length),"parlementaires suivis"],[String(nAcc),"comptes publics vérifiés"],[String(ACCS.length),ACCS.length>1?"comptes collectés automatiquement":"compte collecté automatiquement"],[`${nets} / ${PORDER.length}`,"réseaux collectés"],[String(POSTS.size),"publications chargées"]]};
 }
 
 function refresh(){
