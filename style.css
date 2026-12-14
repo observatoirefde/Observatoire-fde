@@ -893,6 +893,8 @@ body.is-veille #methode{display:none}
 .sub-special:hover{color:var(--ink)}
 .sub-special:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:6px}
 @media (max-width:640px){ .sub-special{margin-left:0;font-size:12.5px;border-left:0} }
+/* entre 1181 et 1300 px environ, la rangée des sous-onglets « Élections » dépassait la barre et coupait le lien : elle passe désormais à la ligne quand la place manque, à toutes les largeurs */
+#subtabs .subtabs-row.subtabs-row{min-width:0;flex-shrink:1;flex-wrap:wrap}
 .subtabs .sub-special .full{display:none} .subtabs .sub-special .short{display:inline}
 @media (min-width:1500px){ .subtabs .sub-special .full{display:inline} .subtabs .sub-special .short{display:none} }
 
