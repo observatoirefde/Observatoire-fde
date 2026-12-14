@@ -8,12 +8,12 @@
    "pid": "PA721004",
    "nom": "Amélia Lakrafi",
    "actif": true,
-   "media_count": 1062,
+   "media_count": 1065,
    "nom_instagram": "Amélia Lakrafi 🇫🇷",
-   "statut": "non lu",
-   "erreur": "Jeton Instagram invalide ou expiré : générez un nouveau jeton de page et mettez à jour le secret IG_TOKEN. [Meta : code 190/460 — Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.]",
-   "derniere_collecte": "2026-11-29T18:04:13.852Z",
-   "publications": 25,
+   "statut": "ok",
+   "erreur": null,
+   "derniere_collecte": "2026-12-14T16:23:35.754Z",
+   "publications": 28,
    "derniere_erreur_le": "2026-12-13T18:16:59.571Z",
    "verifie": true
   },
@@ -27,11 +27,11 @@
    "statut": "ok",
    "erreur": null,
    "derniere_erreur_le": "2026-11-22T13:20:11.156Z",
-   "publications": 53,
+   "publications": 56,
    "verifie": true,
-   "media_count": 818,
+   "media_count": 821,
    "nom_instagram": "Anne Genetet",
-   "derniere_collecte": "2026-11-29T18:04:13.852Z"
+   "derniere_collecte": "2026-12-14T16:23:35.754Z"
   },
   "nathcog": {
    "ajoute_le": "2026-11-22T05:40:26.810Z",
@@ -42,7 +42,7 @@
    "actif": true,
    "statut": "introuvable",
    "erreur": "Compte introuvable ou non professionnel : Business Discovery ne lit que les comptes Business ou Créateur. [Meta : code 110/2207013 — Invalid user id]",
-   "derniere_erreur_le": "2026-11-29T18:04:13.852Z",
+   "derniere_erreur_le": "2026-12-14T16:23:35.754Z",
    "publications": 0,
    "verifie": true
   },
@@ -53,12 +53,12 @@
    "pid": "PA795884",
    "nom": "Marc Ferracci",
    "actif": true,
-   "media_count": 1645,
+   "media_count": 1678,
    "nom_instagram": "Marc Ferracci",
    "statut": "ok",
    "erreur": null,
-   "derniere_collecte": "2026-11-29T18:04:13.852Z",
-   "publications": 109,
+   "derniere_collecte": "2026-12-14T16:23:35.754Z",
+   "publications": 140,
    "verifie": true
   },
   "vincent_caure": {
@@ -68,12 +68,12 @@
    "pid": "PA842311",
    "nom": "Vincent Caure",
    "actif": true,
-   "media_count": 171,
+   "media_count": 174,
    "nom_instagram": "Vincent Caure",
    "statut": "ok",
    "erreur": null,
-   "derniere_collecte": "2026-11-29T18:04:13.852Z",
-   "publications": 51,
+   "derniere_collecte": "2026-12-14T16:23:35.754Z",
+   "publications": 54,
    "verifie": true
   },
   "paanglade": {
@@ -83,12 +83,12 @@
    "pid": "PA721158",
    "nom": "Pieyre-Alexandre Anglade",
    "actif": true,
-   "media_count": 655,
+   "media_count": 657,
    "nom_instagram": "Pieyre-Alexandre Anglade",
    "statut": "ok",
    "erreur": null,
-   "derniere_collecte": "2026-11-29T18:04:13.852Z",
-   "publications": 25,
+   "derniere_collecte": "2026-12-14T16:23:35.754Z",
+   "publications": 27,
    "verifie": true
   },
   "fredericpetitan": {
@@ -100,7 +100,7 @@
    "actif": true,
    "statut": "introuvable",
    "erreur": "Compte introuvable ou non professionnel : Business Discovery ne lit que les comptes Business ou Créateur. [Meta : code 110/2207013 — Invalid user id]",
-   "derniere_erreur_le": "2026-11-29T18:04:13.852Z",
+   "derniere_erreur_le": "2026-12-14T16:23:35.754Z",
    "publications": 0,
    "verifie": true
   },
@@ -111,12 +111,12 @@
    "pid": "PA795326",
    "nom": "Christopher Weissberg",
    "actif": true,
-   "media_count": 238,
+   "media_count": 244,
    "nom_instagram": "Christopher Weissberg",
    "statut": "ok",
    "erreur": null,
-   "derniere_collecte": "2026-11-29T18:04:13.852Z",
-   "publications": 52,
+   "derniere_collecte": "2026-12-14T16:23:35.754Z",
+   "publications": 58,
    "verifie": true
   },
   "carolineyadan": {
@@ -126,12 +126,12 @@
    "pid": "PA795046",
    "nom": "Caroline Yadan",
    "actif": true,
-   "media_count": 1326,
+   "media_count": 1347,
    "nom_instagram": "Caroline Yadan",
    "statut": "ok",
    "erreur": null,
-   "derniere_collecte": "2026-11-29T18:04:13.852Z",
-   "publications": 54,
+   "derniere_collecte": "2026-12-14T16:23:35.754Z",
+   "publications": 74,
    "verifie": true
   },
   "hconwaymouret": {
@@ -141,12 +141,12 @@
    "pid": "conway_mouret_helene11027h",
    "nom": "Hélène Conway-Mouret",
    "actif": true,
-   "media_count": 581,
+   "media_count": 591,
    "nom_instagram": "Hélène Conway-Mouret",
    "statut": "ok",
    "erreur": null,
-   "derniere_collecte": "2026-11-29T18:04:13.852Z",
-   "publications": 53,
+   "derniere_collecte": "2026-12-14T16:23:35.754Z",
+   "publications": 62,
    "verifie": true
   },
   "mathilde_ollivier": {
@@ -156,12 +156,12 @@
    "pid": "ollivier_mathilde21037d",
    "nom": "Mathilde Ollivier",
    "actif": true,
-   "media_count": 548,
+   "media_count": 558,
    "nom_instagram": "Mathilde Ollivier",
    "statut": "ok",
    "erreur": null,
-   "derniere_collecte": "2026-11-29T18:04:13.852Z",
-   "publications": 78,
+   "derniere_collecte": "2026-12-14T16:23:35.754Z",
+   "publications": 86,
    "verifie": true
   },
   "sbg_senat": {
@@ -173,7 +173,7 @@
    "actif": true,
    "statut": "introuvable",
    "erreur": "Compte introuvable ou non professionnel : Business Discovery ne lit que les comptes Business ou Créateur. [Meta : code 110/2207013 — Invalid user id]",
-   "derniere_erreur_le": "2026-11-29T18:04:13.852Z",
+   "derniere_erreur_le": "2026-12-14T16:23:35.754Z",
    "publications": 0,
    "verifie": true
   },
@@ -184,12 +184,12 @@
    "pid": "cadic_olivier14255u",
    "nom": "Olivier Cadic",
    "actif": true,
-   "media_count": 1777,
+   "media_count": 1794,
    "nom_instagram": "Olivier Cadic",
    "statut": "ok",
    "erreur": null,
-   "derniere_collecte": "2026-11-29T18:04:13.852Z",
-   "publications": 85,
+   "derniere_collecte": "2026-12-14T16:23:35.754Z",
+   "publications": 102,
    "verifie": true
   },
   "yanchantrel_": {
@@ -199,12 +199,12 @@
    "pid": "chantrel_yan20264j",
    "nom": "Yan Chantrel",
    "actif": true,
-   "media_count": 534,
+   "media_count": 543,
    "nom_instagram": "Yan Chantrel",
    "statut": "ok",
    "erreur": null,
-   "derniere_collecte": "2026-11-29T18:04:13.852Z",
-   "publications": 51,
+   "derniere_collecte": "2026-12-14T16:23:35.754Z",
+   "publications": 62,
    "verifie": true
   },
   "marie_ange_rousselot": {
@@ -214,12 +214,12 @@
    "pid": "rousselot_marie_ange21436q",
    "nom": "Marie-Ange Rousselot",
    "actif": true,
-   "media_count": 273,
+   "media_count": 277,
    "nom_instagram": "Marie-Ange Rousselot",
    "statut": "ok",
    "erreur": null,
-   "derniere_collecte": "2026-11-29T18:04:13.852Z",
-   "publications": 25,
+   "derniere_collecte": "2026-12-14T16:23:35.754Z",
+   "publications": 27,
    "verifie": true
   },
   "_melanie_vogel_": {
@@ -229,17 +229,18 @@
    "pid": "vogel_melanie20266l",
    "nom": "Mélanie Vogel",
    "actif": true,
-   "media_count": 992,
+   "media_count": 998,
    "nom_instagram": "Mélanie Vogel",
    "statut": "ok",
    "erreur": null,
-   "derniere_collecte": "2026-11-29T18:04:13.852Z",
-   "publications": 52,
+   "derniere_collecte": "2026-12-14T16:23:35.754Z",
+   "publications": 54,
    "verifie": true
   }
  },
  "mois": {
-  "2026-11": 186,
+  "2026-12": 110,
+  "2026-11": 193,
   "2026-10": 191,
   "2026-09": 121,
   "2026-08": 26,
@@ -251,6 +252,22 @@
   "2026-02": 2
  },
  "journal": [
+  {
+   "date": "2026-12-14T16:23:35.754Z",
+   "ok": true,
+   "nouveaux_comptes": [],
+   "nouvelles": 117,
+   "mises_a_jour": 1,
+   "supprimees": 0,
+   "comptes_lus": 13,
+   "comptes": 16,
+   "requetes": 17,
+   "erreurs": [
+    "@nathcog : Compte introuvable ou non professionnel : Business Discovery ne lit que les comptes Business ou Créateur. [Meta : code 110/2207013 — Invalid user id]",
+    "@fredericpetitan : Compte introuvable ou non professionnel : Business Discovery ne lit que les comptes Business ou Créateur. [Meta : code 110/2207013 — Invalid user id]",
+    "@sbg_senat : Compte introuvable ou non professionnel : Business Discovery ne lit que les comptes Business ou Créateur. [Meta : code 110/2207013 — Invalid user id]"
+   ]
+  },
   {
    "date": "2026-12-13T18:16:59.571Z",
    "ok": false,
@@ -964,10 +981,10 @@
  ],
  "a_recapituler": [],
  "comptes_a_signaler": [],
- "dernier_recap_precedent": "2026-12-12T18:18:17.927Z",
- "dernier_recap": "2026-12-13T18:16:59.571Z",
- "total": 713,
+ "dernier_recap_precedent": "2026-12-13T18:16:59.571Z",
+ "dernier_recap": "2026-12-14T16:23:35.754Z",
+ "total": 830,
  "absents": {},
- "derniere_synchro": "2026-12-13T18:16:59.571Z",
- "derniere_synchro_reussie": "2026-11-29T18:04:13.852Z"
+ "derniere_synchro": "2026-12-14T16:23:35.754Z",
+ "derniere_synchro_reussie": "2026-12-14T16:23:35.754Z"
 }
