@@ -11,10 +11,10 @@
    "media_count": 1065,
    "nom_instagram": "Amélia Lakrafi 🇫🇷",
    "statut": "non lu",
-   "erreur": "Jeton Instagram invalide ou expiré : générez un nouveau jeton de page et mettez à jour le secret IG_TOKEN. [Meta : code 190/463 — Error validating access token: Session has expired on Monday, 14-Dec-26 10:00:00 PST. The current time is Monday, 14-Dec-26 11:51:02 PST.]",
+   "erreur": "Jeton Instagram invalide ou expiré : générez un nouveau jeton de page et mettez à jour le secret IG_TOKEN. [Meta : code 190/463 — Error validating access token: Session has expired on Monday, 14-Dec-26 10:00:00 PST. The current time is Tuesday, 15-Dec-26 00:29:03 PST.]",
    "derniere_collecte": "2026-12-14T16:23:35.754Z",
    "publications": 28,
-   "derniere_erreur_le": "2026-12-14T19:51:01.994Z",
+   "derniere_erreur_le": "2026-12-15T08:29:03.137Z",
    "verifie": true
   },
   "anne_genetet": {
@@ -252,6 +252,21 @@
   "2026-02": 2
  },
  "journal": [
+  {
+   "date": "2026-12-15T08:29:03.137Z",
+   "ok": false,
+   "nouveaux_comptes": [],
+   "nouvelles": 0,
+   "mises_a_jour": 0,
+   "supprimees": 0,
+   "comptes_lus": 0,
+   "comptes": 16,
+   "requetes": 1,
+   "erreurs": [
+    "@amelia_lakrafi : Jeton Instagram invalide ou expiré : générez un nouveau jeton de page et mettez à jour le secret IG_TOKEN. [Meta : code 190/463 — Error validating access token: Session has expired on Monday, 14-Dec-26 10:00:00 PST. The current time is Tuesday, 15-Dec-26 00:29:03 PST.]"
+   ],
+   "arret": "Jeton Instagram invalide ou expiré : générez un nouveau jeton de page et mettez à jour le secret IG_TOKEN. [Meta : code 190/463 — Error validating access token: Session has expired on Monday, 14-Dec-26 10:00:00 PST. The current time is Tuesday, 15-Dec-26 00:29:03 PST.]"
+  },
   {
    "date": "2026-12-14T19:51:01.994Z",
    "ok": false,
@@ -996,10 +1011,10 @@
  ],
  "a_recapituler": [],
  "comptes_a_signaler": [],
- "dernier_recap_precedent": "2026-12-14T16:23:35.754Z",
- "dernier_recap": "2026-12-14T19:51:01.994Z",
+ "dernier_recap_precedent": "2026-12-14T19:51:01.994Z",
+ "dernier_recap": "2026-12-15T08:29:03.137Z",
  "total": 830,
  "absents": {},
- "derniere_synchro": "2026-12-14T19:51:01.994Z",
+ "derniere_synchro": "2026-12-15T08:29:03.137Z",
  "derniere_synchro_reussie": "2026-12-14T16:23:35.754Z"
 }
