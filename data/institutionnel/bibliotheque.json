@@ -1,10 +1,7 @@
 {
  "note": "Produit par collecteur/institutionnel.mjs. Entrées manuelles : bibliotheque-editoriale.json.",
- "derniere_verification": "2026-12-14",
- "avertissements": [
-  "Sénat : https://www.senat.fr/rss/rapports.rss : fetch failed",
-  "Sénat : https://www.senat.fr/themes/rss/therss4.rss : fetch failed"
- ],
+ "derniere_verification": "2026-12-15",
+ "avertissements": [],
  "documents": [
   {
    "id": "afe:afe audition dg morois commission enseignement cr 24 novembre 2026",
