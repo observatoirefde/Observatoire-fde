@@ -393,7 +393,10 @@ async function demarrerObservatoire() {
         {k:'sim',   l:'Simulateur 2027'},
         {k:'contentieux', l:'Contentieux électoral', short:'Contentieux'}],
         // page indépendante, ouverte par un lien distinct des sous-onglets
-        lien:{href:'./vote-internet.html', l:'Étude : vote par internet et résultats', short:'Étude : vote par internet'}},
+        // Lien suspendu à la demande de l'éditeur (16/12/2026) : la page vote-internet.html reste en ligne.
+        // Pour rétablir le bouton, retirer « // » au début de la ligne suivante.
+        // lien:{href:'./vote-internet.html', l:'Étude : vote par internet et résultats', short:'Étude : vote par internet'},
+      },
       representants:{label:'Les représentants des Français de l\'étranger', items:[
         {k:'rep-cfde', l:'Conseillers des Français de l\'étranger (CFDE)', short:'CFDE'},
         {k:'cafe',     l:'Conseillers à l\'AFE (CAFE)', short:'CAFE'},
