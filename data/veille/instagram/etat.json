@@ -12,7 +12,7 @@
    "nom_instagram": "Amélia Lakrafi 🇫🇷",
    "statut": "ok",
    "erreur": null,
-   "derniere_collecte": "2026-12-15T18:07:18.020Z",
+   "derniere_collecte": "2026-12-16T07:29:08.868Z",
    "publications": 29,
    "derniere_erreur_le": "2026-12-15T08:29:03.137Z",
    "verifie": true
@@ -31,7 +31,7 @@
    "verifie": true,
    "media_count": 821,
    "nom_instagram": "Anne Genetet",
-   "derniere_collecte": "2026-12-15T18:07:18.020Z"
+   "derniere_collecte": "2026-12-16T07:29:08.868Z"
   },
   "nathcog": {
    "ajoute_le": "2026-11-22T05:40:26.810Z",
@@ -42,7 +42,7 @@
    "actif": true,
    "statut": "introuvable",
    "erreur": "Compte introuvable ou non professionnel : Business Discovery ne lit que les comptes Business ou Créateur. [Meta : code 110/2207013 — Invalid user id]",
-   "derniere_erreur_le": "2026-12-15T18:07:18.020Z",
+   "derniere_erreur_le": "2026-12-16T07:29:08.868Z",
    "publications": 0,
    "verifie": true
   },
@@ -57,7 +57,7 @@
    "nom_instagram": "Marc Ferracci",
    "statut": "ok",
    "erreur": null,
-   "derniere_collecte": "2026-12-15T18:07:18.020Z",
+   "derniere_collecte": "2026-12-16T07:29:08.868Z",
    "publications": 146,
    "verifie": true
   },
@@ -68,12 +68,12 @@
    "pid": "PA842311",
    "nom": "Vincent Caure",
    "actif": true,
-   "media_count": 175,
+   "media_count": 176,
    "nom_instagram": "Vincent Caure",
    "statut": "ok",
    "erreur": null,
-   "derniere_collecte": "2026-12-15T18:07:18.020Z",
-   "publications": 55,
+   "derniere_collecte": "2026-12-16T07:29:08.868Z",
+   "publications": 56,
    "verifie": true
   },
   "paanglade": {
@@ -87,7 +87,7 @@
    "nom_instagram": "Pieyre-Alexandre Anglade",
    "statut": "ok",
    "erreur": null,
-   "derniere_collecte": "2026-12-15T18:07:18.020Z",
+   "derniere_collecte": "2026-12-16T07:29:08.868Z",
    "publications": 27,
    "verifie": true
   },
@@ -100,7 +100,7 @@
    "actif": true,
    "statut": "introuvable",
    "erreur": "Compte introuvable ou non professionnel : Business Discovery ne lit que les comptes Business ou Créateur. [Meta : code 110/2207013 — Invalid user id]",
-   "derniere_erreur_le": "2026-12-15T18:07:18.020Z",
+   "derniere_erreur_le": "2026-12-16T07:29:08.868Z",
    "publications": 0,
    "verifie": true
   },
@@ -115,7 +115,7 @@
    "nom_instagram": "Christopher Weissberg",
    "statut": "ok",
    "erreur": null,
-   "derniere_collecte": "2026-12-15T18:07:18.020Z",
+   "derniere_collecte": "2026-12-16T07:29:08.868Z",
    "publications": 59,
    "verifie": true
   },
@@ -130,7 +130,7 @@
    "nom_instagram": "Caroline Yadan",
    "statut": "ok",
    "erreur": null,
-   "derniere_collecte": "2026-12-15T18:07:18.020Z",
+   "derniere_collecte": "2026-12-16T07:29:08.868Z",
    "publications": 74,
    "verifie": true
   },
@@ -145,7 +145,7 @@
    "nom_instagram": "Hélène Conway-Mouret",
    "statut": "ok",
    "erreur": null,
-   "derniere_collecte": "2026-12-15T18:07:18.020Z",
+   "derniere_collecte": "2026-12-16T07:29:08.868Z",
    "publications": 62,
    "verifie": true
   },
@@ -160,7 +160,7 @@
    "nom_instagram": "Mathilde Ollivier",
    "statut": "ok",
    "erreur": null,
-   "derniere_collecte": "2026-12-15T18:07:18.020Z",
+   "derniere_collecte": "2026-12-16T07:29:08.868Z",
    "publications": 86,
    "verifie": true
   },
@@ -173,7 +173,7 @@
    "actif": true,
    "statut": "introuvable",
    "erreur": "Compte introuvable ou non professionnel : Business Discovery ne lit que les comptes Business ou Créateur. [Meta : code 110/2207013 — Invalid user id]",
-   "derniere_erreur_le": "2026-12-15T18:07:18.020Z",
+   "derniere_erreur_le": "2026-12-16T07:29:08.868Z",
    "publications": 0,
    "verifie": true
   },
@@ -188,7 +188,7 @@
    "nom_instagram": "Olivier Cadic",
    "statut": "ok",
    "erreur": null,
-   "derniere_collecte": "2026-12-15T18:07:18.020Z",
+   "derniere_collecte": "2026-12-16T07:29:08.868Z",
    "publications": 103,
    "verifie": true
   },
@@ -203,7 +203,7 @@
    "nom_instagram": "Yan Chantrel",
    "statut": "ok",
    "erreur": null,
-   "derniere_collecte": "2026-12-15T18:07:18.020Z",
+   "derniere_collecte": "2026-12-16T07:29:08.868Z",
    "publications": 64,
    "verifie": true
   },
@@ -218,7 +218,7 @@
    "nom_instagram": "Marie-Ange Rousselot",
    "statut": "ok",
    "erreur": null,
-   "derniere_collecte": "2026-12-15T18:07:18.020Z",
+   "derniere_collecte": "2026-12-16T07:29:08.868Z",
    "publications": 27,
    "verifie": true
   },
@@ -233,13 +233,13 @@
    "nom_instagram": "Mélanie Vogel",
    "statut": "ok",
    "erreur": null,
-   "derniere_collecte": "2026-12-15T18:07:18.020Z",
+   "derniere_collecte": "2026-12-16T07:29:08.868Z",
    "publications": 55,
    "verifie": true
   }
  },
  "mois": {
-  "2026-12": 123,
+  "2026-12": 124,
   "2026-11": 193,
   "2026-10": 191,
   "2026-09": 121,
@@ -252,6 +252,22 @@
   "2026-02": 2
  },
  "journal": [
+  {
+   "date": "2026-12-16T07:29:08.868Z",
+   "ok": true,
+   "nouveaux_comptes": [],
+   "nouvelles": 1,
+   "mises_a_jour": 0,
+   "supprimees": 0,
+   "comptes_lus": 13,
+   "comptes": 16,
+   "requetes": 16,
+   "erreurs": [
+    "@nathcog : Compte introuvable ou non professionnel : Business Discovery ne lit que les comptes Business ou Créateur. [Meta : code 110/2207013 — Invalid user id]",
+    "@fredericpetitan : Compte introuvable ou non professionnel : Business Discovery ne lit que les comptes Business ou Créateur. [Meta : code 110/2207013 — Invalid user id]",
+    "@sbg_senat : Compte introuvable ou non professionnel : Business Discovery ne lit que les comptes Business ou Créateur. [Meta : code 110/2207013 — Invalid user id]"
+   ]
+  },
   {
    "date": "2026-12-15T18:07:18.020Z",
    "ok": true,
@@ -1027,10 +1043,10 @@
  ],
  "a_recapituler": [],
  "comptes_a_signaler": [],
- "dernier_recap_precedent": "2026-12-15T08:29:03.137Z",
- "dernier_recap": "2026-12-15T18:07:18.020Z",
- "total": 843,
+ "dernier_recap_precedent": "2026-12-15T18:07:18.020Z",
+ "dernier_recap": "2026-12-16T07:29:08.868Z",
+ "total": 844,
  "absents": {},
- "derniere_synchro": "2026-12-15T18:07:18.020Z",
- "derniere_synchro_reussie": "2026-12-15T18:07:18.020Z"
+ "derniere_synchro": "2026-12-16T07:29:08.868Z",
+ "derniere_synchro_reussie": "2026-12-16T07:29:08.868Z"
 }
