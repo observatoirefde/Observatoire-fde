@@ -1,7 +1,7 @@
 {
  "note": "Fichier produit automatiquement par collecteur/contentieux.mjs (workflow « Veille contentieux »). Ne pas modifier à la main : les décisions confirmées vont dans recours.json, les décisions hors sujet dans ecartees.json.",
  "source": "https://opendata.justice-administrative.fr/DCE/",
- "derniere_verification": "2026-12-09T06:16:10.447Z",
+ "derniere_verification": "2026-12-16T05:18:00.945Z",
  "ecartees_masquees": 0,
  "archives": {
   "202605": 469,
@@ -9,12 +9,77 @@
   "202607": 872,
   "202608": 217,
   "202609": 380,
-  "202610": 792,
-  "202611": 657,
-  "202612": 174
+  "202610": 793,
+  "202611": 680,
+  "202612": 366
  },
  "avertissements": [],
  "decisions": [
+  {
+   "numero": "516619",
+   "numeros": [
+    "516619"
+   ],
+   "date": "2026-12-10",
+   "type": "Décision",
+   "solution": "Rejet",
+   "formation": "3ème chambre jugeant seule",
+   "ecli": "ECLI:FR:CECHS:2026:516619.20261210",
+   "scrutin": "CFDE",
+   "circonscriptions": [
+    "Equateur"
+   ],
+   "score": 6,
+   "extrait": "demande au Conseil d'Etat de réformer le résultat des opérations électorales qui se sont déroulées entre les 22 et 27 mai et le 30 mai 2026 en vue de l’élection de trois conseillers des Français de l’étranger dans la circonscription de l’Equateur et dont les résultats ont été proclamés le 2 juin 2026, en ne comptabi…",
+   "recours": null,
+   "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-10/516619",
+   "archive": "202612",
+   "premiere_detection": "2026-12-16"
+  },
+  {
+   "numero": "516615",
+   "numeros": [
+    "516615",
+    "516617"
+   ],
+   "date": "2026-12-10",
+   "type": "Décision",
+   "solution": "Satisfaction totale",
+   "formation": "3ème chambre jugeant seule",
+   "ecli": "ECLI:FR:CECHS:2026:516615.20261210",
+   "scrutin": "CFDE",
+   "circonscriptions": [
+    "Mali"
+   ],
+   "score": 6,
+   "extrait": "demande au Conseil d'Etat d’annuler les opérations électorales qui se sont déroulées en mai 2026 en vue de l’élection de trois conseillers des Français de l’étranger dans la circonscription « Mali » et dont les résultats ont été proclamés le 1er juin 2026.",
+   "recours": null,
+   "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-10/516615",
+   "archive": "202612",
+   "premiere_detection": "2026-12-16"
+  },
+  {
+   "numero": "516544",
+   "numeros": [
+    "516544",
+    "516630"
+   ],
+   "date": "2026-12-10",
+   "type": "Décision",
+   "solution": "Rejet",
+   "formation": "3ème chambre jugeant seule",
+   "ecli": "ECLI:FR:CECHS:2026:516544.20261210",
+   "scrutin": "CFDE",
+   "circonscriptions": [
+    "Cambodge"
+   ],
+   "score": 6,
+   "extrait": "F..., alias Z..., demande au Conseil d’Etat d’annuler les opérations électorales qui se sont tenues le 31 mai 2026 en vue de l’élection des conseillers des Français de l’étranger pour la circonscription du Cambodge.",
+   "recours": null,
+   "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-10/516544",
+   "archive": "202612",
+   "premiere_detection": "2026-12-16"
+  },
   {
    "numero": "517548",
    "numeros": [
