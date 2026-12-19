@@ -1,7 +1,7 @@
 {
  "note": "Fichier produit automatiquement par collecteur/contentieux.mjs (workflow « Veille contentieux »). Ne pas modifier à la main : les décisions confirmées vont dans recours.json, les décisions hors sujet dans ecartees.json.",
  "source": "https://opendata.justice-administrative.fr/DCE/",
- "derniere_verification": "2026-12-18T05:19:25.655Z",
+ "derniere_verification": "2026-12-19T05:11:25.587Z",
  "ecartees_masquees": 0,
  "archives": {
   "202605": 469,
@@ -11,7 +11,7 @@
   "202609": 380,
   "202610": 793,
   "202611": 680,
-  "202612": 415
+  "202612": 458
  },
  "avertissements": [],
  "decisions": [
