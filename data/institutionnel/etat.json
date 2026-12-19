@@ -1,19 +1,17 @@
 {
  "modules": {
   "bibliotheque": {
-   "derniere_verification": "2026-12-17",
-   "statut": "erreur",
+   "derniere_verification": "2026-12-19",
+   "statut": "ok",
    "resume": "73 documents (0 nouveaux) ; Sénat : https://www.senat.fr/rss/rapports.rss : fetch failed ; Sénat : https://www.senat.fr/themes/rss/therss4.rss : fetch failed",
-   "total": 73,
-   "erreur": "Sénat : https://www.senat.fr/rss/rapports.rss : fetch failed ; Sénat : https://www.senat.fr/themes/rss/therss4.rss : fetch failed ; AFE : fetch failed",
-   "derniere_tentative": "2026-12-18"
+   "total": 73
   },
   "jo": {
-   "derniere_verification": "2026-12-18",
+   "derniere_verification": "2026-12-19",
    "statut": "ok",
-   "resume": "2 fichier(s) lu(s), 429 textes examinés, 3 retenus, 0 nouveaux",
-   "total": 25
+   "resume": "2 fichier(s) lu(s), 389 textes examinés, 2 retenus, 0 nouveaux",
+   "total": 26
   }
  },
- "derniere_execution": "2026-12-18"
+ "derniere_execution": "2026-12-19"
 }
