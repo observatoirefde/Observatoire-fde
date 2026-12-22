@@ -1,19 +1,17 @@
 {
  "modules": {
   "bibliotheque": {
-   "derniere_verification": "2026-12-21",
+   "derniere_verification": "2026-12-22",
    "statut": "ok",
    "resume": "73 documents (0 nouveaux)",
    "total": 73
   },
   "jo": {
-   "derniere_verification": "2026-12-20",
-   "statut": "erreur",
-   "resume": "2 fichier(s) lu(s), 300 textes examinés, 2 retenus, 0 nouveaux",
-   "total": 28,
-   "erreur": "https://echanges.dila.gouv.fr/OPENDATA/JORF/ : fetch failed",
-   "derniere_tentative": "2026-12-21"
+   "derniere_verification": "2026-12-22",
+   "statut": "ok",
+   "resume": "3 fichier(s) lu(s), 752 textes examinés, 0 retenus, 0 nouveaux",
+   "total": 28
   }
  },
- "derniere_execution": "2026-12-21"
+ "derniere_execution": "2026-12-22"
 }
