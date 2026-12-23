@@ -1,0 +1,489 @@
+{
+ "id": "cfe",
+ "titre": "Caisse des Français de l'étranger",
+ "sigle": "CFE",
+ "thematique": "protection-sociale",
+ "nature": "Organisme de sécurité sociale",
+ "resume": "Caisse de sécurité sociale à adhésion volontaire pour les Français qui vivent hors de France. Elle est en déficit d'exploitation depuis 2018.",
+ "verifie_le": "2026-12-23",
+ "institutions": [
+  "Caisse des Français de l'étranger",
+  "Ministères chargés de la sécurité sociale et du budget",
+  "MEAE"
+ ],
+ "publics": [
+  "Salariés et indépendants",
+  "Retraités",
+  "Personnes aux revenus modestes"
+ ],
+ "chiffres": [
+  {
+   "valeur": "173 000",
+   "libelle": "adhérents, pour 145 000 contrats dans 160 pays",
+   "date": "2025",
+   "source": "afe:fae rapport gouvernement 2026"
+  },
+  {
+   "valeur": "−34,4 M€",
+   "libelle": "résultat d'exploitation, chiffre provisoire",
+   "date": "2024",
+   "source": "igas:cfe-modele-economique-2026"
+  },
+  {
+   "valeur": "3 557",
+   "libelle": "bénéficiaires de la catégorie aidée",
+   "date": "2025",
+   "source": "afe:fae rapport gouvernement 2026"
+  }
+ ],
+ "sections": {
+  "presentation": [
+   {
+    "texte": "La Caisse des Français de l'étranger est un organisme de sécurité sociale. Elle couvre à titre volontaire la santé, les risques professionnels et la retraite des Français établis hors de France.",
+    "source": "afe:fae rapport gouvernement 2026"
+   },
+   {
+    "texte": "L'adhésion est facultative et se fait à titre individuel ou par l'intermédiaire d'un employeur, dans un contrat collectif.",
+    "source": "igas:cfe-modele-economique-2026"
+   },
+   {
+    "texte": "Une « catégorie aidée » réduit la cotisation des adhérents aux ressources modestes. Le consulat instruit la demande.",
+    "source": "cfe:categorie-aidee"
+   }
+  ],
+  "objectifs": [
+   {
+    "texte": "La caisse permet de garder une couverture proche de celle de la sécurité sociale française dans un pays où l'assurance locale est absente ou insuffisante.",
+    "source": "igas:cfe-modele-economique-2026"
+   },
+   {
+    "texte": "Elle accepte les adhérents sans sélection médicale. Cette règle la distingue des assureurs privés, selon le rapport de l'IGAS et de l'IGF.",
+    "source": "igas:cfe-modele-economique-2026"
+   },
+   {
+    "texte": "La catégorie aidée vise les Français expatriés les plus modestes, hors d'Europe.",
+    "source": "cfe:categorie-aidee"
+   }
+  ],
+  "historique": [
+   {
+    "date": "1965-07-10",
+    "type": "decision",
+    "texte": "La loi n° 65-555 ouvre l'assurance vieillesse volontaire aux Français qui travaillent à l'étranger.",
+    "source": "igas:cfe-modele-economique-2026"
+   },
+   {
+    "date": "1976-12-31",
+    "type": "decision",
+    "texte": "La loi n° 76-1287 étend la couverture volontaire aux salariés expatriés.",
+    "source": "igas:cfe-modele-economique-2026"
+   },
+   {
+    "date": "1980-06-27",
+    "type": "decision",
+    "texte": "La loi n° 80-471 l'étend aux travailleurs non salariés.",
+    "source": "igas:cfe-modele-economique-2026"
+   },
+   {
+    "date": "1984-07-13",
+    "type": "decision",
+    "texte": "La loi n° 84-604 crée la CFE, dans le prolongement de la caisse des expatriés.",
+    "source": "igas:cfe-modele-economique-2026"
+   },
+   {
+    "date": "2002-01-17",
+    "type": "decision",
+    "texte": "La loi de modernisation sociale crée la catégorie aidée.",
+    "source": "afe:fae rapport gouvernement 2026"
+   },
+   {
+    "date": "2018-12-24",
+    "type": "decision",
+    "texte": "La loi n° 2018-1214 réforme l'offre de contrats et les cotisations. Les anciens contrats, dits « ex », gardent des règles propres.",
+    "source": "igas:cfe-modele-economique-2026"
+   },
+   {
+    "date": "2026-06-12",
+    "type": "recommandation",
+    "texte": "Le rapport de l'IGAS et de l'IGF, daté de mai 2025, est publié avec onze propositions.",
+    "source": "igas:cfe-modele-economique-2026"
+   },
+   {
+    "date": "2026-12-18",
+    "type": "etape",
+    "texte": "Les budgets définitifs de l'État et de la sécurité sociale pour 2027 ne prévoient aucun nouveau financement de la caisse.",
+    "source": [
+     "an:plf-2027-texte-definitif",
+     "an:plfss-2027-texte-definitif"
+    ]
+   }
+  ],
+  "gouvernance": [
+   {
+    "nom": "Conseil d'administration de la CFE",
+    "role": "Il administre la caisse et fixe ses orientations. L'IGAS et l'IGF proposent d'y donner plus de place aux employeurs.",
+    "source": "igas:cfe-modele-economique-2026"
+   },
+   {
+    "nom": "Ministères chargés de la sécurité sociale et du budget",
+    "role": "Ils exercent la tutelle de la caisse.",
+    "source": "meae:senat-vote-cfe-aefe-2026-05-21"
+   },
+   {
+    "nom": "Ministère de l'Europe et des affaires étrangères",
+    "role": "Il n'exerce pas la tutelle. Il verse la participation de l'État à la catégorie aidée, sur le programme 151.",
+    "source": "afe:fae rapport gouvernement 2026"
+   },
+   {
+    "nom": "Consulats",
+    "role": "Ils instruisent les demandes de catégorie aidée et les réexaminent tous les trois ans.",
+    "source": "cfe:categorie-aidee"
+   }
+  ],
+  "cadre": [
+   {
+    "ref": "Code de la sécurité sociale, articles L. 762-1 à L. 762-10",
+    "portee": "Assurances volontaires des Français résidant à l'étranger",
+    "source": "igas:cfe-modele-economique-2026",
+    "texte_id": "legi:css-l762-1"
+   },
+   {
+    "ref": "Code de la sécurité sociale, article L. 762-6-5",
+    "portee": "Prise en charge d'une partie de la cotisation des Français aux ressources insuffisantes, hors de l'Espace économique européen (ancien article L. 766-2-3)",
+    "source": "afe:fae rapport gouvernement 2026",
+    "texte_id": "legi:css-l762-6-5"
+   },
+   {
+    "ref": "Code de la sécurité sociale, article L. 766-9",
+    "portee": "Financement de la catégorie aidée par la caisse et par un concours de l'État",
+    "source": "afe:fae rapport gouvernement 2026",
+    "texte_id": "legi:css-l766-9"
+   },
+   {
+    "ref": "Loi n° 84-604 du 13 juillet 1984",
+    "portee": "Création de la CFE",
+    "source": "igas:cfe-modele-economique-2026",
+    "texte_id": "JORFTEXT000000692960"
+   },
+   {
+    "ref": "Loi n° 2018-1214 du 24 décembre 2018",
+    "portee": "Réforme de la caisse et des contrats",
+    "source": "igas:cfe-modele-economique-2026",
+    "texte_id": "JORFTEXT000037851904"
+   }
+  ],
+  "beneficiaires": [
+   {
+    "texte": "L'adhésion est ouverte aux salariés, aux travailleurs indépendants, aux retraités, aux étudiants et aux personnes sans activité qui résident hors de France.",
+    "source": "igas:cfe-modele-economique-2026"
+   },
+   {
+    "texte": "La catégorie aidée est réservée aux Français inscrits au registre des Français établis hors de France, ou en instance de l'être.",
+    "source": "cfe:categorie-aidee"
+   },
+   {
+    "texte": "Les ressources déclarées doivent être inférieures à la moitié du plafond annuel de la sécurité sociale, soit 24 030 € pour 2026. L'adhésion est individuelle, à MondExpat Santé ou à RetraitExpat Santé.",
+    "source": "cfe:categorie-aidee"
+   }
+  ],
+  "procedures": {
+   "etapes": [
+    {
+     "texte": "La demande de catégorie aidée se dépose au consulat du pays de résidence, qui étudie les revenus puis transmet le dossier à la caisse.",
+     "source": "cfe:categorie-aidee"
+    },
+    {
+     "texte": "La cotisation aidée est de 228 € par trimestre. Elle s'applique le premier jour du mois qui suit la réception de la décision consulaire.",
+     "source": "cfe:categorie-aidee"
+    },
+    {
+     "texte": "Le consulat réexamine le dossier tous les trois ans.",
+     "source": "cfe:categorie-aidee"
+    }
+   ],
+   "recours": [
+    {
+     "texte": "Voies de recours détaillées contre les décisions de la caisse et du consulat : à vérifier. Le rapport de l'IGAS et de l'IGF mentionne l'existence d'une commission de recours amiable.",
+     "source": "igas:cfe-modele-economique-2026"
+    }
+   ]
+  },
+  "financement": [
+   {
+    "texte": "La caisse vit des cotisations de ses adhérents et du produit de ses placements.",
+    "source": "igas:cfe-modele-economique-2026"
+   },
+   {
+    "texte": "L'État participe au seul coût de la catégorie aidée. Sa part a varié de 13 % à 33 % du coût entre 2016 et 2024 ; la caisse a financé le reste.",
+    "source": "igas:cfe-modele-economique-2026"
+   }
+  ],
+  "budget": {
+   "textes": [
+    {
+     "texte": "En 2025, l'État a versé 1 048 200 €, dont 330 000 € exceptionnels tirés de crédits d'aide sociale non consommés.",
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "texte": "La caisse a clos cinq exercices sur neuf en résultat net positif entre 2016 et 2024. Son résultat d'exploitation est négatif chaque année depuis 2018.",
+     "source": "igas:cfe-modele-economique-2026"
+    }
+   ],
+   "series": [
+    "cfe-resultat",
+    "cfe-categorie-aidee"
+   ]
+  },
+  "indicateurs": {
+   "textes": [
+    {
+     "texte": "La catégorie aidée comptait 2 165 contrats et 3 557 bénéficiaires en 2025, pour un coût total estimé à 5,3 M€.",
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "texte": "Le déficit des contrats « ex » est évalué à 12 M€ en 2023 et 13,7 M€ en 2024.",
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "texte": "Dépense moyenne par bénéficiaire de la catégorie aidée : donnée non disponible dans une source officielle."
+    }
+   ],
+   "series": [
+    "cfe-categorie-aidee-pays"
+   ]
+  },
+  "limites": [
+   {
+    "texte": "L'IGAS et l'IGF attribuent le déficit d'exploitation aux tarifs des contrats individuels, au recul des contrats collectifs et au plafonnement des contrats « ex ».",
+    "source": "igas:cfe-modele-economique-2026"
+   },
+   {
+    "texte": "Les contrats collectifs ont reculé de 35 % entre 2010 et 2024, tandis que les contrats individuels augmentaient de 34 %. Les effectifs de la caisse ont augmenté de 38 % entre 2010 et 2023.",
+    "source": "igas:cfe-modele-economique-2026"
+   },
+   {
+    "texte": "Le résultat net dépend des placements : les produits financiers ont compensé une partie des pertes en 2019, 2021 et 2023.",
+    "source": "igas:cfe-modele-economique-2026"
+   }
+  ],
+  "debats": [
+   {
+    "texte": "Qui doit payer la catégorie aidée ? La caisse en supporte plus de 80 % depuis 2022, alors que la loi prévoit un concours de l'État sans en fixer la part.",
+    "source": [
+     "igas:cfe-modele-economique-2026",
+     "afe:fae rapport gouvernement 2026"
+    ]
+   },
+   {
+    "texte": "Faut-il augmenter les cotisations des contrats « ex » ? Les inspections et la caisse le demandent. Un groupe de l'AFE a dénoncé en octobre 2025 un triplement de ces cotisations.",
+    "source": [
+     "igas:cfe-modele-economique-2026",
+     "afe:cfe reponses aux questions",
+     "afe:meae 43 session afe 13 17 octobre 2025 verbatim publie"
+    ]
+   },
+   {
+    "texte": "Faut-il garder une caisse séparée ? Les inspections proposent d'étudier une fermeture, un rattachement au régime général ou une transformation en mutuelle ou assurance.",
+    "source": "igas:cfe-modele-economique-2026"
+   }
+  ],
+  "positions": {
+   "liste": [
+    {
+     "acteur": "Éléonore Caroit",
+     "type": "gouvernement",
+     "qualite": "Ministre déléguée chargée des Français de l'étranger",
+     "date": "2026-05-21",
+     "nature": "position",
+     "argument": "La caisse connaît des difficultés structurelles de financement. Les ministères de tutelle étudient des solutions. La contribution de l'État a été portée exceptionnellement de 700 000 € à plus de 1 M€.",
+     "source": "meae:senat-vote-cfe-aefe-2026-05-21"
+    },
+    {
+     "acteur": "Karim Ben Cheikh",
+     "type": "parlementaire",
+     "qualite": "Député, Écologiste et Social",
+     "date": "2026-10-20",
+     "nature": "position",
+     "argument": "L'État doit soutenir l'équilibre de la caisse par une dotation budgétaire.",
+     "proposition": "Ajouter 30 M€ au programme 151.",
+     "source": "AMANR5L17PO59048B3210P2D1N002457"
+    },
+    {
+     "acteur": "Yan Chantrel",
+     "type": "parlementaire",
+     "qualite": "Sénateur, groupe socialiste, écologiste et républicain",
+     "date": "2026-11-30",
+     "nature": "position",
+     "argument": "L'État doit soutenir la caisse dans le budget 2027.",
+     "proposition": "Ajouter 25 M€ au programme 151.",
+     "source": "SN-1346347"
+    },
+    {
+     "acteur": "Hélène Conway-Mouret",
+     "type": "parlementaire",
+     "qualite": "Sénatrice, groupe socialiste, écologiste et républicain",
+     "date": "2026-11-30",
+     "nature": "position",
+     "argument": "La caisse supporte pour la catégorie aidée un reste à charge que l'État devrait financer.",
+     "proposition": "Financer le reste à charge de la catégorie aidée, soit 4,92 M€.",
+     "source": "SN-1346348"
+    },
+    {
+     "acteur": "Mélanie Vogel",
+     "type": "parlementaire",
+     "qualite": "Sénatrice, groupe Écologiste, Solidarité et Territoires",
+     "date": "2026-11-30",
+     "nature": "position",
+     "argument": "La loi de 2018 a créé une dualité durable entre les nouveaux contrats et les contrats « ex ».",
+     "proposition": "Faire financer par l'État les dépenses de la catégorie aidée.",
+     "source": [
+      "SN-1346417",
+      "SN-1346418"
+     ]
+    },
+    {
+     "acteur": "Sophie Briante Guillemont",
+     "type": "parlementaire",
+     "qualite": "Sénatrice, RDSE",
+     "date": "2026-12-02",
+     "nature": "position",
+     "argument": "La caisse est un organisme privé chargé d'une mission de service public. Ses crédits doivent être relevés au budget 2027.",
+     "source": "SN-1347536"
+    },
+    {
+     "acteur": "Bertrand Dupont",
+     "type": "parlementaire",
+     "qualite": "Sénateur, Les Républicains",
+     "date": "2026-11-27",
+     "nature": "position",
+     "argument": "La solidarité nationale doit aussi s'exercer envers les Français de l'étranger fragilisés par l'âge ou le handicap.",
+     "source": "SN-1346028"
+    },
+    {
+     "acteur": "Écologie et Solidarité",
+     "type": "groupe",
+     "qualite": "Groupe de l'AFE, intervention de Baptiste Heintz",
+     "date": "2025-10",
+     "nature": "position",
+     "argument": "Le seul effort annoncé portait sur les adhérents, par le triplement des cotisations des contrats « ex ».",
+     "source": "afe:meae 43 session afe 13 17 octobre 2025 verbatim publie"
+    },
+    {
+     "acteur": "Solidaires et Indépendants",
+     "type": "groupe",
+     "qualite": "Groupe de l'AFE, intervention d'Annie Réa",
+     "date": "2025-10",
+     "nature": "position",
+     "argument": "Le modèle de la caisse s'épuise : cotisations inadaptées et budget en déséquilibre.",
+     "proposition": "Une réforme en profondeur.",
+     "source": "afe:meae 43 session afe 13 17 octobre 2025 verbatim publie"
+    },
+    {
+     "acteur": "Assises de la protection sociale",
+     "type": "afe",
+     "qualite": "Synthèse des contributions, publiée par l'AFE",
+     "date": "2026-01",
+     "nature": "recommandation",
+     "argument": "La caisse remplit des missions de service public que ses adhérents financent.",
+     "proposition": "Affecter une part de la CSG au budget de la caisse.",
+     "source": "afe:06012026 synthese des arguments"
+    },
+    {
+     "acteur": "Caisse des Français de l'étranger",
+     "type": "operateur",
+     "qualite": "Réponses aux experts des Assises",
+     "date": "2025-07",
+     "nature": "position",
+     "argument": "La réforme de 2018 a renouvelé l'offre, mais les cotisations restent sous le niveau d'équilibre. La caisse émet des réserves sur un retour au régime général.",
+     "proposition": "Lever le verrou législatif qui protège les tarifs des contrats « ex ».",
+     "source": "afe:cfe reponses aux questions"
+    },
+    {
+     "acteur": "IGAS et IGF",
+     "type": "evaluation",
+     "qualite": "Rapport conjoint de mai 2025",
+     "date": "2025-05",
+     "nature": "recommandation",
+     "argument": "Le modèle économique n'est pas viable sans hausse des cotisations ni réforme de la catégorie aidée.",
+     "proposition": "Éteindre les contrats « ex » entre 2026 et 2028, réformer la catégorie aidée et ramener le rapport entre prestations et cotisations à 0,8 en trois ans.",
+     "source": "igas:cfe-modele-economique-2026"
+    }
+   ],
+   "convergences": [
+    {
+     "texte": "Les inspections, la caisse et le Gouvernement reconnaissent un déséquilibre durable des comptes.",
+     "source": [
+      "igas:cfe-modele-economique-2026",
+      "afe:cfe reponses aux questions",
+      "meae:senat-vote-cfe-aefe-2026-05-21"
+     ]
+    },
+    {
+     "texte": "Des élus de plusieurs groupes et la caisse demandent de revoir le financement de la catégorie aidée.",
+     "source": [
+      "SN-1346348",
+      "SN-1346418",
+      "afe:cfe reponses aux questions"
+     ]
+    }
+   ],
+   "divergences": [
+    {
+     "texte": "Les parlementaires cités demandent d'abord un financement de l'État. Les inspections placent l'effort sur les cotisations, les coûts de gestion et la révision des aides.",
+     "source": [
+      "AMANR5L17PO59048B3210P2D1N002457",
+      "SN-1346347",
+      "igas:cfe-modele-economique-2026"
+     ]
+    },
+    {
+     "texte": "La caisse et les inspections veulent la fin des contrats « ex ». Le groupe Écologie et Solidarité de l'AFE en conteste le coût pour les assurés.",
+     "source": [
+      "afe:cfe reponses aux questions",
+      "igas:cfe-modele-economique-2026",
+      "afe:meae 43 session afe 13 17 octobre 2025 verbatim publie"
+     ]
+    }
+   ]
+  },
+  "reformes": {
+   "textes": [
+    {
+     "texte": "Aucune réforme n'était adoptée au 23 décembre 2026. Les ministères de tutelle étudient des scénarios, sans calendrier publié.",
+     "source": [
+      "QANR5L17QOSD666",
+      "meae:senat-vote-cfe-aefe-2026-05-21"
+     ]
+    }
+   ],
+   "chantiers": [
+    "cfe-reforme",
+    "assises-protection-sociale",
+    "retour-en-france"
+   ]
+  }
+ },
+ "liens": [
+  "SN-1335296",
+  "SN-1346349",
+  "SN-1338233",
+  "SN-1334461",
+  "AMANR5L17PO59048B3210P2D1N002458"
+ ],
+ "recherche": {
+  "motifs": [
+   "caisse des francais de l'etranger",
+   "\\bcfe\\b"
+  ],
+  "exclure": [
+   "cotisation fonciere"
+  ],
+  "ecartes": [],
+  "actualiser_si": [
+   "^loi n.* de finances pour 2027"
+  ]
+ },
+ "a_verifier": [
+  "Voies et délais de recours contre une décision de la caisse ou un refus de catégorie aidée."
+ ]
+}

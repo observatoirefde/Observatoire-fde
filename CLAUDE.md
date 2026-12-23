@@ -43,11 +43,12 @@ Site statique sans compilation : HTML, CSS et JavaScript, bibliothèques par CDN
 | `chantiers.js`, `collecteur/chantiers.mjs`, `data/institutionnel/chantiers.json` | Module « Chantiers institutionnels » de la Veille institutionnelle : chargé par `institutionnel.js` (voir section dédiée) |
 | `suivi-legislatif-fde.html`, `legislatif-data.json`, `scripts/refresh_legislatif.py` | Sous-rubrique « Activité législative » (voir `LISEZMOI-suivi-legislatif.md`) ; onglet « Amendements des élus FDE » alimenté par `scripts/refresh_amendements.py` → `data/legislatif/amendements.json` |
 | `collecteur/bluesky-liste.mjs`, `collecteur/instagram.mjs` | Collecteurs automatiques (Node 20, sans dépendance) |
+| `politiques.js`, `collecteur/politiques.mjs`, `data/politiques/` | Rubrique « Politiques publiques » (routes `#politiques`, `#pol-budget`, `#pol-positions`) : chargée à la demande par `app.js`, qui crée l'onglet et la vue unique `v-politiques` (voir section dédiée) |
 | `contentieux.js`, `collecteur/contentieux.mjs`, `data/contentieux/` | Sous-rubrique « Contentieux électoral » (Élections, route `#contentieux`) : `contentieux.js` est chargé à la demande par `app.js`, qui crée la vue `v-contentieux` ; `contentieux.html` ne fait plus que rediriger vers `./#contentieux` |
-| `tests/*.test.mjs`, `tests/amendements_test.py` | Tests : `node tests/veille.test.mjs && node tests/collecteur.test.mjs && node tests/instagram.test.mjs && node tests/contentieux.test.mjs && node tests/institutionnel.test.mjs && node tests/chantiers.test.mjs && python3 tests/amendements_test.py` |
+| `tests/*.test.mjs`, `tests/amendements_test.py` | Tests : `node tests/veille.test.mjs && node tests/collecteur.test.mjs && node tests/instagram.test.mjs && node tests/contentieux.test.mjs && node tests/institutionnel.test.mjs && node tests/chantiers.test.mjs && node tests/politiques.test.mjs && python3 tests/amendements_test.py` |
 | `netlify.toml`, `README.txt`, `Dossier` | Héritages d'un ancien déploiement Netlify ; `Dossier` est un fichier JavaScript isolé, non chargé par le site |
 
-Navigation (`app.js`, objet `NAV`) : un onglet principal par rubrique, des sous-onglets par section ; route = `#clé` (`home`, `leg22`, `leg24`, `cfde`, `sim`, `contentieux`, `rep-cfde`, `cafe`, `dep`, `sen`, `veille`, `legislatif`, `institutionnel`). `showTab(v)` affiche la vue et appelle son rendu ; `HERO` définit le bandeau d'en-tête ; `openFiche(type, id)` ouvre la fenêtre de fiche.
+Navigation (`app.js`, objet `NAV`) : un onglet principal par rubrique, des sous-onglets par section ; route = `#clé` (`home`, `leg22`, `leg24`, `cfde`, `sim`, `contentieux`, `rep-cfde`, `cafe`, `dep`, `sen`, `politiques`, `pol-budget`, `pol-positions`, `veille`, `legislatif`, `institutionnel`). `showTab(v)` affiche la vue et appelle son rendu ; `HERO` définit le bandeau d'en-tête ; `openFiche(type, id)` ouvre la fenêtre de fiche.
 
 Rubrique « Élections » : textes de présentation des scrutins dans `data/elections-presentations.json` (modifiables sans code).
 
@@ -98,6 +99,18 @@ Page « À propos et mentions légales » (route `#apropos`, hors onglets, lien 
 - **`collecteur/chantiers.mjs`** (dans le workflow quotidien, étape isolée) : résout les identifiants, cherche des rapprochements par `motifs` (affichés comme non vérifiés), signale nouvelles étapes et échéances passées dans l'issue de la veille. Il n'écrit que `chantiers-liens.json`. Pour écarter un rapprochement hors sujet : `recherche.ecartes`.
 - Après modification d'une fiche : mettre à jour `verifie_le`, lancer `node collecteur/chantiers.mjs` (option `--archives dossier` avec les fichiers `Questions_*.json.zip` déjà téléchargés) puis les tests, et livrer `chantiers-liens.json` avec la fiche.
 - Lien direct vers une fiche : `?chantier=identifiant#institutionnel`.
+
+## Politiques publiques
+
+- Rôle : expliquer et évaluer les dispositifs. L'actualité, les textes et les réformes en cours restent dans la Veille institutionnelle ; une fiche y renvoie par `reformes.chantiers`, sans recopier le chantier.
+- **`data/politiques/politiques.json`** : thématiques, ordre des fiches, intitulés des 15 sections, méthode, notices des articles de loi (`textes`, clé `legi:…` ou `JORFTEXT…`, adresse Légifrance).
+- **`data/politiques/fiches/<id>.json`** : une fiche par dispositif, éditoriale, jamais réécrite par un programme. `sections` contient les 15 rubriques. Chaque fait porte `source` (un ou plusieurs identifiants, mêmes règles que les chantiers). Ce qui manque s'écrit « donnée non disponible » et se liste dans `a_verifier`.
+- **Positions** (`sections.positions.liste`) : `type` (`gouvernement`, `parlementaire`, `groupe`, `afe`, `association`, `operateur`, `syndicat`, `evaluation`) et `nature` (`position`, `recommandation`, `decision`, `mesure`). Une proposition du Gouvernement (projet de loi, amendement) est une `position`, pas une `decision`. L'argument résume la source citée, sans la dépasser. Le sort d'un amendement est lu dans `amendements.json`, jamais recopié.
+- **`data/politiques/budget.json`** : séries par année. Clés de `mesures` pour les crédits : `plf`, `senat`, `definitif`, `lfi`, `ouverts`, `execute`. `v` = crédits de paiement, `ae` = autorisations d'engagement ; `source` par point ; `ruptures` pour tout changement de périmètre ; `absences` pour les années manquantes. Ne jamais combler une année par estimation.
+- **`data/politiques/liens.json`** : réécrit par `collecteur/politiques.mjs` (workflow « Veille institutionnelle », après les chantiers). Ne pas le modifier à la main.
+- Ajouter une fiche : créer le fichier, inscrire son identifiant dans `fiches` et dans sa thématique, ajouter les documents absents dans `bibliotheque-editoriale.json`, lancer `node collecteur/politiques.mjs` puis les tests, livrer `liens.json` avec la fiche. Mettre à jour `verifie_le` à chaque relecture.
+- Après promulgation d'une loi de finances : ajouter le point `lfi` de l'année dans `budget.json` à partir de l'état B, sans supprimer le `plf` ni le `definitif`.
+- Lien direct vers une fiche : `?politique=identifiant#politiques`.
 
 ## Pièges connus
 

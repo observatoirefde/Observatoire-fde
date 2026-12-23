@@ -1,0 +1,396 @@
+{
+ "id": "services-consulaires",
+ "titre": "Services consulaires",
+ "thematique": "administration-services-consulaires",
+ "themes_lies": [
+  "securite-protection"
+ ],
+ "nature": "Service public",
+ "resume": "État civil, passeports, inscription au registre, élections et protection des personnes : le réseau consulaire compte 208 postes à l'étranger.",
+ "verifie_le": "2026-12-23",
+ "institutions": [
+  "MEAE",
+  "Consulats et conseils consulaires",
+  "Service France Consulaire"
+ ],
+ "publics": [
+  "Tous les Français de l'étranger",
+  "Français de passage"
+ ],
+ "chiffres": [
+  {
+   "valeur": "1 784 975",
+   "libelle": "inscrits au registre",
+   "date": "fin 2025",
+   "source": "afe:fae rapport gouvernement 2026"
+  },
+  {
+   "valeur": "489 591",
+   "libelle": "titres d'identité et de voyage délivrés",
+   "date": "2025",
+   "source": "afe:fae rapport gouvernement 2026"
+  },
+  {
+   "valeur": "96,10 %",
+   "libelle": "des 104 465 répondants satisfaits",
+   "date": "2025",
+   "source": "afe:fae rapport gouvernement 2026"
+  }
+ ],
+ "sections": {
+  "presentation": [
+   {
+    "texte": "Les consulats rendent à l'étranger une partie des services d'une mairie et d'une préfecture. Ils délivrent des passeports et des cartes d'identité, tiennent l'état civil et organisent les élections.",
+    "source": "meae:que-font-les-consulats"
+   },
+   {
+    "texte": "Le réseau compte 208 consulats et sections consulaires dans 138 pays, aidés par 450 consuls honoraires.",
+    "source": "meae:que-font-les-consulats"
+   },
+   {
+    "texte": "Service France Consulaire répond aux questions par téléphone et par courriel depuis le 13 octobre 2021. Il couvre 198 pays.",
+    "source": [
+     "meae:service-france-consulaire",
+     "afe:fae rapport gouvernement 2026"
+    ]
+   }
+  ],
+  "objectifs": [
+   {
+    "texte": "Un Français peut obtenir ses documents, déclarer une naissance ou voter sans revenir en France.",
+    "source": "meae:que-font-les-consulats"
+   },
+   {
+    "texte": "Les consulats protègent aussi les personnes en difficulté. En 2025, ils ont suivi 2 697 cas de détention et 341 mineurs en danger.",
+    "source": "afe:fae rapport gouvernement 2026"
+   }
+  ],
+  "historique": [
+   {
+    "date": "1963-04-24",
+    "type": "decision",
+    "texte": "La convention de Vienne définit les fonctions des consulats.",
+    "source": "afe:fae rapport gouvernement 2026"
+   },
+   {
+    "date": "2016",
+    "type": "mise_en_oeuvre",
+    "texte": "L'inscription au registre devient possible en ligne.",
+    "source": "senat:/rap/l26-156-31/l26-156-31.html"
+   },
+   {
+    "date": "2021-10-13",
+    "type": "mise_en_oeuvre",
+    "texte": "Service France Consulaire ouvre.",
+    "source": "meae:service-france-consulaire"
+   },
+   {
+    "date": "2024-03-01",
+    "type": "mise_en_oeuvre",
+    "texte": "L'expérimentation du renouvellement de passeport sans nouvelle comparution commence au Canada et au Portugal.",
+    "source": "afe:fae rapport gouvernement 2026"
+   },
+   {
+    "date": "2024-10-10",
+    "type": "recommandation",
+    "texte": "La Cour des comptes publie ses observations sur les services consulaires.",
+    "source": "ccomptes:services-consulaires-2024"
+   },
+   {
+    "date": "2025-12-09",
+    "type": "mise_en_oeuvre",
+    "texte": "Service France Consulaire couvre le monde entier.",
+    "source": "afe:fae rapport gouvernement 2026"
+   },
+   {
+    "date": "2026-02",
+    "type": "mise_en_oeuvre",
+    "texte": "La pré-demande de titres en ligne est généralisée à l'ensemble du réseau.",
+    "source": "afe:fae rapport gouvernement 2026"
+   }
+  ],
+  "gouvernance": [
+   {
+    "nom": "Ministère de l'Europe et des affaires étrangères",
+    "role": "La direction des Français à l'étranger et de l'administration consulaire pilote le réseau.",
+    "source": "afe:fae rapport gouvernement 2026"
+   },
+   {
+    "nom": "Consulats et sections consulaires",
+    "role": "Ils reçoivent le public et prennent les décisions sous l'autorité du chef de poste.",
+    "source": "meae:que-font-les-consulats"
+   },
+   {
+    "nom": "Consuls honoraires",
+    "role": "Bénévoles, ils aident les Français éloignés d'un consulat. Leur statut est fixé par décret.",
+    "source": "afe:fae rapport gouvernement 2026"
+   },
+   {
+    "nom": "Conseils consulaires",
+    "role": "Présidés par un élu depuis 2021, ils donnent des avis sur les questions consulaires.",
+    "source": "afe:fae rapport gouvernement 2026"
+   }
+  ],
+  "cadre": [
+   {
+    "ref": "Convention de Vienne du 24 avril 1963",
+    "portee": "Relations consulaires et protection des ressortissants",
+    "source": "afe:fae rapport gouvernement 2026"
+   },
+   {
+    "ref": "Décret n° 2003-1377 du 31 décembre 2003",
+    "portee": "Inscription au registre des Français établis hors de France",
+    "source": "afe:fae rapport gouvernement 2026",
+    "texte_id": "JORFTEXT000000430926"
+   },
+   {
+    "ref": "Décret n° 2004-1543 du 30 décembre 2004",
+    "portee": "Titres de voyage délivrés par les chefs de poste consulaire",
+    "source": "afe:fae rapport gouvernement 2026",
+    "texte_id": "JORFTEXT000000257604"
+   },
+   {
+    "ref": "Décret n° 76-548 du 16 juin 1976",
+    "portee": "Statut des consuls honoraires et des agents consulaires",
+    "source": "afe:fae rapport gouvernement 2026",
+    "texte_id": "JORFTEXT000000679183"
+   }
+  ],
+  "beneficiaires": [
+   {
+    "texte": "Tout Français qui réside à l'étranger peut s'inscrire au registre. L'inscription n'est pas obligatoire, mais elle est demandée pour certaines aides et facilite les démarches.",
+    "source": [
+     "meae:bourses-scolaires-demande",
+     "meae:aah-aeh"
+    ]
+   },
+   {
+    "texte": "Les Français de passage bénéficient de la protection consulaire et peuvent obtenir un laissez-passer en cas de perte ou de vol.",
+    "source": "meae:que-font-les-consulats"
+   }
+  ],
+  "procedures": {
+   "etapes": [
+    {
+     "texte": "L'inscription au registre se fait en ligne ou au consulat. En 2025, 35 % des 166 359 inscriptions ont été faites en ligne.",
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "texte": "Le passeport se demande au consulat ou lors d'une tournée. Une pré-demande en ligne est possible depuis février 2026.",
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "texte": "Service France Consulaire renseigne sur les démarches, mais ne traite ni les visas ni les dossiers individuels.",
+     "source": "meae:service-france-consulaire"
+    }
+   ],
+   "recours": [
+    {
+     "texte": "Les voies de recours dépendent de la décision contestée. Elles figurent en principe sur la notification ; leur détail reste à vérifier pour chaque démarche."
+    }
+   ]
+  },
+  "financement": [
+   {
+    "texte": "Les moyens de fonctionnement et d'intervention relèvent du programme 151. Les dépenses de personnel sont inscrites au programme 105 depuis 2025.",
+    "source": "senat:/rap/l24-144-31/l24-144-31.html"
+   }
+  ],
+  "budget": {
+   "textes": [
+    {
+     "texte": "Le transfert des dépenses de personnel empêche de comparer directement les budgets d'avant et d'après 2025.",
+     "source": "senat:/rap/l24-144-31/l24-144-31.html"
+    },
+    {
+     "texte": "Le budget 2027 prévoit des crédits particuliers pour les élections présidentielle et législatives.",
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    }
+   ],
+   "series": [
+    "p151-avec-personnel",
+    "p151-hors-personnel",
+    "p151-actions"
+   ]
+  },
+  "indicateurs": {
+   "textes": [
+    {
+     "texte": "La satisfaction globale est passée de 90,36 % en 2024 à 96,10 % en 2025. Ce taux porte sur les seuls usagers qui ont répondu.",
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "texte": "Service France Consulaire a décroché 94 % des appels et affiche 88 % de satisfaction.",
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    },
+    {
+     "texte": "Les postes ont délivré 303 558 passeports et 186 033 cartes d'identité en 2025.",
+     "source": "afe:fae rapport gouvernement 2026"
+    }
+   ],
+   "series": []
+  },
+  "limites": [
+   {
+    "texte": "La Cour des comptes constate que les objectifs d'économies n'ont pas été tenus et que la dématérialisation s'est heurtée à des limites techniques.",
+    "source": "ccomptes:services-consulaires-2024"
+   },
+   {
+    "texte": "Les Français éloignés d'un consulat dépendent des tournées, pour lesquelles 144 dispositifs mobiles sont disponibles.",
+    "source": "afe:fae rapport gouvernement 2026"
+   },
+   {
+    "texte": "Le service civil du parquet de Nantes, qui traite des actes d'état civil établis à l'étranger, manque de personnel selon un amendement adopté en commission.",
+    "source": "AMANR5L17PO59048B3210P2D1N001507"
+   }
+  ],
+  "debats": [
+   {
+    "texte": "Jusqu'où remplacer le guichet par le numérique ? La Cour des comptes juge la stratégie prometteuse, mais relève des surcoûts et des baisses de qualité.",
+    "source": "ccomptes:services-consulaires-2024"
+   },
+   {
+    "texte": "Le renouvellement de passeport à distance a concerné près de 2 200 titres. Il reprend pour deux ans, avec l'Espagne et l'Australie.",
+    "source": "afe:fae rapport gouvernement 2026"
+   }
+  ],
+  "positions": {
+   "liste": [
+    {
+     "acteur": "Ministère de l'Europe et des affaires étrangères",
+     "type": "gouvernement",
+     "qualite": "Rapport annuel sur la situation des Français établis hors de France",
+     "date": "2026-08",
+     "nature": "mesure",
+     "argument": "La modernisation améliore l'accès aux démarches et la satisfaction des usagers.",
+     "proposition": "Généraliser la pré-demande de titres et poursuivre le renouvellement de passeport à distance.",
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "acteur": "Olivia Richard",
+     "type": "parlementaire",
+     "qualite": "Sénatrice, Union centriste",
+     "date": "2026-12-02",
+     "nature": "position",
+     "argument": "Les plus vulnérables n'ont pas un accès égal aux services.",
+     "proposition": "Augmenter les moyens des tournées consulaires.",
+     "source": "SN-1347582"
+    },
+    {
+     "acteur": "Mathilde Ollivier",
+     "type": "parlementaire",
+     "qualite": "Sénatrice, groupe Écologiste, Solidarité et Territoires",
+     "date": "2026-11-30",
+     "nature": "position",
+     "argument": "L'indicateur de délai de transcription des actes mélange plusieurs services dans une même moyenne.",
+     "proposition": "Rendre cet indicateur plus lisible.",
+     "source": "SN-1346414"
+    },
+    {
+     "acteur": "Karim Ben Cheikh",
+     "type": "parlementaire",
+     "qualite": "Député, Écologiste et Social",
+     "date": "2026-10-16",
+     "nature": "position",
+     "argument": "Le parquet de Nantes manque de personnel pour l'état civil des Français de l'étranger.",
+     "proposition": "Renforcer ses effectifs.",
+     "source": "AMANR5L17PO59048B3210P2D1N001507"
+    },
+    {
+     "acteur": "Indépendants, démocrates et progressistes",
+     "type": "groupe",
+     "qualite": "Groupe de l'AFE",
+     "date": "2025-10",
+     "nature": "position",
+     "argument": "Les démarches doivent être simplifiées.",
+     "proposition": "Mieux cibler les tournées et limiter les demandes abusives de preuve de nationalité.",
+     "source": "afe:meae 43 session afe 13 17 octobre 2025 verbatim publie"
+    },
+    {
+     "acteur": "Solidaires et Indépendants",
+     "type": "groupe",
+     "qualite": "Groupe de l'AFE",
+     "date": "2025-10",
+     "nature": "position",
+     "argument": "L'écart se creuse entre le registre et la liste électorale dans 44 postes.",
+     "proposition": "Revoir le renouvellement tous les cinq ans de l'inscription.",
+     "source": "afe:meae 43 session afe 13 17 octobre 2025 verbatim publie"
+    },
+    {
+     "acteur": "Cour des comptes",
+     "type": "evaluation",
+     "qualite": "Observations définitives",
+     "date": "2024-10-10",
+     "nature": "recommandation",
+     "argument": "L'étendue des services n'a pas été définie avant de fixer des économies.",
+     "proposition": "Dématérialiser davantage le processus électoral et mieux évaluer la protection sociale.",
+     "source": "ccomptes:services-consulaires-2024"
+    }
+   ],
+   "convergences": [
+    {
+     "texte": "Le ministère, la Cour des comptes et des élus de l'AFE soutiennent la simplification des démarches.",
+     "source": [
+      "afe:fae rapport gouvernement 2026",
+      "ccomptes:services-consulaires-2024",
+      "afe:meae 43 session afe 13 17 octobre 2025 verbatim publie"
+     ]
+    }
+   ],
+   "divergences": [
+    {
+     "texte": "La Cour des comptes met l'accent sur le coût du réseau. Les parlementaires cités demandent des moyens pour les tournées et l'état civil.",
+     "source": [
+      "ccomptes:services-consulaires-2024",
+      "SN-1347582",
+      "AMANR5L17PO59048B3210P2D1N001507"
+     ]
+    }
+   ]
+  },
+  "reformes": {
+   "textes": [
+    {
+     "texte": "Les chantiers en cours portent sur l'état civil électronique, le registre, les passeports et les échéances électorales de 2027.",
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    }
+   ],
+   "chantiers": [
+    "service-france-consulaire",
+    "etat-civil-dematerialise",
+    "registre-francais-etranger",
+    "passeports-distance",
+    "violences-etranger",
+    "elections-2027"
+   ]
+  }
+ },
+ "liens": [
+  "SN-1347964",
+  "SN-1348390",
+  "SN-1347656",
+  "SN-1346345",
+  "SN-1348394",
+  "SN-2026-92"
+ ],
+ "recherche": {
+  "motifs": [
+   "services? consulaires?",
+   "etat civil",
+   "passeports?",
+   "france consulaire",
+   "registre des francais"
+  ],
+  "exclure": [
+   "changement de prenom"
+  ],
+  "ecartes": [],
+  "actualiser_si": [
+   "^loi n.* de finances pour 2027"
+  ]
+ },
+ "a_verifier": [
+  "Voies de recours propres à chaque démarche consulaire.",
+  "Crédits consommés par le programme 151 entre 2021 et 2024."
+ ]
+}

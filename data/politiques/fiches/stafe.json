@@ -1,0 +1,358 @@
+{
+ "id": "stafe",
+ "titre": "Soutien au tissu associatif des Français à l'étranger",
+ "sigle": "STAFE",
+ "thematique": "citoyennete-representation",
+ "nature": "Subvention aux associations",
+ "resume": "Subventions du ministère à des projets d'associations locales utiles aux Français de l'étranger, créées après la fin de la réserve parlementaire.",
+ "verifie_le": "2026-12-23",
+ "institutions": [
+  "MEAE",
+  "Consulats et conseils consulaires"
+ ],
+ "publics": [
+  "Associations"
+ ],
+ "chiffres": [
+  {
+   "valeur": "227",
+   "libelle": "subventions accordées, pour 1,37 M€",
+   "date": "2025",
+   "source": "afe:fae rapport gouvernement 2026"
+  },
+  {
+   "valeur": "1,6 M€",
+   "libelle": "dotation",
+   "date": "2026",
+   "source": "meae:stafe-campagne-2027"
+  },
+  {
+   "valeur": "10 000 €",
+   "libelle": "subvention maximale par projet",
+   "date": "campagne 2027",
+   "source": "meae:stafe-campagne-2027"
+  }
+ ],
+ "sections": {
+  "presentation": [
+   {
+    "texte": "Le STAFE finance des projets éducatifs, caritatifs, culturels ou d'insertion portés par des associations locales. Ces projets doivent bénéficier au moins en partie à des Français.",
+    "source": "meae:stafe-campagne-2027"
+   },
+   {
+    "texte": "Il a été créé en 2018, après la suppression de la réserve parlementaire.",
+    "source": "meae:stafe-campagne-2027"
+   }
+  ],
+  "objectifs": [
+   {
+    "texte": "Il complète les aides gérées par les ambassades et les consulats, sans s'y substituer.",
+    "source": "meae:stafe-campagne-2027"
+   },
+   {
+    "texte": "Le ministère signale une attention particulière aux projets sur l'écologie, l'égalité entre les femmes et les hommes, le sport, l'inclusion et l'usage du numérique.",
+    "source": "meae:stafe-campagne-2027"
+   }
+  ],
+  "historique": [
+   {
+    "date": "2018",
+    "type": "mise_en_oeuvre",
+    "texte": "Première campagne : 223 projets sont jugés recevables pour 1,74 M€.",
+    "source": "senat:/rap/l18-147-31/l18-147-31.html"
+   },
+   {
+    "date": "2025-03-07",
+    "type": "decision",
+    "texte": "La commission consultative nationale retient 227 projets pour 1,37 M€.",
+    "source": "afe:fae rapport gouvernement 2026"
+   },
+   {
+    "date": "2026-12-03",
+    "type": "etape",
+    "texte": "Le Sénat adopte quatre amendements identiques qui rétablissent 160 000 € pour 2027.",
+    "source": [
+     "SN-1348389",
+     "SN-1348391",
+     "SN-1348392",
+     "SN-1348393"
+    ]
+   },
+   {
+    "date": "2026-12-18",
+    "type": "decision",
+    "texte": "Le texte définitif du budget 2027 conserve ces 160 000 €. Il n'est pas encore promulgué.",
+    "source": [
+     "an:plf-2027-amendement-1939",
+     "an:plf-2027-texte-definitif"
+    ]
+   }
+  ],
+  "gouvernance": [
+   {
+    "nom": "Consulats et ambassades",
+    "role": "Ils reçoivent et examinent les dossiers.",
+    "source": "meae:stafe-campagne-2027"
+   },
+   {
+    "nom": "Conseils consulaires",
+    "role": "Ils donnent un avis motivé sur chaque projet.",
+    "source": "meae:stafe-campagne-2027"
+   },
+   {
+    "nom": "Commission consultative nationale",
+    "role": "Elle réunit des élus, des associations représentatives et l'administration.",
+    "source": "meae:stafe-campagne-2027"
+   },
+   {
+    "nom": "Ministère de l'Europe et des affaires étrangères",
+    "role": "Il décide des subventions et de leur montant.",
+    "source": "meae:stafe-campagne-2027"
+   }
+  ],
+  "cadre": [
+   {
+    "ref": "Règlement de la campagne annuelle du ministère",
+    "portee": "Conditions d'éligibilité, plafonds et calendrier",
+    "source": "meae:stafe-campagne-2027"
+   },
+   {
+    "ref": "Décret n° 2021-691 du 31 mai 2021",
+    "portee": "Fonctionnement des conseils consulaires, dont la formation « soutien aux associations »",
+    "source": "afe:fae rapport gouvernement 2026",
+    "texte_id": "JORFTEXT000043567271"
+   }
+  ],
+  "beneficiaires": [
+   {
+    "texte": "L'association doit exister depuis plus d'un an, être enregistrée localement et avoir un budget annuel inférieur à 1 M€.",
+    "source": "meae:stafe-campagne-2027"
+   },
+   {
+    "texte": "Une association française de la loi de 1901 peut demander l'aide si le droit local est contraignant et si elle n'a aucune activité en France.",
+    "source": "meae:stafe-campagne-2027"
+   },
+   {
+    "texte": "La subvention est limitée à 10 000 € et à 50 % du coût du projet. Pour les petites associations, le plafond peut atteindre 80 %.",
+    "source": "meae:stafe-campagne-2027"
+   }
+  ],
+  "procedures": {
+   "etapes": [
+    {
+     "texte": "Pour la campagne 2027, le dossier était à retirer au plus tard le 16 octobre 2026 et à déposer le 26 octobre 2026 au consulat.",
+     "source": "meae:stafe-campagne-2027"
+    },
+    {
+     "texte": "Après l'avis du conseil consulaire, la commission nationale se réunit en mars 2027. Les associations sont informées à partir de la fin du mois de mars.",
+     "source": "meae:stafe-campagne-2027"
+    }
+   ],
+   "recours": [
+    {
+     "texte": "Voies de recours contre un refus : donnée non disponible dans les sources consultées."
+    }
+   ]
+  },
+  "financement": [
+   {
+    "texte": "Le STAFE est financé par l'État sur le programme 151.",
+    "source": "afe:fae rapport gouvernement 2026"
+   },
+   {
+    "texte": "Les salaires du personnel permanent sont limités à 15 % du budget du projet et les frais de bouche à 10 % de la subvention.",
+    "source": "meae:stafe-campagne-2027"
+   }
+  ],
+  "budget": {
+   "textes": [
+    {
+     "texte": "La dotation est passée de 2 M€ à 1,6 M€ en 2025. Le projet de loi pour 2027 proposait 1,44 M€.",
+     "source": [
+      "senat:/rap/l25-139-31/l25-139-31.html",
+      "senat:/rap/l26-156-31/l26-156-31.html"
+     ]
+    },
+    {
+     "texte": "En 2025, 1 512 000 € étaient disponibles après réserve et 1 329 876 € ont été dépensés.",
+     "source": "afe:fae rapport gouvernement 2026"
+    }
+   ],
+   "series": [
+    "stafe-dotation"
+   ]
+  },
+  "indicateurs": {
+   "textes": [
+    {
+     "texte": "Subvention moyenne : environ 6 000 € par projet en 2025, calcul de l'Observatoire (1,37 M€ pour 227 projets).",
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "texte": "Nombre de Français bénéficiaires des projets : donnée non disponible dans les sources consultées."
+    }
+   ],
+   "series": []
+  },
+  "limites": [
+   {
+    "texte": "Le dispositif exclut la création d'associations et les structures dont le budget dépasse 1 M€.",
+    "source": "meae:stafe-campagne-2027"
+   },
+   {
+    "texte": "En 2025, une partie des crédits disponibles n'a pas été dépensée pour les projets et a été redéployée.",
+    "source": "afe:fae rapport gouvernement 2026"
+   }
+  ],
+  "debats": [
+   {
+    "texte": "Le niveau de la dotation est débattu à chaque budget. Pour 2027, des sénateurs de quatre groupes ont obtenu le retour à 1,6 M€.",
+    "source": [
+     "SN-1348389",
+     "SN-1348391",
+     "SN-1348392",
+     "SN-1348393"
+    ]
+   },
+   {
+    "texte": "D'autres amendements demandaient le retour au niveau de 2024, soit 2 M€ ou davantage. Ils ont été rejetés.",
+    "source": [
+     "AMANR5L17PO59048B3210P2D1N002761",
+     "SN-1346350"
+    ]
+   }
+  ],
+  "positions": {
+   "liste": [
+    {
+     "acteur": "Marie-Ange Rousselot",
+     "type": "parlementaire",
+     "qualite": "Sénatrice, RDPI",
+     "date": "2026-12-03",
+     "nature": "position",
+     "argument": "La dotation doit rester au niveau de 2026.",
+     "proposition": "Rétablir 160 000 €.",
+     "source": "SN-1348389"
+    },
+    {
+     "acteur": "Sophie Briante Guillemont",
+     "type": "parlementaire",
+     "qualite": "Sénatrice, RDSE",
+     "date": "2026-12-03",
+     "nature": "position",
+     "argument": "Le dispositif finance des projets concrets pour les Français de l'étranger.",
+     "proposition": "Rétablir 160 000 €.",
+     "source": "SN-1348391"
+    },
+    {
+     "acteur": "Hélène Conway-Mouret",
+     "type": "parlementaire",
+     "qualite": "Sénatrice, groupe socialiste, écologiste et républicain",
+     "date": "2026-12-03",
+     "nature": "position",
+     "argument": "Le projet de loi retire 160 000 € aux associations.",
+     "proposition": "Rétablir 160 000 €.",
+     "source": "SN-1348392"
+    },
+    {
+     "acteur": "Mathilde Ollivier",
+     "type": "parlementaire",
+     "qualite": "Sénatrice, groupe Écologiste, Solidarité et Territoires",
+     "date": "2026-12-03",
+     "nature": "position",
+     "argument": "La dotation doit revenir à 1,6 M€.",
+     "proposition": "Rétablir 160 000 €.",
+     "source": "SN-1348393"
+    },
+    {
+     "acteur": "Yan Chantrel",
+     "type": "parlementaire",
+     "qualite": "Sénateur, groupe socialiste, écologiste et républicain",
+     "date": "2026-11-30",
+     "nature": "position",
+     "argument": "La baisse cumulée depuis 2024 doit être compensée.",
+     "proposition": "Ajouter 560 000 €.",
+     "source": "SN-1346350"
+    },
+    {
+     "acteur": "Karim Ben Cheikh",
+     "type": "parlementaire",
+     "qualite": "Député, Écologiste et Social",
+     "date": "2026-10-22",
+     "nature": "position",
+     "argument": "Le STAFE a remplacé la réserve parlementaire et doit garder ses moyens.",
+     "proposition": "Revenir à 2 M€.",
+     "source": "AMANR5L17PO59048B3210P2D1N002761"
+    },
+    {
+     "acteur": "Caroline Yadan",
+     "type": "parlementaire",
+     "qualite": "Députée, Ensemble pour la République",
+     "date": "2026-10-16",
+     "nature": "position",
+     "argument": "Les crédits doivent rester au niveau de la loi de finances pour 2026.",
+     "proposition": "Rétablir le montant de 2026.",
+     "source": "AMANR5L17PO59048B3210P2D1N002285"
+    },
+    {
+     "acteur": "Gouvernement",
+     "type": "gouvernement",
+     "qualite": "Amendement déposé pour le texte définitif",
+     "date": "2026-12-14",
+     "nature": "position",
+     "argument": "Le Gouvernement reprend le rétablissement voté par le Sénat.",
+     "proposition": "Conserver 160 000 €.",
+     "source": "an:plf-2027-amendement-1939"
+    }
+   ],
+   "convergences": [
+    {
+     "texte": "Tous les parlementaires cités s'opposent à la baisse proposée par le projet de loi pour 2027.",
+     "source": [
+      "SN-1348389",
+      "AMANR5L17PO59048B3210P2D1N002285",
+      "AMANR5L17PO59048B3210P2D1N002761"
+     ]
+    }
+   ],
+   "divergences": [
+    {
+     "texte": "Le désaccord porte sur la référence : 1,6 M€ en 2026 pour les uns, 2 M€ en 2024 pour les autres.",
+     "source": [
+      "SN-1348389",
+      "AMANR5L17PO59048B3210P2D1N002761"
+     ]
+    }
+   ]
+  },
+  "reformes": {
+   "textes": [
+    {
+     "texte": "Aucun chantier institutionnel propre au STAFE n'est suivi à ce jour. Les crédits sont suivis dans le chantier du budget 2027.",
+     "source": "an:plf-2027-amendement-1939"
+    }
+   ],
+   "chantiers": [
+    "budget-2027",
+    "programmes-151-185"
+   ]
+  }
+ },
+ "liens": [
+  "SN-1282940"
+ ],
+ "recherche": {
+  "motifs": [
+   "\\bstafe\\b",
+   "soutien au tissu associatif"
+  ],
+  "exclure": [],
+  "ecartes": [],
+  "actualiser_si": [
+   "^loi n.* de finances pour 2027"
+  ]
+ },
+ "a_verifier": [
+  "Positions des associations bénéficiaires : aucune publication directe relevée à ce jour."
+ ]
+}

@@ -402,6 +402,10 @@ async function demarrerObservatoire() {
         {k:'cafe',     l:'Conseillers à l\'AFE (CAFE)', short:'CAFE'},
         {k:'dep',      l:'Députés'},
         {k:'sen',      l:'Sénateurs'}]},
+      politiques:{label:'Politiques publiques', items:[
+        {k:'politiques', l:'Fiches par dispositif', short:'Fiches'},
+        {k:'pol-budget', l:'Budgets et indicateurs', short:'Budgets'},
+        {k:'pol-positions', l:'Positions des acteurs', short:'Positions'}]},
       veille:{label:"Veille", items:[
         {k:'veille', l:'Réseaux sociaux'},
         {k:'legislatif', l:'Activité législative'},
@@ -441,8 +445,8 @@ async function demarrerObservatoire() {
       }).catch(()=>{ AP_LOAD=null; el.innerHTML='<section class="first"><div class="glass notes">La page n\'a pas pu être chargée. Rechargez la page.</div></section>'; });
     }
     // vue « Contentieux électoral » : créée ici pour ne pas alourdir index.html ; contenu rendu par contentieux.js (chargé à la demande)
-    document.getElementById('v-soon').insertAdjacentHTML('beforebegin','<div id="v-contentieux" class="view" hidden></div><div id="v-institutionnel" class="view" hidden></div><div id="v-apropos" class="view" hidden></div>');
-    let CT_LOAD=null, VI_LOAD=null;
+    document.getElementById('v-soon').insertAdjacentHTML('beforebegin','<div id="v-contentieux" class="view" hidden></div><div id="v-institutionnel" class="view" hidden></div><div id="v-politiques" class="view" hidden></div><div id="v-apropos" class="view" hidden></div>');
+    let CT_LOAD=null, VI_LOAD=null, PO_LOAD=null;
     // vue « Veille institutionnelle » : même principe, contenu rendu par institutionnel.js
     function renderInstitutionnel(){
       const go=()=>window.INSTITUTIONNEL.render(document.getElementById('v-institutionnel'), ()=>{ if(CUR_ROUTE==='institutionnel') updateHero('institutionnel'); });
@@ -450,13 +454,22 @@ async function demarrerObservatoire() {
       VI_LOAD = VI_LOAD || new Promise((ok,ko)=>{ const sc=document.createElement('script'); sc.src='./institutionnel.js'; sc.onload=ok; sc.onerror=ko; document.head.appendChild(sc); });
       VI_LOAD.then(go).catch(()=>{ VI_LOAD=null; document.getElementById('v-institutionnel').innerHTML='<section class="first"><div class="glass notes">La rubrique n\'a pas pu être chargée. Rechargez la page.</div></section>'; });
     }
+    // rubrique « Politiques publiques » : trois routes, une seule vue, contenu rendu par politiques.js ; l'onglet est ajouté ici pour ne pas modifier index.html
+    document.querySelector('#tabs [data-r="veille"]').insertAdjacentHTML('beforebegin','<button data-r="politiques" aria-label="Politiques publiques">Politiques<span class="po-long"> publiques</span></button>');
+    window.showPolitiques = v => showTab(v);
+    function renderPolitiques(){
+      const vue=document.getElementById('v-politiques'), go=()=>{ if(ROUTE[CUR_ROUTE].r==='politiques') window.POLITIQUES.render(vue, CUR_ROUTE, ()=>{ if(ROUTE[CUR_ROUTE].r==='politiques') updateHero(CUR_ROUTE); }); };
+      if(window.POLITIQUES){ go(); return; }
+      PO_LOAD = PO_LOAD || new Promise((ok,ko)=>{ const sc=document.createElement('script'); sc.src='./politiques.js'; sc.onload=ok; sc.onerror=ko; document.head.appendChild(sc); });
+      PO_LOAD.then(go).catch(()=>{ PO_LOAD=null; vue.innerHTML='<section class="first"><div class="glass notes">La rubrique n\'a pas pu être chargée. Rechargez la page.</div></section>'; });
+    }
     function renderContentieux(){
       const go=()=>window.CONTENTIEUX.render(document.getElementById('v-contentieux'), ()=>{ if(CUR_ROUTE==='contentieux') updateHero('contentieux'); });
       if(window.CONTENTIEUX){ go(); return; }
       CT_LOAD = CT_LOAD || new Promise((ok,ko)=>{ const sc=document.createElement('script'); sc.src='./contentieux.js'; sc.onload=ok; sc.onerror=ko; document.head.appendChild(sc); });
       CT_LOAD.then(go).catch(()=>{ CT_LOAD=null; document.getElementById('v-contentieux').innerHTML='<section class="first"><div class="glass notes">La rubrique n\'a pas pu être chargée. Rechargez la page.</div></section>'; });
     }
-    const VIEWS_ALL = ['home','leg22','cfde','leg24','scen','dep','sim','contentieux','rep-cfde','cafe','sen','veille','veille-comptes','legislatif','institutionnel','apropos','soon'];
+    const VIEWS_ALL = ['home','leg22','cfde','leg24','scen','dep','sim','contentieux','rep-cfde','cafe','sen','veille','veille-comptes','legislatif','institutionnel','politiques','apropos','soon'];
     let CUR_ROUTE = 'cfde';
     function renderSubtabs(r){
       const el=document.getElementById('subtabs');
@@ -470,9 +483,10 @@ async function demarrerObservatoire() {
       document.body.classList.toggle('is-home', v==='home');
       document.body.classList.toggle('is-apropos', v==='apropos');
       document.body.classList.toggle('is-veille', rt.r==='veille'||rt.r==='legislatif');
+      document.body.classList.toggle('is-politiques', rt.r==='politiques');
       document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x.dataset.r===rt.r));
       renderSubtabs(rt.r);
-      const show = rt.soon ? ['soon'] : [v];
+      const show = rt.soon ? ['soon'] : rt.r==='politiques' ? ['politiques'] : [v];
       VIEWS_ALL.forEach(k=>{ document.getElementById('v-'+k).hidden = !show.includes(k); });
       document.getElementById('v-soon').classList.remove('view'); void document.getElementById('v-soon').offsetWidth; document.getElementById('v-soon').classList.add('view');
       if(rt.soon){ document.getElementById('soonTitle').textContent = rt.l; document.getElementById('soonRub').textContent = NAV[rt.r].label; }
@@ -484,6 +498,7 @@ async function demarrerObservatoire() {
       else if(v==='sim'){ setTimeout(()=>{ renderSim(); chartSim&&chartSim.resize(); },0); }
       else if(v==='contentieux'){ renderContentieux(); }
       else if(v==='institutionnel'){ renderInstitutionnel(); }
+      else if(rt.r==='politiques'){ renderPolitiques(); }
       else if(v==='apropos'){ renderApropos(); window.scrollTo(0,0); }
       else if(v==='cfde'){ renderProj(); setTimeout(()=>{ if(MAP_DIRTY||!chart) renderMap(MAP_KEEP); chart&&chart.resize(); },0); }
       else if(v==='rep-cfde'||v==='cafe'||v==='sen'){ renderDir(v); }
@@ -491,7 +506,7 @@ async function demarrerObservatoire() {
       else if(rt.r==='veille'){ if(window.VEILLE) VEILLE.render(v); }
       else if(v==='home'){ if(!document.body.classList.contains('home-played')) setTimeout(()=>document.body.classList.add('home-played'),800); renderHomePanel(); setTimeout(()=>{ if(!HOME_INITIALIZED){ HOME_INITIALIZED=true; setHomeMode('3d'); } renderMapHome(); chartHome&&chartHome.resize(); },0); }
     }
-    document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button'); if(!b) return; const r=b.dataset.r; showTab(ROUTE[CUR_ROUTE].r===r ? CUR_ROUTE : (r==='accueil'?'home':r==='elections'?'cfde':r==='veille'?'veille':r==='legislatif'?'legislatif':'rep-cfde'));});
+    document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button'); if(!b) return; const r=b.dataset.r; showTab(ROUTE[CUR_ROUTE].r===r ? CUR_ROUTE : (r==='accueil'?'home':r==='elections'?'cfde':r==='veille'?'veille':r==='politiques'?'politiques':r==='legislatif'?'legislatif':'rep-cfde'));});
     document.getElementById('subtabs').addEventListener('click',e=>{const b=e.target.closest('button'); if(!b) return; showTab(b.dataset.v);});
     document.getElementById('rsComptes').addEventListener('click',()=>showTab('veille-comptes'));
     document.getElementById('rsRetour').addEventListener('click',()=>showTab('veille'));
@@ -1377,6 +1392,9 @@ async function demarrerObservatoire() {
     const VEILLE_HERO = v => window.VEILLE ? VEILLE.hero(v) : {t:'Veille parlementaire', p:'', k:[]};
     const HERO = {
       home:()=>({t:'Accueil', p:'', k:[]}),
+      politiques:()=>({t:(window.POLITIQUES&&POLITIQUES.titre())||"Politiques publiques", p:"Dispositifs destinés aux Français établis hors de France : fonctionnement, droit applicable, financement, résultats et débats.", k:window.POLITIQUES?POLITIQUES.indicateurs():[]}),
+      'pol-budget':()=>({t:"Budgets et indicateurs", p:"Crédits prévus, votés et consommés, bénéficiaires et résultats, avec la source de chaque montant.", k:window.POLITIQUES?POLITIQUES.indicateurs():[]}),
+      'pol-positions':()=>({t:"Positions des acteurs", p:"Arguments et propositions du Gouvernement, des élus, des associations, des syndicats et des organismes d'évaluation.", k:window.POLITIQUES?POLITIQUES.indicateurs():[]}),
       apropos:()=>({t:"À propos et mentions légales", p:"Éditeur et hébergeur du site, origine des données et protection des données personnelles.", k:[]}),
       leg22:()=>({t:"Législatives 2022", p:"Résultats officiels des deux tours de juin 2022 dans les 11 circonscriptions des Français de l'étranger : carte, voix par candidat et comparaison avec 2024.",
         k: L22 ? legKpis(L22).slice(0,4).concat([[String(L22.filter(d=>d.partielle).length),"élections annulées puis rejouées"]]) : []}),

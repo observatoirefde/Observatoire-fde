@@ -1,0 +1,256 @@
+{
+ "note": "Rubrique « Politiques publiques ». Fichier éditorial : une fiche s'ajoute dans fiches/<identifiant>.json, puis son identifiant s'ajoute à « fiches » et à sa thématique.",
+ "maj": "2026-12-23",
+ "methode": "Les fiches sont rédigées à partir de textes officiels, de documents budgétaires et de rapports publics. Une position n'est citée que si une publication de son auteur ou le compte rendu d'une réunion officielle l'établit. Une information introuvable est signalée par « Donnée non disponible ». Les textes juridiques restent à faire valider par un professionnel.",
+ "sections": [
+  "Présentation et définition",
+  "Objectifs et intérêt concret",
+  "Historique et principales réformes",
+  "Gouvernance et institutions compétentes",
+  "Cadre juridique et réglementaire",
+  "Publics bénéficiaires et conditions d'éligibilité",
+  "Procédures, démarches et recours",
+  "Modalités de financement",
+  "Budget et évolution des dépenses",
+  "Indicateurs et évaluation des résultats",
+  "Enjeux, limites et difficultés",
+  "Débats et controverses",
+  "Positions des différents acteurs",
+  "Réformes et chantiers institutionnels associés",
+  "Sources officielles et documentation"
+ ],
+ "thematiques": [
+  {
+   "id": "protection-sociale",
+   "nom": "Protection sociale",
+   "texte": "Assurance maladie et retraite, aides des consulats, soutien aux associations d'entraide.",
+   "fiches": [
+    "cfe",
+    "aides-sociales-consulaires",
+    "oles"
+   ],
+   "chantiers": [
+    "cfe-reforme",
+    "assises-protection-sociale",
+    "aides-sociales-consulaires",
+    "oles",
+    "handicap-etranger",
+    "retour-en-france"
+   ]
+  },
+  {
+   "id": "enseignement-jeunesse",
+   "nom": "Enseignement et jeunesse",
+   "texte": "Réseau scolaire, bourses et accompagnement des élèves handicapés.",
+   "fiches": [
+    "aefe",
+    "bourses-scolaires",
+    "aesh"
+   ],
+   "chantiers": [
+    "aefe-modele-gouvernance",
+    "bourses-scolaires",
+    "aesh",
+    "cap-2030",
+    "aefe-mlf"
+   ]
+  },
+  {
+   "id": "administration-services-consulaires",
+   "nom": "Administration et services consulaires",
+   "texte": "Titres d'identité, état civil, registre et accueil dans les consulats.",
+   "fiches": [
+    "services-consulaires"
+   ],
+   "chantiers": [
+    "service-france-consulaire",
+    "etat-civil-dematerialise",
+    "registre-francais-etranger",
+    "passeports-distance"
+   ]
+  },
+  {
+   "id": "citoyennete-representation",
+   "nom": "Citoyenneté et représentation",
+   "texte": "Élus, conseils consulaires, élections et vie associative.",
+   "fiches": [
+    "representation-institutionnelle",
+    "stafe"
+   ],
+   "chantiers": [
+    "representation-institutionnelle",
+    "mandature-afe-2026-2032",
+    "modalites-vote",
+    "elections-2027",
+    "projet-loi-fde"
+   ]
+  },
+  {
+   "id": "fiscalite-droits-economiques",
+   "nom": "Fiscalité et droits économiques",
+   "texte": "Impôts des non-résidents, conventions fiscales, accès aux services bancaires.",
+   "fiches": [
+    "fiscalite-non-residents"
+   ],
+   "chantiers": [
+    "fiscalite-non-residents",
+    "services-bancaires",
+    "entrepreneurs-francais-etranger"
+   ]
+  },
+  {
+   "id": "securite-protection",
+   "nom": "Sécurité et protection consulaire",
+   "texte": "Crises, détention, violences et rapatriement. Aucune fiche propre n'est encore publiée.",
+   "fiches": [],
+   "associees": [
+    "services-consulaires"
+   ],
+   "chantiers": [
+    "violences-etranger"
+   ],
+   "reperes": [
+    {
+     "texte": "Le centre de crise et de soutien du ministère suit les crises à l'étranger et publie les Conseils aux voyageurs. En 2025, 365 573 voyages ont été déclarés sur Fil d'Ariane et 578 alertes envoyées.",
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "texte": "Les consulats ont suivi 2 697 cas de Français détenus à l'étranger en 2025.",
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "texte": "Le ministère suivait 1 222 dossiers individuels de protection fin 2025, dont 487 déplacements illicites d'enfants et 177 dossiers de violences intrafamiliales.",
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "texte": "En 2025, 117 rapatriements ont été financés pour un total de 1,07 M€, soit 4 146 € en moyenne.",
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "texte": "Le texte définitif du budget 2027 ne reprend pas le fonds d'urgence pour les victimes de violences que le Sénat avait adopté.",
+     "source": "an:plf-2027-texte-definitif"
+    }
+   ]
+  }
+ ],
+ "fiches": [
+  "cfe",
+  "aides-sociales-consulaires",
+  "oles",
+  "aefe",
+  "bourses-scolaires",
+  "aesh",
+  "services-consulaires",
+  "representation-institutionnelle",
+  "stafe",
+  "fiscalite-non-residents"
+ ],
+ "textes": {
+  "legi:css-l762-1": {
+   "titre": "Code de la sécurité sociale, article L. 762-1",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037923770"
+  },
+  "legi:css-l762-6-5": {
+   "titre": "Code de la sécurité sociale, article L. 762-6-5",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037894591"
+  },
+  "legi:css-l766-9": {
+   "titre": "Code de la sécurité sociale, article L. 766-9",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023382207"
+  },
+  "JORFTEXT000000692960": {
+   "titre": "Loi n° 84-604 du 13 juillet 1984 portant diverses mesures relatives à l'amélioration de la protection sociale des Français de l'étranger.",
+   "date": "1984-07-13",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000692960"
+  },
+  "JORFTEXT000037851904": {
+   "titre": "Loi n° 2018-1214 du 24 décembre 2018 relative à la réforme de la Caisse des Français de l'étranger",
+   "date": "2018-12-24",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000037851904"
+  },
+  "legi:casf-l121-10-1": {
+   "titre": "Code de l'action sociale et des familles, article L. 121-10-1",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027743767"
+  },
+  "legi:educ-l452-1": {
+   "titre": "Code de l'éducation, article L. 452-1",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006525060"
+  },
+  "JORFTEXT000045268755": {
+   "titre": "Loi n° 2022-272 du 28 février 2022 visant à faire évoluer la gouvernance de l'Agence pour l'enseignement français à l'étranger et à créer les instituts régionaux de formation",
+   "date": "2022-02-28",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000045268755"
+  },
+  "legi:educ-d531-45": {
+   "titre": "Code de l'éducation, article D. 531-45",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020743101"
+  },
+  "legi:educ-l452-2": {
+   "titre": "Code de l'éducation, article L. 452-2",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045272593"
+  },
+  "JORFTEXT000043567271": {
+   "titre": "Décret n° 2021-691 du 31 mai 2021 relatif à l'organisation et au fonctionnement des conseils consulaires",
+   "date": "2021-05-31",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000043567271"
+  },
+  "JORFTEXT000000430926": {
+   "titre": "Décret n° 2003-1377 du 31 décembre 2003 relatif à l'inscription au registre des Français établis hors de France.",
+   "date": "2003-12-31",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000430926"
+  },
+  "JORFTEXT000000257604": {
+   "titre": "Décret n° 2004-1543 du 30 décembre 2004 relatif aux attributions des chefs de poste consulaire en matière de titres de voyage.",
+   "date": "2004-12-30",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000257604"
+  },
+  "JORFTEXT000000679183": {
+   "titre": "Décret n° 76-548 du 16 juin 1976 relatif aux consuls généraux, consuls et vice-consuls honoraires et aux agents consulaires.",
+   "date": "1976-06-16",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000679183"
+  },
+  "JORFTEXT000000691727": {
+   "titre": "Loi n° 82-471 du 7 juin 1982 relative à l'Assemblée des Français de l'étranger",
+   "date": "1982-06-07",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000691727"
+  },
+  "JORFTEXT000027734839": {
+   "titre": "Loi n° 2013-659 du 22 juillet 2013 relative à la représentation des Français établis hors de France",
+   "date": "2013-07-22",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000027734839"
+  },
+  "legi:elec-l330-13": {
+   "titre": "Code électoral, article L. 330-13",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020931692"
+  },
+  "JORFTEXT000028621562": {
+   "titre": "Décret n° 2014-144 du 18 février 2014 relatif aux conseils consulaires à l'Assemblée des Français de l'étranger et à leurs membres",
+   "date": "2014-02-18",
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000028621562"
+  },
+  "legi:cgi-4-a": {
+   "titre": "Code général des impôts, article 4 A",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006302200"
+  },
+  "legi:cgi-197-a": {
+   "titre": "Code général des impôts, article 197 A",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037985917"
+  },
+  "legi:cgi-4-b": {
+   "titre": "Code général des impôts, article 4 B",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051202565"
+  },
+  "legi:cgi-244-bis-a": {
+   "titre": "Code général des impôts, article 244 bis A",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048806274"
+  },
+  "legi:cgi-1414-a": {
+   "titre": "Code général des impôts, article 1414 A",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051219582"
+  },
+  "legi:cgi-164-b": {
+   "titre": "Code général des impôts, article 164 B",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031815417"
+  }
+ }
+}

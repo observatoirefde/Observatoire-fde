@@ -6,6 +6,8 @@
 # pour retrouver les textes publiés depuis le 1er septembre 2026.
 # Les chantiers institutionnels sont ensuite rapprochés des documents collectés : les étapes nouvelles et les
 # documents à vérifier sont signalés, sans jamais modifier les fiches (data/institutionnel/chantiers.json).
+# Les fiches de la rubrique « Politiques publiques » (data/politiques/fiches/) sont rapprochées de la même façon ;
+# seul data/politiques/liens.json est réécrit.
 # Les nouveautés et les erreurs sont publiées en commentaire de l'issue « Veille institutionnelle : nouveautés ».
 # Gratuit pour un dépôt public. Aucun secret nécessaire.
 name: Veille institutionnelle
@@ -53,12 +55,23 @@ jobs:
             exit 1
           }
 
+      - name: Politiques publiques (rapprochement des documents)
+        if: ${{ !cancelled() }}
+        continue-on-error: true # module isolé, lancé après les chantiers dont il reprend les notices de questions
+        env:
+          RECAP_FILE: ${{ runner.temp }}/recap.md
+        run: |
+          node tests/politiques.test.mjs --avant-collecte && node collecteur/politiques.mjs || {
+            printf '\n- Politiques publiques : le rapprochement a échoué ; les liens précédents restent affichés. Détails : %s\n' "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" >> "$RECAP_FILE"
+            exit 1
+          }
+
       - name: Enregistrement
         if: always()            # l'état (dont les erreurs) est enregistré pour être affiché sur le site
         run: |
           git config user.name "veille-institutionnelle[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/institutionnel/jo.json data/institutionnel/bibliotheque.json data/institutionnel/etat.json data/institutionnel/chantiers-liens.json 2>/dev/null || true
+          git add data/institutionnel/jo.json data/institutionnel/bibliotheque.json data/institutionnel/etat.json data/institutionnel/chantiers-liens.json data/politiques/liens.json 2>/dev/null || true
           if git diff --cached --quiet; then echo "Aucun changement."; exit 0; fi
           git commit -q -m "Veille institutionnelle : actualisation du $(date -u +'%Y-%m-%d')"
           for i in 1 2 3 4; do
