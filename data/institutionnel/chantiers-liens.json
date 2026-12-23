@@ -2,9 +2,7 @@
  "note": "Produit par collecteur/chantiers.mjs (workflow « Veille institutionnelle »). Ne pas modifier à la main : les fiches sont dans chantiers.json.",
  "controle_le": "2026-12-23",
  "questions_le": "2026-12-23",
- "erreurs": [
-  "questions de l'Assemblée nationale : https://data.assemblee-nationale.fr/static/openData/repository/17/questions/questions_ecrites/Questions_ecrites.json.zip : terminated"
- ],
+ "erreurs": [],
  "fiches": {
   "cfe-reforme": {
    "etapes": {
@@ -1716,6 +1714,15 @@
    "etape": "Réponse publiée",
    "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE11158"
   },
+  "QANR5L17QE1201": {
+   "famille": "questions",
+   "titre": "Scolarisation des enfants français à l'étranger",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2024-12-03",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE1201"
+  },
   "QANR5L17QE12182": {
    "famille": "questions",
    "titre": "Actes d'état civil des Francais de l'étranger, nés en France",
@@ -1724,6 +1731,15 @@
    "date": "2026-03-24",
    "etape": "Réponse publiée",
    "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE12182"
+  },
+  "QANR5L17QE12183": {
+   "famille": "questions",
+   "titre": "Ameli - IBAN étranger - Numéro de téléphone étranger",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-01-13",
+   "etape": "Sans réponse",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE12183"
   },
   "QANR5L17QE12579": {
    "famille": "questions",
@@ -1734,6 +1750,42 @@
    "etape": "Réponse publiée",
    "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE12579"
   },
+  "QANR5L17QE12958": {
+   "famille": "questions",
+   "titre": "Prime \"avantage familial\" des enseignants détachés en Allemagne",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-07-14",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE12958"
+  },
+  "QANR5L17QE1416": {
+   "famille": "questions",
+   "titre": "Élections - vote électronique - extension",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2025-06-03",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE1416"
+  },
+  "QANR5L17QE14692": {
+   "famille": "questions",
+   "titre": "Difficultés de récupération du numéro de sécurité sociale",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-04-28",
+   "etape": "Sans réponse",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE14692"
+  },
+  "QANR5L17QE1472": {
+   "famille": "questions",
+   "titre": "Délivrance d'un passeport de service pour certains élus consulaires",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2025-03-18",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE1472"
+  },
   "QANR5L17QE15033": {
    "famille": "questions",
    "titre": "Actes d'état civil dématérialisés pour les Français de l'étranger nés en France",
@@ -1742,6 +1794,15 @@
    "date": "2026-06-30",
    "etape": "Réponse publiée",
    "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE15033"
+  },
+  "QANR5L17QE1514": {
+   "famille": "questions",
+   "titre": "Carte d'identité - Harmonisation européenne",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2025-06-03",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE1514"
   },
   "QANR5L17QE15357": {
    "famille": "questions",
@@ -1770,6 +1831,42 @@
    "etape": "Réponse publiée",
    "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE15995"
   },
+  "QANR5L17QE16041": {
+   "famille": "questions",
+   "titre": "Légalisation et apostilles de documents français",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-09-08",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE16041"
+  },
+  "QANR5L17QE16226": {
+   "famille": "questions",
+   "titre": "Cotisations volontaires des Français de l'étranger à France Travail expatrié",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-06-23",
+   "etape": "Sans réponse",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE16226"
+  },
+  "QANR5L17QE17320": {
+   "famille": "questions",
+   "titre": "Défaillances de la PSC des agents du MEAE et de l'AEFE",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-09-29",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE17320"
+  },
+  "QANR5L17QE19061": {
+   "famille": "questions",
+   "titre": "Épreuves anticipées du bac incompatibles avec des élèves bénéficiant d'un PAP",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-10-20",
+   "etape": "Sans réponse",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE19061"
+  },
   "QANR5L17QE19740": {
    "famille": "questions",
    "titre": "Envoi de la propagande électorale pour les Français de l'étranger",
@@ -1778,6 +1875,15 @@
    "date": "2026-11-17",
    "etape": "Sans réponse",
    "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE19740"
+  },
+  "QANR5L17QE19880": {
+   "famille": "questions",
+   "titre": "Réclamations fiscales : pour une réduction des délais de réponses",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-11-24",
+   "etape": "Sans réponse",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE19880"
   },
   "QANR5L17QE20465": {
    "famille": "questions",
@@ -1797,6 +1903,24 @@
    "etape": "Sans réponse",
    "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE20468"
   },
+  "QANR5L17QE20563": {
+   "famille": "questions",
+   "titre": "LMP non-résidents et affiliation à la sécurité sociale des indépendants",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-12-15",
+   "etape": "Sans réponse",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE20563"
+  },
+  "QANR5L17QE20684": {
+   "famille": "questions",
+   "titre": "Concours de personnels de direction : centres d'épreuves à l'étranger",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-12-22",
+   "etape": "Sans réponse",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE20684"
+  },
   "QANR5L17QE3075": {
    "famille": "questions",
    "titre": "Délai de carence de la sécurité sociale pour les expatriés français",
@@ -1805,6 +1929,24 @@
    "date": "2025-07-01",
    "etape": "Réponse publiée",
    "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE3075"
+  },
+  "QANR5L17QE3283": {
+   "famille": "questions",
+   "titre": "Extension du « Pass éducation »",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2025-01-21",
+   "etape": "Sans réponse",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE3283"
+  },
+  "QANR5L17QE3471": {
+   "famille": "questions",
+   "titre": "Bourses scolaires attribuées aux élèves français scolarisés en Turquie",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2025-05-27",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE3471"
   },
   "QANR5L17QE3517": {
    "famille": "questions",
@@ -1815,6 +1957,24 @@
    "etape": "Réponse publiée",
    "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE3517"
   },
+  "QANR5L17QE3676": {
+   "famille": "questions",
+   "titre": "Français de l'étranger - étudiants médecine - retour en France",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-09-22",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE3676"
+  },
+  "QANR5L17QE3713": {
+   "famille": "questions",
+   "titre": "Statut des résidences en France des Français de l'étranger",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2025-06-03",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE3713"
+  },
   "QANR5L17QE3939": {
    "famille": "questions",
    "titre": "Double imposition des retraités français résidant en Italie",
@@ -1824,6 +1984,60 @@
    "etape": "Réponse publiée",
    "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE3939"
   },
+  "QANR5L17QE4207": {
+   "famille": "questions",
+   "titre": "Frais de gestion administrative pour les Français de l'étranger",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2025-06-03",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE4207"
+  },
+  "QANR5L17QE4517": {
+   "famille": "questions",
+   "titre": "Bilan d'étape du partenariat entre le Cned et l'AEFE",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2025-05-06",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE4517"
+  },
+  "QANR5L17QE5064": {
+   "famille": "questions",
+   "titre": "Bilan d'étape du label EFE3D",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2025-05-06",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE5064"
+  },
+  "QANR5L17QE5126": {
+   "famille": "questions",
+   "titre": "Coopération entre administrations fiscales françaises et allemandes",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2025-03-18",
+   "etape": "Sans réponse",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE5126"
+  },
+  "QANR5L17QE5554": {
+   "famille": "questions",
+   "titre": "Soutien de l'État au lycée français Charles de Gaulle de Londres",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2025-09-02",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE5554"
+  },
+  "QANR5L17QE5755": {
+   "famille": "questions",
+   "titre": "Méthode de calcul de l'indice de parité de pouvoir d'achat (IPPA)",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2025-06-17",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE5755"
+  },
   "QANR5L17QE8876": {
    "famille": "questions",
    "titre": "Situation fiscale des retraités français résidant à l'étranger",
@@ -1832,6 +2046,15 @@
    "date": "2026-01-27",
    "etape": "Réponse publiée",
    "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE8876"
+  },
+  "QANR5L17QE9255": {
+   "famille": "questions",
+   "titre": "Inaction face à la double imposition des retraités français établis en Italie",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-01-27",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE9255"
   },
   "QANR5L17QE9631": {
    "famille": "questions",
@@ -3305,231 +3528,6 @@
    "type": "Amendement",
    "date": "2026-11-18",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2130.html"
-  },
-  "QANR5L17QE16226": {
-   "famille": "questions",
-   "titre": "Cotisations volontaires des Français de l'étranger à France Travail expatrié",
-   "institution": "Assemblée nationale",
-   "type": "Question écrite",
-   "date": "2026-06-23",
-   "etape": "Sans réponse",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE16226"
-  },
-  "QANR5L17QE14692": {
-   "famille": "questions",
-   "titre": "Difficultés de récupération du numéro de sécurité sociale",
-   "institution": "Assemblée nationale",
-   "type": "Question écrite",
-   "date": "2026-04-28",
-   "etape": "Sans réponse",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE14692"
-  },
-  "QANR5L17QE12183": {
-   "famille": "questions",
-   "titre": "Ameli - IBAN étranger - Numéro de téléphone étranger",
-   "institution": "Assemblée nationale",
-   "type": "Question écrite",
-   "date": "2026-01-13",
-   "etape": "Sans réponse",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE12183"
-  },
-  "QANR5L17QE20684": {
-   "famille": "questions",
-   "titre": "Concours de personnels de direction : centres d'épreuves à l'étranger",
-   "institution": "Assemblée nationale",
-   "type": "Question écrite",
-   "date": "2026-12-22",
-   "etape": "Sans réponse",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE20684"
-  },
-  "QANR5L17QE19061": {
-   "famille": "questions",
-   "titre": "Épreuves anticipées du bac incompatibles avec des élèves bénéficiant d'un PAP",
-   "institution": "Assemblée nationale",
-   "type": "Question écrite",
-   "date": "2026-10-20",
-   "etape": "Sans réponse",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE19061"
-  },
-  "QANR5L17QE17320": {
-   "famille": "questions",
-   "titre": "Défaillances de la PSC des agents du MEAE et de l'AEFE",
-   "institution": "Assemblée nationale",
-   "type": "Question écrite",
-   "date": "2026-09-29",
-   "etape": "Réponse publiée",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE17320"
-  },
-  "QANR5L17QE12958": {
-   "famille": "questions",
-   "titre": "Prime \"avantage familial\" des enseignants détachés en Allemagne",
-   "institution": "Assemblée nationale",
-   "type": "Question écrite",
-   "date": "2026-07-14",
-   "etape": "Réponse publiée",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE12958"
-  },
-  "QANR5L17QE5554": {
-   "famille": "questions",
-   "titre": "Soutien de l'État au lycée français Charles de Gaulle de Londres",
-   "institution": "Assemblée nationale",
-   "type": "Question écrite",
-   "date": "2025-09-02",
-   "etape": "Réponse publiée",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE5554"
-  },
-  "QANR5L17QE4517": {
-   "famille": "questions",
-   "titre": "Bilan d'étape du partenariat entre le Cned et l'AEFE",
-   "institution": "Assemblée nationale",
-   "type": "Question écrite",
-   "date": "2025-05-06",
-   "etape": "Réponse publiée",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE4517"
-  },
-  "QANR5L17QE5064": {
-   "famille": "questions",
-   "titre": "Bilan d'étape du label EFE3D",
-   "institution": "Assemblée nationale",
-   "type": "Question écrite",
-   "date": "2025-05-06",
-   "etape": "Réponse publiée",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE5064"
-  },
-  "QANR5L17QE3283": {
-   "famille": "questions",
-   "titre": "Extension du « Pass éducation »",
-   "institution": "Assemblée nationale",
-   "type": "Question écrite",
-   "date": "2025-01-21",
-   "etape": "Sans réponse",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE3283"
-  },
-  "QANR5L17QE1201": {
-   "famille": "questions",
-   "titre": "Scolarisation des enfants français à l'étranger",
-   "institution": "Assemblée nationale",
-   "type": "Question écrite",
-   "date": "2024-12-03",
-   "etape": "Réponse publiée",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE1201"
-  },
-  "QANR5L17QE5755": {
-   "famille": "questions",
-   "titre": "Méthode de calcul de l'indice de parité de pouvoir d'achat (IPPA)",
-   "institution": "Assemblée nationale",
-   "type": "Question écrite",
-   "date": "2025-06-17",
-   "etape": "Réponse publiée",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE5755"
-  },
-  "QANR5L17QE3471": {
-   "famille": "questions",
-   "titre": "Bourses scolaires attribuées aux élèves français scolarisés en Turquie",
-   "institution": "Assemblée nationale",
-   "type": "Question écrite",
-   "date": "2025-05-27",
-   "etape": "Réponse publiée",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE3471"
-  },
-  "QANR5L17QE1416": {
-   "famille": "questions",
-   "titre": "Élections - vote électronique - extension",
-   "institution": "Assemblée nationale",
-   "type": "Question écrite",
-   "date": "2025-06-03",
-   "etape": "Réponse publiée",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE1416"
-  },
-  "QANR5L17QE1472": {
-   "famille": "questions",
-   "titre": "Délivrance d'un passeport de service pour certains élus consulaires",
-   "institution": "Assemblée nationale",
-   "type": "Question écrite",
-   "date": "2025-03-18",
-   "etape": "Réponse publiée",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE1472"
-  },
-  "QANR5L17QE16041": {
-   "famille": "questions",
-   "titre": "Légalisation et apostilles de documents français",
-   "institution": "Assemblée nationale",
-   "type": "Question écrite",
-   "date": "2026-09-08",
-   "etape": "Réponse publiée",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE16041"
-  },
-  "QANR5L17QE1514": {
-   "famille": "questions",
-   "titre": "Carte d'identité - Harmonisation européenne",
-   "institution": "Assemblée nationale",
-   "type": "Question écrite",
-   "date": "2025-06-03",
-   "etape": "Réponse publiée",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE1514"
-  },
-  "QANR5L17QE4207": {
-   "famille": "questions",
-   "titre": "Frais de gestion administrative pour les Français de l'étranger",
-   "institution": "Assemblée nationale",
-   "type": "Question écrite",
-   "date": "2025-06-03",
-   "etape": "Réponse publiée",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE4207"
-  },
-  "QANR5L17QE3676": {
-   "famille": "questions",
-   "titre": "Français de l'étranger - étudiants médecine - retour en France",
-   "institution": "Assemblée nationale",
-   "type": "Question écrite",
-   "date": "2026-09-22",
-   "etape": "Réponse publiée",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE3676"
-  },
-  "QANR5L17QE3713": {
-   "famille": "questions",
-   "titre": "Statut des résidences en France des Français de l'étranger",
-   "institution": "Assemblée nationale",
-   "type": "Question écrite",
-   "date": "2025-06-03",
-   "etape": "Réponse publiée",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE3713"
-  },
-  "QANR5L17QE20563": {
-   "famille": "questions",
-   "titre": "LMP non-résidents et affiliation à la sécurité sociale des indépendants",
-   "institution": "Assemblée nationale",
-   "type": "Question écrite",
-   "date": "2026-12-15",
-   "etape": "Sans réponse",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE20563"
-  },
-  "QANR5L17QE19880": {
-   "famille": "questions",
-   "titre": "Réclamations fiscales : pour une réduction des délais de réponses",
-   "institution": "Assemblée nationale",
-   "type": "Question écrite",
-   "date": "2026-11-24",
-   "etape": "Sans réponse",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE19880"
-  },
-  "QANR5L17QE9255": {
-   "famille": "questions",
-   "titre": "Inaction face à la double imposition des retraités français établis en Italie",
-   "institution": "Assemblée nationale",
-   "type": "Question écrite",
-   "date": "2026-01-27",
-   "etape": "Réponse publiée",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE9255"
-  },
-  "QANR5L17QE5126": {
-   "famille": "questions",
-   "titre": "Coopération entre administrations fiscales françaises et allemandes",
-   "institution": "Assemblée nationale",
-   "type": "Question écrite",
-   "date": "2025-03-18",
-   "etape": "Sans réponse",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE5126"
   }
  },
  "alertes": []
