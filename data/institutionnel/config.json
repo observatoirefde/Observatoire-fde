@@ -53,6 +53,9 @@
    "vote electronique (par internet )?(pour l'election des representants )?(du personnel|des personnels)",
    "changement de residence"
   ],
+  "textes_suivis": [
+   "^loi n.* (de finances|de financement de la securite sociale) pour 2027"
+  ],
   "prefixes_nor_meae": [
    "EAE"
   ],

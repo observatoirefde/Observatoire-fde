@@ -467,7 +467,9 @@
    "introuvables": []
   },
   "retour-en-france": {
-   "etapes": {},
+   "etapes": {
+    "SN-1334461": "Adopté"
+   },
    "suggestions": {
     "amendements": {
      "total": 1,
@@ -536,7 +538,34 @@
     "SN-1348394": "Adopté",
     "SN-1346412": "Rejeté",
     "AMANR5L17PO59048B3210P2D1N002464": "Adopté",
-    "AMANR5L17PO59048B3210P2D1N001507": "Adopté"
+    "AMANR5L17PO59048B3210P2D1N001507": "Adopté",
+    "SN-1348389": "Adopté",
+    "SN-1348391": "Adopté",
+    "SN-1348392": "Adopté",
+    "SN-1348393": "Adopté",
+    "SN-1346345": "Adopté",
+    "SN-1347656": "Adopté",
+    "SN-1348390": "Adopté",
+    "SN-1348395": "Adopté",
+    "SN-1346414": "Adopté",
+    "SN-1334461": "Adopté",
+    "AMANR5L17PO838901B3210P1D1N003514": "Adopté",
+    "AMANR5L17PO59048B3210P2D1N002450": "Adopté",
+    "AMANR5L17PO59048B3210P2D1N001127": "Adopté",
+    "AMANR5L17PO59048B3210P2D1N002460": "Adopté",
+    "AMANR5L17PO59048B3210P2D1N002456": "Adopté",
+    "SN-1346400": "Rejeté",
+    "SN-1347530": "Rejeté",
+    "SN-1346401": "Rejeté",
+    "SN-1347525": "Rejeté",
+    "SN-1347572": "Rejeté",
+    "SN-1346404": "Rejeté",
+    "SN-1346418": "Rejeté",
+    "SN-1347536": "Rejeté",
+    "SN-1335296": "Rejeté",
+    "SN-1335594": "Rejeté",
+    "SN-1335595": "Rejeté",
+    "SN-1334468": "Rejeté"
    },
    "suggestions": {
     "bibliotheque": {
@@ -546,12 +575,11 @@
      ]
     },
     "amendements": {
-     "total": 20,
+     "total": 17,
      "ids": [
       "AMANR5L17PO838901B3609P0D1N000587",
       "AMANR5L17PO838901B3609P0D1N001380",
       "AMANR5L17PO838901B3609P0D1N001390",
-      "SN-1348392",
       "SN-1346996",
       "SN-1346408",
       "SN-1346750",
@@ -559,7 +587,8 @@
       "AMANR5L17PO838901B3210P2D1N001909",
       "AMANR5L17PO838901B3210P2D1N001985",
       "AMANR5L17PO838901B3210P2D1N001986",
-      "AMANR5L17PO838901B3210P2D1N000739"
+      "AMANR5L17PO838901B3210P2D1N000739",
+      "AMANR5L17PO59048B3210P2D1N002449"
      ]
     }
    },
@@ -578,7 +607,7 @@
    },
    "suggestions": {
     "amendements": {
-     "total": 60,
+     "total": 65,
      "ids": [
       "SN-1347657",
       "SN-1346995",
@@ -607,6 +636,12 @@
     "AMANR5L17PO838901B3210P1D1N002597": "Rejeté"
    },
    "suggestions": {
+    "bibliotheque": {
+     "total": 1,
+     "ids": [
+      "senat:amendement-plf-2027-I-2130"
+     ]
+    },
     "amendements": {
      "total": 16,
      "ids": [
@@ -810,6 +845,36 @@
    "etape": "Tombé",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002284"
   },
+  "AMANR5L17PO59048B3210P2D1N002449": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF2449, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-20",
+   "etape": "Rejeté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002449"
+  },
+  "AMANR5L17PO59048B3210P2D1N002450": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF2450, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-20",
+   "etape": "Adopté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002450"
+  },
+  "AMANR5L17PO59048B3210P2D1N002456": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF2456, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-20",
+   "etape": "Adopté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002456"
+  },
   "AMANR5L17PO59048B3210P2D1N002457": {
    "famille": "amendements",
    "titre": "Amendement n° II-CF2457, ETAT B (Projet de loi de finances pour 2027)",
@@ -839,6 +904,16 @@
    "date": "2026-10-20",
    "etape": "Rejeté",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002459"
+  },
+  "AMANR5L17PO59048B3210P2D1N002460": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF2460, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-20",
+   "etape": "Adopté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002460"
   },
   "AMANR5L17PO59048B3210P2D1N002463": {
    "famille": "amendements",
@@ -1099,6 +1174,16 @@
    "date": "2026-10-09",
    "etape": "Rejeté",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P1D1N002597"
+  },
+  "AMANR5L17PO838901B3210P1D1N003514": {
+   "famille": "amendements",
+   "titre": "Amendement n° I-3514, article 26 (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-10",
+   "etape": "Adopté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P1D1N003514"
   },
   "AMANR5L17PO838901B3210P2D1N000739": {
    "famille": "amendements",
@@ -2416,6 +2501,26 @@
    "etape": "Rejeté",
    "url": "https://www.senat.fr/amendements/2025-2026/460/Amdt_7.html"
   },
+  "SN-1334461": {
+   "famille": "amendements",
+   "titre": "Amendement n° 1084, article 23 (Projet de loi de financement de la sécurité sociale pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mélanie Vogel",
+   "date": "2026-11-05",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2026-2027/138/Amdt_1084.html"
+  },
+  "SN-1334468": {
+   "famille": "amendements",
+   "titre": "Amendement n° 1091, article 7 (Projet de loi de financement de la sécurité sociale pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mélanie Vogel",
+   "date": "2026-11-05",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/138/Amdt_1091.html"
+  },
   "SN-1334850": {
    "famille": "amendements",
    "titre": "Amendement n° 1452, article 23 (Projet de loi de financement de la sécurité sociale pour 2027)",
@@ -2495,6 +2600,16 @@
    "date": "2026-11-27",
    "etape": "Rejeté",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1778.html"
+  },
+  "SN-1346345": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1914, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Hélène Conway-Mouret",
+   "date": "2026-11-30",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1914.html"
   },
   "SN-1346347": {
    "famille": "amendements",
@@ -2635,6 +2750,16 @@
    "date": "2026-11-30",
    "etape": "Adopté",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1979.html"
+  },
+  "SN-1346414": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1980, État G (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mathilde Ollivier",
+   "date": "2026-11-30",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1980.html"
   },
   "SN-1346417": {
    "famille": "amendements",
@@ -2796,6 +2921,16 @@
    "etape": "Rejeté",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2005.html"
   },
+  "SN-1347656": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1948, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Ronan Le Gleut",
+   "date": "2026-12-02",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1948.html"
+  },
   "SN-1347657": {
    "famille": "amendements",
    "titre": "Amendement n° II-1949, État B (Projet de loi de finances pour 2027)",
@@ -2816,6 +2951,36 @@
    "etape": "Rejeté",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2003.html"
   },
+  "SN-1348389": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1679, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Marie-Ange Rousselot",
+   "date": "2026-12-03",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1679.html"
+  },
+  "SN-1348390": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1962, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mélanie Vogel",
+   "date": "2026-12-03",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1962.html"
+  },
+  "SN-1348391": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1791, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Sophie Briante Guillemont",
+   "date": "2026-12-03",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1791.html"
+  },
   "SN-1348392": {
    "famille": "amendements",
    "titre": "Amendement n° II-1920, État B (Projet de loi de finances pour 2027)",
@@ -2826,6 +2991,16 @@
    "etape": "Adopté",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1920.html"
   },
+  "SN-1348393": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1972, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mathilde Ollivier",
+   "date": "2026-12-03",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1972.html"
+  },
   "SN-1348394": {
    "famille": "amendements",
    "titre": "Amendement n° II-2006, État B (Projet de loi de finances pour 2027)",
@@ -2835,6 +3010,16 @@
    "date": "2026-12-03",
    "etape": "Adopté",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2006.html"
+  },
+  "SN-1348395": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-2007, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Olivia Richard",
+   "date": "2026-12-03",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2007.html"
   },
   "SN-2024-238": {
    "famille": "dossiers",
@@ -3128,6 +3313,62 @@
    "date": "2026-07",
    "url": "https://www.assemblee-afe.fr/wp-content/uploads/2026/07/resolutions-AFE-44-V1.pdf"
   },
+  "an:plf-2027-amendement-1256": {
+   "famille": "bibliotheque",
+   "titre": "Amendement n° 1256 du Gouvernement au budget 2027 : suppression de l'article 2 ter",
+   "institution": "Assemblée nationale",
+   "type": "Amendement du Gouvernement",
+   "date": "2026-12-10",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1256"
+  },
+  "an:plf-2027-amendement-1939": {
+   "famille": "bibliotheque",
+   "titre": "Amendement n° 1939 du Gouvernement au budget 2027 : crédits de l'action extérieure de l'État",
+   "institution": "Assemblée nationale",
+   "type": "Amendement du Gouvernement",
+   "date": "2026-12-14",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1939"
+  },
+  "an:plf-2027-texte-definitif": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2027 : texte définitif n° 413",
+   "institution": "Assemblée nationale",
+   "type": "Texte adopté",
+   "date": "2026-12-18",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf"
+  },
+  "an:plf-2027-texte-initial": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2027 : texte initial n° 3210",
+   "institution": "Assemblée nationale",
+   "type": "Projet de loi",
+   "date": "2026-10-01",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi"
+  },
+  "an:plfss-2027-amendement-567": {
+   "famille": "bibliotheque",
+   "titre": "Amendement n° 567 du Gouvernement au budget de la sécurité sociale 2027 : suppression de l'article 23 ter",
+   "institution": "Assemblée nationale",
+   "type": "Amendement du Gouvernement",
+   "date": "2026-12-03",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3488/AN/567"
+  },
+  "an:plfss-2027-texte-definitif": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de financement de la sécurité sociale pour 2027 : texte définitif n° 412",
+   "institution": "Assemblée nationale",
+   "type": "Texte adopté",
+   "date": "2026-12-18",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0412_texte-adopte-provisoire.pdf"
+  },
+  "cc:constitution-1958": {
+   "famille": "bibliotheque",
+   "titre": "Constitution du 4 octobre 1958",
+   "institution": "Conseil constitutionnel",
+   "type": "Constitution",
+   "date": "1958-10-04",
+   "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur"
+  },
   "ccomptes:services-consulaires-2024": {
    "famille": "bibliotheque",
    "titre": "Les services consulaires rendus aux Français à l'étranger",
@@ -3216,6 +3457,22 @@
    "date": "2026-12-18",
    "url": "https://www.senat.fr/dossier-legislatif/pjlf2027.html"
   },
+  "senat:/dossier-legislatif/plfss2027.html": {
+   "famille": "bibliotheque",
+   "titre": "Financement de la sécurité sociale pour 2027 : dossier législatif",
+   "institution": "Sénat",
+   "type": "Dossier législatif",
+   "date": "2026-12-18",
+   "url": "https://www.senat.fr/dossier-legislatif/plfss2027.html"
+  },
+  "senat:/leg/tas26-040.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2027 : texte n° 40 adopté par le Sénat",
+   "institution": "Sénat",
+   "type": "Texte adopté",
+   "date": "2026-12-09",
+   "url": "https://www.senat.fr/leg/tas26-040.html"
+  },
   "senat:/rap/a26-158-1/a26-158-1.html": {
    "famille": "bibliotheque",
    "titre": "Budget 2027 : Action extérieure de l'État : Action de la France en Europe et dans le monde - Avis n° 158 tome I",
@@ -3263,6 +3520,14 @@
    "type": "Rapport d'information",
    "date": "2026-07-01",
    "url": "https://www.senat.fr/rap/r25-829/r25-829.html"
+  },
+  "senat:amendement-plf-2027-I-2130": {
+   "famille": "bibliotheque",
+   "titre": "Amendement n° I-2130 au budget 2027 : taux de CSG des revenus immobiliers des non-résidents",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "date": "2026-11-18",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2130.html"
   }
  },
  "alertes": []

@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
 import { STATUTS, TYPES_EVENEMENT, lireQuestion, viseFDE, collecterQuestions, indexer, identifiantsCites, suggerer, rapprocher, recapitulatif } from '../collecteur/chantiers.mjs';
+import { pertinenceJO } from '../collecteur/institutionnel.mjs';
 
 let ok = 0;
 const test = async (nom, f) => { try { await f(); ok++; console.log('✓ ' + nom); } catch (e) { console.error('✗ ' + nom + '\n  ' + e.message); process.exitCode = 1; } };
@@ -62,6 +63,21 @@ await test('fiches : typographie (espaces insécables, apostrophes)', () => {
   assert.ok(!/’/.test(s), 'apostrophe courbe'); assert.ok(!/[a-zé0-9»] [;:!?%»€]/i.test(s), 'espace insécable manquante : ' + (/.{30}[a-zé0-9»] [;:!?%»€]/i.exec(s) || [''])[0]);
 });
 
+await test('budget : totaux exacts, étapes sourcées, sort final de chaque mesure renseigné', () => {
+  for (const c of base.chantiers) {
+    const k = c.comparatif;
+    if (k) {
+      assert.ok(k.note && k.etapes.every(e => e.nom && DATE.test(e.date) && e.source), `${c.id} : étape incomplète`);
+      for (const cle of ['ae', 'cp']) for (let i = 0; i < k.etapes.length; i++) {
+        assert.ok(k.lignes.every(l => l[cle].length === k.etapes.length), `${c.id} : colonne manquante`);
+        assert.equal(k.lignes.filter(l => !l.total).reduce((n, l) => n + (l[cle][i] || 0), 0), k.lignes.find(l => l.total)[cle][i], `${c.id} : total ${cle} ${k.etapes[i].nom}`);
+      }
+    }
+    for (const m of c.mesures || []) assert.ok(['retenue', 'modifiee', 'ecartee'].includes(m.issue) && m.texte && m.debats && m.source.length, `${c.id} : mesure incomplète`);
+    for (const e of c.consequences || []) assert.ok(e.domaine && e.texte && e.source.length, `${c.id} : conséquence sans source`);
+  }
+});
+
 // ---------- Collecteur ----------
 const fiche = (o = {}) => ({ id: 'x', titre: 'X', statut: 'Annoncé', verifie_le: '2026-12-01', statut_justification: { source: 'afe:a' }, derniere_evolution: { source: 'SN-1' }, liens: { dossiers: ['SN-1'] }, recherche: { motifs: ['passeports?'], ecartes: ['b2'] }, ...o });
 const donnees = (o = {}) => ({ bibliotheque: [{ id: 'afe:a', titre: 'Rapport', institution: 'AFE', type: 'Rapport', date: '2026-01', source: 'https://www.assemblee-afe.fr/a.pdf' }, { id: 'b1', titre: 'Les Passeports à distance', institution: 'MEAE', type: 'Rapport', date: '2026-12-05', source: 'u' }, { id: 'b2', titre: 'Passeport écarté', institution: 'MEAE', type: 'Rapport', date: '2026-12-05', source: 'u' }],
@@ -85,6 +101,16 @@ await test('échéance passée signalée ; référence disparue conservée ; ide
   const r = rapprocher([c], { ...donnees(), dossiers: [] }, avant, '2026-12-11');
   assert.deepEqual(r.fiches.x.echues, ['2026-12-10']); assert.ok(r.alertes.some(a => a.type === 'echeance')); assert.ok(r.references['SN-1']); assert.deepEqual(r.fiches.x.introuvables, []);
   assert.deepEqual(rapprocher([fiche({ liens: { jo: ['JORFTEXT0'] } })], donnees(), null, '2026-12-01').fiches.x.introuvables, ['JORFTEXT0']);
+});
+await test('promulgation : loi publiée au Journal officiel signalée une seule fois, fiche inchangée', () => {
+  const c = fiche({ recherche: { motifs: [], actualiser_si: ['^loi n.* de finances pour 2027'] } }), copie = structuredClone(c);
+  const avant = { controle_le: '2026-12-23', ...rapprocher([c], donnees(), null, '2026-12-23') }, titre = 'LOI n° 2026-1300 du 30 décembre 2026 de finances pour 2027 (1)';
+  const jo = [{ id: 'JORFTEXT1', titre, nature: 'LOI', date_publication: '2026-12-31', source: 'u' }, { id: 'JORFTEXT2', titre: "Arrêté pris en application de la loi de finances pour 2027", nature: 'ARRETE', date_publication: '2026-12-31', source: 'u' }];
+  const r = rapprocher([c], donnees({ jo }), avant, '2026-12-31');
+  assert.deepEqual(r.alertes.map(a => [a.type, a.id]), [['promulgation', 'JORFTEXT1']]); assert.deepEqual(r.fiches.x.a_revoir, ['JORFTEXT1']); assert.ok(r.references.JORFTEXT1); assert.deepEqual(c, copie);
+  assert.equal(rapprocher([c], donnees({ jo }), { controle_le: '2026-12-31', ...r }, '2027-01-01').alertes.length, 0, 'pas de répétition');
+  const config = lire('config.json'); assert.equal(pertinenceJO({ titre, nature: 'LOI' }, config), 'moyenne');
+  assert.equal(pertinenceJO({ titre: 'LOI n° 2026-1301 du 30 décembre 2026 de financement de la sécurité sociale pour 2027', nature: 'LOI' }, config), 'moyenne');
 });
 await test('questions parlementaires : lecture, sélection, panne isolée', async () => {
   const q = lireQuestion({ question: { uid: 'QANR5L17QE1', type: 'QE', indexationAN: { analyses: { analyse: 'Vote des Français de l’étranger' } }, textesQuestion: { texteQuestion: { infoJO: { dateJO: '2026-01-02' }, texte: '<p>Texte</p>' } } } });

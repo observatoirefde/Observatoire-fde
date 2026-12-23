@@ -2,6 +2,96 @@
  "note": "Documents ajoutés à la main dans la bibliothèque, après vérification sur le site officiel de l'institution (Cour des comptes, MEAE, AEFE, CFE, Assemblée nationale, Sénat…). Champs : id (unique, ex. « ccomptes:aefe-2025 »), titre, institution, type, date (AAAA-MM-JJ ou AAAA-MM), source (adresse officielle), resume (facultatif), themes (facultatif, sinon déduits du titre).",
  "documents": [
   {
+   "id": "an:plf-2027-texte-definitif",
+   "titre": "Projet de loi de finances pour 2027 : texte définitif n° 413",
+   "institution": "Assemblée nationale",
+   "type": "Texte adopté",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf",
+   "resume": "Texte considéré comme adopté en application de l'article 49, alinéa 3, de la Constitution. Document provisoire, avant décision du Conseil constitutionnel et promulgation."
+  },
+  {
+   "id": "senat:/leg/tas26-040.html",
+   "titre": "Projet de loi de finances pour 2027 : texte n° 40 adopté par le Sénat",
+   "institution": "Sénat",
+   "type": "Texte adopté",
+   "date": "2026-12-09",
+   "source": "https://www.senat.fr/leg/tas26-040.html",
+   "resume": "Version adoptée par le Sénat en première lecture. Elle n'est pas le texte définitif."
+  },
+  {
+   "id": "an:plf-2027-texte-initial",
+   "titre": "Projet de loi de finances pour 2027 : texte initial n° 3210",
+   "institution": "Assemblée nationale",
+   "type": "Projet de loi",
+   "date": "2026-10-01",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi",
+   "resume": "Version déposée par le Gouvernement, avant l'examen parlementaire."
+  },
+  {
+   "id": "an:plf-2027-amendement-1939",
+   "titre": "Amendement n° 1939 du Gouvernement au budget 2027 : crédits de l'action extérieure de l'État",
+   "institution": "Assemblée nationale",
+   "type": "Amendement du Gouvernement",
+   "date": "2026-12-14",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1939",
+   "resume": "Déposé en nouvelle lecture. Il réduit les crédits de la mission de 45,56 M€ par rapport au texte du Sénat."
+  },
+  {
+   "id": "an:plf-2027-amendement-1256",
+   "titre": "Amendement n° 1256 du Gouvernement au budget 2027 : suppression de l'article 2 ter",
+   "institution": "Assemblée nationale",
+   "type": "Amendement du Gouvernement",
+   "date": "2026-12-10",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1256",
+   "resume": "L'article 2 ter, ajouté par le Sénat, portait sur le taux de CSG des revenus immobiliers des non-résidents."
+  },
+  {
+   "id": "senat:amendement-plf-2027-I-2130",
+   "titre": "Amendement n° I-2130 au budget 2027 : taux de CSG des revenus immobiliers des non-résidents",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "date": "2026-11-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2130.html",
+   "resume": "Adopté par le Sénat, puis supprimé en nouvelle lecture."
+  },
+  {
+   "id": "an:plfss-2027-texte-definitif",
+   "titre": "Projet de loi de financement de la sécurité sociale pour 2027 : texte définitif n° 412",
+   "institution": "Assemblée nationale",
+   "type": "Texte adopté",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0412_texte-adopte-provisoire.pdf",
+   "resume": "Document provisoire, avant décision du Conseil constitutionnel et promulgation."
+  },
+  {
+   "id": "senat:/dossier-legislatif/plfss2027.html",
+   "titre": "Financement de la sécurité sociale pour 2027 : dossier législatif",
+   "institution": "Sénat",
+   "type": "Dossier législatif",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/dossier-legislatif/plfss2027.html",
+   "resume": "Étapes de l'examen et saisine du Conseil constitutionnel."
+  },
+  {
+   "id": "an:plfss-2027-amendement-567",
+   "titre": "Amendement n° 567 du Gouvernement au budget de la sécurité sociale 2027 : suppression de l'article 23 ter",
+   "institution": "Assemblée nationale",
+   "type": "Amendement du Gouvernement",
+   "date": "2026-12-03",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3488/AN/567",
+   "resume": "L'article 23 ter, ajouté par le Sénat, portait sur la reprise en charge des soins après un retour en France."
+  },
+  {
+   "id": "cc:constitution-1958",
+   "titre": "Constitution du 4 octobre 1958",
+   "institution": "Conseil constitutionnel",
+   "type": "Constitution",
+   "date": "1958-10-04",
+   "source": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "resume": "L'article 61 fixe à un mois le délai de décision du Conseil constitutionnel, ramené à huit jours en cas d'urgence."
+  },
+  {
    "id": "igas:cfe-modele-economique-2026",
    "titre": "Évaluation du modèle économique de la Caisse des Français de l'étranger (rapport IGAS-IGF de mai 2025)",
    "institution": "IGAS et IGF",
