@@ -52,16 +52,28 @@ export function lireQuestion(brut) {
 // les questions orales n'ont pas de texte séparé : le début de l'échange tient lieu de question
 export const viseFDE = q => VISE_FDE.test(norm(q.titre + ' ' + (q.texte || q.corps.slice(0, 1500))));
 
-async function telecharger(url) {
-  let derniere;
-  for (let i = 1; i <= 3; i++) {
+// après une coupure, le téléchargement reprend à l'octet où il s'est arrêté (en-tête Range), tant que le fichier n'a pas changé (If-Range) ;
+// abandon après trois tentatives de suite sans aucun octet reçu, ou vingt tentatives en tout
+export async function telecharger(url, attente = 5000) {
+  let morceaux = [], recus = 0, etag = '', vides = 0, derniere;
+  for (let i = 1; i <= 20 && vides < 3; i++) {
+    const avant = recus;
     try {
-      const r = await fetch(url, { headers: UA, signal: AbortSignal.timeout(180000) });
-      if (!r.ok) throw new Error(`HTTP ${r.status}`);
-      return Buffer.from(await r.arrayBuffer());
-    } catch (e) { derniere = e; if (i < 3) await new Promise(ok => setTimeout(ok, i * 5000)); }
+      const reprise = recus && etag ? { Range: `bytes=${recus}-`, 'If-Range': etag } : {};
+      const r = await fetch(url, { headers: { ...UA, ...reprise }, signal: AbortSignal.timeout(180000) });
+      if (!r.ok) { await r.body?.cancel(); throw new Error(`HTTP ${r.status}`); }
+      const plage = r.status === 206 ? /^bytes (\d+)-\d+\/(\d+)$/.exec(r.headers.get('content-range') || '') : null;
+      if (r.status === 206 && (!plage || +plage[1] !== recus)) { morceaux = []; recus = 0; etag = ''; await r.body?.cancel(); throw new Error('reprise incohérente'); }
+      if (!plage) { morceaux = []; recus = 0; etag = r.headers.get('etag') || ''; if (etag.startsWith('W/')) etag = ''; }
+      const total = plage ? +plage[2] : +r.headers.get('content-length') || 0;
+      for await (const m of r.body) { morceaux.push(m); recus += m.length; }
+      if (total && recus !== total) throw new Error(`fichier incomplet (${recus} octets sur ${total})`);
+      return Buffer.concat(morceaux);
+    } catch (e) { derniere = e; }
+    vides = recus > avant ? 0 : vides + 1;
+    if (vides < 3) await new Promise(ok => setTimeout(ok, attente));
   }
-  throw new Error(`${url} : ${derniere.message}`);
+  throw new Error(`${url} : ${derniere.message} (${recus} octets reçus)`);
 }
 
 // un fichier en panne n'empêche pas la lecture des autres : l'erreur est rendue avec les questions déjà lues
