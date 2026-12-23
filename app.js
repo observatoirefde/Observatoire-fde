@@ -1383,7 +1383,7 @@ async function demarrerObservatoire() {
       leg24:()=>({t:"Législatives 2024", p:"Résultats officiels des législatives anticipées de juin-juillet 2024 : carte par tour, voix des candidats et comparaison avec le vote consulaire de 2026.", k:legKpis(L24)}),
       cfde:()=>({t:"Élections des conseillers des Français de l'étranger 2026", p:"Résultats des élections des conseillers des Français de l'étranger de mai 2026, couleur politique des listes et rapports de force par circonscription législative.", k:KPI_CFDE}),
       sim:()=>({t:"Simulateur législatif 2027", p:"Simulation des 11 sièges à partir des résultats officiels de 2024 : scores, participation, désistements et reports de voix sont modifiables.", k:[]}),
-      institutionnel:()=>({t:"Veille institutionnelle", p:"Textes du Journal officiel et documents publics (Sénat, Assemblée des Français de l'étranger, Gouvernement…) concernant les Français établis hors de France, collectés chaque jour depuis les sources officielles.",
+      institutionnel:()=>({t:"Veille institutionnelle", p:"Textes du Journal officiel, documents publics et chantiers institutionnels concernant les Français établis hors de France, suivis chaque jour à partir des sources officielles.",
         k: window.INSTITUTIONNEL ? INSTITUTIONNEL.kpis() : []}),
       contentieux:()=>({t:"Contentieux électoral", p:"Recours contre les élections de 2026 des conseillers des Français de l'étranger et des conseillers à l'AFE, jugés par le Conseil d'État : recours vérifiés et suivi quotidien des décisions publiées.",
         k: window.CONTENTIEUX ? CONTENTIEUX.kpis() : []}),
