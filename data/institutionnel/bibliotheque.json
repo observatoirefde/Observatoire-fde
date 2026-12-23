@@ -4,6 +4,142 @@
  "avertissements": [],
  "documents": [
   {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Protection sociale et santé"
+   ],
+   "annee": "2026",
+   "id": "senat:/dossier-legislatif/plfss2027.html",
+   "titre": "Financement de la sécurité sociale pour 2027 : dossier législatif",
+   "institution": "Sénat",
+   "type": "Dossier législatif",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/dossier-legislatif/plfss2027.html",
+   "resume": "Étapes de l'examen et saisine du Conseil constitutionnel.",
+   "collecte_le": "2026-12-23"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Protection sociale et santé"
+   ],
+   "annee": "2026",
+   "id": "an:plfss-2027-texte-definitif",
+   "titre": "Projet de loi de financement de la sécurité sociale pour 2027 : texte définitif n° 412",
+   "institution": "Assemblée nationale",
+   "type": "Texte adopté",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0412_texte-adopte-provisoire.pdf",
+   "resume": "Document provisoire, avant décision du Conseil constitutionnel et promulgation.",
+   "collecte_le": "2026-12-23"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "annee": "2026",
+   "id": "senat:/dossier-legislatif/pjlf2027.html",
+   "titre": "Projet de loi de finances pour 2027 : dossier législatif",
+   "institution": "Sénat",
+   "type": "Dossier législatif",
+   "date": "2026-12-18",
+   "source": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
+   "resume": "Étapes, textes, rapports et amendements du budget 2027.",
+   "collecte_le": "2026-12-23"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "annee": "2026",
+   "id": "an:plf-2027-texte-definitif",
+   "titre": "Projet de loi de finances pour 2027 : texte définitif n° 413",
+   "institution": "Assemblée nationale",
+   "type": "Texte adopté",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf",
+   "resume": "Texte considéré comme adopté en application de l'article 49, alinéa 3, de la Constitution. Document provisoire, avant décision du Conseil constitutionnel et promulgation.",
+   "collecte_le": "2026-12-23"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Administration consulaire et état civil"
+   ],
+   "annee": "2026",
+   "id": "meae:service-france-consulaire",
+   "titre": "Service France Consulaire : le service d'information pour les démarches consulaires",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-12-18",
+   "source": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/role-des-services-consulaires/service-france-consulaire-le-service-d-information-pour-vos-demarches-consulaires",
+   "resume": "Missions, conditions d'accès et déploiement du service.",
+   "collecte_le": "2026-12-23"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "annee": "2026",
+   "id": "an:plf-2027-amendement-1939",
+   "titre": "Amendement n° 1939 du Gouvernement au budget 2027 : crédits de l'action extérieure de l'État",
+   "institution": "Assemblée nationale",
+   "type": "Amendement du Gouvernement",
+   "date": "2026-12-14",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1939",
+   "resume": "Déposé en nouvelle lecture. Il réduit les crédits de la mission de 45,56 M€ par rapport au texte du Sénat.",
+   "collecte_le": "2026-12-23"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "annee": "2026",
+   "id": "an:plf-2027-amendement-1256",
+   "titre": "Amendement n° 1256 du Gouvernement au budget 2027 : suppression de l'article 2 ter",
+   "institution": "Assemblée nationale",
+   "type": "Amendement du Gouvernement",
+   "date": "2026-12-10",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1256",
+   "resume": "L'article 2 ter, ajouté par le Sénat, portait sur le taux de CSG des revenus immobiliers des non-résidents.",
+   "collecte_le": "2026-12-23"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "annee": "2026",
+   "id": "senat:/leg/tas26-040.html",
+   "titre": "Projet de loi de finances pour 2027 : texte n° 40 adopté par le Sénat",
+   "institution": "Sénat",
+   "type": "Texte adopté",
+   "date": "2026-12-09",
+   "source": "https://www.senat.fr/leg/tas26-040.html",
+   "resume": "Version adoptée par le Sénat en première lecture. Elle n'est pas le texte définitif.",
+   "collecte_le": "2026-12-23"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Protection sociale et santé",
+    "Budget et finances publiques"
+   ],
+   "annee": "2026",
+   "id": "an:plfss-2027-amendement-567",
+   "titre": "Amendement n° 567 du Gouvernement au budget de la sécurité sociale 2027 : suppression de l'article 23 ter",
+   "institution": "Assemblée nationale",
+   "type": "Amendement du Gouvernement",
+   "date": "2026-12-03",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3488/AN/567",
+   "resume": "L'article 23 ter, ajouté par le Sénat, portait sur la reprise en charge des soins après un retour en France.",
+   "collecte_le": "2026-12-23"
+  },
+  {
    "id": "afe:afe audition dg morois commission enseignement cr 24 novembre 2026",
    "titre": "AFE-Audition-DG Morois-Commission Enseignement-CR-24 novembre 2026",
    "institution": "AFE",
@@ -18,6 +154,37 @@
    "source": "https://www.assemblee-afe.fr/wp-content/uploads/2026/12/AFE-Audition-DG-Morois-Commission-Enseignement-CR-24-novembre-2026.pdf",
    "origine": "Site de l'AFE (API publique)",
    "collecte_le": "2026-12-12"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Autres"
+   ],
+   "annee": "2026",
+   "id": "meae:victimes-violences-retour-2026",
+   "titre": "Femmes françaises victimes de violences à l'étranger : aides pour rentrer en France",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-11-23",
+   "source": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/assistance-et-securite/femmes-francaises-victimes-de-violences-a-l-etranger-ou-trouver-de-l-aide-si-vous-souhaitez-rentrer",
+   "resume": "Agents référents dans les postes, guide des victimes 2026 et organismes à contacter au retour.",
+   "collecte_le": "2026-12-23"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Fiscalité",
+    "Budget et finances publiques"
+   ],
+   "annee": "2026",
+   "id": "senat:amendement-plf-2027-I-2130",
+   "titre": "Amendement n° I-2130 au budget 2027 : taux de CSG des revenus immobiliers des non-résidents",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "date": "2026-11-18",
+   "source": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2130.html",
+   "resume": "Adopté par le Sénat, puis supprimé en nouvelle lecture.",
+   "collecte_le": "2026-12-23"
   },
   {
    "id": "senat:/rap/l26-156-31/l26-156-31.html",
@@ -83,6 +250,36 @@
    "collecte_le": "2026-11-23"
   },
   {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Autres"
+   ],
+   "annee": "2026",
+   "id": "meae:campagne-oles-2027",
+   "titre": "Campagne de soutien 2027 aux organismes locaux d'entraide et de solidarité (OLES)",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-10-27",
+   "source": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/campagne-de-soutien-2027-aux-associations-venant-en-aide-aux-francais-de-l-etranger-oles",
+   "resume": "Critères de la campagne 2027 et résultats de la campagne 2026.",
+   "collecte_le": "2026-12-23"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "annee": "2026",
+   "id": "an:plf-2027-texte-initial",
+   "titre": "Projet de loi de finances pour 2027 : texte initial n° 3210",
+   "institution": "Assemblée nationale",
+   "type": "Projet de loi",
+   "date": "2026-10-01",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi",
+   "resume": "Version déposée par le Gouvernement, avant l'examen parlementaire.",
+   "collecte_le": "2026-12-23"
+  },
+  {
    "id": "afe:261009 afe 45eme odj previsionnel public",
    "titre": "261009 AFE 45eme ODJ prévisionnel public",
    "institution": "AFE",
@@ -131,6 +328,21 @@
    "collecte_le": "2026-11-23"
   },
   {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Droits et vie quotidienne"
+   ],
+   "annee": "2026",
+   "id": "meae:enquete-ccsf-banques-2026",
+   "titre": "Enquête du CCSF sur l'accès des Français de l'étranger aux services bancaires en France",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-08-19",
+   "source": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/francais-de-l-etranger-aidez-nous-a-ameliorer-l-acces-a-vos-services-bancaires-en-france",
+   "resume": "Enquête menée à la demande du ministre de l'Économie et des Finances, ouverte jusqu'au 4 septembre 2026.",
+   "collecte_le": "2026-12-23"
+  },
+  {
    "id": "afe:fae rapport gouvernement 2026",
    "titre": "fae_rapport_gouvernement_2026",
    "institution": "Gouvernement (MEAE)",
@@ -147,6 +359,21 @@
    "collecte_le": "2026-11-23"
   },
   {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Enseignement et jeunesse"
+   ],
+   "annee": "2026",
+   "id": "senat:/rap/r25-829/r25-829.html",
+   "titre": "Enseignement français à l'étranger : un réseau à défendre, une ambition à réaffirmer - Rapport d'information n° 829",
+   "institution": "Sénat",
+   "type": "Rapport d'information",
+   "date": "2026-07-01",
+   "source": "https://www.senat.fr/rap/r25-829/r25-829.html",
+   "resume": "Rapport de la commission de la culture, de l'éducation, de la communication et du sport.",
+   "collecte_le": "2026-12-23"
+  },
+  {
    "id": "afe:resolutions afe 44",
    "titre": "resolutions AFE 44 V1",
    "institution": "AFE",
@@ -161,6 +388,38 @@
    "source": "https://www.assemblee-afe.fr/wp-content/uploads/2026/07/resolutions-AFE-44-V1.pdf",
    "origine": "Site de l'AFE (API publique)",
    "collecte_le": "2026-11-23"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Protection sociale et santé"
+   ],
+   "annee": "2026",
+   "id": "igas:cfe-modele-economique-2026",
+   "titre": "Évaluation du modèle économique de la Caisse des Français de l'étranger (rapport IGAS-IGF de mai 2025)",
+   "institution": "IGAS et IGF",
+   "type": "Rapport",
+   "date": "2026-06-12",
+   "source": "https://www.igas.gouv.fr/evaluation-du-modele-economique-de-la-caisse-des-francais-de-letranger",
+   "resume": "Rapport daté de mai 2025, publié le 12 juin 2026. Onze propositions, dont l'extinction des contrats « ex » et la révision de la catégorie aidée.",
+   "collecte_le": "2026-12-23"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Élections et représentation",
+    "Enseignement et jeunesse",
+    "Protection sociale et santé"
+   ],
+   "annee": "2026",
+   "id": "meae:senat-vote-cfe-aefe-2026-05-21",
+   "titre": "Vote électronique, CFE et réforme de l'AEFE : réponse d'Éléonore Caroit au Sénat",
+   "institution": "MEAE",
+   "type": "Réponse au Parlement",
+   "date": "2026-05-21",
+   "source": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/securite-du-vote-electronique-au-conseil-des-francais-de-l-etranger-reponse-d-eleonore-caroit-a-une",
+   "resume": "Réponse de la ministre déléguée à une question d'actualité au Gouvernement.",
+   "collecte_le": "2026-12-23"
   },
   {
    "id": "afe:43e afe finances resolution",
@@ -240,6 +499,21 @@
    "source": "https://www.senat.fr/rap/l25-581/l25-581.html",
    "origine": "Flux RSS du Sénat",
    "collecte_le": "2026-11-23"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Enseignement et jeunesse"
+   ],
+   "annee": "2026",
+   "id": "meae:mission-laique-francaise",
+   "titre": "Mission laïque française : présentation et liens avec l'AEFE",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-04-01",
+   "source": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/famille-scolarite/scolarite-en-francais/mission-laique-francaise",
+   "resume": "Statut de l'association, réseau d'établissements et protocole d'accord avec l'AEFE.",
+   "collecte_le": "2026-12-23"
   },
   {
    "id": "afe:bilan com fi",
@@ -530,6 +804,21 @@
    "collecte_le": "2026-11-23"
   },
   {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Protection sociale et santé"
+   ],
+   "annee": "2026",
+   "id": "cndp:assises-protection-sociale-2026",
+   "titre": "Assises de la protection sociale des Français de l'étranger : bilan de la mission de conseil",
+   "institution": "CNDP",
+   "type": "Bilan des garants",
+   "date": "2026-01-06",
+   "source": "https://www.debatpublic.fr/assises-de-la-protection-sociale-des-francais-de-letranger-7256",
+   "resume": "Avis des garants désignés par la Commission nationale du débat public sur la méthode des Assises.",
+   "collecte_le": "2026-12-23"
+  },
+  {
    "id": "afe:meae 43 session afe 13 17 octobre 2025 verbatim publie",
    "titre": "MEAE_43 Session AFE – 13-17 octobre 2025_verbatim publié",
    "institution": "Gouvernement (MEAE)",
@@ -560,6 +849,21 @@
    "source": "https://www.assemblee-afe.fr/wp-content/uploads/2026/01/PDF-Rapport-CASEAC-AFE-43.pdf",
    "origine": "Site de l'AFE (API publique)",
    "collecte_le": "2026-11-23"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Enseignement et jeunesse"
+   ],
+   "annee": "2025",
+   "id": "meae:reforme-aefe-decembre-2025",
+   "titre": "Lycées français à l'étranger : réforme de l'Agence pour l'enseignement français à l'étranger",
+   "institution": "MEAE",
+   "type": "Communiqué",
+   "date": "2025-12-20",
+   "source": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/lycees-francais-a-l-etranger-reforme-de-l-agence-de-l-enseignement-francais-a-l-etranger",
+   "resume": "Premières mesures votées par le conseil d'administration du 18 décembre 2025 et axes de la réforme.",
+   "collecte_le": "2026-12-23"
   },
   {
    "id": "senat:/rap/a25-144-1/a25-144-1.html",
@@ -1042,6 +1346,21 @@
    "collecte_le": "2026-11-23"
   },
   {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Administration consulaire et état civil"
+   ],
+   "annee": "2024",
+   "id": "ccomptes:services-consulaires-2024",
+   "titre": "Les services consulaires rendus aux Français à l'étranger",
+   "institution": "Cour des comptes",
+   "type": "Rapport",
+   "date": "2024-10-10",
+   "source": "https://www.ccomptes.fr/fr/publications/les-services-consulaires-rendus-aux-francais-letranger",
+   "resume": "Observations définitives sur la dématérialisation, la protection sociale et le coût des élections.",
+   "collecte_le": "2026-12-23"
+  },
+  {
    "id": "afe:1 synthese questions orales session afe sept 2012",
    "titre": "1_-_synthese_questions_orales_session_afe_sept._2012",
    "institution": "AFE",
@@ -1168,6 +1487,21 @@
    "source": "https://www.assemblee-afe.fr/wp-content/uploads/2022/03/Questions-Reponses-Orales-et-dActualites-34eme-sessions-de-lAFE.pdf",
    "origine": "Site de l'AFE (API publique)",
    "collecte_le": "2026-11-23"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Autres"
+   ],
+   "annee": "1958",
+   "id": "cc:constitution-1958",
+   "titre": "Constitution du 4 octobre 1958",
+   "institution": "Conseil constitutionnel",
+   "type": "Constitution",
+   "date": "1958-10-04",
+   "source": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "resume": "L'article 61 fixe à un mois le délai de décision du Conseil constitutionnel, ramené à huit jours en cas d'urgence.",
+   "collecte_le": "2026-12-23"
   }
  ]
 }
