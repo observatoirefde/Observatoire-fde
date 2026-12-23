@@ -99,6 +99,7 @@ export function identifiantsCites(c) {
   ajoute(c.statut_justification?.source); ajoute(c.derniere_evolution?.source);
   for (const k of ['chronologie', 'decisions', 'en_attente', 'echeances']) for (const e of c[k] || []) ajoute(e.source);
   for (const k of ['resume_sources', 'contexte_sources', 'enjeux_sources']) ajoute(c[k]);
+  for (const e of [...(c.mesures || []), ...(c.consequences || []), ...(c.comparatif?.etapes || [])]) ajoute(e.source);
   return [...ids].filter(Boolean);
 }
 
@@ -142,12 +143,19 @@ export function rapprocher(chantiers, donnees, precedent, aujourdhui) {
     }
     // un texte rattaché a évolué après la dernière vérification éditoriale : la fiche est signalée jusqu'à sa mise à jour
     const a_revoir = cites.filter(id => { const r = ix.get(id); return r?.famille === 'dossiers' && r.etape_le > c.verifie_le; });
+    // publication attendue au Journal officiel (promulgation d'une loi) : la fiche est signalée jusqu'à sa mise à jour
+    const attendus = (c.recherche?.actualiser_si || []).map(m => new RegExp(m));
+    for (const t of attendus.length ? donnees.jo || [] : []) {
+      if (t.date_publication < c.verifie_le || cites.includes(t.id) || !attendus.some(m => m.test(norm(t.titre)))) continue;
+      a_revoir.push(t.id);
+      if (!(avant.a_revoir || []).includes(t.id)) signaler('promulgation', t.id, `Publié au Journal officiel : ${t.titre} : montants et état de la fiche à mettre à jour`);
+    }
     const echues = (c.echeances || []).filter(e => /^\d{4}-\d{2}-\d{2}$/.test(e.date) && e.date < aujourdhui && e.date >= c.verifie_le).map(e => e.date);
     for (const d of echues) if (!(avant.echues || []).includes(d)) signaler('echeance', d, `Échéance passée le ${d.split('-').reverse().join('/')} : fiche à vérifier`);
     const introuvables = cites.filter(id => !ix.has(id) && !anciennes[id]);
     for (const id of introuvables) if (!(avant.introuvables || []).includes(id)) alertes.push({ chantier: c.id, titre: c.titre, type: 'introuvable', id, message: `Identifiant introuvable dans les données du site : ${id}`, le: aujourdhui });
     fiches[c.id] = { etapes, suggestions, a_revoir, echues, introuvables };
-    [...cites, ...Object.values(suggestions).flatMap(s => s.ids)].forEach(id => utiles.add(id));
+    [...cites, ...a_revoir, ...Object.values(suggestions).flatMap(s => s.ids)].forEach(id => utiles.add(id));
   }
   // une référence confirmée qui disparaît d'une source conserve sa dernière notice connue
   const references = {};

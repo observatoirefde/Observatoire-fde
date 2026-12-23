@@ -27,11 +27,13 @@
   const pastille = s => `<span class="ch-etat ch-${TON[s]||'nc'}"><i aria-hidden="true"></i>${esc(s)}</span>`;
   const sources = s => [].concat(s||[]).map(id => { const r=ref(id); return r ? `<a class="ch-src" href="${esc(r.url)}" target="_blank" rel="noopener" title="${esc(r.titre)}">${esc(libelle(id, r))}</a>` : ''; }).filter(Boolean).join(' ');
   // libellé court d'une source : « Sénat, avis budgétaire, novembre 2026 »
-  const libelle = (id, r) => `${r.institution}${r.famille==='jo' ? '' : ', '+(r.type||'document').toLowerCase()}, ${dateFr((r.date||'').slice(0,7))}`;
+  // un amendement se reconnaît à son numéro : sa date est celle du dépôt, pas celle du vote
+  const numero = r => /^Amendement/.test(r.type||'') && (/n° ?([\w-]+)/.exec(r.titre||'')||[])[1];
+  const libelle = (id, r) => numero(r) ? `${/Gouvernement/.test(r.type) ? 'Gouvernement' : r.institution}, amendement n° ${numero(r)}` : `${r.institution}${r.famille==='jo' ? '' : ', '+(r.type||'document').toLowerCase()}, ${dateFr((r.date||'').slice(0,7))}`;
 
   function texteDe(c){
     if(!c._t) c._t = norm([c.titre, c.thematique, c.statut, c.nature, c.resume, c.contexte, (c.enjeux||[]).join(' '), (c.institutions||[]).join(' '), (c.acteurs||[]).join(' '), c.derniere_evolution.texte,
-      ...['chronologie','decisions','en_attente','echeances'].flatMap(k => (c[k]||[]).map(e => e.texte)), ...Object.values(c.liens||{}).flat().map(id => (ref(id)||{}).titre)].join(' '));
+      ...['chronologie','decisions','en_attente','echeances','mesures','consequences'].flatMap(k => (c[k]||[]).map(e => e.texte)), ...Object.values(c.liens||{}).flat().map(id => (ref(id)||{}).titre)].join(' '));
     return c._t;
   }
   const recherche = q => ((C && C.chantiers) || []).filter(c => q.every(m => texteDe(c).includes(m)));
@@ -124,6 +126,20 @@
       <p class="hint">Repérés par mots-clés dans les données du site. Ils peuvent être hors sujet et n'ont aucun effet sur l'état du chantier.</p>
       ${F.map(([k,nom]) => `<h5>${nom} (${s[k].total}${s[k].total>s[k].ids.length ? `, ${s[k].ids.length} plus récents affichés` : ''})</h5>${lignes(s[k].ids)}`).join('')}</details>`;
   }
+  // montants d'un budget à chaque étape de l'examen ; seule la dernière colonne correspond au texte définitif
+  const millions = v => v==null ? '—' : (v/1e6).toLocaleString('fr-FR', {minimumFractionDigits:2, maximumFractionDigits:2});
+  const ecart = l => { const d=(l[l.length-1]||0)-(l[0]||0); return d ? (d>0?'+':'−')+millions(Math.abs(d)) : '0'; };
+  function comparatif(k){
+    if(!k) return '';
+    const table = (cle,nom) => `<div class="ch-defile" tabindex="0" role="region" aria-label="${nom}"><table class="ch-table"><caption>${nom}, en millions d'euros</caption>
+      <thead><tr><th scope="col">Programme</th>${k.etapes.map((e,i) => `<th scope="col"${i===k.etapes.length-1?' class="ch-def"':''}>${esc(e.nom)}<span>${dateFr(e.date)}</span></th>`).join('')}<th scope="col">Écart avec le projet initial</th></tr></thead>
+      <tbody>${k.lignes.map(l => `<tr${l.total?' class="ch-total"':''}><th scope="row">${esc(l.programme)}</th>${l[cle].map((v,i) => `<td data-t="${esc(k.etapes[i].nom)}"${i===k.etapes.length-1?' class="ch-def"':''}>${millions(v)}</td>`).join('')}<td data-t="Écart avec le projet initial">${ecart(l[cle])}</td></tr>`).join('')}</tbody></table></div>`;
+    return `${table('cp','Crédits de paiement')}<details class="ch-plus"><summary>Afficher les autorisations d'engagement</summary>${table('ae',"Autorisations d'engagement")}</details><p class="hint">${esc(k.note)} ${sources(k.etapes.map(e => e.source))}</p>`;
+  }
+  const ISSUES = [['retenue','Retenues dans le texte définitif'],['modifiee','Modifiées'],['ecartee','Écartées du texte définitif']];
+  const mesures = l => ISSUES.map(([k,nom]) => [nom, (l||[]).filter(m => m.issue===k)]).filter(([,x]) => x.length)
+    .map(([nom,x]) => `<h5>${nom} (${x.length})</h5><ul class="ch-faits">${x.map(m => `<li>${esc(m.texte)}<br><span class="vi-sub">${esc(m.debats)}</span> ${sources(m.source)}</li>`).join('')}</ul>`).join('');
+  const consequences = l => (l||[]).map(e => `<h5>${esc(e.domaine)}</h5><p>${esc(e.texte)} ${sources(e.source)}</p>`).join('');
   function fiche(c){
     const a=auto(c), chrono=[...(c.chronologie||[])].sort((x,y) => y.date.localeCompare(x.date)), suite=filtrer(), i=suite.findIndex(x => x.id===c.id);
     const nav = (x,t) => x ? `<button type="button" class="lnk" data-voisin="${esc(x.id)}" title="${esc(x.titre)}">${t}</button>` : '';
@@ -133,10 +149,13 @@
         <div class="vi-sub">${esc(c.thematique)}</div>
         <button type="button" class="modal-x ch-fermer" aria-label="Fermer la fiche">×</button>
       </header>
-      ${a.a_revoir.length || a.echues.length ? `<p class="ch-alerte">${a.a_revoir.length ? 'Un texte lié a franchi une étape depuis la dernière vérification de la fiche.' : 'Une échéance indiquée est passée.'} L'état affiché reste celui de la dernière vérification.</p>` : ''}
+      ${a.a_revoir.length || a.echues.length ? `<p class="ch-alerte">${a.a_revoir.length ? 'Un texte lié a franchi une étape ou a été publié au Journal officiel depuis la dernière vérification de la fiche.' : 'Une échéance indiquée est passée.'} L'état affiché reste celui de la dernière vérification.</p>` : ''}
       <p class="ch-lead">${esc(c.resume)}</p>
       ${bloc("État d'avancement", `<p>${pastille(c.statut)} ${esc(c.statut_justification.texte)} ${sources(c.statut_justification.source)}</p>`, 'ch-just')}
       ${bloc('Dernière évolution connue', `<p><span class="ch-quand">${dateFr(c.derniere_evolution.date)}</span> ${esc(c.derniere_evolution.texte)} ${sources(c.derniere_evolution.source)}</p>`)}
+      ${bloc('Montants à chaque étape', comparatif(c.comparatif))}
+      ${bloc('Mesures examinées et sort final', mesures(c.mesures))}
+      ${bloc('Conséquences relevées', consequences(c.consequences))}
       ${bloc('Contexte et origine', `<p>${esc(c.contexte)} ${sources(c.contexte_sources)}</p>`)}
       ${bloc('Enjeux et objectifs', (c.enjeux||[]).length ? `<ul class="ch-faits">${c.enjeux.map(e => `<li>${esc(e)}</li>`).join('')}</ul>` : '')}
       ${bloc('Institutions et acteurs', `<p>${esc(c.institutions.join(', '))}${(c.acteurs||[]).length ? `<br><span class="vi-sub">Également concernés : ${esc(c.acteurs.join(', '))}</span>` : ''}</p>`)}
@@ -166,7 +185,9 @@
     const bloc = k => c => (c[k]||[]).map(e => [e.date ? dateFr(e.date) : '', TYPES[e.type], e.texte].filter(Boolean).join(' - ')).join(' | ');
     const cols = [['Identifiant',c=>c.id],['Titre',c=>c.titre],['Thématique',c=>c.thematique],['Nature',c=>c.nature],['État',c=>c.statut],['Justification de l\'état',c=>c.statut_justification.texte],['Source de l\'état',c=>liens(c.statut_justification.source)],
       ['Institutions',c=>c.institutions.join(', ')],['Résumé',c=>c.resume],['Date de dernière évolution',c=>c.derniere_evolution.date],['Dernière évolution',c=>c.derniere_evolution.texte],['Source de l\'évolution',c=>liens(c.derniere_evolution.source)],
-      ['Décisions prises',bloc('decisions')],['Mesures en attente',bloc('en_attente')],['Échéances',bloc('echeances')],['Documents liés',c=>liens(Object.values(c.liens||{}).flat())],['Vérifiée le',c=>c.verifie_le]];
+      ['Décisions prises',bloc('decisions')],['Mesures en attente',bloc('en_attente')],['Échéances',bloc('echeances')],['Montants comparés (crédits de paiement, en euros)',c=>c.comparatif ? c.comparatif.lignes.map(x => x.programme+' - '+c.comparatif.etapes.map((e,i) => e.nom+' '+(x.cp[i]==null?'sans objet':x.cp[i])).join(', ')).join(' | ') : ''],
+      ['Mesures et sort final',c=>(c.mesures||[]).map(m => ISSUES.find(x => x[0]===m.issue)[1]+' - '+m.texte+' '+m.debats).join(' | ')],['Conséquences',c=>(c.consequences||[]).map(e => e.domaine+' - '+e.texte).join(' | ')],
+      ['Documents liés',c=>liens(Object.values(c.liens||{}).flat())],['Vérifiée le',c=>c.verifie_le]];
     return '\ufeff' + [cols.map(x => cellule(x[0])), ...l.map(c => cols.map(x => cellule(x[1](c))))].map(r => r.join(';')).join('\r\n') + '\r\n';
   }
   function exporter(){

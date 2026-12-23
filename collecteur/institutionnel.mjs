@@ -84,6 +84,7 @@ export function lireTexteJO(xml) {
 export function pertinenceJO(t, config) {
   const c = config.jo, titre = norm(t.titre), nor = t.nor || '';
   if ((c.natures_exclues || []).some(n => new RegExp(n).test(t.nature || ''))) return null;
+  if (c.textes_suivis?.length && motif(c.textes_suivis).test(titre)) return 'moyenne';   // lois attendues par une fiche de chantier
   const fort = motif(c.mots_cles_forts), exclu = motif(c.exclusions);
   const dfae = (c.prefixes_nor_dfae || []).some(p => nor.startsWith(p)), meae = c.prefixes_nor_meae.some(p => nor.startsWith(p));
   const accord = /(portant publication|autorisant (l'approbation|la ratification|l'adhesion))/.test(titre);
