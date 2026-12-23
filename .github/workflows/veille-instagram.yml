@@ -1,5 +1,5 @@
 # Collecte automatique Instagram de la Veille parlementaire.
-# Deux passages par jour, entre 8 h et 10 h puis entre 19 h et 21 h (heure de Paris) : publications et Reels
+# Deux passages par jour au maximum, à partir de 8 h puis de 19 h (heure de Paris) : publications et Reels
 # des comptes Instagram vérifiés de data/veille/comptes.json, via l'API officielle
 # Business Discovery de Meta (16 requêtes par passage, soit 32 par jour : rythme
 # volontairement modéré pour ne pas déclencher les contrôles de Meta).
@@ -11,7 +11,7 @@ name: Veille Instagram
 
 on:
   schedule:
-    - cron: '23 6,7,8,17,18,19 * * *'   # en UTC ; le filtre ci-dessous ne garde qu'un passage entre 8 h et 10 h et un entre 19 h et 21 h à Paris (heure d'hiver comme d'été)
+    - cron: '23 6,7,8,17,18,19 * * *'   # en UTC ; collecteur/creneau-instagram.mjs ne garde qu'un passage par créneau (8 h à 19 h, 19 h à 8 h, heure de Paris), même si GitHub lance la tâche en retard
   workflow_dispatch:            # lancement manuel : onglet « Actions » → « Veille Instagram » → « Run workflow »
 
 permissions:
@@ -35,26 +35,7 @@ jobs:
 
       - name: Créneau (heure de Paris)
         id: creneau
-        run: |
-          H=$(TZ=Europe/Paris date +%H)
-          echo "Heure de Paris : $H h"
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "collecte=1" >> $GITHUB_OUTPUT; echo "recap=1" >> $GITHUB_OUTPUT; exit 0; fi
-          # GitHub lance souvent les tâches planifiées avec retard : chaque créneau dure 2 heures
-          # (8 h à 10 h, 19 h à 21 h), mais un seul passage par créneau est collecté.
-          case "$H" in 08|09) C=matin ;; 19|20) C=soir ;; *) C="" ;; esac
-          if [ -z "$C" ]; then echo "Hors créneau."; echo "collecte=0" >> $GITHUB_OUTPUT; echo "recap=0" >> $GITHUB_OUTPUT; exit 0; fi
-          # Créneau du dernier passage enregistré (journal de data/veille/instagram/etat.json, le plus récent en tête)
-          DERNIER=$(node -e '
-            let d=""; try{ const e=require("./data/veille/instagram/etat.json"); d=(e.journal&&e.journal[0]&&e.journal[0].date)||""; }catch(_){}
-            if(!d) process.exit(0);
-            const p=Object.fromEntries(new Intl.DateTimeFormat("fr-CA",{timeZone:"Europe/Paris",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",hourCycle:"h23"}).formatToParts(new Date(d)).map(x=>[x.type,x.value]));
-            const c={"08":"matin","09":"matin","19":"soir","20":"soir"}[p.hour]||"autre";
-            console.log(p.year+"-"+p.month+"-"+p.day+" "+c);' || true)
-          if [ "$DERNIER" = "$(TZ=Europe/Paris date +%F) $C" ]; then
-            echo "Créneau du $C déjà collecté ($DERNIER)."; echo "collecte=0" >> $GITHUB_OUTPUT; echo "recap=0" >> $GITHUB_OUTPUT
-          else
-            echo "Créneau du $C : collecte."; echo "collecte=1" >> $GITHUB_OUTPUT; echo "recap=1" >> $GITHUB_OUTPUT
-          fi
+        run: node collecteur/creneau-instagram.mjs
 
       - name: Tests
         if: steps.creneau.outputs.collecte == '1'

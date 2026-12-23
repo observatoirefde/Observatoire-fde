@@ -4,6 +4,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {synchroniser, toPost, analyserErreur, comptesSuivis} from '../collecteur/instagram.mjs';
+import {creneau, aCollecter} from '../collecteur/creneau-instagram.mjs';
 let n = 0; const t = async (name, fn) => { await fn(); n++; console.log('ok -', name); };
 
 const media = (id, date, extra={}) => ({id, caption:'Légende '+id, media_type:'IMAGE', media_product_type:'FEED', permalink:`https://www.instagram.com/p/${id}/`, timestamp:date, ...extra});
@@ -95,5 +96,19 @@ await t('compte retiré du registre : historique conservé, plus de collecte', a
   const {etat} = await synchroniser({comptes:[comptes[1]], config, get, ...D, maintenant:()=>new Date('2026-11-25T17:17:00Z')});
   assert.equal(etat.comptes.compte_a.actif, false); assert.ok(!S.calls.includes('compte_a'));
   assert.ok(all(D).some(p=>p.compte==='compte_a'));
+});
+await t('créneaux : bornes à 8 h et 19 h (Paris), hiver et été, nuit rattachée à la veille', ()=>{
+  const c = d => creneau(new Date(d));
+  assert.equal(c('2026-12-22T06:59:00Z'), '2026-12-21 soir');  assert.equal(c('2026-12-22T07:00:00Z'), '2026-12-22 matin');
+  assert.equal(c('2026-12-22T17:59:00Z'), '2026-12-22 matin'); assert.equal(c('2026-12-22T18:00:00Z'), '2026-12-22 soir');
+  assert.equal(c('2026-07-14T06:00:00Z'), '2026-07-14 matin'); assert.equal(c('2026-07-14T17:00:00Z'), '2026-07-14 soir');
+  assert.equal(c('2026-12-31T23:30:00Z'), '2026-12-31 soir');  // 0 h 30 le 1er janvier à Paris
+});
+await t('créneaux : lancements tardifs du 22/12/2026 collectés, une seule fois par créneau', ()=>{
+  const faits = []; let dernier = '2026-12-21T18:00:25Z';
+  for(const d of ['2026-12-22T00:52:47Z','2026-12-22T14:26:16Z','2026-12-22T15:26:16Z','2026-12-22T22:14:34Z','2026-12-23T05:23:00Z'])
+    if(aCollecter({journal:[{date:dernier}]}, new Date(d))){ faits.push(d); dernier = d; }
+  assert.deepEqual(faits, ['2026-12-22T14:26:16Z','2026-12-22T22:14:34Z']);
+  assert.ok(aCollecter(null, new Date())); assert.ok(aCollecter({journal:[]}, new Date()));
 });
 console.log(`\n${n} tests réussis`);
