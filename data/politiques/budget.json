@@ -1,0 +1,2352 @@
+{
+ "note": "Séries budgétaires et indicateurs, saisis à la main d'après les documents cités. Une valeur absente n'est jamais estimée. Mesures : plf (projet), senat (vote d'une chambre), definitif (texte définitif non promulgué), lfi (loi promulguée), ouverts (après réserve), execute (consommé).",
+ "maj": "2026-12-23",
+ "series": [
+  {
+   "id": "p151-avec-personnel",
+   "titre": "Programme 151 « Français à l'étranger et affaires consulaires », personnel compris",
+   "unite": "M€",
+   "forme": "groupes",
+   "type": "credits",
+   "mesures": [
+    {
+     "k": "plf",
+     "nom": "Projet de loi de finances"
+    },
+    {
+     "k": "lfi",
+     "nom": "Loi de finances initiale"
+    },
+    {
+     "k": "execute",
+     "nom": "Crédits consommés"
+    }
+   ],
+   "definition": "Crédits de paiement de l'ensemble du programme, dépenses de personnel comprises. Ce périmètre s'arrête en 2024.",
+   "points": [
+    {
+     "x": "2011",
+     "m": "plf",
+     "v": 343.2,
+     "source": "senat:/rap/l10-111-31/l10-111-31.html"
+    },
+    {
+     "x": "2012",
+     "m": "plf",
+     "v": 368.5,
+     "source": "senat:/rap/l11-107-31/l11-107-31.html"
+    },
+    {
+     "x": "2013",
+     "m": "plf",
+     "v": 357,
+     "source": "senat:/rap/l12-148-31/l12-148-31.html"
+    },
+    {
+     "x": "2014",
+     "m": "plf",
+     "v": 375.5,
+     "source": "senat:/rap/l13-156-31/l13-156-31.html"
+    },
+    {
+     "x": "2015",
+     "m": "plf",
+     "v": 373.757,
+     "source": "senat:/rap/l14-108-31/l14-108-31.html"
+    },
+    {
+     "x": "2016",
+     "m": "plf",
+     "v": 369.9,
+     "source": "senat:/rap/l15-164-31/l15-164-31.html"
+    },
+    {
+     "x": "2017",
+     "m": "plf",
+     "v": 386.75,
+     "source": "senat:/rap/l16-140-31/l16-140-31.html"
+    },
+    {
+     "x": "2018",
+     "m": "plf",
+     "v": 368.44,
+     "source": "senat:/rap/l17-108-31/l17-108-31.html"
+    },
+    {
+     "x": "2019",
+     "m": "plf",
+     "v": 374.2,
+     "source": "senat:/rap/l18-147-31/l18-147-31.html"
+    },
+    {
+     "x": "2020",
+     "m": "plf",
+     "v": 373.1,
+     "source": "senat:/rap/l19-140-31/l19-140-31.html"
+    },
+    {
+     "x": "2021",
+     "m": "plf",
+     "v": 372.9,
+     "ae": 372.6,
+     "source": "senat:/rap/l20-138-31/l20-138-31.html"
+    },
+    {
+     "x": "2022",
+     "m": "plf",
+     "v": 374.3,
+     "ae": 374.2,
+     "source": "senat:/rap/l21-163-31/l21-163-31.html"
+    },
+    {
+     "x": "2023",
+     "m": "plf",
+     "v": 391.4,
+     "ae": 391.6,
+     "source": "senat:/rap/l22-115-31/l22-115-31.html"
+    },
+    {
+     "x": "2024",
+     "m": "plf",
+     "v": 436.9,
+     "ae": 437.2,
+     "source": "senat:/rap/l23-128-31/l23-128-31.html"
+    },
+    {
+     "x": "2015",
+     "m": "lfi",
+     "v": 374.3,
+     "source": "senat:/rap/l15-164-31/l15-164-31.html"
+    },
+    {
+     "x": "2016",
+     "m": "lfi",
+     "v": 370.58,
+     "source": "senat:/rap/l16-140-31/l16-140-31.html"
+    },
+    {
+     "x": "2017",
+     "m": "lfi",
+     "v": 387.28,
+     "source": "senat:/rap/l17-108-31/l17-108-31.html",
+     "note": "dont 14,2 M€ pour les élections"
+    },
+    {
+     "x": "2018",
+     "m": "lfi",
+     "v": 368.7,
+     "source": "senat:/rap/l18-147-31/l18-147-31.html"
+    },
+    {
+     "x": "2019",
+     "m": "lfi",
+     "v": 374.2,
+     "source": "senat:/rap/l19-140-31/l19-140-31.html"
+    },
+    {
+     "x": "2020",
+     "m": "lfi",
+     "v": 372.5,
+     "source": "senat:/rap/l20-138-31/l20-138-31.html"
+    },
+    {
+     "x": "2021",
+     "m": "lfi",
+     "v": 372.3,
+     "ae": 372,
+     "source": "senat:/rap/l21-163-31/l21-163-31.html"
+    },
+    {
+     "x": "2022",
+     "m": "lfi",
+     "v": 374,
+     "ae": 373.9,
+     "source": "senat:/rap/l22-115-31/l22-115-31.html"
+    },
+    {
+     "x": "2023",
+     "m": "lfi",
+     "v": 391.4,
+     "ae": 391.6,
+     "source": "senat:/rap/l23-128-31/l23-128-31.html"
+    },
+    {
+     "x": "2013",
+     "m": "execute",
+     "v": 349.39,
+     "source": "senat:/rap/l14-108-31/l14-108-31.html"
+    },
+    {
+     "x": "2014",
+     "m": "execute",
+     "v": 355.4,
+     "ae": 355,
+     "source": "senat:/rap/l15-164-31/l15-164-31.html"
+    },
+    {
+     "x": "2015",
+     "m": "execute",
+     "v": 344.23,
+     "ae": 344.99,
+     "source": "senat:/rap/l16-140-31/l16-140-31.html"
+    },
+    {
+     "x": "2016",
+     "m": "execute",
+     "v": 345.95,
+     "ae": 347.07,
+     "source": "senat:/rap/l17-108-31/l17-108-31.html"
+    },
+    {
+     "x": "2018",
+     "m": "execute",
+     "v": 363.4,
+     "ae": 362.8,
+     "source": "senat:/rap/l19-140-31/l19-140-31.html"
+    },
+    {
+     "x": "2020",
+     "m": "execute",
+     "v": 398.5,
+     "source": "senat:/rap/l21-163-31/l21-163-31.html"
+    }
+   ],
+   "ruptures": [
+    {
+     "x": "2020",
+     "texte": "La troisième loi de finances rectificative de 2020 a ajouté 100 M€ pour les bourses et les aides sociales. Les crédits consommés dépassent donc la loi initiale.",
+     "source": "senat:/rap/l20-138-31/l20-138-31.html"
+    },
+    {
+     "x": "2024",
+     "texte": "À partir de 2025, les dépenses de personnel sont transférées au programme 105. Les montants suivants figurent dans une série distincte et ne se comparent pas à ceux-ci.",
+     "source": "senat:/rap/l24-144-31/l24-144-31.html"
+    }
+   ],
+   "absences": [
+    "Loi de finances initiale de 2010 à 2014 et de 2024 sur ce périmètre : donnée non disponible dans les rapports consultés.",
+    "Crédits consommés en 2010, 2011, 2012, 2017, 2019 et de 2021 à 2024 : donnée non disponible dans les rapports consultés."
+   ]
+  },
+  {
+   "id": "p151-hors-personnel",
+   "titre": "Programme 151, hors personnel",
+   "unite": "M€",
+   "forme": "groupes",
+   "type": "credits",
+   "mesures": [
+    {
+     "k": "plf",
+     "nom": "Projet de loi de finances"
+    },
+    {
+     "k": "senat",
+     "nom": "Texte voté par le Sénat"
+    },
+    {
+     "k": "definitif",
+     "nom": "Texte définitif, non promulgué"
+    },
+    {
+     "k": "lfi",
+     "nom": "Loi de finances initiale"
+    },
+    {
+     "k": "ouverts",
+     "nom": "Crédits disponibles après réserve"
+    },
+    {
+     "k": "execute",
+     "nom": "Crédits consommés"
+    }
+   ],
+   "definition": "Crédits de paiement après le transfert des dépenses de personnel au programme 105. L'année 2024 a été recalculée sur ce périmètre par le Sénat.",
+   "points": [
+    {
+     "x": "2024",
+     "m": "lfi",
+     "v": 165.23,
+     "ae": 165.63,
+     "source": "senat:/rap/l24-144-31/l24-144-31.html"
+    },
+    {
+     "x": "2025",
+     "m": "plf",
+     "v": 156.93,
+     "ae": 156.53,
+     "source": "senat:/rap/l24-144-31/l24-144-31.html"
+    },
+    {
+     "x": "2025",
+     "m": "lfi",
+     "v": 155.31,
+     "ae": 154.91,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2025",
+     "m": "ouverts",
+     "v": 146.8,
+     "ae": 146.4,
+     "source": "afe:fae rapport gouvernement 2026",
+     "note": "après la réserve de précaution de 5,5 %"
+    },
+    {
+     "x": "2025",
+     "m": "execute",
+     "v": 139.5,
+     "ae": 138.9,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "2026",
+     "m": "plf",
+     "v": 153.81,
+     "ae": 153.41,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2026",
+     "m": "lfi",
+     "v": 152.93,
+     "ae": 152.53,
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    },
+    {
+     "x": "2027",
+     "m": "plf",
+     "v": 166.68,
+     "ae": 166.47,
+     "source": "senat:/rap/l26-156-31/l26-156-31.html",
+     "note": "dont le financement des élections de 2027"
+    },
+    {
+     "x": "2027",
+     "m": "senat",
+     "v": 167.24462,
+     "ae": 167.03362,
+     "source": "senat:/leg/tas26-040.html",
+     "note": "vote d'une seule chambre, sans effet sur le texte final"
+    },
+    {
+     "x": "2027",
+     "m": "definitif",
+     "v": 162.24462,
+     "ae": 162.03362,
+     "source": "an:plf-2027-texte-definitif",
+     "note": "texte considéré comme adopté le 18 décembre 2026, en attente de promulgation"
+    }
+   ],
+   "ruptures": [
+    {
+     "x": "2027",
+     "texte": "Le projet pour 2027 comprend les dépenses des élections présidentielle et législatives. La hausse par rapport à 2026 ne mesure donc pas une hausse des autres dépenses.",
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    }
+   ],
+   "absences": [
+    "Loi de finances promulguée pour 2027 : donnée non disponible au 23 décembre 2026.",
+    "Crédits consommés en 2024 sur ce périmètre et en 2026 : donnée non disponible."
+   ]
+  },
+  {
+   "id": "p151-actions",
+   "titre": "Programme 151 : répartition par action dans les projets de loi de finances",
+   "unite": "M€",
+   "forme": "empile",
+   "type": "credits",
+   "mesures": [
+    {
+     "k": "a1",
+     "nom": "Service public consulaire"
+    },
+    {
+     "k": "a2",
+     "nom": "Accès des élèves français au réseau AEFE"
+    },
+    {
+     "k": "a3",
+     "nom": "Instruction des visas"
+    }
+   ],
+   "definition": "Crédits de paiement inscrits dans chaque projet de loi de finances. L'action 2 finance les bourses scolaires et, depuis 2021, l'aide aux AESH.",
+   "points": [
+    {
+     "x": "2011",
+     "m": "a1",
+     "v": 184.493,
+     "source": "senat:/rap/l10-111-31/l10-111-31.html"
+    },
+    {
+     "x": "2011",
+     "m": "a2",
+     "v": 119,
+     "source": "senat:/rap/l10-111-31/l10-111-31.html"
+    },
+    {
+     "x": "2011",
+     "m": "a3",
+     "v": 39.683,
+     "source": "senat:/rap/l10-111-31/l10-111-31.html"
+    },
+    {
+     "x": "2012",
+     "m": "a1",
+     "v": 200.977,
+     "source": "senat:/rap/l11-107-31/l11-107-31.html"
+    },
+    {
+     "x": "2012",
+     "m": "a2",
+     "v": 125.5,
+     "source": "senat:/rap/l11-107-31/l11-107-31.html"
+    },
+    {
+     "x": "2012",
+     "m": "a3",
+     "v": 42.042,
+     "source": "senat:/rap/l11-107-31/l11-107-31.html"
+    },
+    {
+     "x": "2013",
+     "m": "a1",
+     "v": 201.289,
+     "source": "senat:/rap/l12-148-31/l12-148-31.html"
+    },
+    {
+     "x": "2013",
+     "m": "a2",
+     "v": 110.3,
+     "source": "senat:/rap/l12-148-31/l12-148-31.html"
+    },
+    {
+     "x": "2013",
+     "m": "a3",
+     "v": 45.38,
+     "source": "senat:/rap/l12-148-31/l12-148-31.html"
+    },
+    {
+     "x": "2014",
+     "m": "a1",
+     "v": 210.796,
+     "source": "senat:/rap/l13-156-31/l13-156-31.html"
+    },
+    {
+     "x": "2014",
+     "m": "a2",
+     "v": 118.8,
+     "source": "senat:/rap/l13-156-31/l13-156-31.html"
+    },
+    {
+     "x": "2014",
+     "m": "a3",
+     "v": 45.945,
+     "source": "senat:/rap/l13-156-31/l13-156-31.html"
+    },
+    {
+     "x": "2015",
+     "m": "a1",
+     "v": 200.2,
+     "source": "senat:/rap/l14-108-31/l14-108-31.html"
+    },
+    {
+     "x": "2015",
+     "m": "a2",
+     "v": 125.5,
+     "source": "senat:/rap/l14-108-31/l14-108-31.html"
+    },
+    {
+     "x": "2015",
+     "m": "a3",
+     "v": 48.056,
+     "source": "senat:/rap/l14-108-31/l14-108-31.html"
+    },
+    {
+     "x": "2016",
+     "m": "a1",
+     "v": 204.9,
+     "source": "senat:/rap/l15-164-31/l15-164-31.html"
+    },
+    {
+     "x": "2016",
+     "m": "a2",
+     "v": 115.5,
+     "source": "senat:/rap/l15-164-31/l15-164-31.html"
+    },
+    {
+     "x": "2016",
+     "m": "a3",
+     "v": 49.7,
+     "source": "senat:/rap/l15-164-31/l15-164-31.html"
+    },
+    {
+     "x": "2017",
+     "m": "a1",
+     "v": 223.62,
+     "source": "senat:/rap/l16-140-31/l16-140-31.html"
+    },
+    {
+     "x": "2017",
+     "m": "a2",
+     "v": 110,
+     "source": "senat:/rap/l16-140-31/l16-140-31.html"
+    },
+    {
+     "x": "2017",
+     "m": "a3",
+     "v": 53.13,
+     "source": "senat:/rap/l16-140-31/l16-140-31.html"
+    },
+    {
+     "x": "2018",
+     "m": "a1",
+     "v": 207.03,
+     "source": "senat:/rap/l17-108-31/l17-108-31.html"
+    },
+    {
+     "x": "2018",
+     "m": "a2",
+     "v": 110,
+     "source": "senat:/rap/l17-108-31/l17-108-31.html"
+    },
+    {
+     "x": "2018",
+     "m": "a3",
+     "v": 51.41,
+     "source": "senat:/rap/l17-108-31/l17-108-31.html"
+    },
+    {
+     "x": "2021",
+     "m": "a1",
+     "v": 212,
+     "source": "senat:/rap/l20-138-31/l20-138-31.html"
+    },
+    {
+     "x": "2021",
+     "m": "a2",
+     "v": 105.3,
+     "source": "senat:/rap/l20-138-31/l20-138-31.html"
+    },
+    {
+     "x": "2021",
+     "m": "a3",
+     "v": 55.5,
+     "source": "senat:/rap/l20-138-31/l20-138-31.html"
+    },
+    {
+     "x": "2022",
+     "m": "a1",
+     "v": 224.3,
+     "source": "senat:/rap/l21-163-31/l21-163-31.html"
+    },
+    {
+     "x": "2022",
+     "m": "a2",
+     "v": 95.8,
+     "source": "senat:/rap/l21-163-31/l21-163-31.html"
+    },
+    {
+     "x": "2022",
+     "m": "a3",
+     "v": 54.2,
+     "source": "senat:/rap/l21-163-31/l21-163-31.html"
+    },
+    {
+     "x": "2023",
+     "m": "a1",
+     "v": 227.5,
+     "source": "senat:/rap/l22-115-31/l22-115-31.html"
+    },
+    {
+     "x": "2023",
+     "m": "a2",
+     "v": 105.8,
+     "source": "senat:/rap/l22-115-31/l22-115-31.html"
+    },
+    {
+     "x": "2023",
+     "m": "a3",
+     "v": 58.4,
+     "source": "senat:/rap/l22-115-31/l22-115-31.html"
+    },
+    {
+     "x": "2024",
+     "m": "a1",
+     "v": 249.9,
+     "source": "senat:/rap/l23-128-31/l23-128-31.html"
+    },
+    {
+     "x": "2024",
+     "m": "a2",
+     "v": 120.5,
+     "source": "senat:/rap/l23-128-31/l23-128-31.html"
+    },
+    {
+     "x": "2024",
+     "m": "a3",
+     "v": 66.9,
+     "source": "senat:/rap/l23-128-31/l23-128-31.html"
+    },
+    {
+     "x": "2025",
+     "m": "a1",
+     "v": 39.65,
+     "source": "senat:/rap/l24-144-31/l24-144-31.html"
+    },
+    {
+     "x": "2025",
+     "m": "a2",
+     "v": 113.5,
+     "source": "senat:/rap/l24-144-31/l24-144-31.html"
+    },
+    {
+     "x": "2025",
+     "m": "a3",
+     "v": 3.78,
+     "source": "senat:/rap/l24-144-31/l24-144-31.html"
+    },
+    {
+     "x": "2026",
+     "m": "a1",
+     "v": 44.59,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2026",
+     "m": "a2",
+     "v": 107.02,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2026",
+     "m": "a3",
+     "v": 2.2,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2027",
+     "m": "a1",
+     "v": 58.34,
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    },
+    {
+     "x": "2027",
+     "m": "a2",
+     "v": 106.14,
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    },
+    {
+     "x": "2027",
+     "m": "a3",
+     "v": 2.2,
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    }
+   ],
+   "ruptures": [
+    {
+     "x": "2025",
+     "texte": "Les dépenses de personnel des actions 1 et 3 sont transférées au programme 105 à partir de 2025. Seule l'action 2 reste comparable sur toute la période.",
+     "source": "senat:/rap/l24-144-31/l24-144-31.html"
+    }
+   ],
+   "absences": [
+    "Répartition des projets pour 2019 et 2020 : donnée non relevée dans les rapports consultés."
+   ]
+  },
+  {
+   "id": "p185",
+   "titre": "Programme 185 « Diplomatie culturelle et d'influence »",
+   "unite": "M€",
+   "forme": "groupes",
+   "type": "credits",
+   "mesures": [
+    {
+     "k": "plf",
+     "nom": "Projet de loi de finances"
+    },
+    {
+     "k": "definitif",
+     "nom": "Texte définitif, non promulgué"
+    },
+    {
+     "k": "lfi",
+     "nom": "Loi de finances initiale"
+    },
+    {
+     "k": "execute",
+     "nom": "Crédits consommés"
+    }
+   ],
+   "definition": "Crédits de paiement du programme qui porte la subvention à l'AEFE. Il finance aussi d'autres actions culturelles et universitaires.",
+   "points": [
+    {
+     "x": "2016",
+     "m": "plf",
+     "v": 718.8,
+     "source": "senat:/rap/l15-164-31/l15-164-31.html"
+    },
+    {
+     "x": "2017",
+     "m": "plf",
+     "v": 712.77,
+     "source": "senat:/rap/l16-140-31/l16-140-31.html"
+    },
+    {
+     "x": "2018",
+     "m": "plf",
+     "v": 717.51,
+     "source": "senat:/rap/l17-108-31/l17-108-31.html"
+    },
+    {
+     "x": "2019",
+     "m": "plf",
+     "v": 699.6,
+     "source": "senat:/rap/l18-147-31/l18-147-31.html"
+    },
+    {
+     "x": "2020",
+     "m": "plf",
+     "v": 718.1,
+     "source": "senat:/rap/l19-140-31/l19-140-31.html"
+    },
+    {
+     "x": "2021",
+     "m": "plf",
+     "v": 718.1,
+     "source": "senat:/rap/l20-138-31/l20-138-31.html"
+    },
+    {
+     "x": "2022",
+     "m": "plf",
+     "v": 730.9,
+     "source": "senat:/rap/l21-163-31/l21-163-31.html"
+    },
+    {
+     "x": "2023",
+     "m": "plf",
+     "v": 743.8,
+     "source": "senat:/rap/l22-115-31/l22-115-31.html"
+    },
+    {
+     "x": "2024",
+     "m": "plf",
+     "v": 806,
+     "source": "senat:/rap/l23-128-31/l23-128-31.html"
+    },
+    {
+     "x": "2025",
+     "m": "plf",
+     "v": 675.94,
+     "source": "senat:/rap/l24-144-31/l24-144-31.html",
+     "note": "hors personnel"
+    },
+    {
+     "x": "2026",
+     "m": "plf",
+     "v": 605.94,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html",
+     "note": "hors personnel"
+    },
+    {
+     "x": "2027",
+     "m": "plf",
+     "v": 606.13,
+     "source": "senat:/rap/l26-156-31/l26-156-31.html",
+     "note": "hors personnel"
+    },
+    {
+     "x": "2015",
+     "m": "lfi",
+     "v": 747.9,
+     "source": "senat:/rap/l15-164-31/l15-164-31.html"
+    },
+    {
+     "x": "2016",
+     "m": "lfi",
+     "v": 721.4,
+     "source": "senat:/rap/l16-140-31/l16-140-31.html"
+    },
+    {
+     "x": "2017",
+     "m": "lfi",
+     "v": 715.43,
+     "source": "senat:/rap/l17-108-31/l17-108-31.html"
+    },
+    {
+     "x": "2018",
+     "m": "lfi",
+     "v": 718.5,
+     "source": "senat:/rap/l18-147-31/l18-147-31.html"
+    },
+    {
+     "x": "2019",
+     "m": "lfi",
+     "v": 699.6,
+     "source": "senat:/rap/l19-140-31/l19-140-31.html"
+    },
+    {
+     "x": "2020",
+     "m": "lfi",
+     "v": 716.9,
+     "source": "senat:/rap/l20-138-31/l20-138-31.html"
+    },
+    {
+     "x": "2021",
+     "m": "lfi",
+     "v": 715.5,
+     "source": "senat:/rap/l21-163-31/l21-163-31.html"
+    },
+    {
+     "x": "2022",
+     "m": "lfi",
+     "v": 730.8,
+     "source": "senat:/rap/l22-115-31/l22-115-31.html"
+    },
+    {
+     "x": "2024",
+     "m": "lfi",
+     "v": 721.18,
+     "source": "senat:/rap/l24-144-31/l24-144-31.html",
+     "note": "recalculée hors personnel"
+    },
+    {
+     "x": "2025",
+     "m": "lfi",
+     "v": 651.74,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html",
+     "note": "hors personnel"
+    },
+    {
+     "x": "2026",
+     "m": "lfi",
+     "v": 611.33,
+     "source": "senat:/rap/l26-156-31/l26-156-31.html",
+     "note": "hors personnel"
+    },
+    {
+     "x": "2014",
+     "m": "execute",
+     "v": 691.7,
+     "ae": 691.2,
+     "source": "senat:/rap/l15-164-31/l15-164-31.html"
+    },
+    {
+     "x": "2015",
+     "m": "execute",
+     "v": 730.36,
+     "ae": 730.76,
+     "source": "senat:/rap/l16-140-31/l16-140-31.html"
+    },
+    {
+     "x": "2016",
+     "m": "execute",
+     "v": 715.28,
+     "ae": 720.1,
+     "source": "senat:/rap/l17-108-31/l17-108-31.html"
+    },
+    {
+     "x": "2018",
+     "m": "execute",
+     "v": 719.9,
+     "ae": 719.8,
+     "source": "senat:/rap/l19-140-31/l19-140-31.html"
+    },
+    {
+     "x": "2020",
+     "m": "execute",
+     "v": 757.6,
+     "ae": 757.5,
+     "source": "senat:/rap/l21-163-31/l21-163-31.html"
+    },
+    {
+     "x": "2027",
+     "m": "definitif",
+     "v": 586.126,
+     "source": "an:plf-2027-texte-definitif",
+     "note": "en attente de promulgation"
+    }
+   ],
+   "ruptures": [
+    {
+     "x": "2025",
+     "texte": "Les dépenses de personnel sont transférées au programme 105. Le montant de la loi initiale pour 2024 est déjà présenté sans elles.",
+     "source": "senat:/rap/l24-144-31/l24-144-31.html"
+    }
+   ],
+   "absences": [
+    "Loi de finances initiale pour 2023 : donnée non relevée dans les rapports consultés.",
+    "Crédits consommés en 2017, 2019 et depuis 2021 : donnée non disponible dans les rapports consultés."
+   ]
+  },
+  {
+   "id": "aefe-subvention",
+   "titre": "Subvention pour charges de service public de l'AEFE",
+   "unite": "M€",
+   "forme": "groupes",
+   "type": "credits",
+   "mesures": [
+    {
+     "k": "plf",
+     "nom": "Projet de loi de finances"
+    },
+    {
+     "k": "lfi",
+     "nom": "Loi de finances initiale"
+    },
+    {
+     "k": "verse",
+     "nom": "Montant versé après réserve et mouvements de gestion"
+    }
+   ],
+   "definition": "Subvention inscrite au programme 185. Le montant versé tient compte de la réserve de précaution, des annulations et des ouvertures en cours d'année.",
+   "points": [
+    {
+     "x": "2011",
+     "m": "plf",
+     "v": 420.8,
+     "source": "senat:/rap/l10-111-31/l10-111-31.html"
+    },
+    {
+     "x": "2012",
+     "m": "plf",
+     "v": 422.5,
+     "source": "senat:/rap/l11-107-31/l11-107-31.html"
+    },
+    {
+     "x": "2021",
+     "m": "plf",
+     "v": 417.6,
+     "source": "senat:/rap/l20-138-31/l20-138-31.html"
+    },
+    {
+     "x": "2023",
+     "m": "plf",
+     "v": 441.2,
+     "source": "senat:/rap/l22-115-31/l22-115-31.html"
+    },
+    {
+     "x": "2024",
+     "m": "plf",
+     "v": 454.9,
+     "source": "senat:/rap/l23-128-31/l23-128-31.html"
+    },
+    {
+     "x": "2025",
+     "m": "plf",
+     "v": 440.8,
+     "source": "senat:/rap/l24-144-31/l24-144-31.html"
+    },
+    {
+     "x": "2026",
+     "m": "plf",
+     "v": 391.638,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2027",
+     "m": "plf",
+     "v": 398.638,
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    },
+    {
+     "x": "2016",
+     "m": "lfi",
+     "v": 394.41,
+     "source": "senat:/rap/r25-829/r25-829.html"
+    },
+    {
+     "x": "2017",
+     "m": "lfi",
+     "v": 396.11,
+     "source": "senat:/rap/r25-829/r25-829.html"
+    },
+    {
+     "x": "2018",
+     "m": "lfi",
+     "v": 398.71,
+     "source": "senat:/rap/r25-829/r25-829.html"
+    },
+    {
+     "x": "2019",
+     "m": "lfi",
+     "v": 384,
+     "source": "senat:/rap/r25-829/r25-829.html"
+    },
+    {
+     "x": "2020",
+     "m": "lfi",
+     "v": 408.6,
+     "source": "senat:/rap/l20-138-31/l20-138-31.html"
+    },
+    {
+     "x": "2025",
+     "m": "lfi",
+     "v": 416.638,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2026",
+     "m": "lfi",
+     "v": 398.638,
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    },
+    {
+     "x": "2018",
+     "m": "verse",
+     "v": 395.18,
+     "source": "senat:/rap/r25-829/r25-829.html"
+    },
+    {
+     "x": "2019",
+     "m": "verse",
+     "v": 380.67,
+     "source": "senat:/rap/r25-829/r25-829.html"
+    },
+    {
+     "x": "2020",
+     "m": "verse",
+     "v": 454.57,
+     "source": "senat:/rap/r25-829/r25-829.html",
+     "note": "avec les crédits d'urgence de la crise sanitaire"
+    },
+    {
+     "x": "2021",
+     "m": "verse",
+     "v": 423.35,
+     "source": "senat:/rap/r25-829/r25-829.html"
+    },
+    {
+     "x": "2022",
+     "m": "verse",
+     "v": 420.27,
+     "source": "senat:/rap/r25-829/r25-829.html"
+    },
+    {
+     "x": "2023",
+     "m": "verse",
+     "v": 439.36,
+     "source": "senat:/rap/r25-829/r25-829.html"
+    },
+    {
+     "x": "2024",
+     "m": "verse",
+     "v": 445.55,
+     "source": "senat:/rap/r25-829/r25-829.html"
+    },
+    {
+     "x": "2025",
+     "m": "verse",
+     "v": 410.92,
+     "source": "senat:/rap/r25-829/r25-829.html"
+    },
+    {
+     "x": "2026",
+     "m": "verse",
+     "v": 393.38,
+     "source": "senat:/rap/r25-829/r25-829.html"
+    }
+   ],
+   "ruptures": [
+    {
+     "x": "2020",
+     "texte": "L'année 2020 comprend des crédits d'urgence votés en loi de finances rectificative pendant la crise sanitaire.",
+     "source": "senat:/rap/l20-138-31/l20-138-31.html"
+    },
+    {
+     "x": "2027",
+     "texte": "Le texte définitif réduit de 20 M€ le programme 185 sans préciser la part de l'AEFE. Le montant de la subvention pour 2027 n'est pas encore connu.",
+     "source": "an:plf-2027-amendement-1939"
+    }
+   ],
+   "absences": [
+    "Montant pour 2013 : les rapports du Sénat indiquent 422,5 M€ ou 425 M€ selon les tableaux ; il reste à vérifier.",
+    "Montants de 2014 et 2015, et lois initiales de 2021 à 2024 : donnée non relevée dans les rapports consultés."
+   ]
+  },
+  {
+   "id": "bourses-dotation",
+   "titre": "Bourses scolaires : dotation annuelle",
+   "unite": "M€",
+   "forme": "groupes",
+   "type": "credits",
+   "mesures": [
+    {
+     "k": "plf",
+     "nom": "Projet de loi de finances"
+    },
+    {
+     "k": "lfi",
+     "nom": "Loi de finances initiale"
+    }
+   ],
+   "definition": "Crédits de l'aide à la scolarité. De 2010 à 2020, montant de l'action 2 du programme 151 dans les projets de loi ; ensuite, bourses seules, hors aide aux AESH.",
+   "points": [
+    {
+     "x": "2010",
+     "m": "plf",
+     "v": 105.3,
+     "source": "senat:/rap/l10-111-31/l10-111-31.html"
+    },
+    {
+     "x": "2011",
+     "m": "plf",
+     "v": 119,
+     "source": "senat:/rap/l10-111-31/l10-111-31.html"
+    },
+    {
+     "x": "2012",
+     "m": "plf",
+     "v": 125.5,
+     "source": "senat:/rap/l11-107-31/l11-107-31.html"
+    },
+    {
+     "x": "2013",
+     "m": "plf",
+     "v": 110.3,
+     "source": "senat:/rap/l12-148-31/l12-148-31.html"
+    },
+    {
+     "x": "2014",
+     "m": "plf",
+     "v": 118.8,
+     "source": "senat:/rap/l13-156-31/l13-156-31.html"
+    },
+    {
+     "x": "2015",
+     "m": "plf",
+     "v": 125.5,
+     "source": "senat:/rap/l14-108-31/l14-108-31.html"
+    },
+    {
+     "x": "2016",
+     "m": "plf",
+     "v": 115.5,
+     "source": "senat:/rap/l15-164-31/l15-164-31.html"
+    },
+    {
+     "x": "2017",
+     "m": "plf",
+     "v": 110,
+     "source": "senat:/rap/l16-140-31/l16-140-31.html"
+    },
+    {
+     "x": "2018",
+     "m": "plf",
+     "v": 110,
+     "source": "senat:/rap/l17-108-31/l17-108-31.html"
+    },
+    {
+     "x": "2026",
+     "m": "plf",
+     "v": 104.5,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2027",
+     "m": "plf",
+     "v": 103.6,
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    },
+    {
+     "x": "2016",
+     "m": "lfi",
+     "v": 115.53,
+     "source": "senat:/rap/l16-140-31/l16-140-31.html"
+    },
+    {
+     "x": "2017",
+     "m": "lfi",
+     "v": 110.03,
+     "source": "senat:/rap/l17-108-31/l17-108-31.html"
+    },
+    {
+     "x": "2026",
+     "m": "lfi",
+     "v": 103.6,
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    },
+    {
+     "x": "2025",
+     "m": "lfi",
+     "v": 109.5,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    }
+   ],
+   "ruptures": [
+    {
+     "x": "2012",
+     "texte": "La prise en charge des frais de scolarité des lycéens sans condition de ressources a été supprimée en 2012-2013.",
+     "source": "senat:/rap/l12-148-31/l12-148-31.html"
+    },
+    {
+     "x": "2020",
+     "texte": "La loi de finances rectificative de juillet 2020 a ajouté 50 M€ pour les bourses.",
+     "source": "senat:/rap/l20-138-31/l20-138-31.html"
+    }
+   ],
+   "absences": [
+    "Dotation des bourses seules de 2019 à 2024 : donnée non reprise ici, car les rapports consultés donnent des périmètres différents.",
+    "Loi de finances promulguée pour 2027 : donnée non disponible au 23 décembre 2026."
+   ]
+  },
+  {
+   "id": "bourses-beneficiaires",
+   "titre": "Bourses scolaires : demandes et bourses accordées",
+   "unite": "élèves",
+   "forme": "groupes",
+   "type": "indicateur",
+   "mesures": [
+    {
+     "k": "demandes",
+     "nom": "Demandes"
+    },
+    {
+     "k": "accordees",
+     "nom": "Bourses accordées"
+    }
+   ],
+   "definition": "Nombre d'élèves par année de campagne, rythmes nord et sud réunis.",
+   "points": [
+    {
+     "x": "2021",
+     "m": "demandes",
+     "v": 29105,
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    },
+    {
+     "x": "2022",
+     "m": "demandes",
+     "v": 28327,
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    },
+    {
+     "x": "2023",
+     "m": "demandes",
+     "v": 26999,
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    },
+    {
+     "x": "2024",
+     "m": "demandes",
+     "v": 24922,
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    },
+    {
+     "x": "2025",
+     "m": "demandes",
+     "v": 22970,
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    },
+    {
+     "x": "2021",
+     "m": "accordees",
+     "v": 24854,
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    },
+    {
+     "x": "2022",
+     "m": "accordees",
+     "v": 23880,
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    },
+    {
+     "x": "2023",
+     "m": "accordees",
+     "v": 22181,
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    },
+    {
+     "x": "2024",
+     "m": "accordees",
+     "v": 20004,
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    },
+    {
+     "x": "2025",
+     "m": "accordees",
+     "v": 18771,
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    }
+   ],
+   "ruptures": [],
+   "absences": [
+    "Séries antérieures à 2021 : donnée non reprise dans les rapports consultés pour cette version."
+   ]
+  },
+  {
+   "id": "bourses-pays",
+   "titre": "Bourses scolaires : dix premiers pays en nombre de boursiers",
+   "unite": "boursiers",
+   "forme": "horizontal",
+   "type": "indicateur",
+   "mesures": [
+    {
+     "k": "boursiers",
+     "nom": "Boursiers"
+    }
+   ],
+   "definition": "Campagne 2025-2026, en nombre d'élèves.",
+   "points": [
+    {
+     "x": "Madagascar",
+     "m": "boursiers",
+     "v": 2066,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Maroc",
+     "m": "boursiers",
+     "v": 1405,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Sénégal",
+     "m": "boursiers",
+     "v": 1306,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Liban",
+     "m": "boursiers",
+     "v": 1218,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Tunisie",
+     "m": "boursiers",
+     "v": 947,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Côte d'Ivoire",
+     "m": "boursiers",
+     "v": 753,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Espagne",
+     "m": "boursiers",
+     "v": 475,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Mexique",
+     "m": "boursiers",
+     "v": 367,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Vanuatu",
+     "m": "boursiers",
+     "v": 356,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Djibouti",
+     "m": "boursiers",
+     "v": 313,
+     "source": "afe:fae rapport gouvernement 2026"
+    }
+   ],
+   "ruptures": [],
+   "absences": []
+  },
+  {
+   "id": "aides-notifiees",
+   "titre": "Aides sociales consulaires : montants notifiés aux postes",
+   "unite": "€",
+   "forme": "empile",
+   "type": "credits",
+   "mesures": [
+    {
+     "k": "as",
+     "nom": "Allocations de solidarité"
+    },
+    {
+     "k": "aah",
+     "nom": "Adultes handicapés"
+    },
+    {
+     "k": "aeh",
+     "nom": "Enfants handicapés"
+    },
+    {
+     "k": "ponct",
+     "nom": "Aides ponctuelles"
+    },
+    {
+     "k": "autres",
+     "nom": "Autres aides"
+    }
+   ],
+   "definition": "« Autres aides » additionne l'aide à durée déterminée, le secours mensuel spécifique enfant et la prestation d'assistance consulaire.",
+   "points": [
+    {
+     "x": "2018",
+     "m": "as",
+     "v": 5480012,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2019",
+     "m": "as",
+     "v": 5633524,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2020",
+     "m": "as",
+     "v": 5468248,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2021",
+     "m": "as",
+     "v": 6465558,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2022",
+     "m": "as",
+     "v": 6798251,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2023",
+     "m": "as",
+     "v": 6870499,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2024",
+     "m": "as",
+     "v": 7056284,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2025",
+     "m": "as",
+     "v": 6429976,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2018",
+     "m": "aah",
+     "v": 4692384,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2019",
+     "m": "aah",
+     "v": 4668847,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2020",
+     "m": "aah",
+     "v": 4540364,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2021",
+     "m": "aah",
+     "v": 4787232,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2022",
+     "m": "aah",
+     "v": 4881040,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2023",
+     "m": "aah",
+     "v": 4914691,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2024",
+     "m": "aah",
+     "v": 5192129,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2025",
+     "m": "aah",
+     "v": 4882938,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2018",
+     "m": "aeh",
+     "v": 1380301,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2019",
+     "m": "aeh",
+     "v": 1421505,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2020",
+     "m": "aeh",
+     "v": 1489300,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2021",
+     "m": "aeh",
+     "v": 1445800,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2022",
+     "m": "aeh",
+     "v": 1434120,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2023",
+     "m": "aeh",
+     "v": 1583727,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2024",
+     "m": "aeh",
+     "v": 1740830,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2025",
+     "m": "aeh",
+     "v": 1799545,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2018",
+     "m": "ponct",
+     "v": 615122,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2019",
+     "m": "ponct",
+     "v": 505917,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2020",
+     "m": "ponct",
+     "v": 5003697,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2021",
+     "m": "ponct",
+     "v": 13050544,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2022",
+     "m": "ponct",
+     "v": 4798590,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2023",
+     "m": "ponct",
+     "v": 467887,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2024",
+     "m": "ponct",
+     "v": 464850,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2025",
+     "m": "ponct",
+     "v": 418620,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2018",
+     "m": "autres",
+     "v": 853866,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2019",
+     "m": "autres",
+     "v": 881900,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2020",
+     "m": "autres",
+     "v": 1102662,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2021",
+     "m": "autres",
+     "v": 1211931,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2022",
+     "m": "autres",
+     "v": 1224274,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2023",
+     "m": "autres",
+     "v": 1061429,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2024",
+     "m": "autres",
+     "v": 909851,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2025",
+     "m": "autres",
+     "v": 830703,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    }
+   ],
+   "ruptures": [
+    {
+     "x": "2020",
+     "texte": "De 2020 à 2022, les aides ponctuelles comprennent les secours versés pendant la pandémie.",
+     "source": "senat:/rap/l20-138-31/l20-138-31.html"
+    }
+   ],
+   "absences": [
+    "Montants antérieurs à 2018 par type d'aide : donnée non reprise dans cette version."
+   ]
+  },
+  {
+   "id": "aides-allocataires",
+   "titre": "Aides sociales consulaires : nombre d'allocataires",
+   "unite": "allocataires",
+   "forme": "groupes",
+   "type": "indicateur",
+   "mesures": [
+    {
+     "k": "a2024",
+     "nom": "2024"
+    },
+    {
+     "k": "a2025",
+     "nom": "2025"
+    }
+   ],
+   "definition": "Nombre d'allocataires par type d'aide.",
+   "points": [
+    {
+     "x": "Solidarité",
+     "m": "a2024",
+     "v": 1810,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Adultes handicapés",
+     "m": "a2024",
+     "v": 1032,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Enfants handicapés",
+     "m": "a2024",
+     "v": 773,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Durée déterminée",
+     "m": "a2024",
+     "v": 33,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Secours enfant",
+     "m": "a2024",
+     "v": 536,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Assistance consulaire",
+     "m": "a2024",
+     "v": 62,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Solidarité",
+     "m": "a2025",
+     "v": 1759,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Adultes handicapés",
+     "m": "a2025",
+     "v": 1014,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Enfants handicapés",
+     "m": "a2025",
+     "v": 813,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Durée déterminée",
+     "m": "a2025",
+     "v": 39,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Secours enfant",
+     "m": "a2025",
+     "v": 537,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Assistance consulaire",
+     "m": "a2025",
+     "v": 43,
+     "source": "afe:fae rapport gouvernement 2026"
+    }
+   ],
+   "ruptures": [],
+   "absences": []
+  },
+  {
+   "id": "oles-subventions",
+   "titre": "OLES : subventions accordées",
+   "unite": "€",
+   "forme": "groupes",
+   "type": "credits",
+   "mesures": [
+    {
+     "k": "accorde",
+     "nom": "Subventions accordées"
+    }
+   ],
+   "definition": "Montant total accordé aux organismes locaux d'entraide et de solidarité.",
+   "points": [
+    {
+     "x": "2024",
+     "m": "accorde",
+     "v": 1185150,
+     "source": "afe:fae rapport gouvernement 2026",
+     "note": "91 organismes"
+    },
+    {
+     "x": "2025",
+     "m": "accorde",
+     "v": 1262911,
+     "source": "afe:fae rapport gouvernement 2026",
+     "note": "86 organismes"
+    },
+    {
+     "x": "2026",
+     "m": "accorde",
+     "v": 1300000,
+     "source": "meae:campagne-oles-2027",
+     "note": "89 organismes, montant arrondi par le ministère"
+    }
+   ],
+   "ruptures": [],
+   "absences": [
+    "Montants accordés avant 2024 : seuls des ordres de grandeur ont été relevés (environ 420 000 € par an jusqu'en 2019)."
+   ]
+  },
+  {
+   "id": "stafe-dotation",
+   "titre": "STAFE : dotation en loi de finances",
+   "unite": "M€",
+   "forme": "groupes",
+   "type": "credits",
+   "mesures": [
+    {
+     "k": "plf",
+     "nom": "Projet de loi de finances"
+    },
+    {
+     "k": "lfi",
+     "nom": "Loi de finances initiale"
+    }
+   ],
+   "definition": "Crédits inscrits chaque année pour le soutien au tissu associatif des Français à l'étranger.",
+   "points": [
+    {
+     "x": "2018",
+     "m": "lfi",
+     "v": 2,
+     "source": "senat:/rap/l18-147-31/l18-147-31.html"
+    },
+    {
+     "x": "2019",
+     "m": "lfi",
+     "v": 2,
+     "source": "senat:/rap/l19-140-31/l19-140-31.html"
+    },
+    {
+     "x": "2022",
+     "m": "lfi",
+     "v": 2,
+     "source": "senat:/rap/l22-115-31/l22-115-31.html"
+    },
+    {
+     "x": "2023",
+     "m": "lfi",
+     "v": 2,
+     "source": "senat:/rap/l23-128-31/l23-128-31.html"
+    },
+    {
+     "x": "2024",
+     "m": "lfi",
+     "v": 2,
+     "source": "senat:/rap/l24-144-31/l24-144-31.html"
+    },
+    {
+     "x": "2025",
+     "m": "lfi",
+     "v": 1.6,
+     "source": "senat:/rap/l25-139-31/l25-139-31.html"
+    },
+    {
+     "x": "2026",
+     "m": "lfi",
+     "v": 1.6,
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    },
+    {
+     "x": "2027",
+     "m": "plf",
+     "v": 1.44,
+     "source": "senat:/rap/l26-156-31/l26-156-31.html",
+     "note": "160 000 € rétablis ensuite dans le texte définitif, non promulgué"
+    }
+   ],
+   "ruptures": [],
+   "absences": [
+    "Dotation de 2020 et 2021 : donnée non relevée dans les rapports consultés.",
+    "Loi de finances promulguée pour 2027 : donnée non disponible au 23 décembre 2026."
+   ]
+  },
+  {
+   "id": "cfe-resultat",
+   "titre": "CFE : résultat d'exploitation, résultat financier et résultat net",
+   "unite": "€",
+   "forme": "groupes",
+   "type": "indicateur",
+   "mesures": [
+    {
+     "k": "exploitation",
+     "nom": "Résultat d'exploitation"
+    },
+    {
+     "k": "financier",
+     "nom": "Résultat financier"
+    },
+    {
+     "k": "net",
+     "nom": "Résultat net"
+    }
+   ],
+   "definition": "Le résultat financier provient des placements de la caisse. L'année 2024 est provisoire.",
+   "points": [
+    {
+     "x": "2016",
+     "m": "exploitation",
+     "v": 13702031,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2017",
+     "m": "exploitation",
+     "v": 25684062,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2018",
+     "m": "exploitation",
+     "v": -9474918,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2019",
+     "m": "exploitation",
+     "v": -13409098,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2020",
+     "m": "exploitation",
+     "v": -7082667,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2021",
+     "m": "exploitation",
+     "v": -17786066,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2022",
+     "m": "exploitation",
+     "v": -33193667,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2023",
+     "m": "exploitation",
+     "v": -17411520,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2024",
+     "m": "exploitation",
+     "v": -34439753,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2016",
+     "m": "financier",
+     "v": 9578879,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2017",
+     "m": "financier",
+     "v": 6770627,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2018",
+     "m": "financier",
+     "v": -6890770,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2019",
+     "m": "financier",
+     "v": 19707322,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2020",
+     "m": "financier",
+     "v": -3482470,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2021",
+     "m": "financier",
+     "v": 23899735,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2022",
+     "m": "financier",
+     "v": -9181246,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2023",
+     "m": "financier",
+     "v": 22340195,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2024",
+     "m": "financier",
+     "v": 15199380,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2016",
+     "m": "net",
+     "v": 22901344,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2017",
+     "m": "net",
+     "v": 54969474,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2018",
+     "m": "net",
+     "v": -17192098,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2019",
+     "m": "net",
+     "v": 7332379,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2020",
+     "m": "net",
+     "v": -10839665,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2021",
+     "m": "net",
+     "v": 6271791,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2022",
+     "m": "net",
+     "v": -42743590,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2023",
+     "m": "net",
+     "v": 7093994,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2024",
+     "m": "net",
+     "v": -18297463,
+     "source": "igas:cfe-modele-economique-2026"
+    }
+   ],
+   "ruptures": [
+    {
+     "x": "2018",
+     "texte": "La loi du 24 décembre 2018 a modifié les règles de cotisation de la caisse.",
+     "source": "igas:cfe-modele-economique-2026"
+    }
+   ],
+   "absences": [
+    "Résultats de 2010 à 2015, et de 2025 : donnée non disponible dans les documents consultés."
+   ]
+  },
+  {
+   "id": "cfe-categorie-aidee",
+   "titre": "CFE, catégorie aidée : coût du dispositif et participation de l'État",
+   "unite": "€",
+   "forme": "groupes",
+   "type": "credits",
+   "mesures": [
+    {
+     "k": "cout",
+     "nom": "Coût total"
+    },
+    {
+     "k": "etat",
+     "nom": "Versement de l'État"
+    }
+   ],
+   "definition": "Le coût total correspond à la part des cotisations prise en charge. L'écart avec le versement de l'État est financé par la caisse.",
+   "points": [
+    {
+     "x": "2016",
+     "m": "cout",
+     "v": 1141411,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2017",
+     "m": "cout",
+     "v": 1105089,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2018",
+     "m": "cout",
+     "v": 1052252,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2019",
+     "m": "cout",
+     "v": 2813840,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2020",
+     "m": "cout",
+     "v": 3661123,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2021",
+     "m": "cout",
+     "v": 3794556,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2022",
+     "m": "cout",
+     "v": 3942943,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2023",
+     "m": "cout",
+     "v": 4351276,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2024",
+     "m": "cout",
+     "v": 4900312,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2016",
+     "m": "etat",
+     "v": 351440,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2017",
+     "m": "etat",
+     "v": 401440,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2018",
+     "m": "etat",
+     "v": 580532,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2019",
+     "m": "etat",
+     "v": 368600,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2020",
+     "m": "etat",
+     "v": 964800,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2021",
+     "m": "etat",
+     "v": 500000,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2022",
+     "m": "etat",
+     "v": 764800,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2023",
+     "m": "etat",
+     "v": 700000,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2024",
+     "m": "etat",
+     "v": 700000,
+     "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "x": "2025",
+     "m": "etat",
+     "v": 1048200,
+     "source": "afe:fae rapport gouvernement 2026",
+     "note": "dont 330 000 € exceptionnels"
+    }
+   ],
+   "ruptures": [],
+   "absences": [
+    "Coût définitif de 2025 : donnée non disponible ; le rapport du Gouvernement donne un ordre de grandeur de 5,3 M€."
+   ]
+  },
+  {
+   "id": "cfe-categorie-aidee-pays",
+   "titre": "CFE, catégorie aidée : dix premiers pays",
+   "unite": "bénéficiaires",
+   "forme": "horizontal",
+   "type": "indicateur",
+   "mesures": [
+    {
+     "k": "benef",
+     "nom": "Bénéficiaires"
+    }
+   ],
+   "definition": "Année 2025, assurés et ayants droit.",
+   "points": [
+    {
+     "x": "Liban",
+     "m": "benef",
+     "v": 902,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Sénégal",
+     "m": "benef",
+     "v": 545,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Maroc",
+     "m": "benef",
+     "v": 429,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Tunisie",
+     "m": "benef",
+     "v": 355,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Thaïlande",
+     "m": "benef",
+     "v": 266,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Madagascar",
+     "m": "benef",
+     "v": 126,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Côte d'Ivoire",
+     "m": "benef",
+     "v": 106,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Maurice",
+     "m": "benef",
+     "v": 105,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Cambodge",
+     "m": "benef",
+     "v": 99,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Vietnam",
+     "m": "benef",
+     "v": 92,
+     "source": "afe:fae rapport gouvernement 2026"
+    }
+   ],
+   "ruptures": [],
+   "absences": []
+  },
+  {
+   "id": "aesh-dotation",
+   "titre": "Aide aux AESH : dotation",
+   "unite": "M€",
+   "forme": "groupes",
+   "type": "credits",
+   "mesures": [
+    {
+     "k": "plf",
+     "nom": "Projet de loi de finances"
+    },
+    {
+     "k": "lfi",
+     "nom": "Loi de finances initiale"
+    }
+   ],
+   "definition": "Crédits de l'aide au financement des accompagnants, inscrits à l'action 2 du programme 151.",
+   "points": [
+    {
+     "x": "2021",
+     "m": "lfi",
+     "v": 0.31,
+     "source": "afe:43e afe resolutions"
+    },
+    {
+     "x": "2022",
+     "m": "lfi",
+     "v": 1.31,
+     "source": "afe:43e afe role des qo"
+    },
+    {
+     "x": "2024",
+     "m": "lfi",
+     "v": 1.5,
+     "source": "afe:43e afe role des qo"
+    },
+    {
+     "x": "2025",
+     "m": "lfi",
+     "v": 2,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "2026",
+     "m": "lfi",
+     "v": 2.5,
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    },
+    {
+     "x": "2027",
+     "m": "plf",
+     "v": 2.5,
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    }
+   ],
+   "ruptures": [],
+   "absences": [
+    "Dotation de 2023 : donnée non relevée dans les documents consultés.",
+    "Loi de finances promulguée pour 2027 : donnée non disponible au 23 décembre 2026."
+   ]
+  },
+  {
+   "id": "dinr-recettes",
+   "titre": "Impôt sur le revenu des non-résidents",
+   "unite": "€",
+   "forme": "groupes",
+   "type": "indicateur",
+   "mesures": [
+    {
+     "k": "ir",
+     "nom": "Impôt sur le revenu"
+    }
+   ],
+   "definition": "Montant suivi par la direction des impôts des non-résidents. Il s'agit d'une recette de l'État, pas d'une dépense.",
+   "points": [
+    {
+     "x": "2022",
+     "m": "ir",
+     "v": 796471461,
+     "source": "afe:43eafe rapport commission des finances"
+    },
+    {
+     "x": "2024",
+     "m": "ir",
+     "v": 903406836,
+     "source": "afe:43eafe rapport commission des finances"
+    }
+   ],
+   "ruptures": [],
+   "absences": [
+    "Montants de 2010 à 2021 et de 2023 : donnée non disponible dans les documents consultés."
+   ]
+  }
+ ]
+}

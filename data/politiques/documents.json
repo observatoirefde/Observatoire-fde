@@ -1,0 +1,260 @@
+{
+ "note": "Documents officiels cités par les fiches et absents de la bibliothèque documentaire. Lors du raccordement de la rubrique au site, les déplacer dans data/institutionnel/bibliotheque-editoriale.json.",
+ "documents": [
+  {
+   "id": "senat:/rap/l10-111-31/l10-111-31.html",
+   "titre": "Projet de loi de finances pour 2011 : Action extérieure de l'État (rapport général n° 111, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2010-11-18",
+   "source": "https://www.senat.fr/rap/l10-111-31/l10-111-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "themes": [
+    "Budget et finances publiques"
+   ]
+  },
+  {
+   "id": "senat:/rap/l11-107-31/l11-107-31.html",
+   "titre": "Projet de loi de finances pour 2012 : Action extérieure de l'État (rapport général n° 107, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2011-11-17",
+   "source": "https://www.senat.fr/rap/l11-107-31/l11-107-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "themes": [
+    "Budget et finances publiques"
+   ]
+  },
+  {
+   "id": "senat:/rap/l12-148-31/l12-148-31.html",
+   "titre": "Projet de loi de finances pour 2013 : Action extérieure de l'État (rapport général n° 148, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2012-11-22",
+   "source": "https://www.senat.fr/rap/l12-148-31/l12-148-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "themes": [
+    "Budget et finances publiques"
+   ]
+  },
+  {
+   "id": "senat:/rap/l13-156-31/l13-156-31.html",
+   "titre": "Projet de loi de finances pour 2014 : Action extérieure de l'État (rapport général n° 156, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2013-11-21",
+   "source": "https://www.senat.fr/rap/l13-156-31/l13-156-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "themes": [
+    "Budget et finances publiques"
+   ]
+  },
+  {
+   "id": "senat:/rap/l14-108-31/l14-108-31.html",
+   "titre": "Projet de loi de finances pour 2015 : Action extérieure de l'État (rapport général n° 108, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2014-11-20",
+   "source": "https://www.senat.fr/rap/l14-108-31/l14-108-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "themes": [
+    "Budget et finances publiques"
+   ]
+  },
+  {
+   "id": "senat:/rap/l15-164-31/l15-164-31.html",
+   "titre": "Projet de loi de finances pour 2016 : Action extérieure de l'État (rapport général n° 164, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2015-11-19",
+   "source": "https://www.senat.fr/rap/l15-164-31/l15-164-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "themes": [
+    "Budget et finances publiques"
+   ]
+  },
+  {
+   "id": "senat:/rap/l16-140-31/l16-140-31.html",
+   "titre": "Projet de loi de finances pour 2017 : Action extérieure de l'État (rapport général n° 140, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2016-11-24",
+   "source": "https://www.senat.fr/rap/l16-140-31/l16-140-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "themes": [
+    "Budget et finances publiques"
+   ]
+  },
+  {
+   "id": "senat:/rap/l17-108-31/l17-108-31.html",
+   "titre": "Projet de loi de finances pour 2018 : Action extérieure de l'État (rapport général n° 108, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2017-11-23",
+   "source": "https://www.senat.fr/rap/l17-108-31/l17-108-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "themes": [
+    "Budget et finances publiques"
+   ]
+  },
+  {
+   "id": "senat:/rap/l18-147-31/l18-147-31.html",
+   "titre": "Projet de loi de finances pour 2019 : Action extérieure de l'État (rapport général n° 147, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2018-11-22",
+   "source": "https://www.senat.fr/rap/l18-147-31/l18-147-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "themes": [
+    "Budget et finances publiques"
+   ]
+  },
+  {
+   "id": "senat:/rap/l19-140-31/l19-140-31.html",
+   "titre": "Projet de loi de finances pour 2020 : Action extérieure de l'État (rapport général n° 140, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2019-11-21",
+   "source": "https://www.senat.fr/rap/l19-140-31/l19-140-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "themes": [
+    "Budget et finances publiques"
+   ]
+  },
+  {
+   "id": "senat:/rap/l20-138-31/l20-138-31.html",
+   "titre": "Projet de loi de finances pour 2021 : Action extérieure de l'État (rapport général n° 138, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2020-11-19",
+   "source": "https://www.senat.fr/rap/l20-138-31/l20-138-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "themes": [
+    "Budget et finances publiques"
+   ]
+  },
+  {
+   "id": "senat:/rap/l21-163-31/l21-163-31.html",
+   "titre": "Projet de loi de finances pour 2022 : Action extérieure de l'État (rapport général n° 163, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2021-11-18",
+   "source": "https://www.senat.fr/rap/l21-163-31/l21-163-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "themes": [
+    "Budget et finances publiques"
+   ]
+  },
+  {
+   "id": "senat:/rap/l22-115-31/l22-115-31.html",
+   "titre": "Projet de loi de finances pour 2023 : Action extérieure de l'État (rapport général n° 115, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2022-11-17",
+   "source": "https://www.senat.fr/rap/l22-115-31/l22-115-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "themes": [
+    "Budget et finances publiques"
+   ]
+  },
+  {
+   "id": "senat:/rap/l23-128-31/l23-128-31.html",
+   "titre": "Projet de loi de finances pour 2024 : Action extérieure de l'État (rapport général n° 128, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2023-11-23",
+   "source": "https://www.senat.fr/rap/l23-128-31/l23-128-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "themes": [
+    "Budget et finances publiques"
+   ]
+  },
+  {
+   "id": "senat:/rap/l24-144-31/l24-144-31.html",
+   "titre": "Projet de loi de finances pour 2025 : Action extérieure de l'État (rapport général n° 144, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2024-11-21",
+   "source": "https://www.senat.fr/rap/l24-144-31/l24-144-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "themes": [
+    "Budget et finances publiques"
+   ]
+  },
+  {
+   "id": "senat:/rap/l25-139-31/l25-139-31.html",
+   "titre": "Projet de loi de finances pour 2026 : Action extérieure de l'État (rapport général n° 139, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2025-11-24",
+   "source": "https://www.senat.fr/rap/l25-139-31/l25-139-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "themes": [
+    "Budget et finances publiques"
+   ]
+  },
+  {
+   "id": "meae:bourses-scolaires-demande",
+   "titre": "Demander une bourse scolaire",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-12-23",
+   "source": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/famille-scolarite/scolarite-en-francais/demander-une-bourse-scolaire",
+   "resume": "Conditions, dépôt du dossier et décision. Page consultée le 23 décembre 2026 ; la date est celle de la consultation."
+  },
+  {
+   "id": "meae:stafe-campagne-2027",
+   "titre": "Dispositif de soutien au tissu associatif des Français à l'étranger (STAFE) : campagne 2027",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-12-03",
+   "source": "https://www.diplomatie.gouv.fr/fr/dispositif-de-soutien-au-tissu-associatif-des-francais-a-l-etranger-stafe",
+   "resume": "Conditions d'éligibilité, plafonds et calendrier."
+  },
+  {
+   "id": "meae:que-font-les-consulats",
+   "titre": "Que font les consulats pour vous ?",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-09-30",
+   "source": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/role-des-services-consulaires/que-font-les-consulats-pour-vous",
+   "resume": "Missions, réseau et chiffres d'activité des consulats."
+  },
+  {
+   "id": "meae:fiscalite",
+   "titre": "Fiscalité des Français de l'étranger",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-12-23",
+   "source": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/vie-administrative-et-elections/fiscalite",
+   "resume": "Résidence fiscale, départ de France et déclarations. Page consultée le 23 décembre 2026 ; la date est celle de la consultation."
+  },
+  {
+   "id": "meae:aah-aeh",
+   "titre": "Demander l'allocation aux adultes handicapés ou aux enfants handicapés",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-12-23",
+   "source": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/sante-handicap-et-protection-sociale/demander-l-allocation-aux-adultes-handicapes-aah-ou-aux-enfants-handicapes-aeh",
+   "resume": "Conditions des allocations consulaires. Page consultée le 23 décembre 2026 ; la date est celle de la consultation."
+  },
+  {
+   "id": "meae:handicap-expatriation",
+   "titre": "Handicap et expatriation",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-12-23",
+   "source": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/sante-handicap-et-protection-sociale/handicap-et-expatriation",
+   "resume": "Prestations, scolarité et accompagnement à l'étranger. Page consultée le 23 décembre 2026 ; la date est celle de la consultation."
+  },
+  {
+   "id": "cfe:categorie-aidee",
+   "titre": "Catégorie aidée : cotisation réduite sous condition de ressources",
+   "institution": "CFE",
+   "type": "Page d'information",
+   "date": "2026-12-23",
+   "source": "https://www.cfe.fr/categorie-aidee",
+   "resume": "Conditions, montant et dépôt de la demande au consulat. Page consultée le 23 décembre 2026 ; la date est celle de la consultation."
+  }
+ ]
+}

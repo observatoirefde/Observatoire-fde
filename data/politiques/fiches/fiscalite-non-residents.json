@@ -1,0 +1,456 @@
+{
+ "id": "fiscalite-non-residents",
+ "titre": "Fiscalité des non-résidents",
+ "thematique": "fiscalite-droits-economiques",
+ "nature": "Règles fiscales",
+ "resume": "Impôts dus en France par les personnes qui vivent à l'étranger et gardent des revenus ou des biens français. Une direction spécialisée les gère.",
+ "verifie_le": "2026-12-23",
+ "institutions": [
+  "Direction des impôts des non-résidents",
+  "Ministères économiques et financiers",
+  "Parlement"
+ ],
+ "publics": [
+  "Contribuables",
+  "Propriétaires en France",
+  "Retraités"
+ ],
+ "chiffres": [
+  {
+   "valeur": "903,4 M€",
+   "libelle": "d'impôt sur le revenu des non-résidents",
+   "date": "2024",
+   "source": "afe:43eafe rapport commission des finances"
+  },
+  {
+   "valeur": "300 000",
+   "libelle": "déclarations environ",
+   "date": "campagne 2025",
+   "source": "afe:rapport 44 session"
+  },
+  {
+   "valeur": "22 %",
+   "libelle": "de déclarations à retraiter, contre 2 % en France",
+   "date": "2025",
+   "source": "afe:rapport 44 session"
+  }
+ ],
+ "sections": {
+  "presentation": [
+   {
+    "texte": "Une personne dont le domicile fiscal est hors de France n'y est imposable que sur ses revenus de source française : loyers, pensions, salaires ou plus-values.",
+    "source": [
+     "legi:cgi-4-a",
+     "meae:fiscalite"
+    ]
+   },
+   {
+    "texte": "L'impôt sur ces revenus est calculé à un taux minimum de 20 %, puis de 30 % au-delà de la deuxième tranche du barème. Ces taux sont ramenés à 14,4 % et 20 % pour les revenus tirés des départements d'outre-mer.",
+    "source": "legi:cgi-197-a"
+   },
+   {
+    "texte": "La direction des impôts des non-résidents reçoit les déclarations et calcule l'impôt.",
+    "source": "afe:rapport 44 session"
+   },
+   {
+    "texte": "Une convention fiscale entre la France et le pays de résidence peut attribuer l'imposition à un seul État ou éviter une double imposition.",
+    "source": "meae:fiscalite"
+   }
+  ],
+  "objectifs": [
+   {
+    "texte": "Les règles déterminent quel État impose quel revenu et assurent la contribution des biens et revenus situés en France.",
+    "source": [
+     "legi:cgi-4-a",
+     "meae:fiscalite"
+    ]
+   }
+  ],
+  "historique": [
+   {
+    "date": "2018-12-28",
+    "type": "decision",
+    "texte": "La loi de finances pour 2019 modifie l'imposition minimale des non-résidents.",
+    "source": "legi:cgi-197-a"
+   },
+   {
+    "date": "2019",
+    "type": "mise_en_oeuvre",
+    "texte": "Les personnes affiliées à la sécurité sociale d'un pays européen sont exonérées de CSG et de CRDS sur leurs revenus du patrimoine.",
+    "source": "SN-1334623"
+   },
+   {
+    "date": "2025-10",
+    "type": "recommandation",
+    "texte": "L'AFE demande un simulateur d'impôt et une mise à jour annuelle des zones d'évacuation.",
+    "source": "afe:43e afe resolutions"
+   },
+   {
+    "date": "2026-03",
+    "type": "annonce",
+    "texte": "L'administration indique à l'AFE qu'un simulateur est en cours d'élaboration. Il portera d'abord sur les revenus fonciers.",
+    "source": "afe:rapport 44 session"
+   },
+   {
+    "date": "2026-11-04",
+    "type": "decision",
+    "texte": "Un avenant à la convention fiscale avec l'Argentine est publié.",
+    "source": "JORFTEXT000055053563"
+   },
+   {
+    "date": "2026-12-18",
+    "type": "decision",
+    "texte": "La loi autorisant l'approbation de l'avenant à la convention fiscale avec l'Inde est publiée.",
+    "source": "JORFTEXT000055279248"
+   }
+  ],
+  "gouvernance": [
+   {
+    "nom": "Direction des impôts des non-résidents",
+    "role": "Elle gère les déclarations, l'accueil et le recouvrement.",
+    "source": "afe:rapport 44 session"
+   },
+   {
+    "nom": "Ministères économiques et financiers",
+    "role": "Ils proposent les règles fiscales et répondent aux parlementaires.",
+    "source": "QANR5L17QE10871"
+   },
+   {
+    "nom": "Parlement",
+    "role": "Il vote l'impôt et autorise l'approbation des conventions fiscales.",
+    "source": "JORFTEXT000055279248"
+   }
+  ],
+  "cadre": [
+   {
+    "ref": "Code général des impôts, article 4 A",
+    "portee": "Imposition des non-résidents sur leurs seuls revenus de source française",
+    "source": "meae:fiscalite",
+    "texte_id": "legi:cgi-4-a"
+   },
+   {
+    "ref": "Code général des impôts, article 4 B",
+    "portee": "Définition du domicile fiscal",
+    "source": "meae:fiscalite",
+    "texte_id": "legi:cgi-4-b"
+   },
+   {
+    "ref": "Code général des impôts, article 164 B",
+    "portee": "Liste des revenus de source française",
+    "source": "meae:fiscalite",
+    "texte_id": "legi:cgi-164-b"
+   },
+   {
+    "ref": "Code général des impôts, article 197 A",
+    "portee": "Taux minimum d'imposition et option pour le taux moyen",
+    "source": "afe:rapport 44 session",
+    "texte_id": "legi:cgi-197-a"
+   },
+   {
+    "ref": "Code général des impôts, article 244 bis A",
+    "portee": "Plus-values immobilières des non-résidents",
+    "source": "meae:fiscalite",
+    "texte_id": "legi:cgi-244-bis-a"
+   },
+   {
+    "ref": "Code général des impôts, article 1414 A",
+    "portee": "Dégrèvement de taxe d'habitation, dont les logements de repli",
+    "source": "afe:43e afe resolutions",
+    "texte_id": "legi:cgi-1414-a"
+   }
+  ],
+  "beneficiaires": [
+   {
+    "texte": "Sont concernées les personnes sans foyer, séjour principal, activité principale ni centre d'intérêts économiques en France.",
+    "source": [
+     "legi:cgi-4-b",
+     "meae:fiscalite"
+    ]
+   },
+   {
+    "texte": "L'ancienne résidence principale en France peut être vendue sans impôt sur la plus-value. Le délai court jusqu'au 31 décembre de l'année qui suit le départ. Le nouveau pays de résidence doit être dans l'Union européenne ou avoir conclu certaines conventions avec la France. Le logement ne doit pas avoir été prêté ni loué.",
+    "source": "legi:cgi-244-bis-a"
+   },
+   {
+    "texte": "Les personnes rapatriées après un appel à quitter leur pays peuvent obtenir un dégrèvement de taxe d'habitation. Il porte sur leur ancien logement principal en France, l'année de leur retour. Un arrêté annuel fixe la liste des zones.",
+    "source": "legi:cgi-1414-a"
+   },
+   {
+    "texte": "Ces critères s'appliquent sous réserve de la convention fiscale conclue avec le pays de résidence.",
+    "source": "meae:fiscalite"
+   }
+  ],
+  "procedures": {
+   "etapes": [
+    {
+     "texte": "L'année du départ, le contribuable déclare ses revenus d'avant et d'après le départ. Le formulaire 2042-NR sert aux revenus de source française perçus après le départ.",
+     "source": "meae:fiscalite"
+    },
+    {
+     "texte": "La déclaration se fait en ligne ou auprès du service des impôts des particuliers non-résidents.",
+     "source": "meae:fiscalite"
+    },
+    {
+     "texte": "Un contribuable peut demander le taux moyen. Il doit justifier que l'impôt français calculé sur l'ensemble de ses revenus donnerait un taux inférieur au minimum.",
+     "source": "legi:cgi-197-a"
+    }
+   ],
+   "recours": [
+    {
+     "texte": "Une réclamation peut être adressée à l'administration fiscale. Une question écrite de novembre 2026 porte sur la longueur des délais de réponse.",
+     "source": "QANR5L17QE19880"
+    }
+   ]
+  },
+  "financement": [
+   {
+    "texte": "La fiscalité des non-résidents est une recette de l'État. Elle n'a pas de budget dédié.",
+    "source": "afe:43eafe rapport commission des finances"
+   }
+  ],
+  "budget": {
+   "textes": [
+    {
+     "texte": "L'impôt sur le revenu des non-résidents est passé de 796,5 M€ en 2022 à 903,4 M€ en 2024.",
+     "source": "afe:43eafe rapport commission des finances"
+    },
+    {
+     "texte": "Les recettes totales citées diffèrent : 1,3 Md€ dans une résolution de l'AFE d'octobre 2025, 1,4 Md€ lors de sa session de mars 2026.",
+     "source": [
+      "afe:43e afe resolutions",
+      "afe:rapport 44 session"
+     ]
+    },
+    {
+     "texte": "Coût de gestion de cet impôt : donnée non disponible."
+    }
+   ],
+   "series": [
+    "dinr-recettes"
+   ]
+  },
+  "indicateurs": {
+   "textes": [
+    {
+     "texte": "La direction spécialisée a dû reprendre 22 % des déclarations en 2025, contre 30 % en 2023.",
+     "source": "afe:rapport 44 session"
+    },
+    {
+     "texte": "Environ 63 000 déclarations sont encore envoyées sur papier.",
+     "source": "afe:rapport 44 session"
+    }
+   ],
+   "series": []
+  },
+  "limites": [
+   {
+    "texte": "Le contribuable doit comparer lui-même le taux minimum et le taux moyen. L'administration ne calcule pas le taux moyen à sa place.",
+    "source": "afe:43eafe rapport commission des finances"
+   },
+   {
+    "texte": "Le simulateur en préparation ne doit couvrir au début que les revenus fonciers.",
+    "source": "afe:rapport 44 session"
+   }
+  ],
+  "debats": [
+   {
+    "texte": "La CSG et la CRDS sont dues par les non-résidents hors Europe, au taux global de 17,2 %, sans droit à la sécurité sociale française. En Europe, seul un prélèvement de solidarité de 7,5 % s'applique.",
+    "source": "afe:rapport 44 session"
+   },
+   {
+    "texte": "Les non-résidents n'ont pas droit à la réduction d'impôt pour les dons. Plusieurs amendements visant à l'ouvrir ont été rejetés à l'automne 2026.",
+    "source": [
+     "SN-1341415",
+     "SN-1341420",
+     "SN-1339432"
+    ]
+   },
+   {
+    "texte": "Le statut du logement gardé en France est contesté, car il est imposé comme une résidence secondaire.",
+    "source": [
+     "QANR5L17QE10871",
+     "QANR5L17QE11158"
+    ]
+   }
+  ],
+  "positions": {
+   "liste": [
+    {
+     "acteur": "Évelyne Renaud-Garabedian",
+     "type": "parlementaire",
+     "qualite": "Sénatrice, Les Républicains",
+     "date": "2026-11-09",
+     "nature": "position",
+     "argument": "Les non-résidents paient la CSG et la CRDS sans relever de la sécurité sociale française.",
+     "proposition": "Exonérer les non-résidents.",
+     "source": "SN-1335594"
+    },
+    {
+     "acteur": "Bertrand Dupont",
+     "type": "parlementaire",
+     "qualite": "Sénateur, Les Républicains",
+     "date": "2026-11-09",
+     "nature": "position",
+     "argument": "L'exonération réservée à l'Europe crée une inégalité selon le pays de résidence.",
+     "proposition": "Étendre l'exonération.",
+     "source": "SN-1335595"
+    },
+    {
+     "acteur": "Yan Chantrel",
+     "type": "parlementaire",
+     "qualite": "Sénateur, groupe socialiste, écologiste et républicain",
+     "date": "2026-11-05",
+     "nature": "position",
+     "argument": "L'équité impose un même traitement des Français de l'étranger.",
+     "proposition": "Exonérer de CSG et de CRDS les non-résidents hors Europe.",
+     "source": "SN-1334623"
+    },
+    {
+     "acteur": "Caroline Yadan",
+     "type": "parlementaire",
+     "qualite": "Députée, Ensemble pour la République",
+     "date": "2026-10-16",
+     "nature": "position",
+     "argument": "Le lieu de résidence ne justifie pas une différence de prélèvements sociaux.",
+     "proposition": "Exonérer l'ensemble des non-résidents.",
+     "source": "AMANR5L17PO838901B3211P0D1N002457"
+    },
+    {
+     "acteur": "Anne Genetet",
+     "type": "parlementaire",
+     "qualite": "Députée, Ensemble pour la République",
+     "date": "2025-10-31",
+     "nature": "position",
+     "argument": "Les règles applicables aux non-résidents doivent être cohérentes et juridiquement sûres.",
+     "proposition": "Aligner leur exonération de CSG et de CRDS.",
+     "source": "AMANR5L17PO838901B1907P0D1N001398"
+    },
+    {
+     "acteur": "Jean-Luc Ruelle",
+     "type": "parlementaire",
+     "qualite": "Sénateur, Les Républicains",
+     "date": "2026-11-20",
+     "nature": "position",
+     "argument": "Les non-résidents imposés en France n'ont pas droit à la réduction d'impôt pour les dons.",
+     "proposition": "Ouvrir cette réduction et alléger les règles de vente d'un logement.",
+     "source": [
+      "SN-1341415",
+      "SN-1341416",
+      "SN-1341417"
+     ]
+    },
+    {
+     "acteur": "Mélanie Vogel",
+     "type": "parlementaire",
+     "qualite": "Sénatrice, groupe Écologiste, Solidarité et Territoires",
+     "date": "2026-11-05",
+     "nature": "position",
+     "argument": "Les retraités établis à l'étranger paient une cotisation maladie jugée injuste.",
+     "proposition": "Revoir cette cotisation.",
+     "source": "SN-1334468"
+    },
+    {
+     "acteur": "Assemblée des Français de l'étranger",
+     "type": "afe",
+     "qualite": "Commission des finances, résolution n° 2",
+     "date": "2025-10",
+     "nature": "recommandation",
+     "argument": "Les contribuables ne peuvent pas estimer simplement leur impôt.",
+     "proposition": "Créer un simulateur pour les non-résidents.",
+     "source": "afe:43e afe resolutions"
+    },
+    {
+     "acteur": "Assemblée des Français de l'étranger",
+     "type": "afe",
+     "qualite": "Commission des finances, résolution n° 4",
+     "date": "2025-10",
+     "nature": "recommandation",
+     "argument": "Les recettes fiscales des non-résidents dépassent largement les crédits qui leur sont consacrés.",
+     "proposition": "Affecter une part de ces recettes au programme 151.",
+     "source": "afe:43e afe resolutions"
+    },
+    {
+     "acteur": "Direction des impôts des non-résidents",
+     "type": "operateur",
+     "qualite": "Audition par l'AFE",
+     "date": "2026-03",
+     "nature": "position",
+     "argument": "Le simulateur portera d'abord sur les revenus fonciers, puis sur d'autres revenus.",
+     "source": "afe:rapport 44 session"
+    },
+    {
+     "acteur": "Gouvernement",
+     "type": "gouvernement",
+     "qualite": "Amendement au budget 2027",
+     "date": "2026-12-10",
+     "nature": "position",
+     "argument": "Le taux de CSG de 9,2 % sur les revenus immobiliers des non-résidents ne doit pas figurer dans un article propre.",
+     "proposition": "Supprimer l'article voté par le Sénat.",
+     "source": "an:plf-2027-amendement-1256"
+    }
+   ],
+   "convergences": [
+    {
+     "texte": "Des élus LR, socialistes et Ensemble pour la République demandent la fin de la CSG et de la CRDS pour les non-résidents hors Europe.",
+     "source": [
+      "SN-1335594",
+      "SN-1334623",
+      "AMANR5L17PO838901B3211P0D1N002457",
+      "SN-1274508"
+     ]
+    },
+    {
+     "texte": "L'AFE et l'administration soutiennent la création d'un simulateur.",
+     "source": [
+      "afe:43e afe resolutions",
+      "afe:rapport 44 session"
+     ]
+    }
+   ],
+   "divergences": [
+    {
+     "texte": "Le Gouvernement a écarté du budget 2027 la mesure votée par le Sénat sur la CSG des revenus immobiliers.",
+     "source": "an:plf-2027-amendement-1256"
+    }
+   ]
+  },
+  "reformes": {
+   "textes": [
+    {
+     "texte": "Aucune réforme d'ensemble n'est engagée. Le simulateur d'impôt n'a pas de date de mise en service publiée.",
+     "source": "afe:rapport 44 session"
+    }
+   ],
+   "chantiers": [
+    "fiscalite-non-residents",
+    "services-bancaires"
+   ]
+  }
+ },
+ "liens": [
+  "SN-1335444",
+  "SN-1274508",
+  "SN-1341422",
+  "AMANR5L17PO838901B3210P1D1N002597",
+  "senat:amendement-plf-2027-I-2130",
+  "QANR5L17QE20468",
+  "QANR5L17QE3939",
+  "QANR5L17QE8876",
+  "QANR5L17QE9255"
+ ],
+ "recherche": {
+  "motifs": [
+   "non-?residents?",
+   "doubles? impositions?",
+   "convention fiscale"
+  ],
+  "exclure": [],
+  "ecartes": [],
+  "actualiser_si": [
+   "^loi n.* de finances pour 2027"
+  ]
+ },
+ "a_verifier": [
+  "Total des recettes fiscales des non-résidents : 1,3 ou 1,4 Md€ selon les documents."
+ ]
+}

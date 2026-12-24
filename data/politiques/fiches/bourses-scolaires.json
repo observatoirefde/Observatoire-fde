@@ -1,0 +1,419 @@
+{
+ "id": "bourses-scolaires",
+ "titre": "Bourses scolaires",
+ "thematique": "enseignement-jeunesse",
+ "nature": "Aide financière sous condition de ressources",
+ "resume": "Aide de l'État aux familles françaises pour payer les frais de scolarité dans les établissements homologués. Le nombre de boursiers baisse depuis 2021.",
+ "verifie_le": "2026-12-23",
+ "institutions": [
+  "AEFE",
+  "MEAE",
+  "Consulats et conseils consulaires"
+ ],
+ "publics": [
+  "Élèves et familles",
+  "Personnes aux revenus modestes"
+ ],
+ "chiffres": [
+  {
+   "valeur": "18 578",
+   "libelle": "boursiers, soit 15,41 % des élèves français du réseau",
+   "date": "rentrée 2025",
+   "source": "afe:fae rapport gouvernement 2026"
+  },
+  {
+   "valeur": "103,6 M€",
+   "libelle": "dotation en loi de finances",
+   "date": "2026",
+   "source": "senat:/rap/l26-156-31/l26-156-31.html"
+  },
+  {
+   "valeur": "81,72 %",
+   "libelle": "des demandes satisfaites",
+   "date": "2025",
+   "source": "senat:/rap/l26-156-31/l26-156-31.html"
+  }
+ ],
+ "sections": {
+  "presentation": [
+   {
+    "texte": "L'État aide les familles françaises à payer les frais de scolarité dans les établissements homologués à l'étranger. L'aide dépend des ressources et du patrimoine.",
+    "source": "meae:bourses-scolaires-demande"
+   },
+   {
+    "texte": "La bourse couvre une part des frais, appelée quotité. En 2025, 44 % des boursiers avaient une quotité de 100 %.",
+    "source": "afe:fae rapport gouvernement 2026"
+   }
+  ],
+  "objectifs": [
+   {
+    "texte": "La bourse vise à permettre la scolarisation d'enfants français dont la famille ne peut pas payer l'intégralité des frais.",
+    "source": "meae:bourses-scolaires-demande"
+   },
+   {
+    "texte": "Le coût moyen d'une scolarité est passé de 4 730 € en 2015 à 6 157 € en 2025.",
+    "source": "senat:/rap/l26-156-31/l26-156-31.html"
+   }
+  ],
+  "historique": [
+   {
+    "date": "2012",
+    "type": "decision",
+    "texte": "La prise en charge des frais de scolarité des lycéens sans condition de ressources est supprimée.",
+    "source": "senat:/rap/l12-148-31/l12-148-31.html"
+   },
+   {
+    "date": "2019",
+    "type": "mise_en_oeuvre",
+    "texte": "Le quotient maximal, qui fixe le plafond de ressources, est porté à 23 000 €.",
+    "source": "afe:43e afe resolutions"
+   },
+   {
+    "date": "2020-07",
+    "type": "decision",
+    "texte": "La loi de finances rectificative ajoute 50 M€ pour les bourses pendant la crise sanitaire.",
+    "source": "senat:/rap/l20-138-31/l20-138-31.html"
+   },
+   {
+    "date": "2025-09-18",
+    "type": "etape",
+    "texte": "Un groupe de travail de la Commission nationale des bourses se réunit pour la première fois.",
+    "source": "afe:43e afe resolutions"
+   },
+   {
+    "date": "2026-07",
+    "type": "decision",
+    "texte": "L'administration confirme de nouveaux indices de parité de pouvoir d'achat, avec un plafonnement des variations.",
+    "source": "afe:resolutions afe 44"
+   },
+   {
+    "date": "2026-12-18",
+    "type": "etape",
+    "texte": "Le texte définitif du budget 2027 réduit le programme 151. Le montant réservé aux bourses n'est pas précisé.",
+    "source": [
+     "an:plf-2027-amendement-1939",
+     "an:plf-2027-texte-definitif"
+    ]
+   }
+  ],
+  "gouvernance": [
+   {
+    "nom": "AEFE",
+    "role": "Elle décide des bourses après l'avis de la Commission nationale des bourses.",
+    "source": "meae:bourses-scolaires-demande"
+   },
+   {
+    "nom": "Commission nationale des bourses",
+    "role": "Elle examine les propositions des postes en juin et en décembre.",
+    "source": "meae:bourses-scolaires-demande"
+   },
+   {
+    "nom": "Conseils consulaires des bourses",
+    "role": "Présidés par un conseiller des Français de l'étranger, ils donnent un avis sur chaque dossier.",
+    "source": "meae:bourses-scolaires-demande"
+   },
+   {
+    "nom": "Consulats",
+    "role": "Ils reçoivent et instruisent les demandes.",
+    "source": "meae:bourses-scolaires-demande"
+   }
+  ],
+  "cadre": [
+   {
+    "ref": "Code de l'éducation, articles D. 531-45 à D. 531-51",
+    "portee": "Conditions d'attribution, commissions et décision",
+    "source": "meae:bourses-scolaires-demande",
+    "texte_id": "legi:educ-d531-45"
+   },
+   {
+    "ref": "Instruction annuelle sur les bourses scolaires",
+    "portee": "Barème, seuils de patrimoine et calendrier de campagne",
+    "source": "afe:43e afe resolutions"
+   }
+  ],
+  "beneficiaires": [
+   {
+    "texte": "L'enfant doit être français, résider avec sa famille dans le pays de scolarisation et être inscrit au registre des Français établis hors de France. Le parent demandeur doit l'être aussi.",
+    "source": "meae:bourses-scolaires-demande"
+   },
+   {
+    "texte": "Il doit avoir au moins trois ans dans l'année civile et fréquenter un établissement homologué. Une dérogation existe si l'enseignement est français à 50 % au moins.",
+    "source": "meae:bourses-scolaires-demande"
+   },
+   {
+    "texte": "Le patrimoine compte : le seuil varie de 50 000 € à 100 000 € pour les biens mobiliers et de 150 000 € à 300 000 € pour l'immobilier.",
+    "source": "senat:/rap/l26-156-31/l26-156-31.html"
+   }
+  ],
+  "procedures": {
+   "etapes": [
+    {
+     "texte": "La demande se dépose chaque année au consulat ou sur le portail Scolaide.",
+     "source": "meae:bourses-scolaires-demande"
+    },
+    {
+     "texte": "Le conseil consulaire des bourses propose, la Commission nationale donne un avis, puis l'AEFE décide.",
+     "source": "meae:bourses-scolaires-demande"
+    }
+   ],
+   "recours": [
+    {
+     "texte": "Délais et formes de recours contre un refus : à vérifier auprès du consulat ou de l'AEFE."
+    }
+   ]
+  },
+  "financement": [
+   {
+    "texte": "Les bourses sont financées par l'État, sur l'action 2 du programme 151, et gérées par l'AEFE.",
+    "source": "senat:/rap/l26-156-31/l26-156-31.html"
+   }
+  ],
+  "budget": {
+   "textes": [
+    {
+     "texte": "La loi de finances pour 2025 prévoyait 109,5 M€. Après la réserve et un gel supplémentaire de 3 M€, 100,48 M€ étaient disponibles.",
+     "source": [
+      "senat:/rap/l25-139-31/l25-139-31.html",
+      "afe:fae rapport gouvernement 2026"
+     ]
+    },
+    {
+     "texte": "La dotation est de 103,6 M€ en 2026. Le projet de loi pour 2027 reconduisait ce montant.",
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    }
+   ],
+   "series": [
+    "bourses-dotation",
+    "p151-actions"
+   ]
+  },
+  "indicateurs": {
+   "textes": [
+    {
+     "texte": "Le nombre de bourses accordées est passé de 24 854 en 2021 à 18 771 en 2025.",
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    },
+    {
+     "texte": "L'Afrique hors Maghreb reçoit 37 % des crédits de la campagne 2025-2026, le Maghreb et l'Europe 14 % chacun.",
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "texte": "Dépense moyenne par boursier : environ 4 800 € pour la campagne nord 2025-2026, calcul de l'Observatoire (89,3 M€ pour 18 578 boursiers).",
+     "source": "afe:fae rapport gouvernement 2026"
+    }
+   ],
+   "series": [
+    "bourses-beneficiaires",
+    "bourses-pays"
+   ]
+  },
+  "limites": [
+   {
+    "texte": "Une étude menée auprès des consulats en mars 2026 classe les causes de la baisse. La concurrence d'autres écoles et l'amélioration des revenus des familles sont citées à 39 %, la hausse des frais à 35 %.",
+    "source": "senat:/rap/a26-158-2/a26-158-2.html"
+   },
+   {
+    "texte": "Le quotient maximal n'a pas changé depuis 2019 et le minimal depuis 2013, alors que les frais de scolarité ont augmenté.",
+    "source": [
+     "afe:43e afe resolutions",
+     "senat:/rap/l26-156-31/l26-156-31.html"
+    ]
+   }
+  ],
+  "debats": [
+   {
+    "texte": "Faut-il relever les plafonds ? L'AFE propose un quotient maximal de 28 000 € et minimal de 4 000 €. L'administration répond que la mesure coûterait 6 % de l'enveloppe et n'est pas réaliste.",
+    "source": "afe:43e afe resolutions"
+   },
+   {
+    "texte": "Le nouvel indice de parité de pouvoir d'achat augmente dans 12 circonscriptions, reste stable dans 13 et baisse ailleurs, de 4 points en moyenne.",
+    "source": "afe:resolutions afe 44"
+   }
+  ],
+  "positions": {
+   "liste": [
+    {
+     "acteur": "Gouvernement",
+     "type": "gouvernement",
+     "qualite": "Réponse à une résolution de l'AFE",
+     "date": "2026-07",
+     "nature": "decision",
+     "argument": "Les nouveaux indices reflètent mieux le coût de la vie. Leur effet est limité par un plafonnement.",
+     "proposition": "Limiter la variation annuelle de l'indice à dix points.",
+     "source": "afe:resolutions afe 44"
+    },
+    {
+     "acteur": "Nathalie Coggia",
+     "type": "parlementaire",
+     "qualite": "Députée, Ensemble pour la République",
+     "date": "2026-10-16",
+     "nature": "position",
+     "argument": "La reconduction de l'enveloppe revient à une baisse réelle.",
+     "proposition": "Indexer l'enveloppe des bourses sur l'inflation.",
+     "source": "AMANR5L17PO59048B3210P2D1N001127"
+    },
+    {
+     "acteur": "Benoît Larrouquis",
+     "type": "parlementaire",
+     "qualite": "Député, Ensemble pour la République",
+     "date": "2026-10-20",
+     "nature": "position",
+     "argument": "L'enveloppe des bourses doit être augmentée par un transfert depuis le programme 105.",
+     "proposition": "Ajouter 5 M€ aux bourses.",
+     "source": "AMANR5L17PO838901B3210P2D1N000556"
+    },
+    {
+     "acteur": "Hélène Conway-Mouret",
+     "type": "parlementaire",
+     "qualite": "Sénatrice, groupe socialiste, écologiste et républicain",
+     "date": "2026-11-30",
+     "nature": "position",
+     "argument": "Les crédits des bourses scolaires doivent être augmentés.",
+     "proposition": "Ajouter 5,8 M€ aux bourses.",
+     "source": "SN-1346352"
+    },
+    {
+     "acteur": "Mathilde Ollivier",
+     "type": "parlementaire",
+     "qualite": "Sénatrice, groupe Écologiste, Solidarité et Territoires",
+     "date": "2026-11-30",
+     "nature": "position",
+     "argument": "La hausse des frais de scolarité réduit l'aide réelle aux familles.",
+     "proposition": "Ajouter 7,3 M€ aux bourses.",
+     "source": "SN-1346401"
+    },
+    {
+     "acteur": "Marie-Ange Rousselot",
+     "type": "parlementaire",
+     "qualite": "Sénatrice, RDPI",
+     "date": "2026-11-30",
+     "nature": "position",
+     "argument": "L'enveloppe reconduite ne suit pas les prix.",
+     "proposition": "Indexer l'enveloppe sur l'inflation.",
+     "source": "SN-1346750"
+    },
+    {
+     "acteur": "Sophie Briante Guillemont",
+     "type": "parlementaire",
+     "qualite": "Sénatrice, RDSE",
+     "date": "2026-12-02",
+     "nature": "position",
+     "argument": "Le Parlement doit suivre le reste à charge des familles.",
+     "proposition": "Publier la quotité moyenne des bourses.",
+     "source": "SN-1347527"
+    },
+    {
+     "acteur": "Bertrand Dupont",
+     "type": "parlementaire",
+     "qualite": "Sénateur, Les Républicains",
+     "date": "2026-11-30",
+     "nature": "position",
+     "argument": "Le Parlement connaît mal l'accessibilité financière du réseau pour les familles françaises.",
+     "proposition": "Créer un indicateur d'accessibilité financière.",
+     "source": "SN-1346577"
+    },
+    {
+     "acteur": "Assemblée des Français de l'étranger",
+     "type": "afe",
+     "qualite": "Commission de l'enseignement",
+     "date": "2025-10",
+     "nature": "recommandation",
+     "argument": "Le barème ne correspond plus au coût de la vie.",
+     "proposition": "Porter les quotients à 28 000 € et 4 000 € et exclure la résidence principale du patrimoine.",
+     "source": "afe:43e afe resolutions"
+    },
+    {
+     "acteur": "Solidaires et Indépendants",
+     "type": "groupe",
+     "qualite": "Groupe de l'AFE",
+     "date": "2025-10",
+     "nature": "position",
+     "argument": "Les classes moyennes françaises sont largement exclues des bourses.",
+     "source": "afe:meae 43 session afe 13 17 octobre 2025 verbatim publie"
+    },
+    {
+     "acteur": "FSU, UNSA et CFDT",
+     "type": "syndicat",
+     "qualite": "Audition commune à l'AFE",
+     "date": "2025-10",
+     "nature": "position",
+     "argument": "La chute du nombre de boursiers réduit la mixité sociale des établissements.",
+     "source": "afe:meae 43 session afe 13 17 octobre 2025 verbatim publie"
+    },
+    {
+     "acteur": "Commission de la culture du Sénat",
+     "type": "evaluation",
+     "qualite": "Rapport d'information",
+     "date": "2026-07-01",
+     "nature": "recommandation",
+     "argument": "La gestion des bourses éloigne l'AEFE de son métier d'enseignement.",
+     "proposition": "Transférer la gestion des bourses au ministère et protéger les familles des hausses de frais pendant trois ans.",
+     "source": "senat:/rap/r25-829/r25-829.html"
+    }
+   ],
+   "convergences": [
+    {
+     "texte": "Des élus de groupes différents demandent d'indexer ou d'augmenter l'enveloppe.",
+     "source": [
+      "AMANR5L17PO59048B3210P2D1N001127",
+      "SN-1346352",
+      "SN-1346401",
+      "SN-1346750"
+     ]
+    },
+    {
+     "texte": "Le suivi du reste à charge des familles a été adopté par le Sénat, à l'initiative de deux groupes.",
+     "source": [
+      "SN-1347527",
+      "SN-1346577"
+     ]
+    }
+   ],
+   "divergences": [
+    {
+     "texte": "L'AFE veut relever les quotients. L'administration juge la mesure irréaliste à enveloppe constante.",
+     "source": "afe:43e afe resolutions"
+    }
+   ]
+  },
+  "reformes": {
+   "textes": [
+    {
+     "texte": "Les nouveaux indices s'appliquent à la campagne 2027 dans les pays de rythme sud, puis à la campagne 2027-2028 dans les pays de rythme nord.",
+     "source": "afe:resolutions afe 44"
+    }
+   ],
+   "chantiers": [
+    "bourses-scolaires",
+    "aefe-modele-gouvernance"
+   ]
+  }
+ },
+ "liens": [
+  "SN-1346402",
+  "SN-1347525",
+  "SN-1347526",
+  "SN-1346412",
+  "AMANR5L17PO59048B3210P2D1N002284",
+  "AMANR5L17PO838901B3210P2D1N000739",
+  "QANR5L17QE5755",
+  "QANR5L17QE3471",
+  "afe:bourses scolaires et aesh dfae aefe reponse de laefe"
+ ],
+ "recherche": {
+  "motifs": [
+   "bourses? scolaires?",
+   "\\bboursiers?\\b"
+  ],
+  "exclure": [
+   "\\bcrous\\b"
+  ],
+  "ecartes": [],
+  "actualiser_si": [
+   "^loi n.* de finances pour 2027"
+  ]
+ },
+ "a_verifier": [
+  "Voies et délais de recours contre un refus de bourse."
+ ]
+}

@@ -1,0 +1,476 @@
+{
+ "id": "aefe",
+ "titre": "Agence pour l'enseignement français à l'étranger",
+ "sigle": "AEFE",
+ "thematique": "enseignement-jeunesse",
+ "nature": "Établissement public",
+ "resume": "Établissement public qui anime 640 établissements scolaires dans 140 pays. Son financement et sa gouvernance font l'objet d'une réforme depuis décembre 2025.",
+ "verifie_le": "2026-12-23",
+ "institutions": [
+  "AEFE",
+  "MEAE",
+  "Ministère de l'éducation nationale"
+ ],
+ "publics": [
+  "Élèves et familles",
+  "Établissements scolaires",
+  "Personnels enseignants"
+ ],
+ "chiffres": [
+  {
+   "valeur": "640",
+   "libelle": "établissements homologués dans 140 pays",
+   "date": "rentrée 2026",
+   "source": "senat:/rap/l26-156-31/l26-156-31.html"
+  },
+  {
+   "valeur": "398,6 M€",
+   "libelle": "subvention de l'État en loi de finances",
+   "date": "2026",
+   "source": "senat:/rap/l26-156-31/l26-156-31.html"
+  },
+  {
+   "valeur": "120 735",
+   "libelle": "élèves français dans le réseau",
+   "date": "rentrée 2025",
+   "source": "afe:fae rapport gouvernement 2026"
+  }
+ ],
+ "sections": {
+  "presentation": [
+   {
+    "texte": "L'AEFE est un établissement public administratif, placé sous la tutelle du ministère de l'Europe et des affaires étrangères. Elle suit les établissements français à l'étranger homologués par l'éducation nationale.",
+    "source": "senat:/rap/r25-829/r25-829.html"
+   },
+   {
+    "texte": "À la rentrée 2026, le réseau compte 68 établissements en gestion directe, 158 établissements conventionnés et 414 partenaires.",
+    "source": "senat:/rap/l26-156-31/l26-156-31.html"
+   },
+   {
+    "texte": "Les établissements en gestion directe dépendent de l'agence. Les conventionnés ont signé un accord avec elle. Les partenaires sont autonomes et lui versent une contribution.",
+    "source": "senat:/rap/r25-829/r25-829.html"
+   }
+  ],
+  "objectifs": [
+   {
+    "texte": "Le réseau permet aux enfants français de suivre les programmes de l'éducation nationale hors de France.",
+    "source": "senat:/rap/r25-829/r25-829.html"
+   },
+   {
+    "texte": "Il accueille aussi des élèves étrangers. Les élèves français représentent environ 30 % de l'effectif.",
+    "source": "afe:fae rapport gouvernement 2026"
+   }
+  ],
+  "historique": [
+   {
+    "date": "1990-07-06",
+    "type": "decision",
+    "texte": "La loi n° 90-588 crée l'agence.",
+    "source": "senat:/rap/r25-829/r25-829.html"
+   },
+   {
+    "date": "2009",
+    "type": "decision",
+    "texte": "L'État transfère à l'agence le paiement des pensions civiles des personnels détachés et relève sa subvention de 120 M€.",
+    "source": "senat:/rap/r25-829/r25-829.html"
+   },
+   {
+    "date": "2018-03-20",
+    "type": "annonce",
+    "texte": "Le président de la République fixe l'objectif de doubler le nombre d'élèves, soit 700 000 en 2030.",
+    "source": "senat:/rap/r25-829/r25-829.html"
+   },
+   {
+    "date": "2022-02-28",
+    "type": "decision",
+    "texte": "La loi n° 2022-272 modifie la gouvernance de l'agence.",
+    "source": "senat:/rap/r25-829/r25-829.html"
+   },
+   {
+    "date": "2025-12-18",
+    "type": "decision",
+    "texte": "Le conseil d'administration crée une contribution des établissements aux pensions civiles : 35 % en 2026, 50 % en 2027.",
+    "source": "senat:/rap/r25-829/r25-829.html"
+   },
+   {
+    "date": "2026-07-01",
+    "type": "recommandation",
+    "texte": "La commission de la culture du Sénat publie son rapport d'information sur l'enseignement français à l'étranger.",
+    "source": "senat:/rap/r25-829/r25-829.html"
+   },
+   {
+    "date": "2026-12-18",
+    "type": "etape",
+    "texte": "Le texte définitif du budget 2027 réduit de 20 M€ le programme qui finance l'agence. La part de l'AEFE n'est pas précisée.",
+    "source": [
+     "an:plf-2027-amendement-1939",
+     "an:plf-2027-texte-definitif"
+    ]
+   }
+  ],
+  "gouvernance": [
+   {
+    "nom": "Ministère de l'Europe et des affaires étrangères",
+    "role": "Il exerce la tutelle et verse la subvention.",
+    "source": "meae:reforme-aefe-decembre-2025"
+   },
+   {
+    "nom": "Conseil d'administration",
+    "role": "Il réunit des représentants des ministères, des personnels et des usagers. Sa présidente a été nommée en décembre 2026.",
+    "source": [
+     "senat:/rap/r25-829/r25-829.html",
+     "JORFTEXT000055273513"
+    ]
+   },
+   {
+    "nom": "Direction générale",
+    "role": "Alexandre Morois dirige l'agence.",
+    "source": "afe:afe audition dg morois commission enseignement cr 24 novembre 2026"
+   },
+   {
+    "nom": "Ministère de l'éducation nationale",
+    "role": "Il homologue les établissements et détache les enseignants.",
+    "source": "senat:/rap/r25-829/r25-829.html"
+   }
+  ],
+  "cadre": [
+   {
+    "ref": "Code de l'éducation, articles L. 452-1 et suivants",
+    "portee": "Missions, organisation et ressources de l'agence",
+    "source": "senat:/rap/r25-829/r25-829.html",
+    "texte_id": "legi:educ-l452-1"
+   },
+   {
+    "ref": "Loi n° 90-588 du 6 juillet 1990",
+    "portee": "Création de l'agence",
+    "source": "senat:/rap/r25-829/r25-829.html"
+   },
+   {
+    "ref": "Loi n° 2022-272 du 28 février 2022",
+    "portee": "Gouvernance de l'agence et instituts régionaux de formation",
+    "source": "senat:/rap/r25-829/r25-829.html",
+    "texte_id": "JORFTEXT000045268755"
+   }
+  ],
+  "beneficiaires": [
+   {
+    "texte": "Le réseau scolarise plus de 400 000 élèves, dont environ 120 000 Français.",
+    "source": "meae:senat-vote-cfe-aefe-2026-05-21"
+   },
+   {
+    "texte": "L'inscription se fait auprès de chaque établissement, qui fixe ses frais de scolarité. Les familles françaises peuvent demander une bourse sous condition de ressources.",
+    "source": "meae:bourses-scolaires-demande"
+   }
+  ],
+  "procedures": {
+   "etapes": [
+    {
+     "texte": "Une famille s'adresse à l'établissement pour l'inscription et au consulat pour une demande de bourse.",
+     "source": "meae:bourses-scolaires-demande"
+    },
+    {
+     "texte": "Un établissement qui veut rejoindre le réseau demande l'homologation, accordée par l'éducation nationale.",
+     "source": "senat:/rap/r25-829/r25-829.html"
+    }
+   ],
+   "recours": [
+    {
+     "texte": "Voies de recours des familles contre une décision d'un établissement : elles dépendent du statut de l'établissement et restent à vérifier."
+    }
+   ]
+  },
+  "financement": [
+   {
+    "texte": "Les subventions de l'État représentent 47 % du budget de l'agence. Le reste vient surtout des frais de scolarité et des contributions des établissements.",
+    "source": "senat:/rap/r25-829/r25-829.html"
+   },
+   {
+    "texte": "Chaque établissement homologué verse une contribution de 6 % sur les droits de scolarité, soit 66,4 M€ en 2025.",
+    "source": "senat:/rap/r25-829/r25-829.html"
+   },
+   {
+    "texte": "L'agence ne peut pas emprunter à plus de douze mois. Une proposition de loi sénatoriale vise à lever cette interdiction.",
+    "source": [
+     "senat:/rap/l24-144-31/l24-144-31.html",
+     "SN-2026-174"
+    ]
+   }
+  ],
+  "budget": {
+   "textes": [
+    {
+     "texte": "La loi de finances initiale pour 2026 inscrit 398,6 M€. Après réserve et mouvements de gestion, la subvention versée est de 393,38 M€.",
+     "source": [
+      "senat:/rap/l26-156-31/l26-156-31.html",
+      "senat:/rap/r25-829/r25-829.html"
+     ]
+    },
+    {
+     "texte": "La contribution employeur aux pensions civiles atteint 195,04 M€ en 2026, contre 164,99 M€ en 2021. Son taux est passé de 78,28 % à 82,28 % en 2026.",
+     "source": "senat:/rap/r25-829/r25-829.html"
+    }
+   ],
+   "series": [
+    "aefe-subvention",
+    "p185"
+   ]
+  },
+  "indicateurs": {
+   "textes": [
+    {
+     "texte": "Le réseau comptait 612 établissements et plus de 400 000 élèves en 2025, contre 350 000 élèves en 2018.",
+     "source": [
+      "meae:senat-vote-cfe-aefe-2026-05-21",
+      "senat:/rap/r25-829/r25-829.html"
+     ]
+    },
+    {
+     "texte": "L'agence prévoyait fin 2025 un déficit budgétaire de 56,8 M€.",
+     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    },
+    {
+     "texte": "Dépense moyenne de l'État par élève : donnée non disponible dans une source officielle."
+    }
+   ],
+   "series": []
+  },
+  "limites": [
+   {
+    "texte": "Le Sénat relève un effet ciseaux : les charges de pension et de personnel augmentent plus vite que la subvention.",
+    "source": "senat:/rap/l26-156-31/l26-156-31.html"
+   },
+   {
+    "texte": "L'objectif de 700 000 élèves en 2030 n'est pas atteignable au rythme actuel. Les rapporteurs du Sénat recommandent de le suspendre.",
+    "source": "senat:/rap/r25-829/r25-829.html"
+   },
+   {
+    "texte": "Selon les syndicats d'enseignants, 112 postes étaient vacants à la rentrée 2025.",
+    "source": "senat:/rap/r25-829/r25-829.html"
+   }
+  ],
+  "debats": [
+   {
+    "texte": "Qui doit payer les pensions civiles ? L'agence a reporté une partie de cette charge sur les établissements. Les syndicats et la fédération de parents FAPEE demandent un transfert à l'éducation nationale.",
+    "source": [
+     "senat:/rap/r25-829/r25-829.html",
+     "afe:meae 43 session afe 13 17 octobre 2025 verbatim publie"
+    ]
+   },
+   {
+    "texte": "Le développement par des établissements partenaires est contesté. Des représentants entendus par le Sénat estiment que l'agence se met « au service du développement de sa concurrence ».",
+    "source": "senat:/rap/r25-829/r25-829.html"
+   }
+  ],
+  "positions": {
+   "liste": [
+    {
+     "acteur": "Ministère de l'Europe et des affaires étrangères",
+     "type": "gouvernement",
+     "qualite": "Communiqué",
+     "date": "2025-12-20",
+     "nature": "decision",
+     "argument": "Les services rendus par l'agence doivent être mieux rémunérés par les établissements et ses dépenses mieux maîtrisées.",
+     "proposition": "Réviser le statut des établissements, la gouvernance et le recrutement des enseignants.",
+     "source": "meae:reforme-aefe-decembre-2025"
+    },
+    {
+     "acteur": "Karim Ben Cheikh",
+     "type": "parlementaire",
+     "qualite": "Député, Écologiste et Social",
+     "date": "2026-10-20",
+     "nature": "position",
+     "argument": "Le projet de loi reconduit la subvention de l'année précédente, soit 398,64 M€.",
+     "proposition": "Augmenter la subvention pour charges de service public.",
+     "source": "AMANR5L17PO59048B3210P2D1N002450"
+    },
+    {
+     "acteur": "Yan Chantrel",
+     "type": "parlementaire",
+     "qualite": "Sénateur, groupe socialiste, écologiste et républicain",
+     "date": "2026-11-30",
+     "nature": "position",
+     "argument": "L'État doit augmenter sa subvention à l'agence.",
+     "proposition": "Ajouter 75 M€ à la subvention.",
+     "source": "SN-1346355"
+    },
+    {
+     "acteur": "Mathilde Ollivier",
+     "type": "parlementaire",
+     "qualite": "Sénatrice, groupe Écologiste, Solidarité et Territoires",
+     "date": "2026-11-30",
+     "nature": "position",
+     "argument": "L'État doit partager le coût des pensions civiles avec l'agence.",
+     "proposition": "Compenser la moitié du reste à charge des pensions.",
+     "source": "SN-1346400"
+    },
+    {
+     "acteur": "Sophie Briante Guillemont",
+     "type": "parlementaire",
+     "qualite": "Sénatrice, RDSE",
+     "date": "2026-11-13",
+     "nature": "position",
+     "argument": "L'agence doit pouvoir emprunter à long terme.",
+     "proposition": "Une proposition de loi lève l'interdiction actuelle.",
+     "source": "SN-2026-174"
+    },
+    {
+     "acteur": "Ronan Le Gleut",
+     "type": "parlementaire",
+     "qualite": "Sénateur, Les Républicains",
+     "date": "2026-12-02",
+     "nature": "position",
+     "argument": "Les crédits de la diplomatie culturelle doivent être relevés.",
+     "proposition": "Ajouter 13,9 M€ d'autorisations d'engagement au programme 185.",
+     "source": "SN-1347657"
+    },
+    {
+     "acteur": "Olivier Cadic",
+     "type": "parlementaire",
+     "qualite": "Sénateur, Union centriste, en commission",
+     "date": "2026-11-18",
+     "nature": "position",
+     "argument": "Les établissements en gestion directe créent une distorsion de concurrence avec les autres établissements.",
+     "source": "senat:/rap/a26-158-2/a26-158-2.html"
+    },
+    {
+     "acteur": "Indépendants, démocrates et progressistes",
+     "type": "groupe",
+     "qualite": "Groupe de l'AFE, intervention de Thierry Masson",
+     "date": "2025-10",
+     "nature": "position",
+     "argument": "Le transfert de la charge des pensions fragilise le réseau, surtout les établissements conventionnés.",
+     "proposition": "Associer l'AFE aux travaux sur l'avenir de l'agence.",
+     "source": "afe:meae 43 session afe 13 17 octobre 2025 verbatim publie"
+    },
+    {
+     "acteur": "Union des Républicains, des Centres et des Indépendants",
+     "type": "groupe",
+     "qualite": "Groupe de l'AFE, intervention d'Olivier Piton",
+     "date": "2025-10",
+     "nature": "position",
+     "argument": "La baisse de la dotation conduit à une hausse des frais de scolarité.",
+     "source": "afe:meae 43 session afe 13 17 octobre 2025 verbatim publie"
+    },
+    {
+     "acteur": "Commission de l'enseignement de l'AFE",
+     "type": "afe",
+     "qualite": "Rapport de la 44e session",
+     "date": "2026-03",
+     "nature": "recommandation",
+     "argument": "La contribution aux pensions met en difficulté les établissements en gestion directe.",
+     "proposition": "Un moratoire d'au moins un an sur cette contribution.",
+     "source": "afe:rapport ens mars 2026 03"
+    },
+    {
+     "acteur": "FAPEE",
+     "type": "association",
+     "qualite": "Fédération de parents d'élèves, audition à l'AFE",
+     "date": "2025-10",
+     "nature": "position",
+     "argument": "Les frais de scolarité doivent être contenus et les parents associés à la réforme.",
+     "proposition": "Une double tutelle avec l'éducation nationale, qui prendrait en charge les pensions civiles.",
+     "source": "afe:meae 43 session afe 13 17 octobre 2025 verbatim publie"
+    },
+    {
+     "acteur": "FSU, UNSA et CFDT",
+     "type": "syndicat",
+     "qualite": "Audition commune à l'AFE",
+     "date": "2025-10",
+     "nature": "position",
+     "argument": "L'extension du réseau a consommé des moyens sans gain proportionné d'élèves.",
+     "proposition": "Transférer les pensions civiles à l'éducation nationale et arrêter, ou suspendre, l'extension du réseau.",
+     "source": "afe:meae 43 session afe 13 17 octobre 2025 verbatim publie"
+    },
+    {
+     "acteur": "Commission de la culture du Sénat",
+     "type": "evaluation",
+     "qualite": "Rapport d'information",
+     "date": "2026-07-01",
+     "nature": "recommandation",
+     "argument": "Le réseau manque de visibilité budgétaire et l'agence cumule les rôles de régulateur et d'opérateur.",
+     "proposition": "Suspendre l'objectif de doublement, compenser la moitié du reste à charge des pensions et associer l'éducation nationale à la tutelle.",
+     "source": "senat:/rap/r25-829/r25-829.html"
+    }
+   ],
+   "convergences": [
+    {
+     "texte": "Syndicats, FAPEE et rapporteurs du Sénat veulent associer davantage l'éducation nationale.",
+     "source": [
+      "afe:meae 43 session afe 13 17 octobre 2025 verbatim publie",
+      "senat:/rap/r25-829/r25-829.html"
+     ]
+    },
+    {
+     "texte": "Syndicats et rapporteurs du Sénat demandent de suspendre l'objectif de doublement du nombre d'élèves.",
+     "source": [
+      "afe:meae 43 session afe 13 17 octobre 2025 verbatim publie",
+      "senat:/rap/r25-829/r25-829.html"
+     ]
+    }
+   ],
+   "divergences": [
+    {
+     "texte": "Le ministère demande aux établissements de payer davantage. Plusieurs parlementaires demandent à l'État de compenser les pensions.",
+     "source": [
+      "meae:reforme-aefe-decembre-2025",
+      "SN-1346400",
+      "SN-1347528"
+     ]
+    },
+    {
+     "texte": "Olivier Cadic critique les établissements en gestion directe. Les syndicats demandent de ne pas les réduire au profit des partenaires.",
+     "source": [
+      "senat:/rap/a26-158-2/a26-158-2.html",
+      "afe:meae 43 session afe 13 17 octobre 2025 verbatim publie"
+     ]
+    }
+   ]
+  },
+  "reformes": {
+   "textes": [
+    {
+     "texte": "L'agence prévoit de présenter ses propositions en février 2027, puis un nouveau cadre contractuel en janvier 2028. Ce calendrier reste prévisionnel.",
+     "source": "afe:afe audition dg morois commission enseignement cr 24 novembre 2026"
+    }
+   ],
+   "chantiers": [
+    "aefe-modele-gouvernance",
+    "cap-2030",
+    "aefe-mlf"
+   ]
+  }
+ },
+ "liens": [
+  "SN-1346413",
+  "SN-1346408",
+  "SN-1346356",
+  "SN-1347528",
+  "AMANR5L17PO59048B3210P2D1N002449",
+  "AMANR5L17PO59048B0324P2D1N000499",
+  "QANR5L17QOSD801",
+  "QANR5L17QG1090",
+  "QANR5L17QE12579",
+  "meae:mission-laique-francaise",
+  "JORFTEXT000055088972"
+ ],
+ "recherche": {
+  "motifs": [
+   "\\baefe\\b",
+   "agence pour l'enseignement francais a l'etranger",
+   "enseignement francais a l'etranger"
+  ],
+  "exclure": [
+   "bourses?",
+   "\\baesh\\b",
+   "handicap"
+  ],
+  "ecartes": [],
+  "actualiser_si": [
+   "^loi n.* de finances pour 2027"
+  ]
+ },
+ "a_verifier": [
+  "Montant de la subvention 2027 après la baisse de 20 M€ du programme 185.",
+  "Voies de recours des familles selon le statut de l'établissement."
+ ]
+}

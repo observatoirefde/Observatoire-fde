@@ -1,0 +1,2947 @@
+{
+ "note": "Produit par collecteur/politiques.mjs (workflow « Veille institutionnelle »). Ne pas modifier à la main : les fiches sont dans data/politiques/fiches/.",
+ "controle_le": "2026-12-24",
+ "fiches": {
+  "cfe": {
+   "etapes": {
+    "AMANR5L17PO59048B3210P2D1N002457": "Rejeté",
+    "SN-1346347": "Rejeté",
+    "SN-1346348": "Rejeté",
+    "SN-1346417": "Rejeté",
+    "SN-1346418": "Rejeté",
+    "SN-1347536": "Rejeté",
+    "SN-1346028": "Rejeté",
+    "SN-1335296": "Rejeté",
+    "SN-1346349": "Rejeté",
+    "SN-1338233": "Rejeté",
+    "SN-1334461": "Adopté",
+    "AMANR5L17PO59048B3210P2D1N002458": "Rejeté"
+   },
+   "suggestions": {
+    "amendements": {
+     "total": 38,
+     "ids": [
+      "SN-1347535",
+      "SN-1346419",
+      "SN-1339431",
+      "AMANR5L17PO838901B3434P0D1N000093",
+      "AMANR5L17PO59048B3434P0D1N000088",
+      "AMANR5L17PO838901B3211P0D1N000610",
+      "AMANR5L17PO838901B3211P0D1N000611",
+      "AMANR5L17PO838901B3211P0D1N000612",
+      "AMANR5L17PO420120B3211P0D1N000461",
+      "AMANR5L17PO420120B3211P0D1N000462",
+      "AMANR5L17PO420120B3211P0D1N000463",
+      "SN-1311415"
+     ]
+    }
+   },
+   "a_revoir": [],
+   "echues": [],
+   "introuvables": []
+  },
+  "aides-sociales-consulaires": {
+   "etapes": {
+    "AMANR5L17PO59048B3210P2D1N002456": "Adopté",
+    "AMANR5L17PO59048B3210P2D1N002463": "Adopté",
+    "SN-1346403": "Rejeté",
+    "SN-1283318": "Rejeté",
+    "AMANR5L17PO59048B3210P2D1N002762": "Rejeté"
+   },
+   "suggestions": {
+    "amendements": {
+     "total": 9,
+     "ids": [
+      "AMANR5L17PO838901B3210P2D1N003272",
+      "AMANR5L17PO838901B3210P2D1N001994",
+      "SN-1310872",
+      "AMANR5L17PO838901B1906P2D1N003467",
+      "AMANR5L17PO59048B1906P2D1N001855",
+      "AMANR5L17PO838901B0324P2D1N002302",
+      "AMANR5L17PO838901B0324P2D1N002317",
+      "AMANR5L17PO59048B0324P2D1N001252",
+      "AMANR5L17PO59048B0324P2D1N001755"
+     ]
+    }
+   },
+   "a_revoir": [],
+   "echues": [],
+   "introuvables": []
+  },
+  "oles": {
+   "etapes": {},
+   "suggestions": {},
+   "a_revoir": [],
+   "echues": [],
+   "introuvables": []
+  },
+  "aefe": {
+   "etapes": {
+    "SN-2026-174": "Première lecture (Sénat)|2026-11-13",
+    "AMANR5L17PO59048B3210P2D1N002450": "Adopté",
+    "SN-1346355": "Rejeté",
+    "SN-1346400": "Rejeté",
+    "SN-1347657": "Rejeté",
+    "SN-1347528": "Rejeté",
+    "SN-1346413": "Adopté",
+    "SN-1346408": "Rejeté",
+    "SN-1346356": "Rejeté",
+    "AMANR5L17PO59048B3210P2D1N002449": "Rejeté",
+    "AMANR5L17PO59048B0324P2D1N000499": "Non soutenu"
+   },
+   "suggestions": {
+    "jo": {
+     "total": 4,
+     "ids": [
+      "JORFTEXT000055333463",
+      "JORFTEXT000055087543",
+      "JORFTEXT000054988429",
+      "JORFTEXT000054909510"
+     ]
+    },
+    "dossiers": {
+     "total": 1,
+     "ids": [
+      "SN-2024-859"
+     ]
+    },
+    "amendements": {
+     "total": 74,
+     "ids": [
+      "AMANR5L17PO838901B3609P0D1N000589",
+      "AMANR5L17PO838901B3609P0D1N001380",
+      "SN-1347529",
+      "SN-1347530",
+      "SN-1346412",
+      "SN-1345505",
+      "AMANR5L17PO838901B3434P0D1N000092",
+      "AMANR5L17PO59048B3434P0D1N000087",
+      "AMANR5L17PO838901B3210P2D1N003255",
+      "AMANR5L17PO838901B3210P2D1N003278",
+      "AMANR5L17PO838901B3210P2D1N003292",
+      "AMANR5L17PO838901B3210P2D1N001908"
+     ]
+    },
+    "questions": {
+     "total": 2,
+     "ids": [
+      "QANR5L17QE17320",
+      "QANR5L17QE4517"
+     ]
+    }
+   },
+   "a_revoir": [],
+   "echues": [],
+   "introuvables": []
+  },
+  "bourses-scolaires": {
+   "etapes": {
+    "AMANR5L17PO59048B3210P2D1N001127": "Adopté",
+    "AMANR5L17PO838901B3210P2D1N000556": "Sans sort enregistré",
+    "SN-1346352": "Rejeté",
+    "SN-1346401": "Rejeté",
+    "SN-1346750": "Rejeté",
+    "SN-1347527": "Adopté",
+    "SN-1346577": "Adopté",
+    "SN-1346402": "Rejeté",
+    "SN-1347525": "Rejeté",
+    "SN-1347526": "Rejeté",
+    "SN-1346412": "Rejeté",
+    "AMANR5L17PO59048B3210P2D1N002284": "Tombé",
+    "AMANR5L17PO838901B3210P2D1N000739": "Sans sort enregistré"
+   },
+   "suggestions": {
+    "bibliotheque": {
+     "total": 1,
+     "ids": [
+      "afe:bourses scolaires et aesh dfae aefe reponse de la dfae"
+     ]
+    },
+    "amendements": {
+     "total": 16,
+     "ids": [
+      "AMANR5L17PO838901B3609P0D1N000587",
+      "AMANR5L17PO838901B3609P0D1N001390",
+      "AMANR5L17PO838901B3434P0D1N000093",
+      "AMANR5L17PO59048B3434P0D1N000088",
+      "AMANR5L17PO838901B3210P2D1N001986",
+      "SN-1311974",
+      "SN-1311411",
+      "SN-1311418",
+      "SN-1310645",
+      "AMANR5L17PO838901B1906P2D1N003198",
+      "AMANR5L17PO59048B1906P2D1N002079",
+      "SN-1284187"
+     ]
+    }
+   },
+   "a_revoir": [],
+   "echues": [],
+   "introuvables": []
+  },
+  "aesh": {
+   "etapes": {
+    "AMANR5L17PO59048B3210P2D1N002459": "Rejeté",
+    "SN-1346404": "Rejeté",
+    "SN-1347572": "Rejeté",
+    "AMANR5L17PO59048B3210P2D1N002460": "Adopté",
+    "SN-1310986": "Rejeté",
+    "SN-1294549": "Adopté",
+    "SN-2024-863": "Première lecture (Sénat)|2025-07-21"
+   },
+   "suggestions": {
+    "bibliotheque": {
+     "total": 1,
+     "ids": [
+      "afe:bourses scolaires et aesh dfae aefe reponse de la dfae"
+     ]
+    },
+    "amendements": {
+     "total": 12,
+     "ids": [
+      "AMANR5L17PO838901B3210P2D1N001224",
+      "AMANR5L17PO838901B2247P0D1N001584",
+      "AMANR5L17PO838901B2247P0D1N001729",
+      "AMANR5L17PO59048B2247P0D1N000781",
+      "AMANR5L17PO59048B2247P0D1N000787",
+      "AMANR5L17PO838901B1906P2D1N003457",
+      "AMANR5L17PO59048B1906P2D1N001849",
+      "SN-1283866",
+      "AMANR5L17PO838901B0324P2D1N002305",
+      "AMANR5L17PO838901B0324P2D1N002364",
+      "AMANR5L17PO59048B0324P2D1N002665",
+      "AMANR5L17PO59048B0324P2D1N001898"
+     ]
+    }
+   },
+   "a_revoir": [],
+   "echues": [],
+   "introuvables": []
+  },
+  "services-consulaires": {
+   "etapes": {
+    "AMANR5L17PO59048B3210P2D1N001507": "Adopté",
+    "SN-1347582": "Rejeté",
+    "SN-1346414": "Adopté",
+    "SN-1347964": "Rejeté",
+    "SN-1348390": "Adopté",
+    "SN-1347656": "Adopté",
+    "SN-1346345": "Adopté",
+    "SN-1348394": "Adopté",
+    "SN-2026-92": "Première lecture (Sénat)|2026-10-21"
+   },
+   "suggestions": {
+    "amendements": {
+     "total": 14,
+     "ids": [
+      "SN-1346995",
+      "SN-1346459",
+      "AMANR5L17PO838901B3210P2D1N003190",
+      "AMANR5L17PO838901B2247P0D1N002784",
+      "AMANR5L17PO59048B2247P0D1N001538",
+      "SN-1310647",
+      "SN-1310988",
+      "SN-1310994",
+      "AMANR5L17PO838901B1906P2D1N003129",
+      "SN-1283863",
+      "SN-1282946",
+      "SN-1283333"
+     ]
+    },
+    "questions": {
+     "total": 4,
+     "ids": [
+      "QANR5L17QE15033",
+      "QANR5L17QE12182",
+      "QANR5L17QE3517",
+      "QANR5L17QE1472"
+     ]
+    }
+   },
+   "a_revoir": [],
+   "echues": [],
+   "introuvables": []
+  },
+  "representation-institutionnelle": {
+   "etapes": {
+    "AMANR5L17PO59048B3210P2D1N002942": "Tombé",
+    "AMANR5L17PO838901B3210P2D1N003296": "Sans sort enregistré",
+    "AMANR5L17PO59051B0136P0D1N000309": "Rejeté",
+    "AMANR5L17PO838901B1906P2D1N000700": "Sans sort enregistré",
+    "DLR5L17N51327": "Renvoyée en commission|2025-01-21",
+    "SN-2024-316": "Première lecture (Sénat)|2025-02-06",
+    "DLR5L17N53274": "Renvoyée en commission|2025-12-02",
+    "AMANR5L17PO59048B1906P2D1N000413": "Adopté"
+   },
+   "suggestions": {
+    "amendements": {
+     "total": 7,
+     "ids": [
+      "SN-1331612",
+      "SN-1310580",
+      "AMANR5L17PO838901B1906P2D1N000701",
+      "SN-1297219",
+      "AMANR5L17PO838901B1906P2D1N000086",
+      "AMANR5L17PO838901B1906P2D1N000045",
+      "SN-1284199"
+     ]
+    },
+    "questions": {
+     "total": 3,
+     "ids": [
+      "QANR5L17QE20465",
+      "QANR5L17QE19740",
+      "QANR5L17QE1416"
+     ]
+    }
+   },
+   "a_revoir": [],
+   "echues": [],
+   "introuvables": []
+  },
+  "stafe": {
+   "etapes": {
+    "SN-1348389": "Adopté",
+    "SN-1348391": "Adopté",
+    "SN-1348392": "Adopté",
+    "SN-1348393": "Adopté",
+    "AMANR5L17PO59048B3210P2D1N002761": "Rejeté",
+    "SN-1346350": "Rejeté",
+    "AMANR5L17PO59048B3210P2D1N002285": "Rejeté",
+    "SN-1282940": "Rejeté"
+   },
+   "suggestions": {
+    "amendements": {
+     "total": 6,
+     "ids": [
+      "AMANR5L17PO838901B3210P2D1N001227",
+      "SN-1310653",
+      "AMANR5L17PO59047B1906P2D1N000020",
+      "AMANR5L17PO59048B1906P2D1N000148",
+      "AMANR5L17PO838901B1906P2D1N000049",
+      "SN-1283319"
+     ]
+    }
+   },
+   "a_revoir": [],
+   "echues": [],
+   "introuvables": []
+  },
+  "fiscalite-non-residents": {
+   "etapes": {
+    "SN-1334623": "Rejeté",
+    "SN-1341415": "Rejeté",
+    "SN-1341420": "Rejeté",
+    "SN-1339432": "Rejeté",
+    "SN-1335594": "Rejeté",
+    "SN-1335595": "Rejeté",
+    "AMANR5L17PO838901B3211P0D1N002457": "Rejeté",
+    "AMANR5L17PO838901B1907P0D1N001398": "Rejeté",
+    "SN-1341416": "Rejeté",
+    "SN-1341417": "Rejeté",
+    "SN-1334468": "Rejeté",
+    "SN-1274508": "Rejeté",
+    "SN-1335444": "Rejeté",
+    "SN-1341422": "Rejeté",
+    "AMANR5L17PO838901B3210P1D1N002597": "Rejeté"
+   },
+   "suggestions": {
+    "amendements": {
+     "total": 14,
+     "ids": [
+      "AMANR5L17PO420120B3211P0D1N001401",
+      "AMANR5L17PO59048B3210P1D1N000328",
+      "SN-1310650",
+      "AMANR5L17PO838901B1907P0D1N001274",
+      "AMANR5L17PO838901B1906P1D1N001801",
+      "SN-1283336",
+      "SN-1277507",
+      "SN-1277510",
+      "SN-1274504",
+      "SN-1274738",
+      "SN-1273199",
+      "AMANR5L17PO838901B0324P1D1N002799"
+     ]
+    },
+    "questions": {
+     "total": 1,
+     "ids": [
+      "QANR5L17QE20563"
+     ]
+    }
+   },
+   "a_revoir": [],
+   "echues": [],
+   "introuvables": []
+  },
+  "_rubrique": {
+   "etapes": {},
+   "suggestions": {},
+   "a_revoir": [],
+   "echues": [],
+   "introuvables": []
+  }
+ },
+ "references": {
+  "AMANR5L17PO420120B3211P0D1N000461": {
+   "famille": "amendements",
+   "titre": "Amendement n° AS461, article 14 (Projet de loi de financement de la sécurité sociale pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-08",
+   "etape": "Tombé",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO420120B3211P0D1N000461"
+  },
+  "AMANR5L17PO420120B3211P0D1N000462": {
+   "famille": "amendements",
+   "titre": "Amendement n° AS462, article 14 (Projet de loi de financement de la sécurité sociale pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-08",
+   "etape": "Tombé",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO420120B3211P0D1N000462"
+  },
+  "AMANR5L17PO420120B3211P0D1N000463": {
+   "famille": "amendements",
+   "titre": "Amendement n° AS463, article 14 (Projet de loi de financement de la sécurité sociale pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-08",
+   "etape": "Tombé",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO420120B3211P0D1N000463"
+  },
+  "AMANR5L17PO420120B3211P0D1N001401": {
+   "famille": "amendements",
+   "titre": "Amendement n° AS1401, article 5 (Projet de loi de financement de la sécurité sociale pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Caroline Yadan",
+   "date": "2026-10-08",
+   "etape": "Non soutenu",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO420120B3211P0D1N001401"
+  },
+  "AMANR5L17PO59047B1906P2D1N000020": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-AE20, ARTICLE 66 (Projet de loi de finances pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Amélia Lakrafi",
+   "date": "2025-10-24",
+   "etape": "Adopté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59047B1906P2D1N000020"
+  },
+  "AMANR5L17PO59048B0324P2D1N000499": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF499, article 59 (Projet de loi de finances pour 2025)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Frédéric Petit",
+   "date": "2024-10-23",
+   "etape": "Non soutenu",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B0324P2D1N000499"
+  },
+  "AMANR5L17PO59048B0324P2D1N001252": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF1252, article 59 (Projet de loi de finances pour 2025)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2024-10-24",
+   "etape": "Adopté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B0324P2D1N001252"
+  },
+  "AMANR5L17PO59048B0324P2D1N001755": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF1755, ÉTAT B (Projet de loi de finances pour 2025)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2024-10-24",
+   "etape": "Adopté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B0324P2D1N001755"
+  },
+  "AMANR5L17PO59048B0324P2D1N001898": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF1898, ÉTAT B (Projet de loi de finances pour 2025)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2024-10-24",
+   "etape": "Tombé",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B0324P2D1N001898"
+  },
+  "AMANR5L17PO59048B0324P2D1N002665": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF2665, ÉTAT B (Projet de loi de finances pour 2025)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2024-10-30",
+   "etape": "Adopté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B0324P2D1N002665"
+  },
+  "AMANR5L17PO59048B1906P2D1N000148": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF148, ARTICLE 66 (Projet de loi de finances pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Amélia Lakrafi",
+   "date": "2025-10-24",
+   "etape": "Adopté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B1906P2D1N000148"
+  },
+  "AMANR5L17PO59048B1906P2D1N000413": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF413, ARTICLE 66 (Projet de loi de finances pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Amélia Lakrafi",
+   "date": "2025-10-29",
+   "etape": "Adopté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B1906P2D1N000413"
+  },
+  "AMANR5L17PO59048B1906P2D1N001849": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF1849, ETAT B (Projet de loi de finances pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2025-11-03",
+   "etape": "Adopté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B1906P2D1N001849"
+  },
+  "AMANR5L17PO59048B1906P2D1N001855": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF1855, ARTICLE 66 (Projet de loi de finances pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2025-11-03",
+   "etape": "Adopté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B1906P2D1N001855"
+  },
+  "AMANR5L17PO59048B1906P2D1N002079": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF2079, ETAT B (Projet de loi de finances pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Caroline Yadan",
+   "date": "2025-11-03",
+   "etape": "Tombé",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B1906P2D1N002079"
+  },
+  "AMANR5L17PO59048B2247P0D1N000781": {
+   "famille": "amendements",
+   "titre": "Amendement n° CF781, ÉTAT B (Projet de loi de finances pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-01-06",
+   "etape": "Adopté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B2247P0D1N000781"
+  },
+  "AMANR5L17PO59048B2247P0D1N000787": {
+   "famille": "amendements",
+   "titre": "Amendement n° CF787, ÉTAT B (Projet de loi de finances pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-01-06",
+   "etape": "Tombé",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B2247P0D1N000787"
+  },
+  "AMANR5L17PO59048B2247P0D1N001538": {
+   "famille": "amendements",
+   "titre": "Amendement n° CF1538, ÉTAT B (Projet de loi de finances pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-01-06",
+   "etape": "Adopté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B2247P0D1N001538"
+  },
+  "AMANR5L17PO59048B3210P1D1N000328": {
+   "famille": "amendements",
+   "titre": "Amendement n° I-CF328, article 3 (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Caroline Yadan",
+   "date": "2026-10-02",
+   "etape": "Non soutenu",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P1D1N000328"
+  },
+  "AMANR5L17PO59048B3210P2D1N001127": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF1127, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Nathalie Coggia",
+   "date": "2026-10-16",
+   "etape": "Adopté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N001127"
+  },
+  "AMANR5L17PO59048B3210P2D1N001507": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF1507, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-16",
+   "etape": "Adopté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N001507"
+  },
+  "AMANR5L17PO59048B3210P2D1N002284": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF2284, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Caroline Yadan",
+   "date": "2026-10-16",
+   "etape": "Tombé",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002284"
+  },
+  "AMANR5L17PO59048B3210P2D1N002285": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF2285, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Caroline Yadan",
+   "date": "2026-10-16",
+   "etape": "Rejeté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002285"
+  },
+  "AMANR5L17PO59048B3210P2D1N002449": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF2449, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-20",
+   "etape": "Rejeté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002449"
+  },
+  "AMANR5L17PO59048B3210P2D1N002450": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF2450, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-20",
+   "etape": "Adopté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002450"
+  },
+  "AMANR5L17PO59048B3210P2D1N002456": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF2456, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-20",
+   "etape": "Adopté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002456"
+  },
+  "AMANR5L17PO59048B3210P2D1N002457": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF2457, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-20",
+   "etape": "Rejeté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002457"
+  },
+  "AMANR5L17PO59048B3210P2D1N002458": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF2458, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-20",
+   "etape": "Rejeté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002458"
+  },
+  "AMANR5L17PO59048B3210P2D1N002459": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF2459, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-20",
+   "etape": "Rejeté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002459"
+  },
+  "AMANR5L17PO59048B3210P2D1N002460": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF2460, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-20",
+   "etape": "Adopté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002460"
+  },
+  "AMANR5L17PO59048B3210P2D1N002463": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF2463, article 75 (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-20",
+   "etape": "Adopté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002463"
+  },
+  "AMANR5L17PO59048B3210P2D1N002761": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF2761, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-22",
+   "etape": "Rejeté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002761"
+  },
+  "AMANR5L17PO59048B3210P2D1N002762": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF2762, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-22",
+   "etape": "Rejeté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002762"
+  },
+  "AMANR5L17PO59048B3210P2D1N002942": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-CF2942, article 76 (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Caroline Yadan",
+   "date": "2026-10-22",
+   "etape": "Tombé",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002942"
+  },
+  "AMANR5L17PO59048B3434P0D1N000087": {
+   "famille": "amendements",
+   "titre": "Amendement n° CF87, ETAT B (Projet de loi de finances de fin de gestion pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-11-06",
+   "etape": "Rejeté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3434P0D1N000087"
+  },
+  "AMANR5L17PO59048B3434P0D1N000088": {
+   "famille": "amendements",
+   "titre": "Amendement n° CF88, ETAT B (Projet de loi de finances de fin de gestion pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-11-06",
+   "etape": "Rejeté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3434P0D1N000088"
+  },
+  "AMANR5L17PO59051B0136P0D1N000309": {
+   "famille": "amendements",
+   "titre": "Amendement n° CL309, portant création d’un statut de l’élu local, (Proposition de loi portant création d'un statut de l'élu local)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Amélia Lakrafi",
+   "date": "2025-06-13",
+   "etape": "Rejeté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59051B0136P0D1N000309"
+  },
+  "AMANR5L17PO838901B0324P1D1N002799": {
+   "famille": "amendements",
+   "titre": "Amendement n° I-2799, article 3 (Projet de loi de finances pour 2025)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2024-10-19",
+   "etape": "Rejeté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B0324P1D1N002799"
+  },
+  "AMANR5L17PO838901B0324P2D1N002302": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-2302, ÉTAT B (Projet de loi de finances pour 2025)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2024-11-06",
+   "etape": "Retiré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B0324P2D1N002302"
+  },
+  "AMANR5L17PO838901B0324P2D1N002305": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-2305, ÉTAT B (Projet de loi de finances pour 2025)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2024-11-06",
+   "etape": "Retiré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B0324P2D1N002305"
+  },
+  "AMANR5L17PO838901B0324P2D1N002317": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-2317, article 59 (Projet de loi de finances pour 2025)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2024-11-06",
+   "etape": "Retiré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B0324P2D1N002317"
+  },
+  "AMANR5L17PO838901B0324P2D1N002364": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-2364, ÉTAT B (Projet de loi de finances pour 2025)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2024-11-06",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B0324P2D1N002364"
+  },
+  "AMANR5L17PO838901B1906P1D1N001801": {
+   "famille": "amendements",
+   "titre": "Amendement n° I-1801, ARTICLE 9 (Projet de loi de finances pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Caroline Yadan",
+   "date": "2025-10-21",
+   "etape": "Adopté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B1906P1D1N001801"
+  },
+  "AMANR5L17PO838901B1906P2D1N000045": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-45, ARTICLE 65 (Projet de loi de finances pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Amélia Lakrafi",
+   "date": "2025-10-24",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B1906P2D1N000045"
+  },
+  "AMANR5L17PO838901B1906P2D1N000049": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-49, ARTICLE 65 (Projet de loi de finances pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Amélia Lakrafi",
+   "date": "2025-10-24",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B1906P2D1N000049"
+  },
+  "AMANR5L17PO838901B1906P2D1N000086": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-86, ARTICLE 65 (Projet de loi de finances pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Amélia Lakrafi",
+   "date": "2025-10-29",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B1906P2D1N000086"
+  },
+  "AMANR5L17PO838901B1906P2D1N000700": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-700, ARTICLE 65 (Projet de loi de finances pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Vincent Caure",
+   "date": "2025-11-07",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B1906P2D1N000700"
+  },
+  "AMANR5L17PO838901B1906P2D1N000701": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-701, ARTICLE 65 (Projet de loi de finances pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Vincent Caure",
+   "date": "2025-11-07",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B1906P2D1N000701"
+  },
+  "AMANR5L17PO838901B1906P2D1N003129": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-3129, ETAT B (Projet de loi de finances pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2025-11-19",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B1906P2D1N003129"
+  },
+  "AMANR5L17PO838901B1906P2D1N003198": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-3198, ETAT B (Projet de loi de finances pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Caroline Yadan",
+   "date": "2025-11-19",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B1906P2D1N003198"
+  },
+  "AMANR5L17PO838901B1906P2D1N003457": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-3457, ETAT B (Projet de loi de finances pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2025-11-20",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B1906P2D1N003457"
+  },
+  "AMANR5L17PO838901B1906P2D1N003467": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-3467, ARTICLE 66 (Projet de loi de finances pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2025-11-20",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B1906P2D1N003467"
+  },
+  "AMANR5L17PO838901B1907P0D1N001274": {
+   "famille": "amendements",
+   "titre": "Amendement n° 1274, article 6 (Projet de loi de financement de la sécurité sociale pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Caroline Yadan",
+   "date": "2025-10-30",
+   "etape": "Rejeté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B1907P0D1N001274"
+  },
+  "AMANR5L17PO838901B1907P0D1N001398": {
+   "famille": "amendements",
+   "titre": "Amendement n° 1398, article 6 (Projet de loi de financement de la sécurité sociale pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Anne Genetet",
+   "date": "2025-10-31",
+   "etape": "Rejeté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B1907P0D1N001398"
+  },
+  "AMANR5L17PO838901B2247P0D1N001584": {
+   "famille": "amendements",
+   "titre": "Amendement n° 1584, ÉTAT B (Projet de loi de finances pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-01-09",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B2247P0D1N001584"
+  },
+  "AMANR5L17PO838901B2247P0D1N001729": {
+   "famille": "amendements",
+   "titre": "Amendement n° 1729, ÉTAT B (Projet de loi de finances pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-01-09",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B2247P0D1N001729"
+  },
+  "AMANR5L17PO838901B2247P0D1N002784": {
+   "famille": "amendements",
+   "titre": "Amendement n° 2784, ÉTAT B (Projet de loi de finances pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-01-10",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B2247P0D1N002784"
+  },
+  "AMANR5L17PO838901B3210P1D1N002597": {
+   "famille": "amendements",
+   "titre": "Amendement n° I-2597, article 3 (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Caroline Yadan",
+   "date": "2026-10-09",
+   "etape": "Rejeté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P1D1N002597"
+  },
+  "AMANR5L17PO838901B3210P2D1N000556": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-556, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Benoît Larrouquis",
+   "date": "2026-10-20",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N000556"
+  },
+  "AMANR5L17PO838901B3210P2D1N000739": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-739, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Nathalie Coggia",
+   "date": "2026-10-22",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N000739"
+  },
+  "AMANR5L17PO838901B3210P2D1N001224": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1224, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-28",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N001224"
+  },
+  "AMANR5L17PO838901B3210P2D1N001227": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1227, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-28",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N001227"
+  },
+  "AMANR5L17PO838901B3210P2D1N001908": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1908, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-30",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N001908"
+  },
+  "AMANR5L17PO838901B3210P2D1N001986": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1986, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-30",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N001986"
+  },
+  "AMANR5L17PO838901B3210P2D1N001994": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1994, article 75 (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-30",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N001994"
+  },
+  "AMANR5L17PO838901B3210P2D1N003190": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-3190, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-11-04",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N003190"
+  },
+  "AMANR5L17PO838901B3210P2D1N003255": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-3255, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-11-04",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N003255"
+  },
+  "AMANR5L17PO838901B3210P2D1N003272": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-3272, article 75 (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-11-04",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N003272"
+  },
+  "AMANR5L17PO838901B3210P2D1N003278": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-3278, ETAT G (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-11-04",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N003278"
+  },
+  "AMANR5L17PO838901B3210P2D1N003292": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-3292, ETAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-11-04",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N003292"
+  },
+  "AMANR5L17PO838901B3210P2D1N003296": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-3296, article 76 (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-11-04",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N003296"
+  },
+  "AMANR5L17PO838901B3211P0D1N000610": {
+   "famille": "amendements",
+   "titre": "Amendement n° 610, article 14 (Projet de loi de financement de la sécurité sociale pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-15",
+   "etape": "Rejeté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3211P0D1N000610"
+  },
+  "AMANR5L17PO838901B3211P0D1N000611": {
+   "famille": "amendements",
+   "titre": "Amendement n° 611, article 14 (Projet de loi de financement de la sécurité sociale pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-15",
+   "etape": "Rejeté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3211P0D1N000611"
+  },
+  "AMANR5L17PO838901B3211P0D1N000612": {
+   "famille": "amendements",
+   "titre": "Amendement n° 612, article 14 (Projet de loi de financement de la sécurité sociale pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-10-15",
+   "etape": "Rejeté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3211P0D1N000612"
+  },
+  "AMANR5L17PO838901B3211P0D1N002457": {
+   "famille": "amendements",
+   "titre": "Amendement n° 2457, article 5 (Projet de loi de financement de la sécurité sociale pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Caroline Yadan",
+   "date": "2026-10-16",
+   "etape": "Rejeté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3211P0D1N002457"
+  },
+  "AMANR5L17PO838901B3434P0D1N000092": {
+   "famille": "amendements",
+   "titre": "Amendement n° 92, ETAT B (Projet de loi de finances de fin de gestion pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-11-09",
+   "etape": "Adopté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3434P0D1N000092"
+  },
+  "AMANR5L17PO838901B3434P0D1N000093": {
+   "famille": "amendements",
+   "titre": "Amendement n° 93, ETAT B (Projet de loi de finances de fin de gestion pour 2026)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-11-09",
+   "etape": "Rejeté",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3434P0D1N000093"
+  },
+  "AMANR5L17PO838901B3609P0D1N000587": {
+   "famille": "amendements",
+   "titre": "Amendement n° 587, ÉTAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Nathalie Coggia",
+   "date": "2026-12-10",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3609P0D1N000587"
+  },
+  "AMANR5L17PO838901B3609P0D1N000589": {
+   "famille": "amendements",
+   "titre": "Amendement n° 589, ÉTAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Nathalie Coggia",
+   "date": "2026-12-10",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3609P0D1N000589"
+  },
+  "AMANR5L17PO838901B3609P0D1N001380": {
+   "famille": "amendements",
+   "titre": "Amendement n° 1380, ÉTAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-12-10",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3609P0D1N001380"
+  },
+  "AMANR5L17PO838901B3609P0D1N001390": {
+   "famille": "amendements",
+   "titre": "Amendement n° 1390, ÉTAT B (Projet de loi de finances pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Karim Ben Cheikh",
+   "date": "2026-12-10",
+   "etape": "Sans sort enregistré",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3609P0D1N001390"
+  },
+  "DLR5L17N51327": {
+   "famille": "dossiers",
+   "titre": "Lever certains freins à la participation électorale",
+   "institution": "Assemblée nationale",
+   "type": "Proposition de loi",
+   "auteur": "Frédéric Petit",
+   "date": "2025-01-21",
+   "etape": "Renvoyée en commission",
+   "etape_le": "2025-01-21",
+   "clos": false,
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/lever_freins_participation_electorale_17"
+  },
+  "DLR5L17N53274": {
+   "famille": "dossiers",
+   "titre": "Supprimer l’envoi postal de la propagande électorale pour les élections législatives des Français établis hors de France",
+   "institution": "Assemblée nationale",
+   "type": "Proposition de loi",
+   "auteur": "Vincent Caure",
+   "date": "2025-12-02",
+   "etape": "Renvoyée en commission",
+   "etape_le": "2025-12-02",
+   "clos": false,
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/supprimer_envoi_postal_propagande_electorale_17e"
+  },
+  "JORFTEXT000054909510": {
+   "famille": "jo",
+   "titre": "Décret n° 2026-903 du 28 septembre 2026 modifiant le décret n° 2002-22 du 4 janvier 2002 relatif à la situation administrative et financière des personnels des établissements d'enseignement français à l'étranger",
+   "institution": "Journal officiel",
+   "type": "DECRET",
+   "date": "2026-09-29",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054909510"
+  },
+  "JORFTEXT000054988429": {
+   "famille": "jo",
+   "titre": "Arrêté du 13 octobre 2026 modifiant l'arrêté du 5 février 2008 pris en application du décret n° 2002-22 du 4 janvier 2002 relatif à la situation administrative et financière des personnels des établissements d'enseignement français à l'étranger",
+   "institution": "Journal officiel",
+   "type": "ARRETE",
+   "date": "2026-10-16",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054988429"
+  },
+  "JORFTEXT000055053563": {
+   "famille": "jo",
+   "titre": "Décret n° 2026-1024 du 2 novembre 2026 portant publication de l'avenant à la convention entre le Gouvernement de la République française et le Gouvernement de la République argentine du 4 avril 1979, en vue d'éviter les doubles impositions et de prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur la fortune (ensemble un protocole), signé à Buenos Aires le 6 décembre 2019 (1)",
+   "institution": "Journal officiel",
+   "type": "DECRET",
+   "date": "2026-11-04",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055053563"
+  },
+  "JORFTEXT000055087543": {
+   "famille": "jo",
+   "titre": "Arrêté du 5 novembre 2026 modifiant l'arrêté du 4 janvier 2002 fixant par pays et par groupe le montant de l'indemnité spécifique liée aux conditions de vie locale servie aux personnels résidents des établissements d'enseignement français à l'étranger",
+   "institution": "Journal officiel",
+   "type": "ARRETE",
+   "date": "2026-11-14",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055087543"
+  },
+  "JORFTEXT000055088972": {
+   "famille": "jo",
+   "titre": "Arrêté du 10 novembre 2026 portant nomination au conseil d'administration de l'Agence pour l'enseignement français à l'étranger",
+   "institution": "Journal officiel",
+   "type": "ARRETE",
+   "date": "2026-11-15",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055088972"
+  },
+  "JORFTEXT000055273513": {
+   "famille": "jo",
+   "titre": "Décret du 16 décembre 2026 portant nomination de la présidente du conseil d'administration de l'Agence pour l'enseignement français à l'étranger - Mme ENGEL (Laurence)",
+   "institution": "Journal officiel",
+   "type": "DECRET",
+   "date": "2026-12-17",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273513"
+  },
+  "JORFTEXT000055279248": {
+   "famille": "jo",
+   "titre": "LOI n° 2026-1194 du 17 décembre 2026 autorisant l'approbation de l'avenant à la convention entre le Gouvernement de la République française et le Gouvernement de la République de l'Inde du 29 septembre 1992 en vue d'éviter les doubles impositions et de prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur la fortune (1)",
+   "institution": "Journal officiel",
+   "type": "LOI",
+   "date": "2026-12-18",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279248"
+  },
+  "JORFTEXT000055333463": {
+   "famille": "jo",
+   "titre": "Arrêté du 23 décembre 2026 relatif au contingent annuel majoré d'autorisations d'absence des membres de la formation spécialisée en matière de santé, de sécurité et de conditions de travail de l'Agence pour l'enseignement français à l'étranger",
+   "institution": "Journal officiel",
+   "type": "ARRETE",
+   "date": "2026-12-24",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333463"
+  },
+  "QANR5L17QE10871": {
+   "famille": "questions",
+   "titre": "Statut des résidences des Français de l'étranger",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-11-03",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE10871"
+  },
+  "QANR5L17QE11158": {
+   "famille": "questions",
+   "titre": "Conditions d'exonération de la taxe d'habitation",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-09-29",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE11158"
+  },
+  "QANR5L17QE12182": {
+   "famille": "questions",
+   "titre": "Actes d'état civil des Francais de l'étranger, nés en France",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-03-24",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE12182"
+  },
+  "QANR5L17QE12579": {
+   "famille": "questions",
+   "titre": "Préservation du réseau de l'enseignement français à l'étranger",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-07-14",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE12579"
+  },
+  "QANR5L17QE1416": {
+   "famille": "questions",
+   "titre": "Élections - vote électronique - extension",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2025-06-03",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE1416"
+  },
+  "QANR5L17QE1472": {
+   "famille": "questions",
+   "titre": "Délivrance d'un passeport de service pour certains élus consulaires",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2025-03-18",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE1472"
+  },
+  "QANR5L17QE15033": {
+   "famille": "questions",
+   "titre": "Actes d'état civil dématérialisés pour les Français de l'étranger nés en France",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-06-30",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE15033"
+  },
+  "QANR5L17QE15410": {
+   "famille": "questions",
+   "titre": "Accès des postes consulaires aux données de la CAF",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-07-14",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE15410"
+  },
+  "QANR5L17QE17320": {
+   "famille": "questions",
+   "titre": "Défaillances de la PSC des agents du MEAE et de l'AEFE",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-09-29",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE17320"
+  },
+  "QANR5L17QE19740": {
+   "famille": "questions",
+   "titre": "Envoi de la propagande électorale pour les Français de l'étranger",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-11-17",
+   "etape": "Sans réponse",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE19740"
+  },
+  "QANR5L17QE19880": {
+   "famille": "questions",
+   "titre": "Réclamations fiscales : pour une réduction des délais de réponses",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-11-24",
+   "etape": "Sans réponse",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE19880"
+  },
+  "QANR5L17QE20465": {
+   "famille": "questions",
+   "titre": "Accès au vote par Internet pour les Français de l'étranger",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-12-15",
+   "etape": "Sans réponse",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE20465"
+  },
+  "QANR5L17QE20468": {
+   "famille": "questions",
+   "titre": "Situation des retraités établis hors UE et résidents fiscaux au regard de la CSG",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-12-15",
+   "etape": "Sans réponse",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE20468"
+  },
+  "QANR5L17QE20563": {
+   "famille": "questions",
+   "titre": "LMP non-résidents et affiliation à la sécurité sociale des indépendants",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-12-15",
+   "etape": "Sans réponse",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE20563"
+  },
+  "QANR5L17QE3471": {
+   "famille": "questions",
+   "titre": "Bourses scolaires attribuées aux élèves français scolarisés en Turquie",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2025-05-27",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE3471"
+  },
+  "QANR5L17QE3517": {
+   "famille": "questions",
+   "titre": "Accessibilité de France Consulaire pour les Français non francophones",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2025-06-10",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE3517"
+  },
+  "QANR5L17QE3939": {
+   "famille": "questions",
+   "titre": "Double imposition des retraités français résidant en Italie",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-07-21",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE3939"
+  },
+  "QANR5L17QE4517": {
+   "famille": "questions",
+   "titre": "Bilan d'étape du partenariat entre le Cned et l'AEFE",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2025-05-06",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE4517"
+  },
+  "QANR5L17QE5755": {
+   "famille": "questions",
+   "titre": "Méthode de calcul de l'indice de parité de pouvoir d'achat (IPPA)",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2025-06-17",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE5755"
+  },
+  "QANR5L17QE8876": {
+   "famille": "questions",
+   "titre": "Situation fiscale des retraités français résidant à l'étranger",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-01-27",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE8876"
+  },
+  "QANR5L17QE9255": {
+   "famille": "questions",
+   "titre": "Inaction face à la double imposition des retraités français établis en Italie",
+   "institution": "Assemblée nationale",
+   "type": "Question écrite",
+   "date": "2026-01-27",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE9255"
+  },
+  "QANR5L17QG1090": {
+   "famille": "questions",
+   "titre": "Lycées français à l’étranger",
+   "institution": "Assemblée nationale",
+   "type": "Question au Gouvernement",
+   "date": "2025-12-11",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QG1090"
+  },
+  "QANR5L17QOSD666": {
+   "famille": "questions",
+   "titre": "Situation de la Caisse des Français de l'étranger",
+   "institution": "Assemblée nationale",
+   "type": "Question orale",
+   "date": "2026-04-08",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QOSD666"
+  },
+  "QANR5L17QOSD801": {
+   "famille": "questions",
+   "titre": "Modification du calcul de la charge de pension civile imposée à l'AEFE",
+   "institution": "Assemblée nationale",
+   "type": "Question orale",
+   "date": "2026-07-01",
+   "etape": "Réponse publiée",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QOSD801"
+  },
+  "SN-1273199": {
+   "famille": "amendements",
+   "titre": "Amendement n° 460, article 3 quater (Projet de loi de financement de la sécurité sociale pour 2025)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Ronan Le Gleut",
+   "date": "2024-11-14",
+   "etape": "Non soutenu",
+   "url": "https://www.senat.fr/amendements/2024-2025/129/Amdt_460.html"
+  },
+  "SN-1274504": {
+   "famille": "amendements",
+   "titre": "Amendement n° 315, article 8 (Projet de loi de financement de la sécurité sociale pour 2025)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Yan Chantrel",
+   "date": "2024-11-18",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2024-2025/129/Amdt_315.html"
+  },
+  "SN-1274508": {
+   "famille": "amendements",
+   "titre": "Amendement n° 1145, article 8 (Projet de loi de financement de la sécurité sociale pour 2025)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Hélène Conway-Mouret",
+   "date": "2024-11-18",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2024-2025/129/Amdt_1145.html"
+  },
+  "SN-1274738": {
+   "famille": "amendements",
+   "titre": "Amendement n° 1174, article 3 quater (Projet de loi de financement de la sécurité sociale pour 2025)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Évelyne Renaud-Garabedian",
+   "date": "2024-11-18",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2024-2025/129/Amdt_1174.html"
+  },
+  "SN-1277507": {
+   "famille": "amendements",
+   "titre": "Amendement n° I-1110, article 2 (Projet de loi de finances pour 2025)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Yan Chantrel",
+   "date": "2024-11-21",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2024-2025/143/Amdt_I-1110.html"
+  },
+  "SN-1277510": {
+   "famille": "amendements",
+   "titre": "Amendement n° I-1113, article 2 (Projet de loi de finances pour 2025)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Yan Chantrel",
+   "date": "2024-11-21",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2024-2025/143/Amdt_I-1113.html"
+  },
+  "SN-1282940": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1693, État B (Projet de loi de finances pour 2025)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mélanie Vogel",
+   "date": "2024-12-04",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2024-2025/143/Amdt_II-1693.html"
+  },
+  "SN-1282946": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1699, État B (Projet de loi de finances pour 2025)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mélanie Vogel",
+   "date": "2024-12-04",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2024-2025/143/Amdt_II-1699.html"
+  },
+  "SN-1283318": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1889, État B (Projet de loi de finances pour 2025)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Yan Chantrel",
+   "date": "2024-12-04",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2024-2025/143/Amdt_II-1889.html"
+  },
+  "SN-1283319": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1890, État B (Projet de loi de finances pour 2025)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Yan Chantrel",
+   "date": "2024-12-04",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2024-2025/143/Amdt_II-1890.html"
+  },
+  "SN-1283333": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1904, État B (Projet de loi de finances pour 2025)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Hélène Conway-Mouret",
+   "date": "2024-12-04",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2024-2025/143/Amdt_II-1904.html"
+  },
+  "SN-1283336": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1907, article 59 (Projet de loi de finances pour 2025)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Hélène Conway-Mouret",
+   "date": "2024-12-04",
+   "etape": "Retiré",
+   "url": "https://www.senat.fr/amendements/2024-2025/143/Amdt_II-1907.html"
+  },
+  "SN-1283863": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1819, État B (Projet de loi de finances pour 2025)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mathilde Ollivier",
+   "date": "2025-01-17",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2024-2025/143/Amdt_II-1819.html"
+  },
+  "SN-1283866": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1822, État B (Projet de loi de finances pour 2025)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mathilde Ollivier",
+   "date": "2025-01-17",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2024-2025/143/Amdt_II-1822.html"
+  },
+  "SN-1284187": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-2088, État B (Projet de loi de finances pour 2025)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Sophie Briante Guillemont",
+   "date": "2025-01-20",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2024-2025/143/Amdt_II-2088.html"
+  },
+  "SN-1284199": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-2138, État B (Projet de loi de finances pour 2025)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Olivia Richard",
+   "date": "2025-01-20",
+   "etape": "Retiré",
+   "url": "https://www.senat.fr/amendements/2024-2025/143/Amdt_II-2138.html"
+  },
+  "SN-1294549": {
+   "famille": "amendements",
+   "titre": "Amendement n° 21, article 3 octies (Supprimé) (Proposition de loi visant à renforcer le parcours inclusif des enfants à besoins éducatifs particuliers)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Yan Chantrel",
+   "date": "2025-06-19",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2024-2025/726/Amdt_21.html"
+  },
+  "SN-1297219": {
+   "famille": "amendements",
+   "titre": "Amendement n° 3, article unique (Proposition de loi visant à créer un fichier national des personnes inéligibles)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Sophie Briante Guillemont",
+   "date": "2025-11-05",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2025-2026/90/Amdt_3.html"
+  },
+  "SN-1310580": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1753, article 65 (Projet de loi de finances pour 2026)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Sophie Briante Guillemont",
+   "date": "2025-12-04",
+   "etape": "Irrecevable",
+   "url": "https://www.senat.fr/amendements/2025-2026/138/Amdt_II-1753.html"
+  },
+  "SN-1310645": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1783, État B (Projet de loi de finances pour 2026)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Hélène Conway-Mouret",
+   "date": "2025-12-05",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2025-2026/138/Amdt_II-1783.html"
+  },
+  "SN-1310647": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1785, État G (Projet de loi de finances pour 2026)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Hélène Conway-Mouret",
+   "date": "2025-12-05",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2025-2026/138/Amdt_II-1785.html"
+  },
+  "SN-1310650": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1788, article 65 (Projet de loi de finances pour 2026)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Hélène Conway-Mouret",
+   "date": "2025-12-05",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2025-2026/138/Amdt_II-1788.html"
+  },
+  "SN-1310653": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1791, État B (Projet de loi de finances pour 2026)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Yan Chantrel",
+   "date": "2025-12-05",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2025-2026/138/Amdt_II-1791.html"
+  },
+  "SN-1310872": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1888, article additionnel avant l'article 66 (Projet de loi de finances pour 2026)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mélanie Vogel",
+   "date": "2025-12-05",
+   "etape": "Irrecevable",
+   "url": "https://www.senat.fr/amendements/2025-2026/138/Amdt_II-1888.html"
+  },
+  "SN-1310986": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1933, État B (Projet de loi de finances pour 2026)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mathilde Ollivier",
+   "date": "2025-12-05",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2025-2026/138/Amdt_II-1933.html"
+  },
+  "SN-1310988": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1935, État B (Projet de loi de finances pour 2026)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mathilde Ollivier",
+   "date": "2025-12-05",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2025-2026/138/Amdt_II-1935.html"
+  },
+  "SN-1310994": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1940, État G (Projet de loi de finances pour 2026)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mathilde Ollivier",
+   "date": "2025-12-05",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2025-2026/138/Amdt_II-1940.html"
+  },
+  "SN-1311411": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1756, État B (Projet de loi de finances pour 2026)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Sophie Briante Guillemont",
+   "date": "2025-12-08",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2025-2026/138/Amdt_II-1756.html"
+  },
+  "SN-1311415": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1760, État B (Projet de loi de finances pour 2026)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Sophie Briante Guillemont",
+   "date": "2025-12-08",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2025-2026/138/Amdt_II-1760.html"
+  },
+  "SN-1311418": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1763, État G (Projet de loi de finances pour 2026)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Sophie Briante Guillemont",
+   "date": "2025-12-08",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2025-2026/138/Amdt_II-1763.html"
+  },
+  "SN-1311974": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1934, État B (Projet de loi de finances pour 2026)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mathilde Ollivier",
+   "date": "2025-12-09",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2025-2026/138/Amdt_II-1934.html"
+  },
+  "SN-1331612": {
+   "famille": "amendements",
+   "titre": "Amendement n° 13, article 2 (Projet de loi relatif à la lutte contre les ingérences étrangères dans la vie démocratique)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Hélène Conway-Mouret",
+   "date": "2026-10-20",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2026-2027/64/Amdt_13.html"
+  },
+  "SN-1334461": {
+   "famille": "amendements",
+   "titre": "Amendement n° 1084, article 23 (Projet de loi de financement de la sécurité sociale pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mélanie Vogel",
+   "date": "2026-11-05",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2026-2027/138/Amdt_1084.html"
+  },
+  "SN-1334468": {
+   "famille": "amendements",
+   "titre": "Amendement n° 1091, article 7 (Projet de loi de financement de la sécurité sociale pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mélanie Vogel",
+   "date": "2026-11-05",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/138/Amdt_1091.html"
+  },
+  "SN-1334623": {
+   "famille": "amendements",
+   "titre": "Amendement n° 1242, article 13 (Projet de loi de financement de la sécurité sociale pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Yan Chantrel",
+   "date": "2026-11-05",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/138/Amdt_1242.html"
+  },
+  "SN-1335296": {
+   "famille": "amendements",
+   "titre": "Amendement n° 1085, article 13 (Projet de loi de financement de la sécurité sociale pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mélanie Vogel",
+   "date": "2026-11-08",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/138/Amdt_1085.html"
+  },
+  "SN-1335444": {
+   "famille": "amendements",
+   "titre": "Amendement n° 1305, article 13 (Projet de loi de financement de la sécurité sociale pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Yan Chantrel",
+   "date": "2026-11-09",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/138/Amdt_1305.html"
+  },
+  "SN-1335594": {
+   "famille": "amendements",
+   "titre": "Amendement n° 875, article 13 (Projet de loi de financement de la sécurité sociale pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Évelyne Renaud-Garabedian",
+   "date": "2026-11-09",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/138/Amdt_875.html"
+  },
+  "SN-1335595": {
+   "famille": "amendements",
+   "titre": "Amendement n° 1371, article 13 (Projet de loi de financement de la sécurité sociale pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Bertrand Dupont",
+   "date": "2026-11-09",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/138/Amdt_1371.html"
+  },
+  "SN-1338233": {
+   "famille": "amendements",
+   "titre": "Amendement n° I-1164, article 3 (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Yan Chantrel",
+   "date": "2026-11-18",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-1164.html"
+  },
+  "SN-1339431": {
+   "famille": "amendements",
+   "titre": "Amendement n° I-2188, article 42 (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mélanie Vogel",
+   "date": "2026-11-18",
+   "etape": "Non soutenu",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2188.html"
+  },
+  "SN-1339432": {
+   "famille": "amendements",
+   "titre": "Amendement n° I-2189, article 3 (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mélanie Vogel",
+   "date": "2026-11-18",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2189.html"
+  },
+  "SN-1341415": {
+   "famille": "amendements",
+   "titre": "Amendement n° I-2149, article 3 (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Jean-Luc Ruelle",
+   "date": "2026-11-20",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2149.html"
+  },
+  "SN-1341416": {
+   "famille": "amendements",
+   "titre": "Amendement n° I-2150, article 7 (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Jean-Luc Ruelle",
+   "date": "2026-11-20",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2150.html"
+  },
+  "SN-1341417": {
+   "famille": "amendements",
+   "titre": "Amendement n° I-2151, article 7 (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Jean-Luc Ruelle",
+   "date": "2026-11-20",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2151.html"
+  },
+  "SN-1341420": {
+   "famille": "amendements",
+   "titre": "Amendement n° I-2760, article 3 (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Yan Chantrel",
+   "date": "2026-11-20",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2760.html"
+  },
+  "SN-1341422": {
+   "famille": "amendements",
+   "titre": "Amendement n° I-2762, article 2 (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Yan Chantrel",
+   "date": "2026-11-20",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2762.html"
+  },
+  "SN-1345505": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1534, État D (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mathilde Ollivier",
+   "date": "2026-11-27",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1534.html"
+  },
+  "SN-1346028": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1778, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Bertrand Dupont",
+   "date": "2026-11-27",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1778.html"
+  },
+  "SN-1346345": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1914, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Hélène Conway-Mouret",
+   "date": "2026-11-30",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1914.html"
+  },
+  "SN-1346347": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1916, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Yan Chantrel",
+   "date": "2026-11-30",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1916.html"
+  },
+  "SN-1346348": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1917, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Hélène Conway-Mouret",
+   "date": "2026-11-30",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1917.html"
+  },
+  "SN-1346349": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1918, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Yan Chantrel",
+   "date": "2026-11-30",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1918.html"
+  },
+  "SN-1346350": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1919, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Yan Chantrel",
+   "date": "2026-11-30",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1919.html"
+  },
+  "SN-1346352": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1921, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Hélène Conway-Mouret",
+   "date": "2026-11-30",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1921.html"
+  },
+  "SN-1346355": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1924, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Yan Chantrel",
+   "date": "2026-11-30",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1924.html"
+  },
+  "SN-1346356": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1925, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Yan Chantrel",
+   "date": "2026-11-30",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1925.html"
+  },
+  "SN-1346400": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1965, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mathilde Ollivier",
+   "date": "2026-11-30",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1965.html"
+  },
+  "SN-1346401": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1967, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mathilde Ollivier",
+   "date": "2026-11-30",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1967.html"
+  },
+  "SN-1346402": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1968, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mathilde Ollivier",
+   "date": "2026-11-30",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1968.html"
+  },
+  "SN-1346403": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1969, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mathilde Ollivier",
+   "date": "2026-11-30",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1969.html"
+  },
+  "SN-1346404": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1970, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mathilde Ollivier",
+   "date": "2026-11-30",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1970.html"
+  },
+  "SN-1346408": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1974, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mathilde Ollivier",
+   "date": "2026-11-30",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1974.html"
+  },
+  "SN-1346412": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1978, État G (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mathilde Ollivier",
+   "date": "2026-11-30",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1978.html"
+  },
+  "SN-1346413": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1979, État G (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mathilde Ollivier",
+   "date": "2026-11-30",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1979.html"
+  },
+  "SN-1346414": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1980, État G (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mathilde Ollivier",
+   "date": "2026-11-30",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1980.html"
+  },
+  "SN-1346417": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1954, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mélanie Vogel",
+   "date": "2026-11-30",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1954.html"
+  },
+  "SN-1346418": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1955, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mélanie Vogel",
+   "date": "2026-11-30",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1955.html"
+  },
+  "SN-1346419": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1956, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mélanie Vogel",
+   "date": "2026-11-30",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1956.html"
+  },
+  "SN-1346459": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-2009, article 58 (crédits de la mission) (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Olivia Richard",
+   "date": "2026-11-30",
+   "etape": "Irrecevable",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2009.html"
+  },
+  "SN-1346577": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1781, État G (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Bertrand Dupont",
+   "date": "2026-11-30",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1781.html"
+  },
+  "SN-1346750": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1678, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Marie-Ange Rousselot",
+   "date": "2026-11-30",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1678.html"
+  },
+  "SN-1346995": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-2241, État G (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Hélène Conway-Mouret",
+   "date": "2026-12-01",
+   "etape": "Irrecevable",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2241.html"
+  },
+  "SN-1347525": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1784, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Sophie Briante Guillemont",
+   "date": "2026-12-02",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1784.html"
+  },
+  "SN-1347526": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1785, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Sophie Briante Guillemont",
+   "date": "2026-12-02",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1785.html"
+  },
+  "SN-1347527": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1786, État G (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Sophie Briante Guillemont",
+   "date": "2026-12-02",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1786.html"
+  },
+  "SN-1347528": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1787, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Sophie Briante Guillemont",
+   "date": "2026-12-02",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1787.html"
+  },
+  "SN-1347529": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1788, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Sophie Briante Guillemont",
+   "date": "2026-12-02",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1788.html"
+  },
+  "SN-1347530": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1789, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Sophie Briante Guillemont",
+   "date": "2026-12-02",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1789.html"
+  },
+  "SN-1347535": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1794, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Sophie Briante Guillemont",
+   "date": "2026-12-02",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1794.html"
+  },
+  "SN-1347536": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1795, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Sophie Briante Guillemont",
+   "date": "2026-12-02",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1795.html"
+  },
+  "SN-1347572": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-2005, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Olivia Richard",
+   "date": "2026-12-02",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2005.html"
+  },
+  "SN-1347582": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-2008, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Olivia Richard",
+   "date": "2026-12-02",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2008.html"
+  },
+  "SN-1347656": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1948, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Ronan Le Gleut",
+   "date": "2026-12-02",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1948.html"
+  },
+  "SN-1347657": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1949, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Ronan Le Gleut",
+   "date": "2026-12-02",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1949.html"
+  },
+  "SN-1347964": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-2003, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Sophie Briante Guillemont",
+   "date": "2026-12-02",
+   "etape": "Rejeté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2003.html"
+  },
+  "SN-1348389": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1679, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Marie-Ange Rousselot",
+   "date": "2026-12-03",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1679.html"
+  },
+  "SN-1348390": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1962, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mélanie Vogel",
+   "date": "2026-12-03",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1962.html"
+  },
+  "SN-1348391": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1791, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Sophie Briante Guillemont",
+   "date": "2026-12-03",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1791.html"
+  },
+  "SN-1348392": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1920, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Hélène Conway-Mouret",
+   "date": "2026-12-03",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1920.html"
+  },
+  "SN-1348393": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1972, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mathilde Ollivier",
+   "date": "2026-12-03",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1972.html"
+  },
+  "SN-1348394": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-2006, État B (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Olivia Richard",
+   "date": "2026-12-03",
+   "etape": "Adopté",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2006.html"
+  },
+  "SN-2024-316": {
+   "famille": "dossiers",
+   "titre": "Proposition de loi relative à la suppression du vote par correspondance et de l'envoi postal de la propagande électorale à l'occasion de l'élection des députés des Français de l'étranger",
+   "institution": "Sénat",
+   "type": "Proposition de loi",
+   "auteur": "Olivia RICHARD",
+   "date": "2025-02-06",
+   "etape": "Première lecture (Sénat)",
+   "etape_le": "2025-02-06",
+   "clos": false,
+   "url": "https://www.senat.fr/dossier-legislatif/ppl24-316.html"
+  },
+  "SN-2024-859": {
+   "famille": "dossiers",
+   "titre": "Proposition de loi visant à garantir une meilleure représentation des lycéens scolarisés au sein des établissements français à l'étranger aux instances de la vie lycéenne et au conseil d'administration de l'Agence pour l'enseignement français à l'étranger",
+   "institution": "Sénat",
+   "type": "Proposition de loi",
+   "auteur": "Mathilde OLLIVIER",
+   "date": "2025-07-16",
+   "etape": "Première lecture (Sénat)",
+   "etape_le": "2025-07-16",
+   "clos": false,
+   "url": "https://www.senat.fr/dossier-legislatif/ppl24-859.html"
+  },
+  "SN-2024-863": {
+   "famille": "dossiers",
+   "titre": "Proposition de loi visant à créer un pôle dédié aux Français établis hors de France au sein d'une maison départementale des personnes handicapées",
+   "institution": "Sénat",
+   "type": "Proposition de loi",
+   "auteur": "Mathilde OLLIVIER",
+   "date": "2025-07-21",
+   "etape": "Première lecture (Sénat)",
+   "etape_le": "2025-07-21",
+   "clos": false,
+   "url": "https://www.senat.fr/dossier-legislatif/ppl24-863.html"
+  },
+  "SN-2026-174": {
+   "famille": "dossiers",
+   "titre": "Proposition de loi visant à permettre à l'Agence pour l'enseignement français à l'étranger de recourir à l'emprunt à long terme",
+   "institution": "Sénat",
+   "type": "Proposition de loi",
+   "auteur": "Sophie BRIANTE GUILLEMONT",
+   "date": "2026-11-13",
+   "etape": "Première lecture (Sénat)",
+   "etape_le": "2026-11-13",
+   "clos": false,
+   "url": "https://www.senat.fr/dossier-legislatif/ppl26-174.html"
+  },
+  "SN-2026-92": {
+   "famille": "dossiers",
+   "titre": "Proposition de loi visant à prolonger l'expérimentation de la dématérialisation de l'état civil du ministère de l'Europe et des affaires étrangères",
+   "institution": "Sénat",
+   "type": "Proposition de loi",
+   "auteur": "Yan CHANTREL",
+   "date": "2026-10-21",
+   "etape": "Première lecture (Sénat)",
+   "etape_le": "2026-10-21",
+   "clos": false,
+   "url": "https://www.senat.fr/dossier-legislatif/ppl26-092.html"
+  },
+  "afe:06012026 synthese des arguments": {
+   "famille": "bibliotheque",
+   "titre": "06012026_Synthèse des arguments",
+   "institution": "AFE",
+   "type": "Rapport",
+   "date": "2026-02",
+   "url": "https://www.assemblee-afe.fr/wp-content/uploads/2026/02/06012026_Synthese-des-arguments.pdf"
+  },
+  "afe:43e afe resolutions": {
+   "famille": "bibliotheque",
+   "titre": "43e AFE – résolutions_compressed",
+   "institution": "AFE",
+   "type": "Résolutions",
+   "date": "2026-05",
+   "url": "https://www.assemblee-afe.fr/wp-content/uploads/2026/05/43e-AFE-resolutions_compressed.pdf"
+  },
+  "afe:43e afe role des qo": {
+   "famille": "bibliotheque",
+   "titre": "43e AFE Rôle des QO",
+   "institution": "AFE",
+   "type": "Réponses de l'administration",
+   "date": "2025-12",
+   "url": "https://www.assemblee-afe.fr/wp-content/uploads/2025/12/43e-AFE-Role-des-QO.pdf"
+  },
+  "afe:43eafe rapport commission des finances": {
+   "famille": "bibliotheque",
+   "titre": "43eAFE – rapport commission des finances V2",
+   "institution": "AFE",
+   "type": "Rapport",
+   "date": "2025-12",
+   "url": "https://www.assemblee-afe.fr/wp-content/uploads/2025/12/43eAFE-rapport-commission-des-finances-V2.pdf"
+  },
+  "afe:44e afe role des qo complet": {
+   "famille": "bibliotheque",
+   "titre": "44e AFE _ Rôle des QO_complet",
+   "institution": "AFE",
+   "type": "Réponses de l'administration",
+   "date": "2026-03",
+   "url": "https://www.assemblee-afe.fr/wp-content/uploads/2026/03/44e-AFE-_-Role-des-QO_complet.pdf"
+  },
+  "afe:afe audition dg morois commission enseignement cr 24 novembre 2026": {
+   "famille": "bibliotheque",
+   "titre": "AFE-Audition-DG Morois-Commission Enseignement-CR-24 novembre 2026",
+   "institution": "AFE",
+   "type": "Auditions",
+   "date": "2026-12",
+   "url": "https://www.assemblee-afe.fr/wp-content/uploads/2026/12/AFE-Audition-DG-Morois-Commission-Enseignement-CR-24-novembre-2026.pdf"
+  },
+  "afe:bourses scolaires et aesh dfae aefe reponse de la dfae": {
+   "famille": "bibliotheque",
+   "titre": "Bourses scolaires et AESH (DFAE, AEFE) réponse de la DFAE 2",
+   "institution": "AFE",
+   "type": "Réponses de l'administration",
+   "date": "2025-07",
+   "url": "https://www.assemblee-afe.fr/wp-content/uploads/2025/07/Bourses-scolaires-et-AESH-DFAE-AEFE-reponse-de-la-DFAE-2.pdf"
+  },
+  "afe:bourses scolaires et aesh dfae aefe reponse de laefe": {
+   "famille": "bibliotheque",
+   "titre": "Bourses scolaires et AESH (DFAE, AEFE) réponse de l’AEFE",
+   "institution": "AFE",
+   "type": "Réponses de l'administration",
+   "date": "2025-07",
+   "url": "https://www.assemblee-afe.fr/wp-content/uploads/2025/07/Bourses-scolaires-et-AESH-DFAE-AEFE-reponse-de-lAEFE.pdf"
+  },
+  "afe:cfe reponses aux questions": {
+   "famille": "bibliotheque",
+   "titre": "CFE – Réponses aux questions",
+   "institution": "CFE",
+   "type": "Réponses de l'administration",
+   "date": "2025-07",
+   "url": "https://www.assemblee-afe.fr/wp-content/uploads/2025/07/CFE-Reponses-aux-questions.pdf"
+  },
+  "afe:fae rapport gouvernement 2026": {
+   "famille": "bibliotheque",
+   "titre": "fae_rapport_gouvernement_2026",
+   "institution": "Gouvernement (MEAE)",
+   "type": "Rapport du Gouvernement",
+   "date": "2026-08",
+   "url": "https://www.assemblee-afe.fr/wp-content/uploads/2026/08/fae_rapport_gouvernement_2026.pdf"
+  },
+  "afe:meae 43 session afe 13 17 octobre 2025 verbatim publie": {
+   "famille": "bibliotheque",
+   "titre": "MEAE_43 Session AFE – 13-17 octobre 2025_verbatim publié",
+   "institution": "Gouvernement (MEAE)",
+   "type": "Compte rendu",
+   "date": "2026-01",
+   "url": "https://www.assemblee-afe.fr/wp-content/uploads/2026/01/MEAE_43-Session-AFE-13-17-octobre-2025_verbatim-publie.pdf"
+  },
+  "afe:rapport 44 session": {
+   "famille": "bibliotheque",
+   "titre": "rapport _ 44 session",
+   "institution": "AFE",
+   "type": "Rapport",
+   "date": "2026-04",
+   "url": "https://www.assemblee-afe.fr/wp-content/uploads/2026/04/rapport-_-44-session.pdf"
+  },
+  "afe:rapport caseac afe 43": {
+   "famille": "bibliotheque",
+   "titre": "PDF Rapport CASEAC AFE 43",
+   "institution": "AFE",
+   "type": "Rapport",
+   "date": "2026-01",
+   "url": "https://www.assemblee-afe.fr/wp-content/uploads/2026/01/PDF-Rapport-CASEAC-AFE-43.pdf"
+  },
+  "afe:rapport elections 2024 41e session comm lois": {
+   "famille": "bibliotheque",
+   "titre": "RAPPORT_Elections_2024 41e session COMM_LOIS",
+   "institution": "AFE",
+   "type": "Rapport",
+   "date": "2025-05",
+   "url": "https://www.assemblee-afe.fr/wp-content/uploads/2025/05/RAPPORT_Elections_2024-41e-session-COMM_LOIS.pdf"
+  },
+  "afe:rapport ens mars 2026 03": {
+   "famille": "bibliotheque",
+   "titre": "rapport ENS_mars_2026_03",
+   "institution": "AFE",
+   "type": "Rapport",
+   "date": "2026-05",
+   "url": "https://www.assemblee-afe.fr/wp-content/uploads/2026/05/rapport-ENS_mars_2026_03.pdf"
+  },
+  "afe:resolutions afe 44": {
+   "famille": "bibliotheque",
+   "titre": "resolutions AFE 44 V1",
+   "institution": "AFE",
+   "type": "Résolutions",
+   "date": "2026-07",
+   "url": "https://www.assemblee-afe.fr/wp-content/uploads/2026/07/resolutions-AFE-44-V1.pdf"
+  },
+  "an:plf-2027-amendement-1256": {
+   "famille": "bibliotheque",
+   "titre": "Amendement n° 1256 du Gouvernement au budget 2027 : suppression de l'article 2 ter",
+   "institution": "Assemblée nationale",
+   "type": "Amendement du Gouvernement",
+   "date": "2026-12-10",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1256"
+  },
+  "an:plf-2027-amendement-1939": {
+   "famille": "bibliotheque",
+   "titre": "Amendement n° 1939 du Gouvernement au budget 2027 : crédits de l'action extérieure de l'État",
+   "institution": "Assemblée nationale",
+   "type": "Amendement du Gouvernement",
+   "date": "2026-12-14",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1939"
+  },
+  "an:plf-2027-texte-definitif": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2027 : texte définitif n° 413",
+   "institution": "Assemblée nationale",
+   "type": "Texte adopté",
+   "date": "2026-12-18",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf"
+  },
+  "an:plf-2027-texte-initial": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2027 : texte initial n° 3210",
+   "institution": "Assemblée nationale",
+   "type": "Projet de loi",
+   "date": "2026-10-01",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi"
+  },
+  "an:plfss-2027-texte-definitif": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de financement de la sécurité sociale pour 2027 : texte définitif n° 412",
+   "institution": "Assemblée nationale",
+   "type": "Texte adopté",
+   "date": "2026-12-18",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0412_texte-adopte-provisoire.pdf"
+  },
+  "cc:constitution-1958": {
+   "famille": "bibliotheque",
+   "titre": "Constitution du 4 octobre 1958",
+   "institution": "Conseil constitutionnel",
+   "type": "Constitution",
+   "date": "1958-10-04",
+   "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur"
+  },
+  "ccomptes:services-consulaires-2024": {
+   "famille": "bibliotheque",
+   "titre": "Les services consulaires rendus aux Français à l'étranger",
+   "institution": "Cour des comptes",
+   "type": "Rapport",
+   "date": "2024-10-10",
+   "url": "https://www.ccomptes.fr/fr/publications/les-services-consulaires-rendus-aux-francais-letranger"
+  },
+  "cfe:categorie-aidee": {
+   "famille": "bibliotheque",
+   "titre": "Catégorie aidée : cotisation réduite sous condition de ressources",
+   "institution": "CFE",
+   "type": "Page d'information",
+   "date": "2026-12-23",
+   "url": "https://www.cfe.fr/categorie-aidee"
+  },
+  "igas:cfe-modele-economique-2026": {
+   "famille": "bibliotheque",
+   "titre": "Évaluation du modèle économique de la Caisse des Français de l'étranger (rapport IGAS-IGF de mai 2025)",
+   "institution": "IGAS et IGF",
+   "type": "Rapport",
+   "date": "2026-06-12",
+   "url": "https://www.igas.gouv.fr/evaluation-du-modele-economique-de-la-caisse-des-francais-de-letranger"
+  },
+  "meae:aah-aeh": {
+   "famille": "bibliotheque",
+   "titre": "Demander l'allocation aux adultes handicapés ou aux enfants handicapés",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-12-23",
+   "url": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/sante-handicap-et-protection-sociale/demander-l-allocation-aux-adultes-handicapes-aah-ou-aux-enfants-handicapes-aeh"
+  },
+  "meae:bourses-scolaires-demande": {
+   "famille": "bibliotheque",
+   "titre": "Demander une bourse scolaire",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-12-23",
+   "url": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/famille-scolarite/scolarite-en-francais/demander-une-bourse-scolaire"
+  },
+  "meae:campagne-oles-2027": {
+   "famille": "bibliotheque",
+   "titre": "Campagne de soutien 2027 aux organismes locaux d'entraide et de solidarité (OLES)",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-10-27",
+   "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/campagne-de-soutien-2027-aux-associations-venant-en-aide-aux-francais-de-l-etranger-oles"
+  },
+  "meae:fiscalite": {
+   "famille": "bibliotheque",
+   "titre": "Fiscalité des Français de l'étranger",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-12-23",
+   "url": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/vie-administrative-et-elections/fiscalite"
+  },
+  "meae:handicap-expatriation": {
+   "famille": "bibliotheque",
+   "titre": "Handicap et expatriation",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-12-23",
+   "url": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/sante-handicap-et-protection-sociale/handicap-et-expatriation"
+  },
+  "meae:mission-laique-francaise": {
+   "famille": "bibliotheque",
+   "titre": "Mission laïque française : présentation et liens avec l'AEFE",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-04-01",
+   "url": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/famille-scolarite/scolarite-en-francais/mission-laique-francaise"
+  },
+  "meae:que-font-les-consulats": {
+   "famille": "bibliotheque",
+   "titre": "Que font les consulats pour vous ?",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-09-30",
+   "url": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/role-des-services-consulaires/que-font-les-consulats-pour-vous"
+  },
+  "meae:reforme-aefe-decembre-2025": {
+   "famille": "bibliotheque",
+   "titre": "Lycées français à l'étranger : réforme de l'Agence pour l'enseignement français à l'étranger",
+   "institution": "MEAE",
+   "type": "Communiqué",
+   "date": "2025-12-20",
+   "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/lycees-francais-a-l-etranger-reforme-de-l-agence-de-l-enseignement-francais-a-l-etranger"
+  },
+  "meae:senat-vote-cfe-aefe-2026-05-21": {
+   "famille": "bibliotheque",
+   "titre": "Vote électronique, CFE et réforme de l'AEFE : réponse d'Éléonore Caroit au Sénat",
+   "institution": "MEAE",
+   "type": "Réponse au Parlement",
+   "date": "2026-05-21",
+   "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/securite-du-vote-electronique-au-conseil-des-francais-de-l-etranger-reponse-d-eleonore-caroit-a-une"
+  },
+  "meae:service-france-consulaire": {
+   "famille": "bibliotheque",
+   "titre": "Service France Consulaire : le service d'information pour les démarches consulaires",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-12-18",
+   "url": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/role-des-services-consulaires/service-france-consulaire-le-service-d-information-pour-vos-demarches-consulaires"
+  },
+  "meae:stafe-campagne-2027": {
+   "famille": "bibliotheque",
+   "titre": "Dispositif de soutien au tissu associatif des Français à l'étranger (STAFE) : campagne 2027",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-12-03",
+   "url": "https://www.diplomatie.gouv.fr/fr/dispositif-de-soutien-au-tissu-associatif-des-francais-a-l-etranger-stafe"
+  },
+  "senat:/leg/tas26-040.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2027 : texte n° 40 adopté par le Sénat",
+   "institution": "Sénat",
+   "type": "Texte adopté",
+   "date": "2026-12-09",
+   "url": "https://www.senat.fr/leg/tas26-040.html"
+  },
+  "senat:/rap/a26-158-2/a26-158-2.html": {
+   "famille": "bibliotheque",
+   "titre": "Budget 2027 : Action extérieure de l'État : Diplomatie culturelle et d'influence - Français à l'étranger et affaires consulaires - Avis n° 158 tome II",
+   "institution": "Sénat",
+   "type": "Avis budgétaire",
+   "date": "2026-11-11",
+   "url": "https://www.senat.fr/rap/a26-158-2/a26-158-2.html"
+  },
+  "senat:/rap/l10-111-31/l10-111-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2011 : Action extérieure de l'État (rapport général n° 111, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2010-11-18",
+   "url": "https://www.senat.fr/rap/l10-111-31/l10-111-31.html"
+  },
+  "senat:/rap/l11-107-31/l11-107-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2012 : Action extérieure de l'État (rapport général n° 107, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2011-11-17",
+   "url": "https://www.senat.fr/rap/l11-107-31/l11-107-31.html"
+  },
+  "senat:/rap/l12-148-31/l12-148-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2013 : Action extérieure de l'État (rapport général n° 148, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2012-11-22",
+   "url": "https://www.senat.fr/rap/l12-148-31/l12-148-31.html"
+  },
+  "senat:/rap/l13-156-31/l13-156-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2014 : Action extérieure de l'État (rapport général n° 156, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2013-11-21",
+   "url": "https://www.senat.fr/rap/l13-156-31/l13-156-31.html"
+  },
+  "senat:/rap/l14-108-31/l14-108-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2015 : Action extérieure de l'État (rapport général n° 108, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2014-11-20",
+   "url": "https://www.senat.fr/rap/l14-108-31/l14-108-31.html"
+  },
+  "senat:/rap/l15-164-31/l15-164-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2016 : Action extérieure de l'État (rapport général n° 164, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2015-11-19",
+   "url": "https://www.senat.fr/rap/l15-164-31/l15-164-31.html"
+  },
+  "senat:/rap/l16-140-31/l16-140-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2017 : Action extérieure de l'État (rapport général n° 140, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2016-11-24",
+   "url": "https://www.senat.fr/rap/l16-140-31/l16-140-31.html"
+  },
+  "senat:/rap/l17-108-31/l17-108-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2018 : Action extérieure de l'État (rapport général n° 108, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2017-11-23",
+   "url": "https://www.senat.fr/rap/l17-108-31/l17-108-31.html"
+  },
+  "senat:/rap/l18-147-31/l18-147-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2019 : Action extérieure de l'État (rapport général n° 147, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2018-11-22",
+   "url": "https://www.senat.fr/rap/l18-147-31/l18-147-31.html"
+  },
+  "senat:/rap/l19-140-31/l19-140-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2020 : Action extérieure de l'État (rapport général n° 140, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2019-11-21",
+   "url": "https://www.senat.fr/rap/l19-140-31/l19-140-31.html"
+  },
+  "senat:/rap/l20-138-31/l20-138-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2021 : Action extérieure de l'État (rapport général n° 138, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2020-11-19",
+   "url": "https://www.senat.fr/rap/l20-138-31/l20-138-31.html"
+  },
+  "senat:/rap/l21-163-31/l21-163-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2022 : Action extérieure de l'État (rapport général n° 163, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2021-11-18",
+   "url": "https://www.senat.fr/rap/l21-163-31/l21-163-31.html"
+  },
+  "senat:/rap/l22-115-31/l22-115-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2023 : Action extérieure de l'État (rapport général n° 115, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2022-11-17",
+   "url": "https://www.senat.fr/rap/l22-115-31/l22-115-31.html"
+  },
+  "senat:/rap/l23-128-31/l23-128-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2024 : Action extérieure de l'État (rapport général n° 128, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2023-11-23",
+   "url": "https://www.senat.fr/rap/l23-128-31/l23-128-31.html"
+  },
+  "senat:/rap/l24-144-31/l24-144-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2025 : Action extérieure de l'État (rapport général n° 144, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2024-11-21",
+   "url": "https://www.senat.fr/rap/l24-144-31/l24-144-31.html"
+  },
+  "senat:/rap/l25-139-31/l25-139-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2026 : Action extérieure de l'État (rapport général n° 139, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2025-11-24",
+   "url": "https://www.senat.fr/rap/l25-139-31/l25-139-31.html"
+  },
+  "senat:/rap/l26-156-31/l26-156-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Budget 2027 : Action extérieure de l'État - Rapport spécial n° 156 annexe 1 tome III",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2026-11-11",
+   "url": "https://www.senat.fr/rap/l26-156-31/l26-156-31.html"
+  },
+  "senat:/rap/r25-829/r25-829.html": {
+   "famille": "bibliotheque",
+   "titre": "Enseignement français à l'étranger : un réseau à défendre, une ambition à réaffirmer - Rapport d'information n° 829",
+   "institution": "Sénat",
+   "type": "Rapport d'information",
+   "date": "2026-07-01",
+   "url": "https://www.senat.fr/rap/r25-829/r25-829.html"
+  },
+  "senat:amendement-plf-2027-I-2130": {
+   "famille": "bibliotheque",
+   "titre": "Amendement n° I-2130 au budget 2027 : taux de CSG des revenus immobiliers des non-résidents",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "date": "2026-11-18",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2130.html"
+  }
+ },
+ "alertes": [
+  {
+   "chantier": "aefe",
+   "titre": "Agence pour l'enseignement français à l'étranger",
+   "type": "suggestion",
+   "id": "JORFTEXT000055333463",
+   "message": "À rapprocher ? ARRETE : Arrêté du 23 décembre 2026 relatif au contingent annuel majoré d'autorisations d'absence des membres de la formation spécialisée en matière de santé, de sécurité et de conditions de travail de l'Agence pour l'enseignement français à l'étranger",
+   "le": "2026-12-24"
+  }
+ ]
+}

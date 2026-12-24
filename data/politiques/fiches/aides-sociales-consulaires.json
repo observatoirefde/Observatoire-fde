@@ -1,0 +1,382 @@
+{
+ "id": "aides-sociales-consulaires",
+ "titre": "Aides sociales consulaires",
+ "thematique": "protection-sociale",
+ "nature": "Aide financière directe",
+ "resume": "Allocations versées par les consulats aux Français âgés, handicapés ou en difficulté qui vivent hors de France. Elles relèvent d'une décision gracieuse du ministre.",
+ "verifie_le": "2026-12-23",
+ "institutions": [
+  "MEAE",
+  "Consulats et conseils consulaires",
+  "Commission permanente pour la protection sociale des Français de l'étranger"
+ ],
+ "publics": [
+  "Personnes âgées",
+  "Personnes handicapées",
+  "Enfants",
+  "Personnes aux revenus modestes"
+ ],
+ "chiffres": [
+  {
+   "valeur": "4 205",
+   "libelle": "allocataires",
+   "date": "2025",
+   "source": "afe:fae rapport gouvernement 2026"
+  },
+  {
+   "valeur": "13,88 M€",
+   "libelle": "dépensés",
+   "date": "2025",
+   "source": "afe:fae rapport gouvernement 2026"
+  },
+  {
+   "valeur": "15,2 M€",
+   "libelle": "inscrits en loi de finances",
+   "date": "2026",
+   "source": "afe:resolutions afe 44"
+  }
+ ],
+ "sections": {
+  "presentation": [
+   {
+    "texte": "Les consulats versent des aides sociales aux Français en difficulté inscrits dans leur circonscription. Les principales sont l'allocation de solidarité, l'allocation aux adultes handicapés et l'allocation aux enfants handicapés.",
+    "source": "afe:fae rapport gouvernement 2026"
+   },
+   {
+    "texte": "Des aides à durée déterminée, des secours mensuels pour les enfants et des secours ponctuels complètent ces allocations.",
+    "source": "afe:fae rapport gouvernement 2026"
+   },
+   {
+    "texte": "Ces aides sont des mesures gracieuses du ministre. Une instruction consulaire en fixe les critères.",
+    "source": "afe:resolutions afe 44"
+   }
+  ],
+  "objectifs": [
+   {
+    "texte": "Elles visent en particulier les Français âgés ou handicapés, selon l'article L. 121-10-1 du code de l'action sociale et des familles.",
+    "source": "afe:resolutions afe 44"
+   },
+   {
+    "texte": "Les prestations françaises liées au handicap sont conditionnées à la résidence en France, sauf trois exceptions liées aux études ou à la formation. Leur versement s'arrête en principe au départ.",
+    "source": "meae:handicap-expatriation"
+   },
+   {
+    "texte": "L'aide peut financer tout ou partie des soins ou d'un hébergement en maison de retraite lorsque l'offre existe sur place.",
+    "source": "afe:resolutions afe 44"
+   }
+  ],
+  "historique": [
+   {
+    "date": "2020-07",
+    "type": "decision",
+    "texte": "La troisième loi de finances rectificative ouvre 50 M€ d'aides sociales pour les Français de l'étranger pendant la pandémie. Le Sénat en relève environ 5 M€ consommés.",
+    "source": "senat:/rap/l20-138-31/l20-138-31.html"
+   },
+   {
+    "date": "2025-03-07",
+    "type": "decision",
+    "texte": "La commission permanente pour la protection sociale retient une baisse uniforme de 5,5 % des taux de base, hors Union européenne.",
+    "source": "afe:rapport caseac afe 43"
+   },
+   {
+    "date": "2025-10-10",
+    "type": "etape",
+    "texte": "Une conférence de consensus à l'Assemblée nationale clôt les Assises de la protection sociale.",
+    "source": "afe:rapport caseac afe 43"
+   },
+   {
+    "date": "2026-02-27",
+    "type": "decision",
+    "texte": "La commission adopte un nouveau calcul des taux de base, à partir du RSA et d'un indice de parité de pouvoir d'achat.",
+    "source": "afe:resolutions afe 44"
+   },
+   {
+    "date": "2026-12-18",
+    "type": "etape",
+    "texte": "Le texte définitif du budget 2027 réduit le programme 151. Le montant réservé aux aides sociales n'est pas précisé.",
+    "source": [
+     "an:plf-2027-amendement-1939",
+     "an:plf-2027-texte-definitif"
+    ]
+   }
+  ],
+  "gouvernance": [
+   {
+    "nom": "Ministère de l'Europe et des affaires étrangères",
+    "role": "La direction des Français à l'étranger et de l'administration consulaire gère les crédits et notifie un budget à chaque poste.",
+    "source": "afe:rapport caseac afe 43"
+   },
+   {
+    "nom": "Conseils consulaires",
+    "role": "Ils se réunissent en formation « aide et protection sociales » et donnent un avis sur les dossiers.",
+    "source": "afe:fae rapport gouvernement 2026"
+   },
+   {
+    "nom": "Commission permanente pour la protection sociale des Français de l'étranger",
+    "role": "Elle examine chaque année les taux de base et la répartition des crédits.",
+    "source": "afe:resolutions afe 44"
+   }
+  ],
+  "cadre": [
+   {
+    "ref": "Code de l'action sociale et des familles, article L. 121-10-1",
+    "portee": "Base légale des aides aux Français résidant à l'étranger",
+    "source": "afe:resolutions afe 44",
+    "texte_id": "legi:casf-l121-10-1"
+   },
+   {
+    "ref": "Instruction consulaire",
+    "portee": "Critères et montants ; document interne, non publié parmi les sources consultées",
+    "source": "afe:resolutions afe 44"
+   }
+  ],
+  "beneficiaires": [
+   {
+    "texte": "L'allocation aux adultes handicapés est ouverte à partir de 20 ans. Une maison départementale des personnes handicapées doit reconnaître un taux d'incapacité d'au moins 80 %.",
+    "source": "meae:aah-aeh"
+   },
+   {
+    "texte": "L'allocation aux enfants handicapés concerne les moins de 20 ans dont le taux d'incapacité atteint au moins 50 %.",
+    "source": "meae:aah-aeh"
+   },
+   {
+    "texte": "L'inscription au registre des Français établis hors de France est demandée. Le consulat précise les conditions de ressources.",
+    "source": "meae:aah-aeh"
+   },
+   {
+    "texte": "L'âge minimal pour l'allocation de solidarité reste à vérifier : les documents consultés mentionnent 65 ans pour décrire les bénéficiaires, sans énoncer la règle.",
+    "source": "afe:resolutions afe 44"
+   }
+  ],
+  "procedures": {
+   "etapes": [
+    {
+     "texte": "La demande se fait auprès du consulat, qui indique les pièces à fournir et les aides locales à demander d'abord.",
+     "source": "meae:aah-aeh"
+    },
+    {
+     "texte": "Le conseil consulaire examine le dossier en formation sociale, puis l'administration décide du montant dans la limite des crédits notifiés.",
+     "source": [
+      "afe:fae rapport gouvernement 2026",
+      "afe:rapport caseac afe 43"
+     ]
+    }
+   ],
+   "recours": [
+    {
+     "texte": "Voies de recours contre un refus : à vérifier. L'administration qualifie ces aides de mesures gracieuses.",
+     "source": "afe:resolutions afe 44"
+    }
+   ]
+  },
+  "financement": [
+   {
+    "texte": "Les aides sont financées par l'État, sur l'action 1 du programme 151.",
+    "source": "senat:/rap/l25-139-31/l25-139-31.html"
+   },
+   {
+    "texte": "Une réserve de précaution réduit les crédits en cours d'année. En 2025, 14 364 000 € étaient disponibles sur les 15,2 M€ votés.",
+    "source": [
+     "afe:fae rapport gouvernement 2026",
+     "afe:rapport caseac afe 43"
+    ]
+   }
+  ],
+  "budget": {
+   "textes": [
+    {
+     "texte": "La dotation est passée de 16,2 M€ en 2024 à 15,2 M€ en 2025. Le projet de loi de finances pour 2027 prévoyait 15,36 M€.",
+     "source": [
+      "afe:rapport caseac afe 43",
+      "AMANR5L17PO59048B3210P2D1N002456"
+     ]
+    },
+    {
+     "texte": "En 2025, 13 880 172 € ont été dépensés.",
+     "source": "afe:fae rapport gouvernement 2026"
+    }
+   ],
+   "series": [
+    "aides-notifiees"
+   ]
+  },
+  "indicateurs": {
+   "textes": [
+    {
+     "texte": "Le nombre d'allocataires est passé de 4 246 en 2024 à 4 205 en 2025, puis 4 081 en 2026.",
+     "source": [
+      "afe:fae rapport gouvernement 2026",
+      "afe:resolutions afe 44"
+     ]
+    },
+    {
+     "texte": "En 2026, 88 taux de base ont été relevés de 5,6 % en moyenne avec la nouvelle méthode.",
+     "source": "afe:resolutions afe 44"
+    },
+    {
+     "texte": "Dépense moyenne par bénéficiaire : environ 3 300 € en 2025, calcul de l'Observatoire (13 880 172 € divisés par 4 205 allocataires). Ce calcul inclut les secours ponctuels et surestime donc le montant moyen d'une allocation.",
+     "source": "afe:fae rapport gouvernement 2026"
+    }
+   ],
+   "series": [
+    "aides-allocataires"
+   ]
+  },
+  "limites": [
+   {
+    "texte": "L'enveloppe est fermée : la hausse d'un taux dans un pays dépend des crédits disponibles pour l'ensemble du réseau.",
+    "source": "afe:resolutions afe 44"
+   },
+   {
+    "texte": "La Cour des comptes estime que ce « généreux dispositif de protection sociale » doit être mieux évalué.",
+    "source": "ccomptes:services-consulaires-2024"
+   },
+   {
+    "texte": "L'administration ne peut pas encore consulter le répertoire de la protection sociale. Des textes réglementaires et un avis de la CNIL sont nécessaires.",
+    "source": "QANR5L17QE15410"
+   }
+  ],
+  "debats": [
+   {
+    "texte": "Sur quelle prestation française aligner les aides ? L'AFE demande une référence par aide : minimum vieillesse, allocation aux adultes handicapés, RSA. Le Gouvernement a retenu le seul RSA.",
+    "source": "afe:resolutions afe 44"
+   },
+   {
+    "texte": "L'administration évalue l'alignement demandé à près de 9 M€ de plus par an et le juge impossible à enveloppe constante.",
+    "source": "afe:resolutions afe 44"
+   },
+   {
+    "texte": "La baisse uniforme de 2025 a été contestée au sein de l'AFE.",
+    "source": "afe:meae 43 session afe 13 17 octobre 2025 verbatim publie"
+   }
+  ],
+  "positions": {
+   "liste": [
+    {
+     "acteur": "Gouvernement",
+     "type": "gouvernement",
+     "qualite": "Réponse à une résolution de l'AFE",
+     "date": "2026-07",
+     "nature": "decision",
+     "argument": "Le RSA, ajusté de la parité de pouvoir d'achat, sert de référence unique. Les autres références sont trop coûteuses.",
+     "proposition": "Relever les taux inférieurs au taux théorique, soit 88 taux en 2026.",
+     "source": "afe:resolutions afe 44"
+    },
+    {
+     "acteur": "Karim Ben Cheikh",
+     "type": "parlementaire",
+     "qualite": "Député, Écologiste et Social, rapporteur spécial",
+     "date": "2026-10-20",
+     "nature": "position",
+     "argument": "Les aides reposent sur des mesures gracieuses et doivent être mieux évaluées.",
+     "proposition": "Un rapport d'évaluation sur l'action sociale destinée aux Français de l'étranger.",
+     "source": "AMANR5L17PO59048B3210P2D1N002463"
+    },
+    {
+     "acteur": "Mathilde Ollivier",
+     "type": "parlementaire",
+     "qualite": "Sénatrice, groupe Écologiste, Solidarité et Territoires",
+     "date": "2026-11-30",
+     "nature": "position",
+     "argument": "Les conditions d'accès à l'allocation consulaire pour adultes handicapés sont plus strictes qu'en France.",
+     "proposition": "Aligner ces conditions sur celles de l'AAH.",
+     "source": "SN-1346403"
+    },
+    {
+     "acteur": "Yan Chantrel",
+     "type": "parlementaire",
+     "qualite": "Sénateur, groupe socialiste, écologiste et républicain",
+     "date": "2024-12-04",
+     "nature": "position",
+     "argument": "Ces crédits vont aux personnes âgées à faible revenu, aux personnes handicapées et aux enfants vulnérables.",
+     "proposition": "Augmenter les crédits d'aide sociale du budget 2025.",
+     "source": "SN-1283318"
+    },
+    {
+     "acteur": "Assemblée des Français de l'étranger",
+     "type": "afe",
+     "qualite": "Commission des affaires sociales, résolution n° 1",
+     "date": "2026-03",
+     "nature": "recommandation",
+     "argument": "Chaque aide correspond à une prestation française et doit être calculée à partir d'elle.",
+     "proposition": "Multiplier la prestation française équivalente par l'indice de parité de pouvoir d'achat.",
+     "source": "afe:resolutions afe 44"
+    },
+    {
+     "acteur": "Écologie et Solidarité",
+     "type": "groupe",
+     "qualite": "Groupe de l'AFE",
+     "date": "2025-10",
+     "nature": "position",
+     "argument": "La baisse de 5,5 % des taux de base touche les Français les plus fragiles.",
+     "source": "afe:meae 43 session afe 13 17 octobre 2025 verbatim publie"
+    },
+    {
+     "acteur": "Cour des comptes",
+     "type": "evaluation",
+     "qualite": "Observations définitives",
+     "date": "2024-10-10",
+     "nature": "recommandation",
+     "argument": "Le dispositif de protection sociale est généreux et insuffisamment évalué.",
+     "proposition": "Mieux évaluer le dispositif.",
+     "source": "ccomptes:services-consulaires-2024"
+    }
+   ],
+   "convergences": [
+    {
+     "texte": "Le Gouvernement et l'AFE acceptent le principe d'un calcul fondé sur une prestation française et sur la parité de pouvoir d'achat.",
+     "source": "afe:resolutions afe 44"
+    },
+    {
+     "texte": "La Cour des comptes et le rapporteur spécial de l'Assemblée nationale demandent une évaluation du dispositif.",
+     "source": [
+      "ccomptes:services-consulaires-2024",
+      "AMANR5L17PO59048B3210P2D1N002463"
+     ]
+    }
+   ],
+   "divergences": [
+    {
+     "texte": "La prestation de référence oppose l'AFE et le Gouvernement, avec un écart de coût d'environ 9 M€.",
+     "source": "afe:resolutions afe 44"
+    }
+   ]
+  },
+  "reformes": {
+   "textes": [
+    {
+     "texte": "La nouvelle méthode de calcul s'applique depuis 2026. L'accès des consulats aux données de protection sociale reste à l'étude.",
+     "source": [
+      "afe:resolutions afe 44",
+      "QANR5L17QE15410"
+     ]
+    }
+   ],
+   "chantiers": [
+    "aides-sociales-consulaires",
+    "assises-protection-sociale",
+    "handicap-etranger"
+   ]
+  }
+ },
+ "liens": [
+  "AMANR5L17PO59048B3210P2D1N002762",
+  "AMANR5L17PO59048B3210P2D1N002456"
+ ],
+ "recherche": {
+  "motifs": [
+   "aides? sociales?.{0,60}(consul|etranger)",
+   "ccpas",
+   "allocations? de solidarite"
+  ],
+  "exclure": [],
+  "ecartes": [],
+  "actualiser_si": [
+   "^loi n.* de finances pour 2027"
+  ]
+ },
+ "a_verifier": [
+  "Âge minimal pour l'allocation de solidarité.",
+  "Voies de recours contre un refus."
+ ]
+}

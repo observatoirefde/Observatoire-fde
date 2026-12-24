@@ -1,0 +1,399 @@
+{
+ "id": "representation-institutionnelle",
+ "titre": "Représentation institutionnelle",
+ "thematique": "citoyennete-representation",
+ "nature": "Institutions élues",
+ "resume": "433 conseillers, 90 élus à l'AFE, 11 députés et 12 sénateurs représentent les Français établis hors de France.",
+ "verifie_le": "2026-12-23",
+ "institutions": [
+  "Assemblée des Français de l'étranger",
+  "Conseils consulaires",
+  "Assemblée nationale",
+  "Sénat",
+  "MEAE"
+ ],
+ "publics": [
+  "Tous les Français de l'étranger",
+  "Électeurs"
+ ],
+ "chiffres": [
+  {
+   "valeur": "433",
+   "libelle": "conseillers des Français de l'étranger dans 130 circonscriptions",
+   "date": "2026",
+   "source": "afe:fae rapport gouvernement 2026"
+  },
+  {
+   "valeur": "90",
+   "libelle": "conseillers à l'AFE",
+   "date": "2026",
+   "source": "afe:fae rapport gouvernement 2026"
+  },
+  {
+   "valeur": "23",
+   "libelle": "parlementaires : 11 députés et 12 sénateurs",
+   "date": "2026",
+   "source": "cc:constitution-1958"
+  }
+ ],
+ "sections": {
+  "presentation": [
+   {
+    "texte": "Les Français de l'étranger élisent des conseillers dans chaque circonscription consulaire. Ces conseillers élisent parmi eux les 90 membres de l'Assemblée des Français de l'étranger.",
+    "source": "afe:fae rapport gouvernement 2026"
+   },
+   {
+    "texte": "Onze députés sont élus au suffrage direct depuis 2012. Douze sénateurs sont élus par les conseillers et des délégués consulaires.",
+    "source": "afe:fae rapport gouvernement 2026"
+   }
+  ],
+  "objectifs": [
+   {
+    "texte": "Les conseils consulaires donnent leur avis sur les questions consulaires, éducatives, économiques et sociales de leur circonscription.",
+    "source": "afe:fae rapport gouvernement 2026"
+   },
+   {
+    "texte": "L'AFE est l'interlocutrice du Gouvernement sur la situation des Français établis hors de France.",
+    "source": "afe:fae rapport gouvernement 2026"
+   },
+   {
+    "texte": "La Constitution prévoit que les Français établis hors de France sont représentés à l'Assemblée nationale et au Sénat.",
+    "source": "cc:constitution-1958"
+   }
+  ],
+  "historique": [
+   {
+    "date": "1982-06-07",
+    "type": "decision",
+    "texte": "La loi n° 82-471 organise l'assemblée élue des Français de l'étranger.",
+    "source": "JORFTEXT000000691727"
+   },
+   {
+    "date": "2008-07-23",
+    "type": "decision",
+    "texte": "La révision constitutionnelle prévoit une représentation à l'Assemblée nationale.",
+    "source": "cc:constitution-1958"
+   },
+   {
+    "date": "2013-07-22",
+    "type": "decision",
+    "texte": "La loi n° 2013-659 crée les conseils consulaires et réorganise l'AFE.",
+    "source": "JORFTEXT000027734839"
+   },
+   {
+    "date": "2021-05-31",
+    "type": "decision",
+    "texte": "Un décret confie la présidence des conseils consulaires à un élu.",
+    "source": "JORFTEXT000043567271"
+   },
+   {
+    "date": "2025-03-10",
+    "type": "decision",
+    "texte": "L'AFE adopte la charte des élus, qui organise leurs relations avec l'administration.",
+    "source": "afe:fae rapport gouvernement 2026"
+   },
+   {
+    "date": "2026-05-30",
+    "type": "etape",
+    "texte": "Les conseillers des Français de l'étranger sont renouvelés les 30 et 31 mai. L'AFE l'est les 27 et 28 juin.",
+    "source": "afe:fae rapport gouvernement 2026"
+   },
+   {
+    "date": "2026-12-18",
+    "type": "decision",
+    "texte": "Le texte définitif du budget 2027 supprime le vote par correspondance et l'envoi postal des documents électoraux aux législatives. Il attend sa promulgation.",
+    "source": "an:plf-2027-texte-definitif"
+   }
+  ],
+  "gouvernance": [
+   {
+    "nom": "Conseils consulaires",
+    "role": "Ils se réunissent au moins deux fois par an, sous la présidence d'un élu.",
+    "source": "afe:fae rapport gouvernement 2026"
+   },
+   {
+    "nom": "Assemblée des Français de l'étranger",
+    "role": "Elle siège au moins deux fois par an et travaille dans six commissions.",
+    "source": "afe:fae rapport gouvernement 2026"
+   },
+   {
+    "nom": "Députés et sénateurs",
+    "role": "Ils votent la loi et contrôlent le Gouvernement.",
+    "source": "cc:constitution-1958"
+   },
+   {
+    "nom": "Ministère de l'Europe et des affaires étrangères",
+    "role": "Il remet chaque année un rapport à l'AFE et assure son secrétariat.",
+    "source": "afe:fae rapport gouvernement 2026"
+   }
+  ],
+  "cadre": [
+   {
+    "ref": "Constitution, article 24",
+    "portee": "Représentation des Français établis hors de France au Parlement",
+    "source": "cc:constitution-1958"
+   },
+   {
+    "ref": "Loi n° 2013-659 du 22 juillet 2013",
+    "portee": "Conseils consulaires et Assemblée des Français de l'étranger",
+    "source": "afe:fae rapport gouvernement 2026",
+    "texte_id": "JORFTEXT000027734839"
+   },
+   {
+    "ref": "Décret n° 2014-144 du 18 février 2014",
+    "portee": "Fonctionnement des conseils consulaires et de l'AFE, indemnités des élus",
+    "source": "afe:fae rapport gouvernement 2026",
+    "texte_id": "JORFTEXT000028621562"
+   },
+   {
+    "ref": "Décret n° 2021-691 du 31 mai 2021",
+    "portee": "Présidence et organisation des conseils consulaires",
+    "source": "afe:fae rapport gouvernement 2026",
+    "texte_id": "JORFTEXT000043567271"
+   },
+   {
+    "ref": "Code électoral, article L. 330-13",
+    "portee": "Modes de vote pour l'élection des députés",
+    "source": "an:plf-2027-texte-definitif",
+    "texte_id": "legi:elec-l330-13"
+   }
+  ],
+  "beneficiaires": [
+   {
+    "texte": "Les électeurs sont inscrits sur la liste électorale consulaire. Environ 1,7 million de personnes y figurent.",
+    "source": "meae:que-font-les-consulats"
+   },
+   {
+    "texte": "En 2026, 329 bureaux de vote ont été ouverts sur 298 sites pour l'élection des conseillers.",
+    "source": "meae:que-font-les-consulats"
+   }
+  ],
+  "procedures": {
+   "etapes": [
+    {
+     "texte": "On vote à l'urne, par procuration ou par internet selon le scrutin. L'inscription sur la liste électorale consulaire est nécessaire.",
+     "source": [
+      "legi:elec-l330-13",
+      "meae:que-font-les-consulats"
+     ]
+    },
+    {
+     "texte": "Un électeur peut saisir le conseiller de sa circonscription ou assister aux travaux publics du conseil consulaire ; les règles de publicité restent à vérifier.",
+     "source": "afe:fae rapport gouvernement 2026"
+    }
+   ],
+   "recours": [
+    {
+     "texte": "Les recours contre les élections de 2026 des conseillers et de l'AFE sont jugés par le Conseil d'État. Le site les suit dans la sous-rubrique « Contentieux électoral »."
+    }
+   ]
+  },
+  "financement": [
+   {
+    "texte": "Les indemnités des élus, les sessions de l'AFE et les élections sont financées par l'État sur le programme 151.",
+    "source": [
+     "afe:fae rapport gouvernement 2026",
+     "senat:/rap/l26-156-31/l26-156-31.html"
+    ]
+   }
+  ],
+  "budget": {
+   "textes": [
+    {
+     "texte": "Les indemnités et assurances des conseillers ont représenté 1,79 M€, les frais de session de l'AFE 0,38 M€.",
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "texte": "Coût complet de la représentation depuis 2010 : donnée non disponible sous une forme comparable dans les sources consultées."
+    }
+   ],
+   "series": []
+  },
+  "indicateurs": {
+   "textes": [
+    {
+     "texte": "Le vote par internet a été utilisé par 75 % des votants aux législatives de 2024.",
+     "source": "afe:meae 43 session afe 13 17 octobre 2025 verbatim publie"
+    },
+    {
+     "texte": "Les résultats et la participation de chaque scrutin figurent dans la rubrique « Élections »."
+    }
+   ],
+   "series": []
+  },
+  "limites": [
+   {
+    "texte": "Les avis des conseils consulaires et de l'AFE sont consultatifs.",
+    "source": "afe:fae rapport gouvernement 2026"
+   },
+   {
+    "texte": "Des électeurs n'ont pas reçu les SMS nécessaires au vote par internet en mai 2026. Le ministère a ouvert une cellule de crise.",
+    "source": "meae:senat-vote-cfe-aefe-2026-05-21"
+   }
+  ],
+  "debats": [
+   {
+    "texte": "La fin de l'envoi postal des documents électoraux oppose la recherche d'économies à l'information des électeurs peu équipés.",
+    "source": [
+     "an:plf-2027-texte-initial",
+     "AMANR5L17PO59048B3210P2D1N002942",
+     "AMANR5L17PO838901B3210P2D1N003296"
+    ]
+   },
+   {
+    "texte": "Les conseillers réclament un statut d'élu. Un amendement en ce sens a été rejeté en juin 2025.",
+    "source": "AMANR5L17PO59051B0136P0D1N000309"
+   }
+  ],
+  "positions": {
+   "liste": [
+    {
+     "acteur": "Gouvernement",
+     "type": "gouvernement",
+     "qualite": "Article 76 du projet de loi de finances pour 2027",
+     "date": "2026-10-01",
+     "nature": "position",
+     "argument": "La mise en ligne des documents électoraux remplace un envoi postal coûteux.",
+     "proposition": "Supprimer l'envoi postal et le vote par correspondance aux législatives.",
+     "source": "an:plf-2027-texte-initial"
+    },
+    {
+     "acteur": "Amélia Lakrafi",
+     "type": "parlementaire",
+     "qualite": "Députée, Ensemble pour la République",
+     "date": "2025-06-13",
+     "nature": "position",
+     "argument": "Les conseillers exercent des responsabilités comparables à celles d'élus locaux.",
+     "proposition": "Leur reconnaître un statut de l'élu.",
+     "source": "AMANR5L17PO59051B0136P0D1N000309"
+    },
+    {
+     "acteur": "Vincent Caure",
+     "type": "parlementaire",
+     "qualite": "Député, Ensemble pour la République",
+     "date": "2025-11-07",
+     "nature": "position",
+     "argument": "Les documents électoraux peuvent être diffusés en ligne.",
+     "proposition": "Rendre la dématérialisation obligatoire pour les législatives et la présidentielle.",
+     "source": "AMANR5L17PO838901B1906P2D1N000700"
+    },
+    {
+     "acteur": "Caroline Yadan",
+     "type": "parlementaire",
+     "qualite": "Députée, Ensemble pour la République",
+     "date": "2026-10-22",
+     "nature": "position",
+     "argument": "Les électeurs qui le souhaitent doivent pouvoir recevoir les documents par la poste.",
+     "proposition": "Maintenir l'envoi postal sur demande.",
+     "source": "AMANR5L17PO59048B3210P2D1N002942"
+    },
+    {
+     "acteur": "Karim Ben Cheikh",
+     "type": "parlementaire",
+     "qualite": "Député, Écologiste et Social",
+     "date": "2026-11-04",
+     "nature": "position",
+     "argument": "La suppression de l'envoi postal affaiblit l'information des électeurs.",
+     "proposition": "Supprimer l'article 76.",
+     "source": "AMANR5L17PO838901B3210P2D1N003296"
+    },
+    {
+     "acteur": "Frédéric Petit",
+     "type": "parlementaire",
+     "qualite": "Député, Les Démocrates",
+     "date": "2025-01-21",
+     "nature": "position",
+     "argument": "Des obstacles à la participation électorale doivent être levés.",
+     "proposition": "Proposition de loi renvoyée en commission.",
+     "source": "DLR5L17N51327"
+    },
+    {
+     "acteur": "Olivia Richard",
+     "type": "parlementaire",
+     "qualite": "Sénatrice, Union centriste",
+     "date": "2025-02-06",
+     "nature": "position",
+     "argument": "Le vote par correspondance et l'envoi postal des documents doivent disparaître pour les législatives à l'étranger.",
+     "proposition": "Une proposition de loi supprime les deux.",
+     "source": "SN-2024-316"
+    },
+    {
+     "acteur": "Assemblée des Français de l'étranger",
+     "type": "afe",
+     "qualite": "44e session",
+     "date": "2026-03",
+     "nature": "recommandation",
+     "argument": "L'égalité doit être suivie par une instance propre.",
+     "proposition": "Créer une délégation aux droits des femmes et à l'égalité.",
+     "source": "afe:resolutions afe 44"
+    },
+    {
+     "acteur": "Cour des comptes",
+     "type": "evaluation",
+     "qualite": "Observations définitives",
+     "date": "2024-10-10",
+     "nature": "recommandation",
+     "argument": "L'organisation des élections coûte cher.",
+     "proposition": "Dématérialiser davantage le processus électoral.",
+     "source": "ccomptes:services-consulaires-2024"
+    }
+   ],
+   "convergences": [
+    {
+     "texte": "La Cour des comptes, le Gouvernement et plusieurs parlementaires veulent réduire l'usage du courrier dans les élections.",
+     "source": [
+      "ccomptes:services-consulaires-2024",
+      "an:plf-2027-texte-initial",
+      "SN-2024-316"
+     ]
+    }
+   ],
+   "divergences": [
+    {
+     "texte": "Caroline Yadan et Karim Ben Cheikh demandent de garder l'envoi postal, au choix de l'électeur ou pour tous.",
+     "source": [
+      "AMANR5L17PO59048B3210P2D1N002942",
+      "AMANR5L17PO838901B3210P2D1N003296"
+     ]
+    }
+   ]
+  },
+  "reformes": {
+   "textes": [
+    {
+     "texte": "La suppression du vote par correspondance dépend de la décision du Conseil constitutionnel et de la promulgation de la loi de finances.",
+     "source": "an:plf-2027-texte-definitif"
+    }
+   ],
+   "chantiers": [
+    "representation-institutionnelle",
+    "mandature-afe-2026-2032",
+    "modalites-vote",
+    "elections-2027",
+    "projet-loi-fde"
+   ]
+  }
+ },
+ "liens": [
+  "DLR5L17N53274",
+  "AMANR5L17PO59048B1906P2D1N000413",
+  "afe:rapport elections 2024 41e session comm lois"
+ ],
+ "recherche": {
+  "motifs": [
+   "conseillers? des francais de l'etranger",
+   "representation des francais (de l'etranger|etablis hors de france)",
+   "vote (par internet|electronique|par correspondance)",
+   "propagande electorale"
+  ],
+  "exclure": [],
+  "ecartes": [],
+  "actualiser_si": [
+   "^loi n.* de finances pour 2027"
+  ]
+ },
+ "a_verifier": [
+  "Règles de publicité des conseils consulaires.",
+  "Montants détaillés du coût des élections depuis 2010."
+ ]
+}

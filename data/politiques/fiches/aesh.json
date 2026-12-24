@@ -1,0 +1,340 @@
+{
+ "id": "aesh",
+ "titre": "Accompagnement des élèves en situation de handicap",
+ "sigle": "AESH",
+ "thematique": "enseignement-jeunesse",
+ "nature": "Aide financière sans condition de ressources",
+ "resume": "Aide versée aux familles françaises pour rémunérer l'accompagnant d'un élève handicapé dans un établissement homologué à l'étranger.",
+ "verifie_le": "2026-12-23",
+ "institutions": [
+  "AEFE",
+  "MEAE",
+  "Maisons départementales des personnes handicapées"
+ ],
+ "publics": [
+  "Élèves et familles",
+  "Personnes handicapées",
+  "Établissements scolaires"
+ ],
+ "chiffres": [
+  {
+   "valeur": "474",
+   "libelle": "dossiers recevables, sur 505 instruits",
+   "date": "2025",
+   "source": "afe:fae rapport gouvernement 2026"
+  },
+  {
+   "valeur": "5 084 €",
+   "libelle": "aide moyenne par enfant",
+   "date": "2025",
+   "source": "afe:fae rapport gouvernement 2026"
+  },
+  {
+   "valeur": "2,5 M€",
+   "libelle": "inscrits en loi de finances",
+   "date": "2026",
+   "source": "senat:/rap/l26-156-31/l26-156-31.html"
+  }
+ ],
+ "sections": {
+  "presentation": [
+   {
+    "texte": "L'accompagnant aide en classe un élève handicapé. À l'étranger, la famille le recrute et le rémunère, puis demande une aide à l'AEFE.",
+    "source": "meae:handicap-expatriation"
+   },
+   {
+    "texte": "Cette organisation diffère de la France, où l'État emploie les accompagnants. Les établissements homologués sont de droit privé et relèvent de la loi locale.",
+    "source": "meae:handicap-expatriation"
+   }
+  ],
+  "objectifs": [
+   {
+    "texte": "L'aide réduit le coût de l'accompagnement pour les familles françaises, sans condition de ressources depuis la rentrée 2021.",
+    "source": "afe:43e afe resolutions"
+   }
+  ],
+  "historique": [
+   {
+    "date": "2018",
+    "type": "mise_en_oeuvre",
+    "texte": "L'aide est créée. Elle est alors réservée aux élèves boursiers.",
+    "source": "senat:/rap/l24-144-31/l24-144-31.html"
+   },
+   {
+    "date": "2021-09",
+    "type": "mise_en_oeuvre",
+    "texte": "Elle est étendue aux familles non boursières.",
+    "source": "afe:43e afe resolutions"
+   },
+   {
+    "date": "2024",
+    "type": "etape",
+    "texte": "474 élèves reçoivent une aide, contre 249 en 2022.",
+    "source": "afe:43e afe role des qo"
+   },
+   {
+    "date": "2026-10-22",
+    "type": "etape",
+    "texte": "La commission des finances de l'Assemblée nationale rejette un amendement qui aurait ajouté 2,5 M€.",
+    "source": "AMANR5L17PO59048B3210P2D1N002459"
+   },
+   {
+    "date": "2026-11-19",
+    "type": "annonce",
+    "texte": "Le Sénat fait état d'une expérimentation du recrutement direct en Amérique latine, prévue en février 2027.",
+    "source": "senat:/rap/a26-158-2/a26-158-2.html"
+   },
+   {
+    "date": "2026-12-18",
+    "type": "etape",
+    "texte": "Le texte définitif du budget 2027 réduit le programme 151. Le montant réservé à cette aide n'est pas précisé.",
+    "source": [
+     "an:plf-2027-amendement-1939",
+     "an:plf-2027-texte-definitif"
+    ]
+   }
+  ],
+  "gouvernance": [
+   {
+    "nom": "AEFE",
+    "role": "Elle instruit les demandes et fixe le montant de l'aide.",
+    "source": "afe:fae rapport gouvernement 2026"
+   },
+   {
+    "nom": "Établissements",
+    "role": "Ils accueillent l'accompagnant et organisent son intervention.",
+    "source": "meae:handicap-expatriation"
+   },
+   {
+    "nom": "Maisons départementales des personnes handicapées",
+    "role": "Elles reconnaissent le taux d'incapacité et le besoin d'accompagnement.",
+    "source": "afe:43e afe resolutions"
+   },
+   {
+    "nom": "Ministère de l'Europe et des affaires étrangères",
+    "role": "Il finance l'aide sur le programme 151.",
+    "source": "afe:43e afe role des qo"
+   }
+  ],
+  "cadre": [
+   {
+    "ref": "Code de l'éducation, article L. 452-2",
+    "portee": "Mission de l'AEFE envers les élèves français, bourses et aide aux familles",
+    "source": "senat:/rap/r25-829/r25-829.html",
+    "texte_id": "legi:educ-l452-2"
+   },
+   {
+    "ref": "Instruction de l'AEFE",
+    "portee": "Conditions et montants de l'aide",
+    "source": "afe:bourses scolaires et aesh dfae aefe reponse de laefe"
+   }
+  ],
+  "beneficiaires": [
+   {
+    "texte": "L'élève doit être français et scolarisé dans un établissement homologué. Une maison départementale doit avoir reconnu un taux d'incapacité d'au moins 50 %.",
+    "source": "afe:43e afe resolutions"
+   },
+   {
+    "texte": "Les familles boursières et non boursières peuvent demander l'aide.",
+    "source": "afe:43e afe resolutions"
+   }
+  ],
+  "procedures": {
+   "etapes": [
+    {
+     "texte": "La famille prévient la direction de l'établissement le plus tôt possible et lui transmet les informations sur la situation de l'élève.",
+     "source": "meae:handicap-expatriation"
+    },
+    {
+     "texte": "Elle demande la reconnaissance du handicap à une maison départementale en France, recrute l'accompagnant, puis dépose sa demande d'aide.",
+     "source": [
+      "meae:handicap-expatriation",
+      "afe:43e afe resolutions"
+     ]
+    }
+   ],
+   "recours": [
+    {
+     "texte": "Voies de recours contre un refus de l'aide : à vérifier auprès de l'AEFE."
+    }
+   ]
+  },
+  "financement": [
+   {
+    "texte": "L'aide est financée par l'État sur le programme 151. La famille garde à sa charge la part du salaire que l'aide ne couvre pas.",
+    "source": [
+     "afe:43e afe role des qo",
+     "meae:handicap-expatriation"
+    ]
+   }
+  ],
+  "budget": {
+   "textes": [
+    {
+     "texte": "Les crédits sont passés de 0,31 M€ en 2021 à 2 M€ en 2025.",
+     "source": "afe:43e afe resolutions"
+    },
+    {
+     "texte": "En 2025, 2,41 M€ étaient disponibles après une mise en réserve et des redéploiements.",
+     "source": "afe:fae rapport gouvernement 2026"
+    }
+   ],
+   "series": [
+    "aesh-dotation"
+   ]
+  },
+  "indicateurs": {
+   "textes": [
+    {
+     "texte": "Le nombre d'élèves aidés est passé de 249 en 2022 à 300 en 2023 et 474 en 2024.",
+     "source": "afe:43e afe role des qo"
+    },
+    {
+     "texte": "Part du salaire des accompagnants couverte par l'aide : donnée non disponible dans les sources consultées."
+    }
+   ],
+   "series": []
+  },
+  "limites": [
+   {
+    "texte": "Les familles assument le recrutement, le contrat et les formalités locales.",
+    "source": "meae:handicap-expatriation"
+   },
+   {
+    "texte": "Le seuil de 50 % écarte des élèves dont le besoin d'accompagnement est reconnu mais dont le taux est inférieur.",
+    "source": "SN-1346404"
+   },
+   {
+    "texte": "Des délais sont signalés pour les dossiers déposés en maison départementale par des familles qui vivent hors de France.",
+    "source": "senat:/rap/a26-158-2/a26-158-2.html"
+   }
+  ],
+  "debats": [
+   {
+    "texte": "Faut-il supprimer le seuil d'incapacité de 50 % ? L'AFE le demande. Le ministère veut d'abord en mesurer le coût.",
+    "source": "afe:43e afe resolutions"
+   },
+   {
+    "texte": "Faut-il réserver l'aide aux familles modestes ? Un amendement en ce sens a été rejeté au Sénat en décembre 2026.",
+    "source": "SN-1347572"
+   }
+  ],
+  "positions": {
+   "liste": [
+    {
+     "acteur": "Gouvernement",
+     "type": "gouvernement",
+     "qualite": "Réponse à une résolution de l'AFE",
+     "date": "2026-05",
+     "nature": "position",
+     "argument": "L'enveloppe augmente chaque année. La suppression du seuil doit être chiffrée avant toute décision.",
+     "source": "afe:43e afe resolutions"
+    },
+    {
+     "acteur": "Karim Ben Cheikh",
+     "type": "parlementaire",
+     "qualite": "Député, Écologiste et Social",
+     "date": "2026-10-20",
+     "nature": "position",
+     "argument": "Les crédits prévus pour 2027 doivent doubler.",
+     "proposition": "Ajouter 2,5 M€, pour atteindre 5 M€.",
+     "source": "AMANR5L17PO59048B3210P2D1N002459"
+    },
+    {
+     "acteur": "Mathilde Ollivier",
+     "type": "parlementaire",
+     "qualite": "Sénatrice, groupe Écologiste, Solidarité et Territoires",
+     "date": "2026-11-30",
+     "nature": "position",
+     "argument": "L'aide est réservée aux élèves dont le taux d'incapacité atteint au moins 50 %.",
+     "proposition": "Ouvrir l'aide aux élèves dont le taux est inférieur à 50 %.",
+     "source": "SN-1346404"
+    },
+    {
+     "acteur": "Olivia Richard",
+     "type": "parlementaire",
+     "qualite": "Sénatrice, Union centriste",
+     "date": "2026-12-02",
+     "nature": "position",
+     "argument": "L'aide devrait dépendre des ressources des parents. L'économie attendue est de 1,5 M€.",
+     "proposition": "Soumettre l'aide à une condition de ressources et réaffecter l'économie.",
+     "source": "SN-1347572"
+    },
+    {
+     "acteur": "Hélène Conway-Mouret",
+     "type": "parlementaire",
+     "qualite": "Sénatrice, groupe socialiste, écologiste et républicain, en commission",
+     "date": "2026-11-18",
+     "nature": "position",
+     "argument": "Les familles sont les employeurs des accompagnants et sont traitées de façon inégale.",
+     "proposition": "Créer un guichet unique dans une maison départementale des personnes handicapées.",
+     "source": "senat:/rap/a26-158-2/a26-158-2.html"
+    },
+    {
+     "acteur": "Assemblée des Français de l'étranger",
+     "type": "afe",
+     "qualite": "Commission de l'enseignement",
+     "date": "2025-10",
+     "nature": "recommandation",
+     "argument": "Le seuil de 50 % exclut des élèves qui ont besoin d'un accompagnant.",
+     "proposition": "Supprimer ce seuil.",
+     "source": "afe:43e afe resolutions"
+    }
+   ],
+   "convergences": [
+    {
+     "texte": "Le Gouvernement, l'AFE et les parlementaires cités acceptent le principe d'une aide publique propre à l'étranger.",
+     "source": [
+      "afe:43e afe resolutions",
+      "AMANR5L17PO59048B3210P2D1N002459",
+      "SN-1347572"
+     ]
+    }
+   ],
+   "divergences": [
+    {
+     "texte": "Mathilde Ollivier et l'AFE veulent élargir l'accès. Olivia Richard propose de le réserver selon les ressources.",
+     "source": [
+      "SN-1346404",
+      "afe:43e afe resolutions",
+      "SN-1347572"
+     ]
+    }
+   ]
+  },
+  "reformes": {
+   "textes": [
+    {
+     "texte": "L'expérimentation du recrutement direct par les établissements doit commencer en février 2027 en Amérique latine Sud.",
+     "source": "senat:/rap/a26-158-2/a26-158-2.html"
+    }
+   ],
+   "chantiers": [
+    "aesh",
+    "handicap-etranger",
+    "bourses-scolaires"
+   ]
+  }
+ },
+ "liens": [
+  "AMANR5L17PO59048B3210P2D1N002460",
+  "SN-1310986",
+  "SN-1294549",
+  "SN-2024-863"
+ ],
+ "recherche": {
+  "motifs": [
+   "\\baesh\\b",
+   "accompagnants? d'eleves"
+  ],
+  "exclure": [],
+  "ecartes": [],
+  "actualiser_si": [
+   "^loi n.* de finances pour 2027"
+  ]
+ },
+ "a_verifier": [
+  "Voies de recours contre un refus.",
+  "Positions directes des associations de familles d'élèves handicapés."
+ ]
+}
