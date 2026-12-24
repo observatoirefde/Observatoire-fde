@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Page de test de la rubrique « Politiques publiques » : aucun lien depuis le site, non indexée par les moteurs de recherche.
+     Mêmes identifiants que index.html (hero, kpis, subtabs), pour que politiques.js fonctionne sans changement après le raccordement. -->
+<meta name="robots" content="noindex">
+<title>Politiques publiques (page de test) | Observatoire FDE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<script defer src="https://cdn.jsdelivr.net/npm/echarts@4.9.0/dist/echarts.min.js"></script>
+<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./politiques.css">
+<style>
+/* en-tête plus bas que celui du site : la barre de sous-onglets et les ancres remontent d'autant */
+.topbar{justify-content:space-between;min-height:62px}
+.po-test a,.foot a{color:#33506f}
+.po-test{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:13px}
+@media (min-width:641px) and (max-width:1180px){ .subtabs{top:84px} .po-somm,.po-sec{scroll-margin-top:150px} }
+@media (max-width:640px){ .topbar{min-height:0} .po-somm,.po-sec{scroll-margin-top:100px} }
+</style>
+</head>
+<body class="is-politiques">
+<header class="topbar glass">
+  <div class="brand"><span class="brand-txt"><b>Observatoire des Français de l'étranger</b></span></div>
+  <div class="po-test"><span class="ch-tag">Page de test</span><a href="./">Ouvrir le site</a></div>
+</header>
+<nav class="subtabs glass" id="subtabs" aria-label="Politiques publiques"></nav>
+<section class="hero" aria-live="polite">
+  <div class="hero-band glass">
+    <div class="hero-txt">
+      <div class="hero-rub">Politiques publiques</div>
+      <h1 id="heroTitle"></h1>
+      <p class="sub" id="heroSub"></p>
+    </div>
+    <div class="kpis" id="kpis"></div>
+  </div>
+</section>
+<main><div id="v-politiques" class="view"><noscript><p>Cette page a besoin de JavaScript pour afficher les fiches.</p></noscript></div></main>
+<footer class="foot">Observatoire des Français de l'étranger · <a href="./#apropos">À propos et mentions légales</a></footer>
+<script defer src="./politiques.js"></script>
+<script>
+// tient lieu de app.js tant que la rubrique n'est pas reliée au menu : trois écrans, un bandeau
+document.addEventListener('DOMContentLoaded', () => {
+  const ECRANS = {
+    politiques: {l:'Fiches par dispositif', c:'Fiches', t:'Politiques publiques', p:'Dispositifs destinés aux Français établis hors de France : fonctionnement, droit applicable, financement, résultats et débats.'},
+    'pol-budget': {l:'Budgets et indicateurs', c:'Budgets', t:'Budgets et indicateurs', p:'Crédits prévus, votés et consommés, bénéficiaires et résultats, avec la source de chaque montant.'},
+    'pol-positions': {l:'Positions des acteurs', c:'Positions', t:'Positions des acteurs', p:"Arguments et propositions du Gouvernement, des élus, des associations, des syndicats et des organismes d'évaluation."}
+  };
+  const $ = id => document.getElementById(id), lu = () => { const h=location.hash.slice(1); return ECRANS[h] ? h : 'politiques'; };
+  let ecran = '';
+  const bandeau = () => { const e=ECRANS[ecran], P=window.POLITIQUES;
+    $('heroTitle').textContent = ecran==='politiques' && P.titre() || e.t; $('heroSub').textContent = e.p;
+    const k=P.indicateurs(); $('kpis').innerHTML = k.map(x => `<div class="kpi"><b>${x[0]}</b><span>${x[1]}</span></div>`).join(''); $('kpis').hidden = !k.length; };
+  const montrer = e => { ecran=e; if(location.hash!=='#'+e) history.replaceState(null,'','#'+e);
+    $('subtabs').innerHTML = '<span class="sub-label">Politiques publiques</span><div class="subtabs-row">'+Object.entries(ECRANS).map(([k,x]) => `<button type="button" data-v="${k}" class="${k===e?'on':''}"${k===e?' aria-current="page"':''} title="${x.l}"><span class="full">${x.l}</span><span class="short">${x.c}</span></button>`).join('')+'</div>';
+    if(!window.POLITIQUES){ $('v-politiques').innerHTML='<section class="first"><div class="glass notes">La rubrique n\'a pas pu être chargée. Rechargez la page.</div></section>'; return; }
+    bandeau(); window.POLITIQUES.render($('v-politiques'), e, bandeau); };
+  window.showPolitiques = montrer;
+  $('subtabs').addEventListener('click', ev => { const b=ev.target.closest('[data-v]'); if(b){ montrer(b.dataset.v); scrollTo(0,0); } });
+  addEventListener('hashchange', () => { if(lu()!==ecran) montrer(lu()); });
+  montrer(lu());
+});
+</script>
+</body>
+</html>

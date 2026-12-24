@@ -72,7 +72,7 @@
   const haut = () => { const y=EL.getBoundingClientRect().top+scrollY-110; if(scrollY>y) scrollTo({top:Math.max(0,y), behavior:'auto'}); };
   function clic(e){
     const b=e.target.closest('[data-fiche],[data-theme],[data-sec],[data-somm],[data-route],[data-act]'); if(!b) return;
-    if(b.dataset.fiche){ if(b.dataset.vers && window.showPolitiques) window.showPolitiques('politiques'); ouvrir(b.dataset.fiche); }
+    if(b.dataset.fiche){ if(VUE!=='politiques' && window.showPolitiques){ VOULUE=b.dataset.fiche; window.showPolitiques('politiques'); } else ouvrir(b.dataset.fiche); }
     else if(b.dataset.theme!=null){ const s=$('poTh'); s.value = s.value===b.dataset.theme ? '' : b.dataset.theme; catalogue(); $('poCat').scrollIntoView({behavior:doux(), block:'start'}); }
     else if(b.dataset.somm!=null){ EL.querySelector('.po-somm').scrollIntoView({behavior:doux(), block:'start'}); $('poAller').focus({preventScroll:true}); }
     else if(b.dataset.sec){ $('po-s-'+b.dataset.sec).scrollIntoView({behavior:doux(), block:'start'}); $('po-s-'+b.dataset.sec).querySelector('h3').focus({preventScroll:true}); }
@@ -273,12 +273,14 @@
     a.download=`politiques-publiques-${nom}-${new Date().toISOString().slice(0,10)}.csv`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   }
 
+  let VOULUE = null;      // fiche demandée depuis un autre écran : ouverte à la fin de l'affichage
   window.POLITIQUES = {
     // route : politiques, pol-budget ou pol-positions ; maj est appelé quand le bandeau doit être actualisé
     render(el, route, maj){
       MAJ=maj; VUE=route;
       return preparer(el).then(() => { if(VUE!==route) return;
-        FICHE = PREMIER && route==='politiques' ? demandee() : null;      // l'adresse n'ouvre une fiche qu'au premier affichage
+        if(VOULUE && route==='politiques'){ const id=VOULUE; VOULUE=null; PREMIER=false; ouvrir(id); return; }
+        VOULUE=null; FICHE = PREMIER && route==='politiques' ? demandee() : null;      // l'adresse n'ouvre une fiche qu'au premier affichage
         PREMIER=false; adresse(FICHE,false); dessiner(); })
         .catch(() => { el.innerHTML='<section class="first"><div class="glass notes">Les fiches ne sont pas disponibles. Rechargez la page.</div></section>'; });
     },

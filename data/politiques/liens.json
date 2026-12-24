@@ -1,6 +1,6 @@
 {
  "note": "Produit par collecteur/politiques.mjs (workflow « Veille institutionnelle »). Ne pas modifier à la main : les fiches sont dans data/politiques/fiches/.",
- "controle_le": "2026-12-23",
+ "controle_le": "2026-12-24",
  "fiches": {
   "cfe": {
    "etapes": {
@@ -91,8 +91,9 @@
    },
    "suggestions": {
     "jo": {
-     "total": 3,
+     "total": 4,
      "ids": [
+      "JORFTEXT000055333463",
       "JORFTEXT000055087543",
       "JORFTEXT000054988429",
       "JORFTEXT000054909510"
@@ -1271,6 +1272,14 @@
    "type": "LOI",
    "date": "2026-12-18",
    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279248"
+  },
+  "JORFTEXT000055333463": {
+   "famille": "jo",
+   "titre": "Arrêté du 23 décembre 2026 relatif au contingent annuel majoré d'autorisations d'absence des membres de la formation spécialisée en matière de santé, de sécurité et de conditions de travail de l'Agence pour l'enseignement français à l'étranger",
+   "institution": "Journal officiel",
+   "type": "ARRETE",
+   "date": "2026-12-24",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333463"
   },
   "QANR5L17QE10871": {
    "famille": "questions",
@@ -2925,5 +2934,14 @@
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2130.html"
   }
  },
- "alertes": []
+ "alertes": [
+  {
+   "chantier": "aefe",
+   "titre": "Agence pour l'enseignement français à l'étranger",
+   "type": "suggestion",
+   "id": "JORFTEXT000055333463",
+   "message": "À rapprocher ? ARRETE : Arrêté du 23 décembre 2026 relatif au contingent annuel majoré d'autorisations d'absence des membres de la formation spécialisée en matière de santé, de sécurité et de conditions de travail de l'Agence pour l'enseignement français à l'étranger",
+   "le": "2026-12-24"
+  }
+ ]
 }

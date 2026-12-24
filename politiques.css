@@ -1,0 +1,104 @@
+/* ---------- Rubrique « Politiques publiques » (politiques.js) ; reprend les classes .ch- de style.css, à charger avant ce fichier ---------- */
+#v-politiques h2 span{font-weight:500;color:var(--ink2)}
+.po-themes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.po-theme{text-align:left;font:inherit;color:var(--ink);padding:16px 18px;cursor:pointer;display:flex;flex-direction:column;gap:6px;transition:background .2s var(--ease)}
+.po-theme b{font-family:Manrope,Inter,sans-serif;font-size:15.5px}
+.po-theme span{color:var(--ink2);font-size:13px}
+.po-theme em{font-style:normal;font-size:12px;color:#5f6c7e;margin-top:auto}
+.po-theme:hover{background:rgba(255,255,255,.85)}
+.po-theme.on{background:#fff;border-color:var(--accent)}
+.po-theme:focus-visible,.po-somm button:focus-visible,.po-choix button:focus-visible,.po-lien:focus-visible,.po-matrice button:focus-visible,.po-defg:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.po-acces{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+#v-politiques input[type=search]{flex:1 1 240px;min-width:0;font:inherit;font-size:13px;padding:8px 12px;border:1px solid var(--line2);border-radius:10px;background:rgba(255,255,255,.8);color:var(--ink)}
+.po-cle{margin:8px 0 0;font-size:13px}
+.po-cle b{font-family:Manrope,Inter,sans-serif;font-size:16px}
+.po-detail{padding:16px 18px;margin-bottom:14px}
+.po-detail h3{margin:0 0 6px;font-size:16px}
+.po-chantiers{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:8px}
+.po-chantiers li{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline}
+.po-chantiers a{font-weight:600;color:#33506f}
+.po-chantiers .vi-sub{flex-basis:100%}
+.po-fil{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px;font-size:13px;color:var(--ink2)}
+.po-entete{padding:20px 22px;margin-bottom:14px}
+.po-entete h2{margin:6px 0 4px;font-size:24px;line-height:1.2;outline:0}
+.po-chiffres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}
+.po-chiffres div{background:rgba(255,255,255,.72);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.po-chiffres b{display:block;font-family:Manrope,Inter,sans-serif;font-size:22px;line-height:1.2}
+.po-chiffres span{display:block;font-size:12.5px;color:var(--ink2);margin:2px 0 6px}
+.po-meta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;font-size:12.5px;color:#5f6c7e}
+.po-cols{display:grid;grid-template-columns:264px minmax(0,1fr);gap:16px;align-items:start}
+.po-somm{position:sticky;top:132px;padding:10px;max-height:calc(100vh - 150px);overflow-y:auto}
+.po-somm label,.po-somm select{display:none}
+.po-somm ol{list-style:none;margin:0;padding:0;counter-reset:po}
+.po-somm button{display:flex;gap:8px;width:100%;text-align:left;border:0;background:none;font:inherit;font-size:12.5px;line-height:1.3;color:var(--ink2);padding:6px 8px;border-radius:8px;cursor:pointer;counter-increment:po}
+.po-somm button::before{content:counter(po);min-width:16px;color:#5f6c7e;font-variant-numeric:tabular-nums}
+.po-somm button:hover{background:rgba(255,255,255,.7)}
+.po-somm button.on{background:#fff;color:var(--ink);font-weight:600}
+.po-corps{display:grid;gap:14px;min-width:0}
+.po-sec{padding:18px 20px;min-width:0;scroll-margin-top:130px}
+#v-politiques section.po-sec{margin:0;max-width:none;width:auto}
+.po-sec h3{margin:0 0 10px;font-size:17px;outline:0;display:flex;gap:10px;align-items:baseline}
+.po-sec h3 i{font-style:normal;font-size:13px;color:#5f6c7e;font-variant-numeric:tabular-nums}
+.po-sec h4{margin:16px 0 6px;font-size:14px}
+.po-sec>p{max-width:78ch}
+.po-gouv{margin:0;display:grid;grid-template-columns:minmax(150px,230px) minmax(0,1fr);gap:10px 18px}
+.po-gouv dt{font-weight:600}
+.po-gouv dd{margin:0}
+.ch-table.po-large th,.ch-table.po-large td{text-align:left}
+.ch-table.po-large a:not(.ch-src){color:#33506f;font-weight:600}
+.po-pos{min-width:760px}
+.po-pos th:first-child span{display:block;font-weight:400;font-size:11.5px;color:#5f6c7e}
+.po-pos td.po-date{white-space:nowrap}
+.po-pos .po-grp th{background:#eef4fa;font-weight:600;color:var(--ink)}
+.po-nat{display:inline-block;font-size:11.5px;border-radius:999px;padding:1px 9px;border:1px solid var(--line2);background:#f4f6f9;color:#33414f;white-space:nowrap}
+.po-n-recommandation{background:#eef0fb;border-color:#c9cdec;color:#3a3f7a}
+.po-n-decision{background:#e7f3ec;border-color:#bcdcc8;color:#20573a}
+.po-n-mesure{background:#dcefe4;border-color:#9ccbb0;color:#174a30}
+.po-sort{display:inline-block;font-size:11.5px;font-weight:600;color:#465263}
+.po-lien{border:0;background:none;padding:0;font:inherit;color:#33506f;text-decoration:underline;cursor:pointer;text-align:left}
+.po-duo{display:grid;grid-template-columns:1fr 1fr;gap:4px 24px}
+.po-matrice td,.ch-table.po-matrice thead th:not(:first-child){text-align:center}
+.po-matrice button{min-width:32px;min-height:28px;border:1px solid var(--line2);border-radius:8px;background:#eef4fa;font:inherit;font-weight:600;color:var(--ink);cursor:pointer}
+.po-matrice button:hover{background:#dce8f4}
+.po-choix{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.po-choix button{border:1px solid var(--line2);background:rgba(255,255,255,.7);border-radius:10px;padding:6px 11px;font:inherit;font-size:12.5px;color:var(--ink2);cursor:pointer;text-align:left}
+.po-choix button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.po-gt{margin:12px 0 2px!important;font-size:15px!important}
+.po-defg{overflow-x:auto;background:#fff;border:1px solid var(--line2);border-radius:12px;padding:12px;margin:10px 0}
+.po-canvas{width:100%;height:330px}
+.po-rupt{margin:10px 0;padding:10px 14px;border-left:3px solid #8a97a8;background:rgba(255,255,255,.6);border-radius:0 10px 10px 0}
+.po-rupt ul{margin-top:4px}
+.po-comp{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:12px 0;padding:12px 14px;background:rgba(255,255,255,.6);border-radius:12px}
+.po-comp select,.po-somm select{font:inherit;font-size:13px;padding:5px 8px;border:1px solid var(--line2);border-radius:8px;background:#fff;color:var(--ink)}
+.po-res{flex-basis:100%}
+.po-remonter{display:none}
+.po-tab summary{cursor:pointer;font-weight:600;color:#33506f;margin:8px 0}
+.po-tab .po-csv{margin-top:10px}
+.ch-table td.po-srcs{text-align:left;min-width:190px}
+.po-srcs .vi-sub{display:block}
+.po-voisins{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
+.po-lexique h3{margin:0 0 10px;font-size:16px}
+@media (max-width:1180px){
+  .po-cols{grid-template-columns:minmax(0,1fr)}
+  .po-somm{position:static;display:flex;gap:8px;align-items:center;overflow:visible;scroll-margin-top:200px}
+  .po-sec{scroll-margin-top:200px} .po-remonter{display:inline-block;margin-top:10px;font-size:12.5px}
+  .po-somm nav{display:none}
+  .po-somm label,.po-somm select{display:block}
+  .po-somm label{font-size:12.5px;color:var(--ink2);white-space:nowrap}
+  .po-somm select{flex:1;min-width:0}
+  .po-themes{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:640px){
+  .po-themes,.po-chiffres,.po-duo{grid-template-columns:minmax(0,1fr)}
+  .po-gouv{grid-template-columns:minmax(0,1fr);gap:2px} .po-gouv dd{margin-bottom:10px}
+  .po-somm,.po-sec{scroll-margin-top:284px}
+  .po-sec{padding:16px 14px} .po-entete{padding:16px 14px} .po-entete h2{font-size:21px}
+  .po-pos{min-width:0} .po-pos td.po-date{white-space:normal}
+  .po-long{display:none}
+  .ch-table.po-large td{display:block;text-align:left;padding:4px 12px;border-top:0}
+  .ch-table.po-large td::before{display:block;font-size:11.5px;color:#5f6c7e}
+  .po-matrice td{align-items:center}
+}
+#v-politiques .hint{margin:10px 0}
+#v-politiques .ch-table tbody th{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){ .po-theme{transition:none} }

@@ -41,7 +41,7 @@ export function charger() {
 
 export function donneesDuSite() {
   const bib = new Map((lire('data/institutionnel/bibliotheque.json', {}).documents || []).map(d => [d.id, d]));
-  for (const d of lire('data/institutionnel/bibliotheque-editoriale.json', {}).documents || []) bib.set(d.id, d);
+  for (const f of ['data/institutionnel/bibliotheque-editoriale.json', 'data/politiques/documents.json']) for (const d of lire(f, {}).documents || []) bib.set(d.id, d);
   // les questions ne sont pas téléchargées une seconde fois : notices déjà retenues pour les chantiers
   const questions = Object.entries(lire('data/institutionnel/chantiers-liens.json', {}).references || {}).filter(([, r]) => r.famille === 'questions')
     .map(([id, r]) => ({ id, titre: r.titre, type: r.type, date: r.date, reponse: r.etape === 'Réponse publiée' ? r.date : '', texte: '', url: r.url }));
