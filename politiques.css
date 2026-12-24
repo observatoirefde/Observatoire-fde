@@ -102,3 +102,6 @@
 #v-politiques .hint{margin:10px 0}
 #v-politiques .ch-table tbody th{color:var(--ink)}
 @media (prefers-reduced-motion:reduce){ .po-theme{transition:none} }
+.po-actu{margin-bottom:14px!important}
+.po-actu .ch-defile{margin-top:12px}
+.po-actu>.lnk{display:inline-block;color:#33506f;font-size:13px}

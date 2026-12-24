@@ -21,7 +21,7 @@
   const PALETTE = ['#2a78d6','#1baf7a','#eda100','#008300','#4a3aa7','#e34948'];
   const ETAPES = {plf:0, lfi:1, ouverts:2, senat:3, execute:4, definitif:5};
 
-  let P=null, F=[], S=[], L=null, C=null, ELUS=[], EL=null, VUE='politiques', FICHE=null, PRET=null, MAJ=null, PREMIER=true, SPY=null;
+  let P=null, F=[], S=[], L=null, C=null, ELUS=[], EL=null, VUE='politiques', FICHE=null, PRET=null, ACTU=null, MAJ=null, PREMIER=true, SPY=null;
   const GRAPHES = new Map();                              // conteneur → graphique ECharts
   const fiche = id => F.find(f => f.id===id), serie = id => S.find(s => s.id===id), theme = id => P.thematiques.find(t => t.id===id);
 
@@ -49,7 +49,7 @@
     if(PRET) return PRET;
     el.innerHTML='<section class="first"><div class="glass notes" role="status">Chargement des fiches…</div></section>';
     PRET = Promise.all([charger('politiques/politiques.json'), charger('politiques/budget.json'), charger('politiques/liens.json'), charger('institutionnel/chantiers.json'), charger('deputes-2026.json'), charger('senateurs-2026.json')])
-      .then(([p,b,l,c,d,s]) => { if(!p||!b) throw new Error('données absentes'); [P,S,L,C]=[p,b.series,l,c]; ELUS=[...liste(d),...liste(s)].map(e => `${e.prenom} ${e.nom}`); return Promise.all(p.fiches.map(id => charger(`politiques/fiches/${id}.json`))); })
+      .then(([p,b,l,c,d,s]) => { if(!p||!b) throw new Error('données absentes'); [P,S,L,C]=[p,b.series,l,c]; ACTU=b.actualite||null; ELUS=[...liste(d),...liste(s)].map(e => `${e.prenom} ${e.nom}`); return Promise.all(p.fiches.map(id => charger(`politiques/fiches/${id}.json`))); })
       .then(l => { F=l.filter(Boolean); })
       .catch(e => { PRET=null; throw e; });
     el.addEventListener('click', clic);
@@ -253,9 +253,19 @@
         data:cats.map(x => { const v=val(x,m.k,mode); return v==null ? '-' : v; }),
         markLine:i || horiz ? undefined : {silent:true, symbol:'none', label:{show:false}, lineStyle:{color:'#8a97a8', type:'dashed', width:1}, data:[...new Set(s.ruptures.map(r => r.x))].filter(x => cats.includes(x)).map(x => ({xAxis:x}))}})) };
   }
+  // encadré d'actualité : textes de budget.json, montants lus dans le comparatif du chantier cité
+  function encadre(){
+    if(!ACTU) return '';
+    const c=(C&&C.chantiers||[]).find(x => x.id===ACTU.chantier), k=c&&c.comparatif, der=k ? k.etapes.length-1 : 0;
+    const m = v => v==null ? '–' : nombre(v/1e6,'M€')+'\u00a0M€', diff = v => v[0]==null||v[der]==null ? '–' : (v[der]>v[0]?'+':'')+m(v[der]-v[0]);
+    return `<div class="glass po-sec po-actu"><h3>${esc(ACTU.titre)}</h3>${ACTU.textes.map(t => `<p>${esc(t.texte)} ${sources(t.source)}</p>`).join('')}
+      ${k ? defile('Crédits de paiement par étape', `<table class="ch-table po-etapes"><caption>Crédits de paiement par étape</caption><thead><tr><th scope="col">Crédits</th>${k.etapes.map(e => `<th scope="col">${esc(e.nom)}</th>`).join('')}<th scope="col">Écart avec le projet</th></tr></thead><tbody>${k.lignes.map(l => `<tr><th scope="row">${esc(l.programme)}</th>${l.cp.map((v,i) => `<td data-t="${esc(k.etapes[i].nom)}">${m(v)}</td>`).join('')}<td data-t="Écart avec le projet"><b>${diff(l.cp)}</b></td></tr>`).join('')}</tbody></table>`)+`<p class="hint">${esc(k.note)} ${sources(k.etapes.map(e => e.source))}</p>` : ''}
+      ${c ? `<a class="lnk" href="./?chantier=${encodeURIComponent(c.id)}#institutionnel">Suivre l'examen du budget dans la Veille</a>` : ''}</div>`;
+  }
   function vueBudget(){
     const cred=S.filter(s => s.type==='credits'), ind=S.filter(s => s.type!=='credits'), lies=id => F.filter(f => seriesDe(f).includes(id));
     EL.innerHTML = `<section class="first"><div class="sh"><div><h2>Budgets et indicateurs par année</h2><p class="lead">Chaque montant est rattaché à une étape : projet, vote d'une chambre, texte définitif, loi promulguée, crédits disponibles, crédits consommés.</p></div></div>
+      ${encadre()}
       <div class="glass rtools"><select id="pbS" aria-label="Série"><optgroup label="Crédits budgétaires">${cred.map(s => `<option value="${s.id}">${esc(s.titre)}</option>`).join('')}</optgroup><optgroup label="Résultats, bénéficiaires et recettes">${ind.map(s => `<option value="${s.id}">${esc(s.titre)}</option>`).join('')}</optgroup></select><button type="button" class="lnk ch-csv" id="pbCsv">Exporter toutes les séries en CSV</button></div>
       <div class="glass po-sec po-graphe" id="pbZone"></div><div id="pbFiches" class="po-acces"></div></section>
       <section><div class="glass notes po-lexique"><h3>Lire les montants</h3><dl class="po-gouv"><dt>Projet de loi de finances</dt><dd>Montant proposé par le Gouvernement. Il peut changer au Parlement.</dd><dt>Texte voté par le Sénat</dt><dd>Vote d'une seule chambre. Il n'a pas d'effet si le texte final est différent.</dd><dt>Texte définitif</dt><dd>Version adoptée à la fin de l'examen. Elle s'applique après la promulgation.</dd><dt>Loi de finances initiale</dt><dd>Montant promulgué pour l'année.</dd><dt>Crédits disponibles</dt><dd>Montant utilisable après la réserve de précaution et les mouvements en cours d'année.</dd><dt>Crédits consommés</dt><dd>Dépense constatée.</dd><dt>Autorisations d'engagement</dt><dd>Plafond des dépenses que l'État peut engager, y compris pour les années suivantes.</dd><dt>Crédits de paiement</dt><dd>Plafond des sommes que l'État peut verser dans l'année.</dd></dl></div></section>`;

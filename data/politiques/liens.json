@@ -2621,6 +2621,14 @@
    "date": "2026-12-14",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1939"
   },
+  "an:plf-2027-dossier": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2027 : dossier législatif",
+   "institution": "Assemblée nationale",
+   "type": "Dossier législatif",
+   "date": "2026-12-18",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027"
+  },
   "an:plf-2027-texte-definitif": {
    "famille": "bibliotheque",
    "titre": "Projet de loi de finances pour 2027 : texte définitif n° 413",
