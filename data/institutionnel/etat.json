@@ -1,17 +1,17 @@
 {
  "modules": {
   "bibliotheque": {
-   "derniere_verification": "2026-12-23",
+   "derniere_verification": "2026-12-24",
    "statut": "ok",
    "resume": "95 documents (0 nouveaux)",
    "total": 95
   },
   "jo": {
-   "derniere_verification": "2026-12-23",
+   "derniere_verification": "2026-12-24",
    "statut": "ok",
-   "resume": "0 fichier(s) lu(s), 0 textes examinés, 0 retenus, 0 nouveaux",
-   "total": 29
+   "resume": "2 fichier(s) lu(s), 503 textes examinés, 5 retenus, 0 nouveaux",
+   "total": 32
   }
  },
- "derniere_execution": "2026-12-23"
+ "derniere_execution": "2026-12-24"
 }
