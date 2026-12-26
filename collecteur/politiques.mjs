@@ -50,7 +50,7 @@ export function donneesDuSite() {
 }
 
 export function relier({ base, budget, fiches }, donnees, precedent, aujourdhui) {
-  const dossiers = [...fiches.map(f => enDossier(f, base.textes || {})), { id: RUBRIQUE, titre: 'Politiques publiques : budget et thématiques', verifie_le: base.maj, recherche: {}, liens: { tout: [...sourcesDe([budget.series, base.thematiques])] } }];
+  const dossiers = [...fiches.map(f => enDossier(f, base.textes || {})), { id: RUBRIQUE, titre: 'Politiques publiques : budget et thématiques', verifie_le: base.maj, recherche: {}, liens: { tout: [...sourcesDe([budget.actualite, budget.series, base.thematiques])] } }];
   return rapprocher(dossiers, donnees, precedent, aujourdhui);
 }
 

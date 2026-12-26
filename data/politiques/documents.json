@@ -255,6 +255,18 @@
    "date": "2026-12-23",
    "source": "https://www.cfe.fr/categorie-aidee",
    "resume": "Conditions, montant et dépôt de la demande au consulat. Page consultée le 23 décembre 2026 ; la date est celle de la consultation."
+  },
+  {
+   "id": "an:plf-2027-dossier",
+   "titre": "Projet de loi de finances pour 2027 : dossier législatif",
+   "institution": "Assemblée nationale",
+   "type": "Dossier législatif",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
+   "resume": "Étapes de l'examen : engagements de responsabilité, motions de censure, texte définitif et saisines du Conseil constitutionnel.",
+   "themes": [
+    "Budget et finances publiques"
+   ]
   }
  ]
 }

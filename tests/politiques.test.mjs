@@ -21,6 +21,7 @@ await test('structure : fiches, thématiques, chantiers et séries cités existe
   assert.equal(new Set(base.fiches).size, base.fiches.length, 'fiche en double');
   assert.equal(base.thematiques.length, 6); assert.equal(series.size, budget.series.length, 'série en double');
   for (const t of base.thematiques) { for (const id of t.fiches) assert.ok(base.fiches.includes(id), `${t.id} : fiche ${id}`); for (const c of t.chantiers || []) assert.ok(chantiers.has(c), `${t.id} : chantier ${c}`); }
+  if (budget.actualite) { assert.ok(chantiers.has(budget.actualite.chantier), 'actualité : chantier'); for (const x of budget.actualite.textes) assert.ok(x.texte && liste(x.source).length, 'actualité : source'); }
   for (const f of fiches) {
     assert.ok(base.fiches.includes(f.id)); assert.ok(themes.has(f.thematique), f.id + ' : thématique');
     assert.ok(base.thematiques.find(t => t.id === f.thematique).fiches.includes(f.id), f.id + ' : absente de sa thématique');
@@ -66,7 +67,7 @@ await test('textes : espaces insécables, apostrophes, guillemets et expressions
 if (COMPLET) await test('liens : chaque source citée mène à une adresse officielle', () => {
   const refs = lire('politiques/liens.json').references;
   const officiel = /^https:\/\/([a-z0-9-]+\.)*(assemblee-nationale\.fr|senat\.fr|legifrance\.gouv\.fr|assemblee-afe\.fr|diplomatie\.gouv\.fr|igas\.gouv\.fr|igf\.(finances\.)?gouv\.fr|ccomptes\.fr|aefe\.gouv\.fr|cfe\.fr|conseil-etat\.fr|conseil-constitutionnel\.fr|info\.gouv\.fr|debatpublic\.fr|service-public\.(gouv\.)?fr|impots\.gouv\.fr)\//;
-  for (const o of [...fiches, { id: RUBRIQUE, liens: [...sourcesDe([budget.series, base.thematiques])] }]) for (const id of sourcesDe(o)) { const r = base.textes[id] || refs[id]; assert.ok(r, `${o.id} : identifiant introuvable ${id}`); assert.match(r.url, officiel, `${o.id} : ${r.url}`); }
+  for (const o of [...fiches, { id: RUBRIQUE, liens: [...sourcesDe([budget.actualite, budget.series, base.thematiques])] }]) for (const id of sourcesDe(o)) { const r = base.textes[id] || refs[id]; assert.ok(r, `${o.id} : identifiant introuvable ${id}`); assert.match(r.url, officiel, `${o.id} : ${r.url}`); }
 });
 
 await test('collecteur : lecture des sources à tous les niveaux', () => {

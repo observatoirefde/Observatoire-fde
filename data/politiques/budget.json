@@ -1,6 +1,38 @@
 {
  "note": "Séries budgétaires et indicateurs, saisis à la main d'après les documents cités. Une valeur absente n'est jamais estimée. Mesures : plf (projet), senat (vote d'une chambre), definitif (texte définitif non promulgué), lfi (loi promulguée), ouverts (après réserve), execute (consommé).",
- "maj": "2026-12-23",
+ "maj": "2026-12-24",
+ "actualite": {
+  "titre": "Budget 2027 : adopté par l'article 49, alinéa 3",
+  "chantier": "budget-2027",
+  "textes": [
+   {
+    "texte": "Le Gouvernement a engagé sa responsabilité sur le projet de budget (article 49, alinéa 3, de la Constitution). Dans ce cas, le texte est considéré comme adopté, sauf si une motion de censure est votée.",
+    "source": [
+     "an:plf-2027-dossier",
+     "cc:constitution-1958"
+    ]
+   },
+   {
+    "texte": "L'Assemblée nationale a rejeté les deux motions de censure le 18 décembre 2026. Le budget 2027 est donc considéré comme adopté définitivement, sans vote sur le texte lui-même.",
+    "source": [
+     "an:plf-2027-dossier"
+    ]
+   },
+   {
+    "texte": "Le texte retenu réduit les programmes 105, 151 et 185 par rapport au projet initial. Le fonds d'urgence de 1 M€ voté par le Sénat n'y figure pas ; les 160 000 € rétablis pour le STAFE sont conservés.",
+    "source": [
+     "an:plf-2027-texte-definitif",
+     "an:plf-2027-amendement-1939"
+    ]
+   },
+   {
+    "texte": "Le Premier ministre, des députés et des sénateurs ont saisi le Conseil constitutionnel. Aucune promulgation n'était publiée au Journal officiel du 24 décembre 2026 : ces montants restent provisoires.",
+    "source": [
+     "an:plf-2027-dossier"
+    ]
+   }
+  ]
+ },
  "series": [
   {
    "id": "p151-avec-personnel",
