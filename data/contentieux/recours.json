@@ -7,19 +7,133 @@
  },
  "recours": [
   {
+   "id": "afe-2026-amerique-latine-caraibes",
+   "scrutin": "AFE",
+   "circonscription": "Amérique latine et Caraïbes",
+   "date_scrutin": "2026-06-27",
+   "date_depot": "2026-07-06",
+   "juridiction_saisie": "Conseil d'État (protestation enregistrée au secrétariat du contentieux)",
+   "numeros_ce": [
+    "517365"
+   ],
+   "ecli": [
+    "ECLI:FR:CECHR:2026:517365.20261223"
+   ],
+   "statut": "Annulation",
+   "date_decision": "2026-12-23",
+   "formation": "3e et 8e chambres réunies",
+   "objet": "Protestation d'un candidat de la liste « Agir à l'AFE » demandant l'annulation de l'élection de sept conseillers à l'Assemblée des Français de l'étranger.",
+   "griefs": [
+    "Vote anticipé régulièrement remis à l'ambassade de France en Haïti le 19 juin 2026, arrivé à São Paulo après le scrutin et non dépouillé"
+   ],
+   "consequence": "Élection annulée pour les sept sièges de la circonscription. Une voix de plus pouvait changer l'attribution du dernier siège, et le juge ne peut pas présumer le sens du vote manquant.",
+   "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-23/517365",
+   "verification": "verifie",
+   "verifie_le": "2026-12-26"
+  },
+  {
+   "id": "cfde-2026-tunisie-libye",
+   "scrutin": "CFDE",
+   "circonscription": "Tunisie, Libye",
+   "date_scrutin": "2026-05-22 au 2026-05-31",
+   "date_depot": "2026-06-03",
+   "juridiction_saisie": "Conseil d'État (protestation enregistrée au secrétariat du contentieux)",
+   "numeros_ce": [
+    "516366"
+   ],
+   "ecli": [
+    "ECLI:FR:CECHS:2026:516366.20261222"
+   ],
+   "statut": "Rejeté",
+   "date_decision": "2026-12-22",
+   "formation": "3e chambre jugeant seule",
+   "objet": "Protestation d'un candidat de la liste « La France insoumise - LFI Tunisie Libye » demandant l'annulation des opérations électorales ou, à défaut, la rectification des résultats.",
+   "griefs": [
+    "Difficultés de réception des mots de passe du vote par internet, envoyés par message texte",
+    "Information insuffisante sur la localisation des bureaux de vote",
+    "Format des bulletins d'une liste (grief présenté hors délai, irrecevable)"
+   ],
+   "consequence": "Protestation rejetée, résultats maintenus. L'atteinte à la sincérité du scrutin n'est pas établie.",
+   "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-22/516366",
+   "verification": "verifie",
+   "verifie_le": "2026-12-26"
+  },
+  {
+   "id": "cfde-2026-iran-pakistan",
+   "scrutin": "CFDE",
+   "circonscription": "Iran, Pakistan, Afghanistan, Azerbaïdjan, Asie centrale",
+   "date_scrutin": "2026-05-22 au 2026-05-31",
+   "date_depot": "2026-06-10",
+   "juridiction_saisie": "Conseil d'État (protestation enregistrée au secrétariat du contentieux)",
+   "numeros_ce": [
+    "516609"
+   ],
+   "ecli": [
+    "ECLI:FR:CECHS:2026:516609.20261222"
+   ],
+   "statut": "Rejeté",
+   "date_decision": "2026-12-22",
+   "formation": "3e chambre jugeant seule",
+   "objet": "Protestation du candidat non élu demandant l'annulation de l'élection de la conseillère des Français de l'étranger.",
+   "griefs": [
+    "Difficultés d'accès au vote par internet pour les Français d'Iran, dans le contexte du conflit au Moyen-Orient",
+    "Conditions du vote à l'urne à Téhéran"
+   ],
+   "consequence": "Protestation rejetée, résultats maintenus. Le vote par internet a été très fortement perturbé en Iran, mais l'écart est de 127 voix contre 44.",
+   "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-22/516609",
+   "verification": "verifie",
+   "verifie_le": "2026-12-26"
+  },
+  {
+   "id": "cfde-2026-thailande-birmanie",
+   "scrutin": "CFDE",
+   "circonscription": "Thaïlande, Birmanie",
+   "date_scrutin": "2026-05-22 au 2026-05-31",
+   "date_depot": "2026-06-10",
+   "juridiction_saisie": "Conseil d'État (protestation enregistrée au secrétariat du contentieux)",
+   "numeros_ce": [
+    "516610"
+   ],
+   "ecli": [
+    "ECLI:FR:CECHS:2026:516610.20261222"
+   ],
+   "statut": "Rejeté",
+   "date_decision": "2026-12-22",
+   "formation": "3e chambre jugeant seule",
+   "objet": "Protestation d'une tête de liste sans élu demandant l'annulation des opérations électorales ou, à défaut, celle de l'élection d'un conseiller.",
+   "griefs": [
+    "Soutien allégué de l'association AFI Thaïlande à une liste portant son nom (art. 24 de la loi n° 2013-659)",
+    "Confusion alléguée entre cette liste et l'association",
+    "Encarts publicitaires dans des médias francophones (art. L. 52-1 du code électoral)"
+   ],
+   "consequence": "Protestation rejetée, résultats maintenus. Aucun financement irrégulier ni aucune publicité électorale interdite n'est établi.",
+   "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-22/516610",
+   "verification": "verifie",
+   "verifie_le": "2026-12-26"
+  },
+  {
    "id": "cfde-2026-eau-oman",
    "scrutin": "CFDE",
    "circonscription": "Emirats arabes unis, Oman",
    "date_scrutin": "2026-05-22 au 2026-05-31",
    "date_depot": "2026-06-04",
    "juridiction_saisie": "Tribunal administratif de Paris (ordonnance n° 2617339 du 5 juin 2026 transmettant le dossier au Conseil d'État)",
-   "numeros_ce": ["516536"],
-   "ecli": ["ECLI:FR:CECHS:2026:516536.20261104"],
+   "numeros_ce": [
+    "516536"
+   ],
+   "ecli": [
+    "ECLI:FR:CECHS:2026:516536.20261104"
+   ],
    "statut": "Rejeté",
    "date_decision": "2026-11-04",
    "formation": "3e chambre jugeant seule",
    "objet": "Protestation de la tête de liste « Agir de A à Z pour nous, Français du monde », regardée comme demandant l'annulation des opérations électorales.",
-   "griefs": ["Ordre de présentation des listes sur le portail de vote différent du tirage au sort (art. R. 28 du code électoral)", "Difficultés d'accès au vote par internet", "Composition des bureaux de vote", "Impossibilité alléguée d'établir des procurations pendant la fermeture des services consulaires"],
+   "griefs": [
+    "Ordre de présentation des listes sur le portail de vote différent du tirage au sort (art. R. 28 du code électoral)",
+    "Difficultés d'accès au vote par internet",
+    "Composition des bureaux de vote",
+    "Impossibilité alléguée d'établir des procurations pendant la fermeture des services consulaires"
+   ],
    "consequence": "Protestation rejetée : résultats maintenus.",
    "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-11-04/516536",
    "verification": "verifie",
