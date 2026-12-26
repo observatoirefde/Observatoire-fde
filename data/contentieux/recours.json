@@ -112,6 +112,303 @@
    "verifie_le": "2026-12-26"
   },
   {
+   "id": "cfde-2026-algerie-1",
+   "scrutin": "CFDE",
+   "circonscription": "Algérie - 1re circonscription",
+   "date_scrutin": "2026-05-22 au 2026-05-31",
+   "date_depot": "2026-06-10",
+   "juridiction_saisie": "Conseil d'État (protestation enregistrée au secrétariat du contentieux)",
+   "numeros_ce": [
+    "516608"
+   ],
+   "ecli": [
+    "ECLI:FR:CECHS:2026:516608.20261222"
+   ],
+   "statut": "Annulation",
+   "date_decision": "2026-12-22",
+   "formation": "3e chambre jugeant seule",
+   "objet": "Protestation de la tête de la liste « Alliance solidaire Oran » demandant l'annulation des opérations électorales à Oran.",
+   "griefs": [
+    "Soutien politique dont la liste « Français du monde toujours proches de vous ! » s'est prévalue à tort (grief retenu)",
+    "Fonctionnement du vote par internet, nombre d'enveloppes, comportement aux abords du consulat et soutien d'une association (griefs non examinés)"
+   ],
+   "consequence": "Élection annulée pour les trois sièges. Selon le Conseil d'État, la liste s'est prévalue de façon mensongère du soutien de La France insoumise. Une voix séparait les deux listes en concurrence pour le dernier siège.",
+   "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-22/516608",
+   "verification": "verifie",
+   "verifie_le": "2026-12-26"
+  },
+  {
+   "id": "cfde-2026-panama-cuba-jamaique",
+   "scrutin": "CFDE",
+   "circonscription": "Panamá, Cuba, Jamaïque",
+   "date_scrutin": "2026-05-22 au 2026-05-30",
+   "date_depot": "2026-06-10",
+   "juridiction_saisie": "Conseil d'État (protestation enregistrée au secrétariat du contentieux)",
+   "numeros_ce": [
+    "516614"
+   ],
+   "ecli": [
+    "ECLI:FR:CECHS:2026:516614.20261222"
+   ],
+   "statut": "Rejeté",
+   "date_decision": "2026-12-22",
+   "formation": "3e chambre jugeant seule",
+   "objet": "Protestation du candidat arrivé deuxième demandant l'annulation de l'élection de la conseillère des Français de l'étranger.",
+   "griefs": [
+    "Difficultés de réception des mots de passe du vote par internet, envoyés par message texte",
+    "Refus allégué d'accès à l'urne avant l'heure de clôture"
+   ],
+   "consequence": "Protestation rejetée, résultats maintenus. Malgré un écart de trois voix, l'atteinte à la sincérité du scrutin n'est pas établie.",
+   "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-22/516614",
+   "verification": "verifie",
+   "verifie_le": "2026-12-26"
+  },
+  {
+   "id": "cfde-2026-comores",
+   "scrutin": "CFDE",
+   "circonscription": "Comores",
+   "date_scrutin": "2026-05-22 au 2026-05-31",
+   "date_depot": "2026-06-10",
+   "juridiction_saisie": "Conseil d'État (protestation enregistrée au secrétariat du contentieux)",
+   "numeros_ce": [
+    "516579"
+   ],
+   "ecli": [
+    "ECLI:FR:CECHS:2026:516579.20261222"
+   ],
+   "statut": "Rejeté",
+   "date_decision": "2026-12-22",
+   "formation": "3e chambre jugeant seule",
+   "objet": "Protestation du candidat non élu demandant l'annulation des opérations électorales.",
+   "griefs": [
+    "Difficultés de réception des mots de passe du vote par internet, envoyés par message texte",
+    "Distribution de bulletins dans l'enceinte de l'ambassade le jour du scrutin (art. L. 49 du code électoral)",
+    "Images filmées dans le bureau de vote"
+   ],
+   "consequence": "Protestation rejetée, résultats maintenus. Aucune pression sur les électeurs n'est établie.",
+   "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-22/516579",
+   "verification": "verifie",
+   "verifie_le": "2026-12-26"
+  },
+  {
+   "id": "cfde-2026-mali",
+   "scrutin": "CFDE",
+   "circonscription": "Mali",
+   "date_scrutin": "2026-05-22 au 2026-05-27",
+   "date_depot": "2026-06-10",
+   "juridiction_saisie": "Conseil d'État (protestation enregistrée au secrétariat du contentieux)",
+   "numeros_ce": [
+    "516615",
+    "516617"
+   ],
+   "ecli": [
+    "ECLI:FR:CECHS:2026:516615.20261210"
+   ],
+   "statut": "Annulation",
+   "date_decision": "2026-12-10",
+   "formation": "3e chambre jugeant seule",
+   "objet": "Protestations de deux têtes de liste sans élu demandant l'annulation des opérations électorales.",
+   "griefs": [
+    "Fermeture de l'unique bureau de vote, à Bamako, annoncée la veille de la clôture du vote par internet (grief retenu)",
+    "Difficultés techniques du vote par internet",
+    "Utilisation contestée du soutien de La France insoumise par une liste (grief non examiné)"
+   ],
+   "consequence": "Élection annulée pour les trois sièges. La fermeture était justifiée par la sécurité, mais elle a privé les électeurs du vote à l'urne. Seuls 113 suffrages ont été exprimés pour 4 097 inscrits.",
+   "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-10/516615",
+   "verification": "verifie",
+   "verifie_le": "2026-12-26"
+  },
+  {
+   "id": "cfde-2026-equateur",
+   "scrutin": "CFDE",
+   "circonscription": "Equateur",
+   "date_scrutin": "2026-05-22 au 2026-05-30",
+   "date_depot": "2026-06-11",
+   "juridiction_saisie": "Conseil d'État (protestation enregistrée au secrétariat du contentieux)",
+   "numeros_ce": [
+    "516619"
+   ],
+   "ecli": [
+    "ECLI:FR:CECHS:2026:516619.20261210"
+   ],
+   "statut": "Rejeté",
+   "date_decision": "2026-12-10",
+   "formation": "3e chambre jugeant seule",
+   "objet": "Protestation de la tête de la liste « Union des Français en Equateur » demandant la réformation des résultats, sans les voix obtenues à l'urne par la liste « Elan citoyen ».",
+   "griefs": [
+    "Message de propagande publié sur Facebook la veille du vote à l'urne (art. L. 49 du code électoral)"
+   ],
+   "consequence": "Protestation rejetée, résultats maintenus. Le message, publié hors délai pendant quelques heures, n'apportait aucun élément nouveau.",
+   "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-10/516619",
+   "verification": "verifie",
+   "verifie_le": "2026-12-26"
+  },
+  {
+   "id": "cfde-2026-cambodge",
+   "scrutin": "CFDE",
+   "circonscription": "Cambodge",
+   "date_scrutin": "2026-05-22 au 2026-05-31",
+   "date_depot": "2026-06-08",
+   "juridiction_saisie": "Conseil d'État, et tribunal administratif de Paris (ordonnance n° 2617778 du 10 juin 2026 transmettant le dossier au Conseil d'État)",
+   "numeros_ce": [
+    "516544",
+    "516630"
+   ],
+   "ecli": [
+    "ECLI:FR:CECHS:2026:516544.20261210"
+   ],
+   "statut": "Rejeté",
+   "date_decision": "2026-12-10",
+   "formation": "3e chambre jugeant seule",
+   "objet": "Deux protestations de la même tête de liste sans élu demandant l'annulation des opérations électorales.",
+   "griefs": [
+    "Établissement de la liste électorale",
+    "Établissement des procurations",
+    "Difficultés d'accès au vote par internet",
+    "Double vote d'un électeur, par internet puis à l'urne",
+    "Consultation du registre des procurations"
+   ],
+   "consequence": "Protestations rejetées, résultats maintenus. Le double vote d'un électeur est établi, mais les écarts de voix ne justifient pas l'annulation.",
+   "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-10/516544",
+   "verification": "verifie",
+   "verifie_le": "2026-12-26"
+  },
+  {
+   "id": "cfde-2026-etats-unis-7",
+   "scrutin": "CFDE",
+   "circonscription": "Etats-Unis - 7e circonscription",
+   "date_scrutin": "2026-05-22 au 2026-05-31",
+   "date_depot": "2026-06-08",
+   "juridiction_saisie": "Conseil d'État (protestation enregistrée au secrétariat du contentieux)",
+   "numeros_ce": [
+    "517548"
+   ],
+   "ecli": [
+    "ECLI:FR:CECHS:2026:517548.20261201"
+   ],
+   "statut": "Rejeté",
+   "date_decision": "2026-12-01",
+   "formation": "3e chambre jugeant seule",
+   "objet": "Requête de la tête de la « Liste de Rassemblement des patriotes » demandant la communication de documents sur le vote par internet.",
+   "griefs": [
+    "Difficultés d'authentification pour le vote par internet"
+   ],
+   "consequence": "Requête rejetée comme irrecevable, résultats maintenus. Elle ne contenait aucun grief précis contre les résultats.",
+   "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-01/517548",
+   "verification": "verifie",
+   "verifie_le": "2026-12-26"
+  },
+  {
+   "id": "afe-2026-europe-du-nord",
+   "scrutin": "AFE",
+   "circonscription": "Europe du Nord",
+   "date_scrutin": "2026-06-28",
+   "date_depot": "2026-07-07",
+   "juridiction_saisie": "Conseil d'État (protestation enregistrée au secrétariat du contentieux)",
+   "numeros_ce": [
+    "517489"
+   ],
+   "ecli": [
+    "ECLI:FR:CECHS:2026:517489.20261201"
+   ],
+   "statut": "Rejeté",
+   "date_decision": "2026-12-01",
+   "formation": "3e chambre jugeant seule",
+   "objet": "Protestation d'une conseillère élue demandant l'annulation de l'élection de huit conseillers à l'Assemblée des Français de l'étranger.",
+   "griefs": [
+    "Effet allégué des irrégularités de l'élection des conseillers en Irlande",
+    "Éligibilité contestée d'une candidate devenue conseillère après une démission"
+   ],
+   "consequence": "Protestation rejetée, résultats maintenus. L'élection des conseillers d'Irlande n'était pas annulée au jour du scrutin.",
+   "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-01/517489",
+   "verification": "verifie",
+   "verifie_le": "2026-12-26"
+  },
+  {
+   "id": "cfde-2026-maroc-4",
+   "scrutin": "CFDE",
+   "circonscription": "Maroc - 4e circonscription",
+   "date_scrutin": "2026-05-22 au 2026-05-31",
+   "date_depot": "2026-06-11",
+   "juridiction_saisie": "Conseil d'État (protestation enregistrée au secrétariat du contentieux)",
+   "numeros_ce": [
+    "516739"
+   ],
+   "ecli": [
+    "ECLI:FR:CECHS:2026:516739.20261201"
+   ],
+   "statut": "Rejeté",
+   "date_decision": "2026-12-01",
+   "formation": "3e chambre jugeant seule",
+   "objet": "Protestation de la tête de la liste « ASFE - Défendre et accompagner les Français du Maroc » demandant l'annulation des opérations électorales à Marrakech.",
+   "griefs": [
+    "Difficultés de réception des mots de passe du vote par internet, envoyés par message texte",
+    "Vidéo de campagne restée en ligne la veille du scrutin (art. L. 49 du code électoral)",
+    "Soutien allégué de l'association Français du monde à une liste (art. 24 de la loi n° 2013-659)"
+   ],
+   "consequence": "Protestation rejetée, résultats maintenus. Maintenir en ligne une publication antérieure n'est pas interdit.",
+   "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-01/516739",
+   "verification": "verifie",
+   "verifie_le": "2026-12-26"
+  },
+  {
+   "id": "cfde-2026-paraguay",
+   "scrutin": "CFDE",
+   "circonscription": "Paraguay",
+   "date_scrutin": "2026-05-22 au 2026-05-30",
+   "date_depot": "2026-06-12",
+   "juridiction_saisie": "Conseil d'État (protestation enregistrée au secrétariat du contentieux)",
+   "numeros_ce": [
+    "516728"
+   ],
+   "ecli": [
+    "ECLI:FR:CECHS:2026:516728.20261201"
+   ],
+   "statut": "Rejeté",
+   "date_decision": "2026-12-01",
+   "formation": "3e chambre jugeant seule",
+   "objet": "Protestation du candidat arrivé deuxième, conseiller sortant, demandant l'annulation des opérations électorales.",
+   "griefs": [
+    "Établissement de la liste électorale, commune avec l'Argentine",
+    "Affichage électoral",
+    "Mention de la qualité de médecin-conseil de l'ambassade dans la campagne",
+    "Soutiens et pressions allégués",
+    "Difficultés d'accès au vote par internet"
+   ],
+   "consequence": "Protestation rejetée, résultats maintenus. L'écart est de 106 voix contre 53.",
+   "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-01/516728",
+   "verification": "verifie",
+   "verifie_le": "2026-12-26"
+  },
+  {
+   "id": "cfde-2026-irlande",
+   "scrutin": "CFDE",
+   "circonscription": "Irlande",
+   "date_scrutin": "2026-05-22 au 2026-05-31",
+   "date_depot": "2026-06-08",
+   "juridiction_saisie": "Conseil d'État (requête et protestation enregistrées au secrétariat du contentieux)",
+   "numeros_ce": [
+    "516527",
+    "516678"
+   ],
+   "ecli": [
+    "ECLI:FR:CECHS:2026:516527.20261201"
+   ],
+   "statut": "Rejeté",
+   "date_decision": "2026-12-01",
+   "formation": "3e chambre jugeant seule",
+   "objet": "Requête du ministre de l'Europe et des affaires étrangères contre l'élection d'une conseillère, et protestation de seize électeurs contre l'ensemble des opérations électorales.",
+   "griefs": [
+    "Inéligibilité d'une tête de liste, radiée de la liste électorale consulaire avant le scrutin",
+    "Information des électeurs sur cette radiation",
+    "Messages diffusés pendant la campagne"
+   ],
+   "consequence": "Protestation rejetée, résultats maintenus. La requête du ministre est devenue sans objet, l'élue ayant démissionné le 10 juin 2026.",
+   "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-01/516527",
+   "verification": "verifie",
+   "verifie_le": "2026-12-26"
+  },
+  {
    "id": "cfde-2026-eau-oman",
    "scrutin": "CFDE",
    "circonscription": "Emirats arabes unis, Oman",
