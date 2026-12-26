@@ -1,7 +1,7 @@
 {
  "note": "Produit par collecteur/chantiers.mjs (workflow « Veille institutionnelle »). Ne pas modifier à la main : les fiches sont dans chantiers.json.",
- "controle_le": "2026-12-25",
- "questions_le": "2026-12-25",
+ "controle_le": "2026-12-26",
+ "questions_le": "2026-12-26",
  "erreurs": [],
  "fiches": {
   "cfe-reforme": {
