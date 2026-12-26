@@ -65,6 +65,7 @@ await test('tableau de bord et analyses : fiches, séries, chantiers, points et 
   for (const d of tableau.domaines) { for (const f of d.fiches) assert.ok(base.fiches.includes(f), `${d.id} : fiche ${f}`); for (const s of d.series) assert.ok(series.has(s), `${d.id} : série ${s}`); for (const c of d.chantiers) assert.ok(ch.has(c), `${d.id} : chantier ${c}`); }
   for (const f of base.fiches) assert.ok(tableau.domaines.some(d => d.fiches.includes(f)), `${f} : aucun domaine`);
   for (const r of analyses.ratios) for (const k of [r.depense, r.beneficiaires]) assert.ok(series.get(k.serie)?.points.some(p => p.x === k.x && p.m === k.m && p.v > 0), `ratio ${r.nom} ${r.annee} : ${k.serie}`);
+  inflation.indices.forEach((p, i, l) => assert.ok(p.indice > 0 && (!i || p.annee === l[i - 1].annee + 1), `indice ${p.annee}`)); assert.ok(inflation.source && inflation.points[0].annee === inflation.indices.at(-1).annee + 1, 'inflation : années non continues');
   for (const p of inflation.points) assert.ok(Number.isFinite(p.taux) && p.etat && p.source, `inflation ${p.annee}`);
   const hors = new Set(budget.series.filter(s => s.pays).flatMap(s => s.points.map(p => p.x)).filter(x => !carte.pays[x])); assert.deepEqual([...hors].sort(), ['Jérusalem', 'Monaco', 'Taïwan']);
   const total = id => series.get(id).points.reduce((n, p) => n + p.v, 0); assert.equal(total('oles-pays'), 1290500); assert.equal(total('stafe-pays'), 1506815); assert.equal(total('cms-pays'), 188450);
@@ -76,7 +77,7 @@ await test('textes : espaces insécables, apostrophes, guillemets et expressions
 });
 if (COMPLET) await test('liens : chaque source citée mène à une adresse officielle', () => {
   const refs = lire('politiques/liens.json').references;
-  const officiel = /^https:\/\/([a-z0-9-]+\.)*(assemblee-nationale\.fr|senat\.fr|legifrance\.gouv\.fr|assemblee-afe\.fr|diplomatie\.gouv\.fr|igas\.gouv\.fr|igf\.(finances\.)?gouv\.fr|ccomptes\.fr|aefe\.gouv\.fr|cfe\.fr|conseil-etat\.fr|conseil-constitutionnel\.fr|info\.gouv\.fr|debatpublic\.fr|service-public\.(gouv\.)?fr|impots\.gouv\.fr)\//;
+  const officiel = /^https:\/\/([a-z0-9-]+\.)*(assemblee-nationale\.fr|senat\.fr|legifrance\.gouv\.fr|assemblee-afe\.fr|diplomatie\.gouv\.fr|igas\.gouv\.fr|igf\.(finances\.)?gouv\.fr|ccomptes\.fr|aefe\.gouv\.fr|cfe\.fr|conseil-etat\.fr|conseil-constitutionnel\.fr|info\.gouv\.fr|data\.gouv\.fr|debatpublic\.fr|service-public\.(gouv\.)?fr|impots\.gouv\.fr)\//;
   for (const o of [...fiches, { id: RUBRIQUE, liens: [...sourcesCommunes(contenu)] }]) for (const id of sourcesDe(o)) { const r = base.textes[id] || refs[id]; assert.ok(r, `${o.id} : identifiant introuvable ${id}`); assert.match(r.url, officiel, `${o.id} : ${r.url}`); }
 });
 

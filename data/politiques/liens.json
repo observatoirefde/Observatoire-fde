@@ -2910,6 +2910,14 @@
    "date": "2026-06-12",
    "url": "https://www.igas.gouv.fr/evaluation-du-modele-economique-de-la-caisse-des-francais-de-letranger"
   },
+  "insee:ipc-hors-tabac": {
+   "famille": "bibliotheque",
+   "titre": "Indice des prix à la consommation, jeu de données principal",
+   "institution": "Insee",
+   "type": "Données ouvertes",
+   "date": "2026-12-18",
+   "url": "https://www.data.gouv.fr/datasets/indice-des-prix-a-la-consommation-jeu-de-donnees-principal"
+  },
   "meae:aah-aeh": {
    "famille": "bibliotheque",
    "titre": "Demander l'allocation aux adultes handicapés ou aux enfants handicapés",

@@ -378,10 +378,16 @@
       points:xs.flatMap(x => [['t_lfi','lfi'],['t_ouv','ouverts']].map(([k,m]) => ({x, m:k, v:arrondi(v(x,'execute').v/v(x,m).v*100,1), source:srcs(v(x,'execute')), note:v(x,'execute').note})))});
   }
   // montants aux prix de la dernière année connue ; une année sans indice n'est jamais convertie
-  function coefficient(x){ let c=1; for(let a=+x+1; a<=BUD.inflation.prix; a++){ const t=BUD.inflation.points.find(p => p.annee===a); if(!t) return null; c*=1+t.taux/100; } return c; }
+  function coefficient(x){
+    const I=BUD.inflation, der=I.indices[I.indices.length-1], b=I.indices.find(p => p.annee===+x);
+    if(!b && !(+x>der.annee && +x<=I.prix)) return null;
+    let c=b ? der.indice/b.indice : 1;
+    for(let a=Math.max(+x,der.annee)+1; a<=I.prix; a++){ const t=I.points.find(p => p.annee===a); if(!t) return null; c*=1+t.taux/100; }
+    return c;
+  }
   const convertibles = () => S.filter(s => s.type==='credits' && s.unite==='M€' && s.id!=='p151-elections' && new Set(s.points.filter(p => /^\d{4}$/.test(p.x) && coefficient(p.x)!=null).map(p => p.x)).size>1);
   function serieConstante(s){
-    const I=BUD.inflation, pts=s.points.filter(p => coefficient(p.x)!=null).map(p => ({x:p.x, m:p.m, v:arrondi(p.v*coefficient(p.x),2), source:srcs(p, ...I.points.filter(q => q.annee>+p.x)), note:p.note})), a0=Math.min(...I.points.map(p => p.annee))-1, xs=new Set(pts.map(p => p.x));
+    const I=BUD.inflation, pts=s.points.filter(p => coefficient(p.x)!=null).map(p => ({x:p.x, m:p.m, v:arrondi(p.v*coefficient(p.x),2), source:srcs(p, +p.x<=I.indices[I.indices.length-1].annee ? I : null, ...I.points.filter(q => q.annee>+p.x)), note:p.note})), a0=I.indices[0].annee, xs=new Set(pts.map(p => p.x));
     return derivee({id:s.id+'-euros-constants', titre:`${s.titre}, aux prix de ${I.prix}`, forme:s.forme, constants:I.prix, mesures:s.mesures.filter(m => pts.some(p => p.m===m.k)), points:pts, ruptures:s.ruptures.filter(r => xs.has(r.x)),
       definition:`Montants convertis en euros de ${I.prix} avec l'inflation hors tabac.`, absences:s.points.some(p => +p.x<a0) ? [`Années antérieures à ${a0} : non converties, car l'indice n'est pas repris sur le site.`] : []});
   }
@@ -434,11 +440,11 @@
       <div class="glass po-sec" id="pa-cascade"></div>
       <div class="glass po-sec po-graphe" id="pa-elections"></div>
       <div class="glass po-sec" id="pa-execution"><div class="po-graphe" id="paEx1"></div><div class="po-graphe" id="paEx2"></div></div>
-      <div class="glass po-sec" id="pa-constants"><h3>Montants corrigés de l'inflation</h3><p>${esc(BUD.inflation.definition)} ${sources(srcs(...BUD.inflation.points))}</p><p class="vi-sub">${BUD.inflation.points.map(p => `${p.annee} : ${avecUnite(p.taux,'%')} (${esc(p.etat)})`).join(' ; ')}.</p>
+      <div class="glass po-sec" id="pa-constants"><h3>Montants corrigés de l'inflation</h3><p>${esc(BUD.inflation.definition)} ${sources(srcs(BUD.inflation, ...BUD.inflation.points))}</p><p class="vi-sub">${BUD.inflation.points.map(p => `${p.annee} : ${avecUnite(p.taux,'%')} (${esc(p.etat)})`).join(' ; ')}.</p>
         <select id="paC" aria-label="Série à convertir">${conv.map(s => `<option value="${s.id}">${esc(s.titre)}</option>`).join('')}</select><div class="po-graphe" id="paCz"></div></div>
       <div class="glass po-sec" id="pa-beneficiaires"><div class="po-graphe" id="paB"></div><h4>Moyennes publiées par l'administration</h4><ul class="ch-faits">${A.publies.map(p => `<li>${esc(p.nom)} : <b>${esc(p.valeur)}</b>. ${esc(p.texte)} ${sources(p.source)}</li>`).join('')}</ul><h4>Données non disponibles</h4><ul class="ch-faits">${A.absences.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></div>`;
     cascade($('pa-cascade')); afficher($('pa-elections'), serieHorsElections()); afficher($('paEx1'), serieExecution()); afficher($('paEx2'), serieExecutionSociale()); afficher($('paB'), serieParBeneficiaire());
-    if(conv.some(s => s.id==='p151-hors-personnel')) $('paC').value='p151-hors-personnel';
+    if(conv.some(s => s.id==='aefe-subvention')) $('paC').value='aefe-subvention';
     const maj = () => afficher($('paCz'), serieConstante(serie($('paC').value))); $('paC').addEventListener('change', maj); maj();
     $('paAller').addEventListener('change', e => $('pa-'+e.target.value).scrollIntoView({behavior:doux(), block:'start'}));
   }

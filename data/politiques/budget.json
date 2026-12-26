@@ -3618,14 +3618,8 @@
  "inflation": {
   "titre": "Inflation hors tabac",
   "prix": 2027,
-  "definition": "Taux annuels de l'annexe du budget de la sécurité sociale pour 2027. Les taux de 2026 et de 2027 sont des prévisions.",
+  "definition": "Jusqu'en 2025 : indice annuel des prix à la consommation hors tabac de l'Insee, France, ensemble des ménages. Pour 2026 et 2027 : prévisions de l'annexe du budget de la sécurité sociale pour 2027.",
   "points": [
-   {
-    "annee": 2025,
-    "taux": 0.9,
-    "etat": "constaté",
-    "source": "an:plfss-2027-texte-definitif"
-   },
    {
     "annee": 2026,
     "taux": 2.2,
@@ -3638,7 +3632,74 @@
     "etat": "prévision",
     "source": "an:plfss-2027-texte-definitif"
    }
-  ]
+  ],
+  "indices": [
+   {
+    "annee": 2010,
+    "indice": 79.34
+   },
+   {
+    "annee": 2011,
+    "indice": 80.97
+   },
+   {
+    "annee": 2012,
+    "indice": 82.48
+   },
+   {
+    "annee": 2013,
+    "indice": 83.09
+   },
+   {
+    "annee": 2014,
+    "indice": 83.43
+   },
+   {
+    "annee": 2015,
+    "indice": 83.46
+   },
+   {
+    "annee": 2016,
+    "indice": 83.62
+   },
+   {
+    "annee": 2017,
+    "indice": 84.45
+   },
+   {
+    "annee": 2018,
+    "indice": 85.81
+   },
+   {
+    "annee": 2019,
+    "indice": 86.6
+   },
+   {
+    "annee": 2020,
+    "indice": 86.79
+   },
+   {
+    "annee": 2021,
+    "indice": 88.13
+   },
+   {
+    "annee": 2022,
+    "indice": 92.84
+   },
+   {
+    "annee": 2023,
+    "indice": 97.32
+   },
+   {
+    "annee": 2024,
+    "indice": 99.12
+   },
+   {
+    "annee": 2025,
+    "indice": 100.0
+   }
+  ],
+  "source": "insee:ipc-hors-tabac"
  },
  "analyses": {
   "ratios": [

@@ -285,6 +285,15 @@
    "date": "2026-03",
    "source": "https://www.diplomatie.gouv.fr/files/files/services/resultats_stafe_2026-1.pdf",
    "resume": "Pays, poste, association, projet et montant retenu."
+  },
+  {
+   "id": "insee:ipc-hors-tabac",
+   "titre": "Indice des prix à la consommation, jeu de données principal",
+   "institution": "Insee",
+   "type": "Données ouvertes",
+   "date": "2026-12-18",
+   "source": "https://www.data.gouv.fr/datasets/indice-des-prix-a-la-consommation-jeu-de-donnees-principal",
+   "resume": "Moyennes annuelles, ensemble hors tabac, base 100 en 2025. Fichier du 18 décembre 2026."
   }
  ]
 }
