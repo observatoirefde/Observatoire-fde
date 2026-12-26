@@ -36,7 +36,10 @@ export const enDossier = (f, textes) => ({ id: f.id, titre: f.titre, verifie_le:
 
 export function charger() {
   const base = lire('data/politiques/politiques.json');
-  return { base, budget: lire('data/politiques/budget.json'), fiches: base.fiches.map(id => lire(`data/politiques/fiches/${id}.json`)) };
+  const budget = lire('data/politiques/budget.json');
+  // mesures et conséquences du tableau de bord : lues dans le chantier, jamais recopiées
+  const chantier = lire('data/institutionnel/chantiers.json').chantiers.find(c => c.id === budget.tableau?.chantier);
+  return { base, budget, chantier, fiches: base.fiches.map(id => lire(`data/politiques/fiches/${id}.json`)) };
 }
 
 export function donneesDuSite() {
@@ -49,8 +52,11 @@ export function donneesDuSite() {
     amendements: lire('data/legislatif/amendements.json', {}).amendements || [], questions };
 }
 
-export function relier({ base, budget, fiches }, donnees, precedent, aujourdhui) {
-  const dossiers = [...fiches.map(f => enDossier(f, base.textes || {})), { id: RUBRIQUE, titre: 'Politiques publiques : budget et thématiques', verifie_le: base.maj, recherche: {}, liens: { tout: [...sourcesDe([budget.actualite, budget.series, base.thematiques])] } }];
+// sources citées par les écrans communs : séries, analyses, tableau de bord, repères par thématique
+export const sourcesCommunes = ({ base, budget, chantier }) => sourcesDe([budget.actualite, budget.series, budget.analyses, budget.inflation, base.thematiques, chantier?.mesures, chantier?.consequences, chantier?.comparatif]);
+
+export function relier({ base, budget, chantier, fiches }, donnees, precedent, aujourdhui) {
+  const dossiers = [...fiches.map(f => enDossier(f, base.textes || {})), { id: RUBRIQUE, titre: 'Politiques publiques : budget et thématiques', verifie_le: base.maj, recherche: {}, liens: { tout: [...sourcesCommunes({ base, budget, chantier })] } }];
   return rapprocher(dossiers, donnees, precedent, aujourdhui);
 }
 

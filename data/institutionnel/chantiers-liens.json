@@ -550,6 +550,8 @@
     "SN-1348395": "Adopté",
     "SN-1346414": "Adopté",
     "SN-1334461": "Adopté",
+    "SN-1346415": "Adopté",
+    "AMANR5L17PO838901B3488P0D1N000458": "Sans sort enregistré",
     "AMANR5L17PO838901B3210P1D1N003514": "Adopté",
     "AMANR5L17PO59048B3210P2D1N002450": "Adopté",
     "AMANR5L17PO59048B3210P2D1N001127": "Adopté",
@@ -684,6 +686,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-08",
    "etape": "Tombé",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO420120B3211P0D1N000461"
   },
   "AMANR5L17PO420120B3211P0D1N000462": {
@@ -694,6 +697,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-08",
    "etape": "Tombé",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO420120B3211P0D1N000462"
   },
   "AMANR5L17PO420120B3211P0D1N000463": {
@@ -704,6 +708,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-08",
    "etape": "Tombé",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO420120B3211P0D1N000463"
   },
   "AMANR5L17PO420120B3211P0D1N001401": {
@@ -714,6 +719,7 @@
    "auteur": "Caroline Yadan",
    "date": "2026-10-08",
    "etape": "Non soutenu",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO420120B3211P0D1N001401"
   },
   "AMANR5L17PO59048B0324P2D1N000499": {
@@ -814,6 +820,7 @@
    "auteur": "Caroline Yadan",
    "date": "2026-10-02",
    "etape": "Non soutenu",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P1D1N000328"
   },
   "AMANR5L17PO59048B3210P2D1N001127": {
@@ -824,6 +831,7 @@
    "auteur": "Nathalie Coggia",
    "date": "2026-10-16",
    "etape": "Adopté",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N001127"
   },
   "AMANR5L17PO59048B3210P2D1N001507": {
@@ -834,6 +842,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-16",
    "etape": "Adopté",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N001507"
   },
   "AMANR5L17PO59048B3210P2D1N002284": {
@@ -844,6 +853,7 @@
    "auteur": "Caroline Yadan",
    "date": "2026-10-16",
    "etape": "Tombé",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002284"
   },
   "AMANR5L17PO59048B3210P2D1N002449": {
@@ -854,6 +864,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-20",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002449"
   },
   "AMANR5L17PO59048B3210P2D1N002450": {
@@ -864,6 +875,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-20",
    "etape": "Adopté",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002450"
   },
   "AMANR5L17PO59048B3210P2D1N002456": {
@@ -874,6 +886,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-20",
    "etape": "Adopté",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002456"
   },
   "AMANR5L17PO59048B3210P2D1N002457": {
@@ -884,6 +897,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-20",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002457"
   },
   "AMANR5L17PO59048B3210P2D1N002458": {
@@ -894,6 +908,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-20",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002458"
   },
   "AMANR5L17PO59048B3210P2D1N002459": {
@@ -904,6 +919,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-20",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002459"
   },
   "AMANR5L17PO59048B3210P2D1N002460": {
@@ -914,6 +930,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-20",
    "etape": "Adopté",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002460"
   },
   "AMANR5L17PO59048B3210P2D1N002463": {
@@ -924,6 +941,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-20",
    "etape": "Adopté",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002463"
   },
   "AMANR5L17PO59048B3210P2D1N002464": {
@@ -934,6 +952,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-20",
    "etape": "Adopté",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002464"
   },
   "AMANR5L17PO59048B3210P2D1N002942": {
@@ -944,6 +963,7 @@
    "auteur": "Caroline Yadan",
    "date": "2026-10-22",
    "etape": "Tombé",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO59048B3210P2D1N002942"
   },
   "AMANR5L17PO59048B3434P0D1N000087": {
@@ -1174,6 +1194,7 @@
    "auteur": "Caroline Yadan",
    "date": "2026-10-09",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P1D1N002597"
   },
   "AMANR5L17PO838901B3210P1D1N003514": {
@@ -1184,6 +1205,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-10",
    "etape": "Adopté",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P1D1N003514"
   },
   "AMANR5L17PO838901B3210P2D1N000739": {
@@ -1194,6 +1216,7 @@
    "auteur": "Nathalie Coggia",
    "date": "2026-10-22",
    "etape": "Sans sort enregistré",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N000739"
   },
   "AMANR5L17PO838901B3210P2D1N001222": {
@@ -1204,6 +1227,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-28",
    "etape": "Sans sort enregistré",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N001222"
   },
   "AMANR5L17PO838901B3210P2D1N001223": {
@@ -1214,6 +1238,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-28",
    "etape": "Sans sort enregistré",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N001223"
   },
   "AMANR5L17PO838901B3210P2D1N001224": {
@@ -1224,6 +1249,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-28",
    "etape": "Sans sort enregistré",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N001224"
   },
   "AMANR5L17PO838901B3210P2D1N001908": {
@@ -1234,6 +1260,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-30",
    "etape": "Sans sort enregistré",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N001908"
   },
   "AMANR5L17PO838901B3210P2D1N001909": {
@@ -1244,6 +1271,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-30",
    "etape": "Sans sort enregistré",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N001909"
   },
   "AMANR5L17PO838901B3210P2D1N001984": {
@@ -1254,6 +1282,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-30",
    "etape": "Sans sort enregistré",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N001984"
   },
   "AMANR5L17PO838901B3210P2D1N001985": {
@@ -1264,6 +1293,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-30",
    "etape": "Sans sort enregistré",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N001985"
   },
   "AMANR5L17PO838901B3210P2D1N001986": {
@@ -1274,6 +1304,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-30",
    "etape": "Sans sort enregistré",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N001986"
   },
   "AMANR5L17PO838901B3210P2D1N001993": {
@@ -1284,6 +1315,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-30",
    "etape": "Sans sort enregistré",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N001993"
   },
   "AMANR5L17PO838901B3210P2D1N001994": {
@@ -1294,6 +1326,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-30",
    "etape": "Sans sort enregistré",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N001994"
   },
   "AMANR5L17PO838901B3210P2D1N003190": {
@@ -1304,6 +1337,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-11-04",
    "etape": "Sans sort enregistré",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N003190"
   },
   "AMANR5L17PO838901B3210P2D1N003255": {
@@ -1314,6 +1348,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-11-04",
    "etape": "Sans sort enregistré",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N003255"
   },
   "AMANR5L17PO838901B3210P2D1N003272": {
@@ -1324,6 +1359,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-11-04",
    "etape": "Sans sort enregistré",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N003272"
   },
   "AMANR5L17PO838901B3210P2D1N003278": {
@@ -1334,6 +1370,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-11-04",
    "etape": "Sans sort enregistré",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N003278"
   },
   "AMANR5L17PO838901B3210P2D1N003292": {
@@ -1344,6 +1381,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-11-04",
    "etape": "Sans sort enregistré",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N003292"
   },
   "AMANR5L17PO838901B3210P2D1N003296": {
@@ -1354,6 +1392,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-11-04",
    "etape": "Sans sort enregistré",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3210P2D1N003296"
   },
   "AMANR5L17PO838901B3211P0D1N000610": {
@@ -1364,6 +1403,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-15",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3211P0D1N000610"
   },
   "AMANR5L17PO838901B3211P0D1N000611": {
@@ -1374,6 +1414,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-15",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3211P0D1N000611"
   },
   "AMANR5L17PO838901B3211P0D1N000612": {
@@ -1384,6 +1425,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-10-15",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3211P0D1N000612"
   },
   "AMANR5L17PO838901B3211P0D1N002276": {
@@ -1394,6 +1436,7 @@
    "auteur": "Amélia Lakrafi",
    "date": "2026-10-16",
    "etape": "Sans sort enregistré",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3211P0D1N002276"
   },
   "AMANR5L17PO838901B3211P0D1N002277": {
@@ -1404,6 +1447,7 @@
    "auteur": "Amélia Lakrafi",
    "date": "2026-10-16",
    "etape": "Sans sort enregistré",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3211P0D1N002277"
   },
   "AMANR5L17PO838901B3211P0D1N002457": {
@@ -1414,6 +1458,7 @@
    "auteur": "Caroline Yadan",
    "date": "2026-10-16",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3211P0D1N002457"
   },
   "AMANR5L17PO838901B3434P0D1N000092": {
@@ -1436,6 +1481,17 @@
    "etape": "Rejeté",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3434P0D1N000093"
   },
+  "AMANR5L17PO838901B3488P0D1N000458": {
+   "famille": "amendements",
+   "titre": "Amendement n° 458, article 35 (Projet de loi de financement de la sécurité sociale pour 2027)",
+   "institution": "Assemblée nationale",
+   "type": "Amendement",
+   "auteur": "Nathalie Coggia",
+   "date": "2026-12-03",
+   "etape": "Sans sort enregistré",
+   "final": "Non retenu",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3488P0D1N000458"
+  },
   "AMANR5L17PO838901B3609P0D1N000587": {
    "famille": "amendements",
    "titre": "Amendement n° 587, ÉTAT B (Projet de loi de finances pour 2027)",
@@ -1444,6 +1500,7 @@
    "auteur": "Nathalie Coggia",
    "date": "2026-12-10",
    "etape": "Sans sort enregistré",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3609P0D1N000587"
   },
   "AMANR5L17PO838901B3609P0D1N000589": {
@@ -1454,6 +1511,7 @@
    "auteur": "Nathalie Coggia",
    "date": "2026-12-10",
    "etape": "Sans sort enregistré",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3609P0D1N000589"
   },
   "AMANR5L17PO838901B3609P0D1N001380": {
@@ -1464,6 +1522,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-12-10",
    "etape": "Sans sort enregistré",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3609P0D1N001380"
   },
   "AMANR5L17PO838901B3609P0D1N001390": {
@@ -1474,6 +1533,7 @@
    "auteur": "Karim Ben Cheikh",
    "date": "2026-12-10",
    "etape": "Sans sort enregistré",
+   "final": "Non retenu",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/AMANR5L17PO838901B3609P0D1N001390"
   },
   "AMANR5L17PO838901BTC3190P0D1N000272": {
@@ -2518,6 +2578,7 @@
    "auteur": "Mélanie Vogel",
    "date": "2026-11-05",
    "etape": "Adopté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/138/Amdt_1084.html"
   },
   "SN-1334468": {
@@ -2528,6 +2589,7 @@
    "auteur": "Mélanie Vogel",
    "date": "2026-11-05",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/138/Amdt_1091.html"
   },
   "SN-1334850": {
@@ -2538,6 +2600,7 @@
    "auteur": "Marie-Ange Rousselot",
    "date": "2026-11-06",
    "etape": "Irrecevable",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/138/Amdt_1452.html"
   },
   "SN-1335296": {
@@ -2548,6 +2611,7 @@
    "auteur": "Mélanie Vogel",
    "date": "2026-11-08",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/138/Amdt_1085.html"
   },
   "SN-1335594": {
@@ -2558,6 +2622,7 @@
    "auteur": "Évelyne Renaud-Garabedian",
    "date": "2026-11-09",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/138/Amdt_875.html"
   },
   "SN-1335595": {
@@ -2568,6 +2633,7 @@
    "auteur": "Bertrand Dupont",
    "date": "2026-11-09",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/138/Amdt_1371.html"
   },
   "SN-1338233": {
@@ -2578,6 +2644,7 @@
    "auteur": "Yan Chantrel",
    "date": "2026-11-18",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-1164.html"
   },
   "SN-1339431": {
@@ -2588,6 +2655,7 @@
    "auteur": "Mélanie Vogel",
    "date": "2026-11-18",
    "etape": "Non soutenu",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_I-2188.html"
   },
   "SN-1345505": {
@@ -2598,6 +2666,7 @@
    "auteur": "Mathilde Ollivier",
    "date": "2026-11-27",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1534.html"
   },
   "SN-1346028": {
@@ -2608,6 +2677,7 @@
    "auteur": "Bertrand Dupont",
    "date": "2026-11-27",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1778.html"
   },
   "SN-1346345": {
@@ -2618,6 +2688,7 @@
    "auteur": "Hélène Conway-Mouret",
    "date": "2026-11-30",
    "etape": "Adopté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1914.html"
   },
   "SN-1346347": {
@@ -2628,6 +2699,7 @@
    "auteur": "Yan Chantrel",
    "date": "2026-11-30",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1916.html"
   },
   "SN-1346348": {
@@ -2638,6 +2710,7 @@
    "auteur": "Hélène Conway-Mouret",
    "date": "2026-11-30",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1917.html"
   },
   "SN-1346349": {
@@ -2648,6 +2721,7 @@
    "auteur": "Yan Chantrel",
    "date": "2026-11-30",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1918.html"
   },
   "SN-1346352": {
@@ -2658,6 +2732,7 @@
    "auteur": "Hélène Conway-Mouret",
    "date": "2026-11-30",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1921.html"
   },
   "SN-1346355": {
@@ -2668,6 +2743,7 @@
    "auteur": "Yan Chantrel",
    "date": "2026-11-30",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1924.html"
   },
   "SN-1346356": {
@@ -2678,6 +2754,7 @@
    "auteur": "Yan Chantrel",
    "date": "2026-11-30",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1925.html"
   },
   "SN-1346400": {
@@ -2688,6 +2765,7 @@
    "auteur": "Mathilde Ollivier",
    "date": "2026-11-30",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1965.html"
   },
   "SN-1346401": {
@@ -2698,6 +2776,7 @@
    "auteur": "Mathilde Ollivier",
    "date": "2026-11-30",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1967.html"
   },
   "SN-1346402": {
@@ -2708,6 +2787,7 @@
    "auteur": "Mathilde Ollivier",
    "date": "2026-11-30",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1968.html"
   },
   "SN-1346403": {
@@ -2718,6 +2798,7 @@
    "auteur": "Mathilde Ollivier",
    "date": "2026-11-30",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1969.html"
   },
   "SN-1346404": {
@@ -2728,6 +2809,7 @@
    "auteur": "Mathilde Ollivier",
    "date": "2026-11-30",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1970.html"
   },
   "SN-1346408": {
@@ -2738,6 +2820,7 @@
    "auteur": "Mathilde Ollivier",
    "date": "2026-11-30",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1974.html"
   },
   "SN-1346412": {
@@ -2748,6 +2831,7 @@
    "auteur": "Mathilde Ollivier",
    "date": "2026-11-30",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1978.html"
   },
   "SN-1346413": {
@@ -2758,6 +2842,7 @@
    "auteur": "Mathilde Ollivier",
    "date": "2026-11-30",
    "etape": "Adopté",
+   "final": "Retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1979.html"
   },
   "SN-1346414": {
@@ -2768,7 +2853,19 @@
    "auteur": "Mathilde Ollivier",
    "date": "2026-11-30",
    "etape": "Adopté",
+   "final": "Retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1980.html"
+  },
+  "SN-1346415": {
+   "famille": "amendements",
+   "titre": "Amendement n° II-1981, État G (Projet de loi de finances pour 2027)",
+   "institution": "Sénat",
+   "type": "Amendement",
+   "auteur": "Mathilde Ollivier",
+   "date": "2026-11-30",
+   "etape": "Adopté",
+   "final": "Retenu",
+   "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1981.html"
   },
   "SN-1346417": {
    "famille": "amendements",
@@ -2778,6 +2875,7 @@
    "auteur": "Mélanie Vogel",
    "date": "2026-11-30",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1954.html"
   },
   "SN-1346418": {
@@ -2788,6 +2886,7 @@
    "auteur": "Mélanie Vogel",
    "date": "2026-11-30",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1955.html"
   },
   "SN-1346419": {
@@ -2798,6 +2897,7 @@
    "auteur": "Mélanie Vogel",
    "date": "2026-11-30",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1956.html"
   },
   "SN-1346577": {
@@ -2808,6 +2908,7 @@
    "auteur": "Bertrand Dupont",
    "date": "2026-11-30",
    "etape": "Adopté",
+   "final": "Retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1781.html"
   },
   "SN-1346750": {
@@ -2818,6 +2919,7 @@
    "auteur": "Marie-Ange Rousselot",
    "date": "2026-11-30",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1678.html"
   },
   "SN-1346995": {
@@ -2828,6 +2930,7 @@
    "auteur": "Hélène Conway-Mouret",
    "date": "2026-12-01",
    "etape": "Irrecevable",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2241.html"
   },
   "SN-1346996": {
@@ -2838,6 +2941,7 @@
    "auteur": "Hélène Conway-Mouret",
    "date": "2026-12-01",
    "etape": "Irrecevable",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2242.html"
   },
   "SN-1347525": {
@@ -2848,6 +2952,7 @@
    "auteur": "Sophie Briante Guillemont",
    "date": "2026-12-02",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1784.html"
   },
   "SN-1347526": {
@@ -2858,6 +2963,7 @@
    "auteur": "Sophie Briante Guillemont",
    "date": "2026-12-02",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1785.html"
   },
   "SN-1347527": {
@@ -2868,6 +2974,7 @@
    "auteur": "Sophie Briante Guillemont",
    "date": "2026-12-02",
    "etape": "Adopté",
+   "final": "Retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1786.html"
   },
   "SN-1347528": {
@@ -2878,6 +2985,7 @@
    "auteur": "Sophie Briante Guillemont",
    "date": "2026-12-02",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1787.html"
   },
   "SN-1347529": {
@@ -2888,6 +2996,7 @@
    "auteur": "Sophie Briante Guillemont",
    "date": "2026-12-02",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1788.html"
   },
   "SN-1347530": {
@@ -2898,6 +3007,7 @@
    "auteur": "Sophie Briante Guillemont",
    "date": "2026-12-02",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1789.html"
   },
   "SN-1347535": {
@@ -2908,6 +3018,7 @@
    "auteur": "Sophie Briante Guillemont",
    "date": "2026-12-02",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1794.html"
   },
   "SN-1347536": {
@@ -2918,6 +3029,7 @@
    "auteur": "Sophie Briante Guillemont",
    "date": "2026-12-02",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1795.html"
   },
   "SN-1347572": {
@@ -2928,6 +3040,7 @@
    "auteur": "Olivia Richard",
    "date": "2026-12-02",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2005.html"
   },
   "SN-1347656": {
@@ -2938,6 +3051,7 @@
    "auteur": "Ronan Le Gleut",
    "date": "2026-12-02",
    "etape": "Adopté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1948.html"
   },
   "SN-1347657": {
@@ -2948,6 +3062,7 @@
    "auteur": "Ronan Le Gleut",
    "date": "2026-12-02",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1949.html"
   },
   "SN-1347964": {
@@ -2958,6 +3073,7 @@
    "auteur": "Sophie Briante Guillemont",
    "date": "2026-12-02",
    "etape": "Rejeté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2003.html"
   },
   "SN-1348389": {
@@ -2968,6 +3084,7 @@
    "auteur": "Marie-Ange Rousselot",
    "date": "2026-12-03",
    "etape": "Adopté",
+   "final": "Retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1679.html"
   },
   "SN-1348390": {
@@ -2978,6 +3095,7 @@
    "auteur": "Mélanie Vogel",
    "date": "2026-12-03",
    "etape": "Adopté",
+   "final": "Non retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1962.html"
   },
   "SN-1348391": {
@@ -2988,6 +3106,7 @@
    "auteur": "Sophie Briante Guillemont",
    "date": "2026-12-03",
    "etape": "Adopté",
+   "final": "Retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1791.html"
   },
   "SN-1348392": {
@@ -2998,6 +3117,7 @@
    "auteur": "Hélène Conway-Mouret",
    "date": "2026-12-03",
    "etape": "Adopté",
+   "final": "Retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1920.html"
   },
   "SN-1348393": {
@@ -3008,6 +3128,7 @@
    "auteur": "Mathilde Ollivier",
    "date": "2026-12-03",
    "etape": "Adopté",
+   "final": "Retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1972.html"
   },
   "SN-1348394": {
@@ -3018,6 +3139,7 @@
    "auteur": "Olivia Richard",
    "date": "2026-12-03",
    "etape": "Adopté",
+   "final": "Retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2006.html"
   },
   "SN-1348395": {
@@ -3028,6 +3150,7 @@
    "auteur": "Olivia Richard",
    "date": "2026-12-03",
    "etape": "Adopté",
+   "final": "Retenu",
    "url": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-2007.html"
   },
   "SN-2024-238": {
@@ -3329,6 +3452,30 @@
    "type": "Amendement du Gouvernement",
    "date": "2026-12-10",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1256"
+  },
+  "an:plf-2027-amendement-1703": {
+   "famille": "bibliotheque",
+   "titre": "Amendement n° 1703 du Gouvernement au budget 2027 : article 5 bis, délais de l'« exit tax »",
+   "institution": "Assemblée nationale",
+   "type": "Amendement du Gouvernement",
+   "date": "2026-12-10",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1703"
+  },
+  "an:plf-2027-amendement-1845": {
+   "famille": "bibliotheque",
+   "titre": "Amendement n° 1845 du Gouvernement au budget 2027 : article 5, titres apportés à une société",
+   "institution": "Assemblée nationale",
+   "type": "Amendement du Gouvernement",
+   "date": "2026-12-11",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1845"
+  },
+  "an:plf-2027-amendement-1870": {
+   "famille": "bibliotheque",
+   "titre": "Amendement n° 1870 du Gouvernement au budget 2027 : article 3, abattement sur les pensions",
+   "institution": "Assemblée nationale",
+   "type": "Amendement du Gouvernement",
+   "date": "2026-12-11",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1870"
   },
   "an:plf-2027-amendement-1939": {
    "famille": "bibliotheque",
