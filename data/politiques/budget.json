@@ -1,6 +1,6 @@
 {
  "note": "Séries budgétaires et indicateurs, saisis à la main d'après les documents cités. Une valeur absente n'est jamais estimée. Mesures : plf (projet), senat (vote d'une chambre), definitif (texte définitif non promulgué), lfi (loi promulguée), ouverts (après réserve), execute (consommé).",
- "maj": "2026-12-24",
+ "maj": "2026-12-26",
  "actualite": {
   "titre": "Budget 2027 : adopté par l'article 49, alinéa 3",
   "chantier": "budget-2027",
@@ -1381,7 +1381,8 @@
     }
    ],
    "ruptures": [],
-   "absences": []
+   "absences": [],
+   "pays": true
   },
   {
    "id": "aides-notifiees",
@@ -2285,7 +2286,8 @@
     }
    ],
    "ruptures": [],
-   "absences": []
+   "absences": [],
+   "pays": true
   },
   {
    "id": "aesh-dotation",
@@ -2379,6 +2381,1646 @@
    "absences": [
     "Montants de 2010 à 2021 et de 2023 : donnée non disponible dans les documents consultés."
    ]
+  },
+  {
+   "id": "p151-elections",
+   "titre": "Programme 151 : dépenses électorales inscrites",
+   "unite": "M€",
+   "forme": "groupes",
+   "type": "credits",
+   "mesures": [
+    {
+     "k": "plf",
+     "nom": "Projet de loi de finances"
+    },
+    {
+     "k": "lfi",
+     "nom": "Loi de finances initiale"
+    }
+   ],
+   "definition": "Crédits inscrits au programme 151 pour organiser les élections à l'étranger. Ils varient avec le calendrier électoral.",
+   "points": [
+    {
+     "x": "2012",
+     "m": "plf",
+     "v": 10.3,
+     "source": "senat:/rap/l11-107-31/l11-107-31.html"
+    },
+    {
+     "x": "2013",
+     "m": "plf",
+     "v": 2.2,
+     "source": "senat:/rap/l12-148-31/l12-148-31.html"
+    },
+    {
+     "x": "2014",
+     "m": "plf",
+     "v": 6,
+     "source": "senat:/rap/l13-156-31/l13-156-31.html"
+    },
+    {
+     "x": "2017",
+     "m": "plf",
+     "v": 15.3,
+     "source": "senat:/rap/l16-140-31/l16-140-31.html"
+    },
+    {
+     "x": "2017",
+     "m": "lfi",
+     "v": 14.2,
+     "source": "senat:/rap/l17-108-31/l17-108-31.html"
+    },
+    {
+     "x": "2023",
+     "m": "plf",
+     "v": 0,
+     "source": "senat:/rap/l22-115-31/l22-115-31.html",
+     "note": "aucun crédit électoral inscrit"
+    },
+    {
+     "x": "2024",
+     "m": "plf",
+     "v": 1.1,
+     "source": "senat:/rap/l23-128-31/l23-128-31.html",
+     "note": "4,4 M€ supplémentaires viennent du ministère de l'Intérieur"
+    },
+    {
+     "x": "2026",
+     "m": "lfi",
+     "v": 2.37,
+     "source": "senat:/rap/a26-158-2/a26-158-2.html"
+    },
+    {
+     "x": "2027",
+     "m": "plf",
+     "v": 17.71,
+     "source": "senat:/rap/a26-158-2/a26-158-2.html",
+     "note": "dont 7,31 M€ pour l'élection présidentielle et 10,44 M€ de provision pour d'éventuelles législatives anticipées, montants arrondis"
+    }
+   ],
+   "ruptures": [],
+   "absences": [
+    "Années 2011, 2015, 2016, 2018 à 2022 et 2025 : montant non donné, ou donné sous une autre forme, dans les rapports consultés.",
+    "Part des élections dans le texte définitif pour 2027 : donnée non disponible."
+   ],
+   "fiches": [
+    "representation-institutionnelle",
+    "services-consulaires"
+   ]
+  },
+  {
+   "id": "affaires-sociales-2025",
+   "titre": "Affaires sociales : crédits et dépenses de 2025",
+   "unite": "€",
+   "forme": "horizontal",
+   "type": "credits",
+   "mesures": [
+    {
+     "k": "lfi",
+     "nom": "Loi de finances initiale"
+    },
+    {
+     "k": "ouverts",
+     "nom": "Crédits disponibles après réserve"
+    },
+    {
+     "k": "execute",
+     "nom": "Crédits consommés"
+    }
+   ],
+   "definition": "Crédits gérés par les postes consulaires en 2025, par dispositif.",
+   "points": [
+    {
+     "x": "Aides sociales",
+     "m": "lfi",
+     "v": 15200000,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Aides sociales",
+     "m": "ouverts",
+     "v": 14364000,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Aides sociales",
+     "m": "execute",
+     "v": 13880172,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "OLES",
+     "m": "lfi",
+     "v": 1200000,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "OLES",
+     "m": "ouverts",
+     "v": 1134000,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "OLES",
+     "m": "execute",
+     "v": 1262911,
+     "source": "afe:fae rapport gouvernement 2026",
+     "note": "dépense complétée par 136 500 € pris sur les aides sociales"
+    },
+    {
+     "x": "Centres médico-sociaux",
+     "m": "lfi",
+     "v": 220000,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Centres médico-sociaux",
+     "m": "ouverts",
+     "v": 207900,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Centres médico-sociaux",
+     "m": "execute",
+     "v": 187370,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "STAFE",
+     "m": "lfi",
+     "v": 1600000,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "STAFE",
+     "m": "ouverts",
+     "v": 1512000,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "STAFE",
+     "m": "execute",
+     "v": 1329876,
+     "source": "afe:fae rapport gouvernement 2026"
+    }
+   ],
+   "ruptures": [],
+   "absences": [],
+   "fiches": [
+    "aides-sociales-consulaires",
+    "oles",
+    "stafe"
+   ]
+  },
+  {
+   "id": "aides-depenses",
+   "titre": "Aides sociales consulaires : dépenses constatées par type",
+   "unite": "€",
+   "forme": "horizontal",
+   "type": "credits",
+   "mesures": [
+    {
+     "k": "a2024",
+     "nom": "2024"
+    },
+    {
+     "k": "a2025",
+     "nom": "2025"
+    }
+   ],
+   "definition": "Sommes versées aux allocataires par type d'aide.",
+   "points": [
+    {
+     "x": "Solidarité",
+     "m": "a2024",
+     "v": 6875682,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Solidarité",
+     "m": "a2025",
+     "v": 6263615,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Adultes handicapés",
+     "m": "a2024",
+     "v": 5071880,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Adultes handicapés",
+     "m": "a2025",
+     "v": 4706726,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Enfants handicapés",
+     "m": "a2024",
+     "v": 1720315,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Enfants handicapés",
+     "m": "a2025",
+     "v": 1737026,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Durée déterminée",
+     "m": "a2024",
+     "v": 82412,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Durée déterminée",
+     "m": "a2025",
+     "v": 115877,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Secours enfant",
+     "m": "a2024",
+     "v": 652716,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Secours enfant",
+     "m": "a2025",
+     "v": 632126,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Assistance consulaire",
+     "m": "a2024",
+     "v": 172330,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Assistance consulaire",
+     "m": "a2025",
+     "v": 85325,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Secours occasionnels",
+     "m": "a2024",
+     "v": 356000,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Secours occasionnels",
+     "m": "a2025",
+     "v": 306632,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Aides exceptionnelles",
+     "m": "a2024",
+     "v": 43544,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Aides exceptionnelles",
+     "m": "a2025",
+     "v": 32845,
+     "source": "afe:fae rapport gouvernement 2026"
+    }
+   ],
+   "ruptures": [],
+   "absences": [],
+   "fiches": [
+    "aides-sociales-consulaires"
+   ]
+  },
+  {
+   "id": "oles-beneficiaires",
+   "titre": "OLES : Français aidés",
+   "unite": "personnes",
+   "forme": "groupes",
+   "type": "indicateur",
+   "mesures": [
+    {
+     "k": "benef",
+     "nom": "Bénéficiaires français"
+    }
+   ],
+   "definition": "Nombre de Français aidés par les organismes subventionnés.",
+   "points": [
+    {
+     "x": "2024",
+     "m": "benef",
+     "v": 10700,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "2025",
+     "m": "benef",
+     "v": 8686,
+     "source": "afe:fae rapport gouvernement 2026"
+    }
+   ],
+   "ruptures": [],
+   "absences": [
+    "Nombre de bénéficiaires en 2026 : donnée non disponible."
+   ],
+   "fiches": [
+    "oles"
+   ]
+  },
+  {
+   "id": "oles-pays",
+   "titre": "OLES : subventions de 2026 par pays",
+   "unite": "€",
+   "forme": "horizontal",
+   "type": "credits",
+   "mesures": [
+    {
+     "k": "montant",
+     "nom": "Subventions accordées"
+    }
+   ],
+   "definition": "Montants validés par le comité, additionnés par pays par l'Observatoire. Total : 1 290 500 € pour 89 associations.",
+   "points": [
+    {
+     "x": "Madagascar",
+     "m": "montant",
+     "v": 156500,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Liban",
+     "m": "montant",
+     "v": 145000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Israël",
+     "m": "montant",
+     "v": 107000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Tunisie",
+     "m": "montant",
+     "v": 94000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Espagne",
+     "m": "montant",
+     "v": 80500,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Thaïlande",
+     "m": "montant",
+     "v": 75000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Brésil",
+     "m": "montant",
+     "v": 62000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Maroc",
+     "m": "montant",
+     "v": 56000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Cameroun",
+     "m": "montant",
+     "v": 51000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "États-Unis",
+     "m": "montant",
+     "v": 46800,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Grèce",
+     "m": "montant",
+     "v": 40000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Royaume-Uni",
+     "m": "montant",
+     "v": 39500,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Italie",
+     "m": "montant",
+     "v": 35000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Belgique",
+     "m": "montant",
+     "v": 33000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Venezuela",
+     "m": "montant",
+     "v": 25000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Cambodge",
+     "m": "montant",
+     "v": 22050,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Inde",
+     "m": "montant",
+     "v": 21950,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Irlande",
+     "m": "montant",
+     "v": 19200,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Djibouti",
+     "m": "montant",
+     "v": 19000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Sénégal",
+     "m": "montant",
+     "v": 19000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Argentine",
+     "m": "montant",
+     "v": 15000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Côte d'Ivoire",
+     "m": "montant",
+     "v": 15000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Gabon",
+     "m": "montant",
+     "v": 15000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Niger",
+     "m": "montant",
+     "v": 15000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Colombie",
+     "m": "montant",
+     "v": 11000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Costa Rica",
+     "m": "montant",
+     "v": 10000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Vietnam",
+     "m": "montant",
+     "v": 10000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Algérie",
+     "m": "montant",
+     "v": 9000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Afrique du Sud",
+     "m": "montant",
+     "v": 8000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Burkina Faso",
+     "m": "montant",
+     "v": 6000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Pays-Bas",
+     "m": "montant",
+     "v": 5000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Portugal",
+     "m": "montant",
+     "v": 5000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Chine",
+     "m": "montant",
+     "v": 4000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Bolivie",
+     "m": "montant",
+     "v": 3500,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Japon",
+     "m": "montant",
+     "v": 3000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Philippines",
+     "m": "montant",
+     "v": 3000,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Nouvelle-Zélande",
+     "m": "montant",
+     "v": 2500,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Népal",
+     "m": "montant",
+     "v": 1500,
+     "source": "meae:oles-2026-resultats"
+    },
+    {
+     "x": "Turquie",
+     "m": "montant",
+     "v": 1500,
+     "source": "meae:oles-2026-resultats"
+    }
+   ],
+   "ruptures": [],
+   "absences": [],
+   "pays": true,
+   "fiches": [
+    "oles"
+   ]
+  },
+  {
+   "id": "stafe-pays",
+   "titre": "STAFE : subventions de 2026 par pays",
+   "unite": "€",
+   "forme": "horizontal",
+   "type": "credits",
+   "mesures": [
+    {
+     "k": "montant",
+     "nom": "Subventions accordées"
+    }
+   ],
+   "definition": "Montants retenus en 2026, additionnés par pays par l'Observatoire. Total : 1 506 815 € pour 238 projets.",
+   "points": [
+    {
+     "x": "États-Unis",
+     "m": "montant",
+     "v": 268169,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Canada",
+     "m": "montant",
+     "v": 66178,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Espagne",
+     "m": "montant",
+     "v": 62100,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Allemagne",
+     "m": "montant",
+     "v": 58919,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Maroc",
+     "m": "montant",
+     "v": 57509,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Roumanie",
+     "m": "montant",
+     "v": 46100,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Australie",
+     "m": "montant",
+     "v": 42585,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Mexique",
+     "m": "montant",
+     "v": 39996,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Israël",
+     "m": "montant",
+     "v": 38500,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Nouvelle-Zélande",
+     "m": "montant",
+     "v": 35971,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Laos",
+     "m": "montant",
+     "v": 35250,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Portugal",
+     "m": "montant",
+     "v": 30050,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Corée du Sud",
+     "m": "montant",
+     "v": 30000,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Côte d'Ivoire",
+     "m": "montant",
+     "v": 30000,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Autriche",
+     "m": "montant",
+     "v": 28028,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Brésil",
+     "m": "montant",
+     "v": 27850,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Royaume-Uni",
+     "m": "montant",
+     "v": 27163,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Sri Lanka",
+     "m": "montant",
+     "v": 26185,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Italie",
+     "m": "montant",
+     "v": 23000,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Chine",
+     "m": "montant",
+     "v": 21717,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Liban",
+     "m": "montant",
+     "v": 20625,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Pérou",
+     "m": "montant",
+     "v": 19631,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "République démocratique du Congo",
+     "m": "montant",
+     "v": 19600,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Japon",
+     "m": "montant",
+     "v": 19000,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Chili",
+     "m": "montant",
+     "v": 18680,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Bolivie",
+     "m": "montant",
+     "v": 18500,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Argentine",
+     "m": "montant",
+     "v": 17735,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Suisse",
+     "m": "montant",
+     "v": 15100,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Comores",
+     "m": "montant",
+     "v": 15000,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Jérusalem",
+     "m": "montant",
+     "v": 15000,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Monaco",
+     "m": "montant",
+     "v": 15000,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Monténégro",
+     "m": "montant",
+     "v": 15000,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Taïwan",
+     "m": "montant",
+     "v": 15000,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Suède",
+     "m": "montant",
+     "v": 13800,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Égypte",
+     "m": "montant",
+     "v": 13400,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Éthiopie",
+     "m": "montant",
+     "v": 12000,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Inde",
+     "m": "montant",
+     "v": 12000,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Venezuela",
+     "m": "montant",
+     "v": 12000,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Ghana",
+     "m": "montant",
+     "v": 11467,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Afrique du Sud",
+     "m": "montant",
+     "v": 10749,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Burkina Faso",
+     "m": "montant",
+     "v": 10000,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Finlande",
+     "m": "montant",
+     "v": 10000,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Tchéquie",
+     "m": "montant",
+     "v": 9300,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Sainte-Lucie",
+     "m": "montant",
+     "v": 9000,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Hongrie",
+     "m": "montant",
+     "v": 8800,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Lituanie",
+     "m": "montant",
+     "v": 8394,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "République dominicaine",
+     "m": "montant",
+     "v": 8028,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Croatie",
+     "m": "montant",
+     "v": 8000,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Turquie",
+     "m": "montant",
+     "v": 7940,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Pays-Bas",
+     "m": "montant",
+     "v": 7500,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Émirats arabes unis",
+     "m": "montant",
+     "v": 7200,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Danemark",
+     "m": "montant",
+     "v": 7000,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Uruguay",
+     "m": "montant",
+     "v": 7000,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Pakistan",
+     "m": "montant",
+     "v": 6500,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Costa Rica",
+     "m": "montant",
+     "v": 6000,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Irlande",
+     "m": "montant",
+     "v": 6000,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Pologne",
+     "m": "montant",
+     "v": 5500,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Slovaquie",
+     "m": "montant",
+     "v": 5400,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Serbie",
+     "m": "montant",
+     "v": 5392,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Luxembourg",
+     "m": "montant",
+     "v": 5000,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Madagascar",
+     "m": "montant",
+     "v": 5000,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Cambodge",
+     "m": "montant",
+     "v": 4750,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Tunisie",
+     "m": "montant",
+     "v": 4658,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Djibouti",
+     "m": "montant",
+     "v": 4556,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Kenya",
+     "m": "montant",
+     "v": 4100,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Belgique",
+     "m": "montant",
+     "v": 3800,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Birmanie",
+     "m": "montant",
+     "v": 3500,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Slovénie",
+     "m": "montant",
+     "v": 3500,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Islande",
+     "m": "montant",
+     "v": 3300,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Malaisie",
+     "m": "montant",
+     "v": 3090,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Cameroun",
+     "m": "montant",
+     "v": 3000,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Thaïlande",
+     "m": "montant",
+     "v": 3000,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Vanuatu",
+     "m": "montant",
+     "v": 2950,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Géorgie",
+     "m": "montant",
+     "v": 2900,
+     "source": "meae:stafe-2026-resultats"
+    },
+    {
+     "x": "Norvège",
+     "m": "montant",
+     "v": 2200,
+     "source": "meae:stafe-2026-resultats"
+    }
+   ],
+   "ruptures": [],
+   "absences": [],
+   "pays": true,
+   "fiches": [
+    "stafe"
+   ]
+  },
+  {
+   "id": "cms-pays",
+   "titre": "Centres médico-sociaux : soutien de 2025 par pays",
+   "unite": "€",
+   "forme": "horizontal",
+   "type": "credits",
+   "mesures": [
+    {
+     "k": "montant",
+     "nom": "Subventions versées"
+    }
+   ],
+   "definition": "Aide versée par le programme 151 à sept centres médico-sociaux.",
+   "points": [
+    {
+     "x": "Burkina Faso",
+     "m": "montant",
+     "v": 70000,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Cameroun",
+     "m": "montant",
+     "v": 65000,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Tchad",
+     "m": "montant",
+     "v": 15000,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Centrafrique",
+     "m": "montant",
+     "v": 14000,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Chine",
+     "m": "montant",
+     "v": 10000,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Comores",
+     "m": "montant",
+     "v": 7500,
+     "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "x": "Madagascar",
+     "m": "montant",
+     "v": 6950,
+     "source": "afe:fae rapport gouvernement 2026"
+    }
+   ],
+   "ruptures": [],
+   "absences": [],
+   "pays": true,
+   "fiches": [
+    "aides-sociales-consulaires"
+   ]
   }
- ]
+ ],
+ "carte": {
+  "note": "Nom de chaque pays sur le fond de carte ECharts. Un pays absent de cette table est cité sous la carte.",
+  "sans_carte": [
+   "Aides sociales consulaires : le rapport du Gouvernement publie un graphique sans montant par pays.",
+   "Bourses scolaires et catégorie aidée de la CFE : seuls les dix premiers pays sont publiés, en effectifs et non en euros.",
+   "Subvention de l'AEFE, services consulaires, élections et AESH : aucune répartition par pays relevée."
+  ],
+  "pays": {
+   "Afrique du Sud": "South Africa",
+   "Algérie": "Algeria",
+   "Allemagne": "Germany",
+   "Argentine": "Argentina",
+   "Australie": "Australia",
+   "Autriche": "Austria",
+   "Belgique": "Belgium",
+   "Birmanie": "Myanmar",
+   "Bolivie": "Bolivia",
+   "Brésil": "Brazil",
+   "Burkina Faso": "Burkina Faso",
+   "Cambodge": "Cambodia",
+   "Cameroun": "Cameroon",
+   "Canada": "Canada",
+   "Centrafrique": "Central African Rep.",
+   "Chili": "Chile",
+   "Chine": "China",
+   "Colombie": "Colombia",
+   "Comores": "Comoros",
+   "Corée du Sud": "Korea",
+   "Costa Rica": "Costa Rica",
+   "Croatie": "Croatia",
+   "Côte d'Ivoire": "Côte d'Ivoire",
+   "Danemark": "Denmark",
+   "Djibouti": "Djibouti",
+   "Espagne": "Spain",
+   "Finlande": "Finland",
+   "Gabon": "Gabon",
+   "Ghana": "Ghana",
+   "Grèce": "Greece",
+   "Géorgie": "Georgia",
+   "Hongrie": "Hungary",
+   "Inde": "India",
+   "Irlande": "Ireland",
+   "Islande": "Iceland",
+   "Israël": "Israel",
+   "Italie": "Italy",
+   "Japon": "Japan",
+   "Kenya": "Kenya",
+   "Laos": "Lao PDR",
+   "Liban": "Lebanon",
+   "Lituanie": "Lithuania",
+   "Luxembourg": "Luxembourg",
+   "Madagascar": "Madagascar",
+   "Malaisie": "Malaysia",
+   "Maroc": "Morocco",
+   "Maurice": "Mauritius",
+   "Mexique": "Mexico",
+   "Monténégro": "Montenegro",
+   "Niger": "Niger",
+   "Norvège": "Norway",
+   "Nouvelle-Zélande": "New Zealand",
+   "Népal": "Nepal",
+   "Pakistan": "Pakistan",
+   "Pays-Bas": "Netherlands",
+   "Philippines": "Philippines",
+   "Pologne": "Poland",
+   "Portugal": "Portugal",
+   "Pérou": "Peru",
+   "Roumanie": "Romania",
+   "Royaume-Uni": "United Kingdom",
+   "République dominicaine": "Dominican Rep.",
+   "République démocratique du Congo": "Dem. Rep. Congo",
+   "Sainte-Lucie": "Saint Lucia",
+   "Serbie": "Serbia",
+   "Slovaquie": "Slovakia",
+   "Slovénie": "Slovenia",
+   "Sri Lanka": "Sri Lanka",
+   "Suisse": "Switzerland",
+   "Suède": "Sweden",
+   "Sénégal": "Senegal",
+   "Tchad": "Chad",
+   "Tchéquie": "Czech Rep.",
+   "Thaïlande": "Thailand",
+   "Tunisie": "Tunisia",
+   "Turquie": "Turkey",
+   "Uruguay": "Uruguay",
+   "Vanuatu": "Vanuatu",
+   "Venezuela": "Venezuela",
+   "Vietnam": "Vietnam",
+   "Égypte": "Egypt",
+   "Émirats arabes unis": "United Arab Emirates",
+   "États-Unis": "United States",
+   "Éthiopie": "Ethiopia"
+  }
+ },
+ "inflation": {
+  "titre": "Inflation hors tabac",
+  "prix": 2027,
+  "definition": "Taux annuels de l'annexe du budget de la sécurité sociale pour 2027. Les taux de 2026 et de 2027 sont des prévisions.",
+  "points": [
+   {
+    "annee": 2025,
+    "taux": 0.9,
+    "etat": "constaté",
+    "source": "an:plfss-2027-texte-definitif"
+   },
+   {
+    "annee": 2026,
+    "taux": 2.2,
+    "etat": "prévision",
+    "source": "an:plfss-2027-texte-definitif"
+   },
+   {
+    "annee": 2027,
+    "taux": 2.3,
+    "etat": "prévision",
+    "source": "an:plfss-2027-texte-definitif"
+   }
+  ]
+ },
+ "analyses": {
+  "ratios": [
+   {
+    "nom": "Solidarité",
+    "depense": {
+     "serie": "aides-depenses",
+     "m": "a2024",
+     "x": "Solidarité"
+    },
+    "beneficiaires": {
+     "serie": "aides-allocataires",
+     "m": "a2024",
+     "x": "Solidarité"
+    },
+    "annee": "2024",
+    "groupe": "Aides sociales"
+   },
+   {
+    "nom": "Solidarité",
+    "depense": {
+     "serie": "aides-depenses",
+     "m": "a2025",
+     "x": "Solidarité"
+    },
+    "beneficiaires": {
+     "serie": "aides-allocataires",
+     "m": "a2025",
+     "x": "Solidarité"
+    },
+    "annee": "2025",
+    "groupe": "Aides sociales"
+   },
+   {
+    "nom": "Adultes handicapés",
+    "depense": {
+     "serie": "aides-depenses",
+     "m": "a2024",
+     "x": "Adultes handicapés"
+    },
+    "beneficiaires": {
+     "serie": "aides-allocataires",
+     "m": "a2024",
+     "x": "Adultes handicapés"
+    },
+    "annee": "2024",
+    "groupe": "Aides sociales"
+   },
+   {
+    "nom": "Adultes handicapés",
+    "depense": {
+     "serie": "aides-depenses",
+     "m": "a2025",
+     "x": "Adultes handicapés"
+    },
+    "beneficiaires": {
+     "serie": "aides-allocataires",
+     "m": "a2025",
+     "x": "Adultes handicapés"
+    },
+    "annee": "2025",
+    "groupe": "Aides sociales"
+   },
+   {
+    "nom": "Enfants handicapés",
+    "depense": {
+     "serie": "aides-depenses",
+     "m": "a2024",
+     "x": "Enfants handicapés"
+    },
+    "beneficiaires": {
+     "serie": "aides-allocataires",
+     "m": "a2024",
+     "x": "Enfants handicapés"
+    },
+    "annee": "2024",
+    "groupe": "Aides sociales"
+   },
+   {
+    "nom": "Enfants handicapés",
+    "depense": {
+     "serie": "aides-depenses",
+     "m": "a2025",
+     "x": "Enfants handicapés"
+    },
+    "beneficiaires": {
+     "serie": "aides-allocataires",
+     "m": "a2025",
+     "x": "Enfants handicapés"
+    },
+    "annee": "2025",
+    "groupe": "Aides sociales"
+   },
+   {
+    "nom": "Durée déterminée",
+    "depense": {
+     "serie": "aides-depenses",
+     "m": "a2024",
+     "x": "Durée déterminée"
+    },
+    "beneficiaires": {
+     "serie": "aides-allocataires",
+     "m": "a2024",
+     "x": "Durée déterminée"
+    },
+    "annee": "2024",
+    "groupe": "Aides sociales"
+   },
+   {
+    "nom": "Durée déterminée",
+    "depense": {
+     "serie": "aides-depenses",
+     "m": "a2025",
+     "x": "Durée déterminée"
+    },
+    "beneficiaires": {
+     "serie": "aides-allocataires",
+     "m": "a2025",
+     "x": "Durée déterminée"
+    },
+    "annee": "2025",
+    "groupe": "Aides sociales"
+   },
+   {
+    "nom": "Secours enfant",
+    "depense": {
+     "serie": "aides-depenses",
+     "m": "a2024",
+     "x": "Secours enfant"
+    },
+    "beneficiaires": {
+     "serie": "aides-allocataires",
+     "m": "a2024",
+     "x": "Secours enfant"
+    },
+    "annee": "2024",
+    "groupe": "Aides sociales"
+   },
+   {
+    "nom": "Secours enfant",
+    "depense": {
+     "serie": "aides-depenses",
+     "m": "a2025",
+     "x": "Secours enfant"
+    },
+    "beneficiaires": {
+     "serie": "aides-allocataires",
+     "m": "a2025",
+     "x": "Secours enfant"
+    },
+    "annee": "2025",
+    "groupe": "Aides sociales"
+   },
+   {
+    "nom": "Assistance consulaire",
+    "depense": {
+     "serie": "aides-depenses",
+     "m": "a2024",
+     "x": "Assistance consulaire"
+    },
+    "beneficiaires": {
+     "serie": "aides-allocataires",
+     "m": "a2024",
+     "x": "Assistance consulaire"
+    },
+    "annee": "2024",
+    "groupe": "Aides sociales"
+   },
+   {
+    "nom": "Assistance consulaire",
+    "depense": {
+     "serie": "aides-depenses",
+     "m": "a2025",
+     "x": "Assistance consulaire"
+    },
+    "beneficiaires": {
+     "serie": "aides-allocataires",
+     "m": "a2025",
+     "x": "Assistance consulaire"
+    },
+    "annee": "2025",
+    "groupe": "Aides sociales"
+   },
+   {
+    "nom": "OLES",
+    "depense": {
+     "serie": "oles-subventions",
+     "m": "accorde",
+     "x": "2024"
+    },
+    "beneficiaires": {
+     "serie": "oles-beneficiaires",
+     "m": "benef",
+     "x": "2024"
+    },
+    "annee": "2024",
+    "groupe": "Associations"
+   },
+   {
+    "nom": "OLES",
+    "depense": {
+     "serie": "oles-subventions",
+     "m": "accorde",
+     "x": "2025"
+    },
+    "beneficiaires": {
+     "serie": "oles-beneficiaires",
+     "m": "benef",
+     "x": "2025"
+    },
+    "annee": "2025",
+    "groupe": "Associations"
+   }
+  ],
+  "publies": [
+   {
+    "nom": "AESH",
+    "valeur": "5 084 €",
+    "texte": "Montant moyen par enfant aidé, campagne 2025-2026.",
+    "source": "afe:fae rapport gouvernement 2026"
+   },
+   {
+    "nom": "Rapatriement",
+    "valeur": "4 146 €",
+    "texte": "Coût moyen en 2025, contre 4 373 € en 2024.",
+    "source": "afe:fae rapport gouvernement 2026"
+   }
+  ],
+  "absences": [
+   "Bourses scolaires : la dépense par année civile n'est pas publiée dans les documents consultés. La fiche donne un ordre de grandeur pour la campagne nord.",
+   "CFE, catégorie aidée : le coût définitif de 2025 n'est pas publié.",
+   "Services consulaires et AEFE : aucun nombre d'usagers comparable à la dépense n'a été relevé."
+  ]
+ },
+ "tableau": {
+  "chantier": "budget-2027",
+  "domaines": [
+   {
+    "id": "aefe",
+    "nom": "AEFE et enseignement français",
+    "fiches": [
+     "aefe"
+    ],
+    "series": [
+     "aefe-subvention",
+     "p185"
+    ],
+    "chantiers": [
+     "aefe-modele-gouvernance",
+     "aefe-mlf",
+     "cap-2030"
+    ]
+   },
+   {
+    "id": "bourses-aesh",
+    "nom": "Bourses scolaires et AESH",
+    "fiches": [
+     "bourses-scolaires",
+     "aesh"
+    ],
+    "series": [
+     "bourses-dotation",
+     "aesh-dotation",
+     "bourses-pays"
+    ],
+    "chantiers": [
+     "bourses-scolaires",
+     "aesh"
+    ]
+   },
+   {
+    "id": "cfe",
+    "nom": "CFE et protection sociale",
+    "fiches": [
+     "cfe"
+    ],
+    "series": [
+     "cfe-categorie-aidee",
+     "cfe-resultat"
+    ],
+    "chantiers": [
+     "cfe-reforme",
+     "assises-protection-sociale",
+     "retour-en-france"
+    ]
+   },
+   {
+    "id": "aides-sociales",
+    "nom": "Aides sociales consulaires",
+    "fiches": [
+     "aides-sociales-consulaires"
+    ],
+    "series": [
+     "affaires-sociales-2025",
+     "aides-depenses",
+     "aides-allocataires"
+    ],
+    "chantiers": [
+     "aides-sociales-consulaires",
+     "handicap-etranger"
+    ]
+   },
+   {
+    "id": "oles-stafe",
+    "nom": "OLES et STAFE",
+    "fiches": [
+     "oles",
+     "stafe"
+    ],
+    "series": [
+     "oles-subventions",
+     "stafe-dotation",
+     "oles-pays",
+     "stafe-pays"
+    ],
+    "chantiers": [
+     "oles"
+    ]
+   },
+   {
+    "id": "services-consulaires",
+    "nom": "Services consulaires",
+    "fiches": [
+     "services-consulaires"
+    ],
+    "series": [
+     "p151-hors-personnel",
+     "p151-actions"
+    ],
+    "chantiers": [
+     "etat-civil-dematerialise",
+     "passeports-distance",
+     "service-france-consulaire",
+     "programmes-151-185"
+    ]
+   },
+   {
+    "id": "elections",
+    "nom": "Élections et représentation",
+    "fiches": [
+     "representation-institutionnelle"
+    ],
+    "series": [
+     "p151-elections"
+    ],
+    "chantiers": [
+     "modalites-vote",
+     "elections-2027",
+     "representation-institutionnelle"
+    ]
+   },
+   {
+    "id": "protection",
+    "nom": "Protection des Français à l'étranger",
+    "fiches": [],
+    "series": [],
+    "chantiers": [
+     "violences-etranger"
+    ]
+   },
+   {
+    "id": "fiscalite",
+    "nom": "Fiscalité des non-résidents",
+    "fiches": [
+     "fiscalite-non-residents"
+    ],
+    "series": [
+     "dinr-recettes"
+    ],
+    "chantiers": [
+     "fiscalite-non-residents"
+    ]
+   },
+   {
+    "id": "retraites",
+    "nom": "Retraites et pensions",
+    "fiches": [],
+    "series": [],
+    "chantiers": [
+     "assises-protection-sociale"
+    ]
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
 // Avec --avant-collecte (workflow), les contrôles du fichier de liens sont omis : la collecte qui suit le met à jour.
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { sourcesDe, charger, donneesDuSite, relier, recapitulatif, RUBRIQUE } from '../collecteur/politiques.mjs';
+import { sourcesDe, sourcesCommunes, charger, donneesDuSite, relier, recapitulatif, RUBRIQUE } from '../collecteur/politiques.mjs';
 import { TYPES_EVENEMENT } from '../collecteur/chantiers.mjs';
 
 let ok = 0;
@@ -56,8 +56,18 @@ await test('budget : mesures déclarées, montants numériques, une source par p
     const k = new Set(s.mesures.map(m => m.k)), vus = new Set();
     for (const p of s.points) { assert.ok(k.has(p.m), `${s.id} : mesure ${p.m}`); assert.ok(Number.isFinite(p.v), `${s.id} : ${p.x}`); assert.ok(p.ae === undefined || Number.isFinite(p.ae)); assert.ok(liste(p.source).length, `${s.id} : source ${p.x}`); const c = p.x + p.m; assert.ok(!vus.has(c), `${s.id} : ${c} en double`); vus.add(c); }
     for (const r of s.ruptures || []) assert.ok(r.texte && liste(r.source).length, `${s.id} : rupture ${r.x}`);
-    if (s.type === 'credits') for (const p of s.points) if (p.m === 'lfi') assert.ok(+p.x <= 2026 || liste(p.source).some(x => x.startsWith('JORFTEXT')), `${s.id} : loi de finances ${p.x} sans texte promulgué`);
+    if (s.type === 'credits') for (const p of s.points) if (p.m === 'lfi') assert.ok(!/^\d{4}$/.test(p.x) || +p.x <= 2026 || liste(p.source).some(x => x.startsWith('JORFTEXT')), `${s.id} : loi de finances ${p.x} sans texte promulgué`);
   }
+});
+await test('tableau de bord et analyses : fiches, séries, chantiers, points et pays cités existent', () => {
+  const ch = new Set(lire('institutionnel/chantiers.json').chantiers.map(c => c.id)), { tableau, analyses, carte, inflation } = budget;
+  assert.ok(ch.has(tableau.chantier));
+  for (const d of tableau.domaines) { for (const f of d.fiches) assert.ok(base.fiches.includes(f), `${d.id} : fiche ${f}`); for (const s of d.series) assert.ok(series.has(s), `${d.id} : série ${s}`); for (const c of d.chantiers) assert.ok(ch.has(c), `${d.id} : chantier ${c}`); }
+  for (const f of base.fiches) assert.ok(tableau.domaines.some(d => d.fiches.includes(f)), `${f} : aucun domaine`);
+  for (const r of analyses.ratios) for (const k of [r.depense, r.beneficiaires]) assert.ok(series.get(k.serie)?.points.some(p => p.x === k.x && p.m === k.m && p.v > 0), `ratio ${r.nom} ${r.annee} : ${k.serie}`);
+  for (const p of inflation.points) assert.ok(Number.isFinite(p.taux) && p.etat && p.source, `inflation ${p.annee}`);
+  const hors = new Set(budget.series.filter(s => s.pays).flatMap(s => s.points.map(p => p.x)).filter(x => !carte.pays[x])); assert.deepEqual([...hors].sort(), ['Jérusalem', 'Monaco', 'Taïwan']);
+  const total = id => series.get(id).points.reduce((n, p) => n + p.v, 0); assert.equal(total('oles-pays'), 1290500); assert.equal(total('stafe-pays'), 1506815); assert.equal(total('cms-pays'), 188450);
 });
 await test('textes : espaces insécables, apostrophes, guillemets et expressions à proscrire', () => {
   const s = JSON.stringify([fiches.map(({ recherche, ...f }) => f), budget, base]);
@@ -67,7 +77,7 @@ await test('textes : espaces insécables, apostrophes, guillemets et expressions
 if (COMPLET) await test('liens : chaque source citée mène à une adresse officielle', () => {
   const refs = lire('politiques/liens.json').references;
   const officiel = /^https:\/\/([a-z0-9-]+\.)*(assemblee-nationale\.fr|senat\.fr|legifrance\.gouv\.fr|assemblee-afe\.fr|diplomatie\.gouv\.fr|igas\.gouv\.fr|igf\.(finances\.)?gouv\.fr|ccomptes\.fr|aefe\.gouv\.fr|cfe\.fr|conseil-etat\.fr|conseil-constitutionnel\.fr|info\.gouv\.fr|debatpublic\.fr|service-public\.(gouv\.)?fr|impots\.gouv\.fr)\//;
-  for (const o of [...fiches, { id: RUBRIQUE, liens: [...sourcesDe([budget.actualite, budget.series, base.thematiques])] }]) for (const id of sourcesDe(o)) { const r = base.textes[id] || refs[id]; assert.ok(r, `${o.id} : identifiant introuvable ${id}`); assert.match(r.url, officiel, `${o.id} : ${r.url}`); }
+  for (const o of [...fiches, { id: RUBRIQUE, liens: [...sourcesCommunes(contenu)] }]) for (const id of sourcesDe(o)) { const r = base.textes[id] || refs[id]; assert.ok(r, `${o.id} : identifiant introuvable ${id}`); assert.match(r.url, officiel, `${o.id} : ${r.url}`); }
 });
 
 await test('collecteur : lecture des sources à tous les niveaux', () => {

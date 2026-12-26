@@ -23,6 +23,7 @@ SOURCES = {
     'ameli.zip': 'https://data.senat.fr/data/ameli/ameli.zip',
 }
 OUT = ROOT / 'data/legislatif/amendements.json'
+SORTS = ROOT / 'data/legislatif/sorts-definitifs.json'  # fichier éditorial : sort dans la loi définitive
 NUL = '\\N'
 # Aucun sort dans les données officielles : examen à venir, ou texte adopté ou retiré sans examen de l'amendement
 # (article 49, alinéa 3, de la Constitution, discussion interrompue…). L'Observatoire ne tranche pas entre ces cas.
@@ -194,11 +195,52 @@ def senat(path, senateurs):
     return out, cosign
 
 
+def ecrire(out, payload):
+    out.parent.mkdir(parents=True, exist_ok=True)
+    tmp = out.with_suffix('.tmp')
+    # Un amendement par ligne : historique Git lisible et différences légères d'un jour à l'autre.
+    dump = lambda x: json.dumps(x, ensure_ascii=False, separators=(',', ':'))
+    head = dump({k: v for k, v in payload.items() if k != 'amendements'})[:-1]
+    tmp.write_text(head + ',"amendements":[\n' + ',\n'.join(dump(a) for a in payload['amendements']) + '\n]}\n', encoding='utf-8'); tmp.replace(out)
+
+
+def appliquer_sorts(amendements, sorts):
+    """Ajoute à chaque amendement d'un texte suivi son sort dans la version définitive (champ « final »).
+
+    Ordre : relevé vérifié par l'éditeur, puis amendement non adopté, puis première lecture rejetée ; sinon « Non établi ».
+    Le sort après contrôle n'est renseigné que pour les mesures retenues. Renvoie l'état de chaque texte pour l'affichage."""
+    docs, etats = sorts['documents'], []
+    refs = lambda ids: [dict(titre=docs[i]['titre'], url=docs[i]['url']) for i in ids]
+    for t in sorts['textes']:
+        c, p, n = t['conseil'], t.get('premiere_lecture'), collections.Counter()
+        for a in (x for x in amendements if x['texte'] == t['texte']):
+            v = t['verifies'].get(a['id'])
+            if not v and a['statut'] not in ('Adopté', SANS_SORT):
+                v = dict(sort='Non retenu', texte="Cet amendement n'a pas été adopté. Une mesure voisine peut venir d'un autre amendement.", source=[])
+            if not v and p and p['motif'] in a['id']: v = p
+            if not v: v = dict(sort='Non établi', texte="Les documents consultés ne permettent pas d'établir si la mesure est retenue.", source=[])
+            a['final'] = dict(sort=v['sort'], texte=v['texte'])
+            if v['source']: a['final']['sources'] = refs(v['source'])
+            if v['sort'].startswith('Retenu'):
+                a['final']['conseil'] = 'En attente' if c['etat'] != 'rendue' else 'Censuré' if a['id'] in c['censures'] else 'Non censuré'
+            n[v['sort']] += 1
+        etats.append(dict(texte=t['texte'], cle=t['cle'], adopte_le=t['adopte_le'], url=docs[t['definitif']]['url'],
+                          conseil={k: c[k] for k in ('etat', 'saisi_le', 'date', 'url')}, sorts=dict(n)))
+    return etats
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument('--cache', type=Path, help='Dossier contenant des archives déjà téléchargées (mêmes noms que SOURCES)')
     p.add_argument('--out', type=Path, default=OUT)
+    p.add_argument('--sorts-seuls', action='store_true', help='réapplique sorts-definitifs.json au fichier existant, sans téléchargement')
     args = p.parse_args()
+    sorts = json.loads(SORTS.read_text(encoding='utf-8'))
+    if args.sorts_seuls:
+        payload = json.loads(args.out.read_text(encoding='utf-8'))
+        for a in payload['amendements']: a.pop('final', None)
+        payload['definitif'] = appliquer_sorts(payload['amendements'], sorts)
+        ecrire(args.out, payload); print(payload['definitif']); return
     dep = json.loads((ROOT / 'data/deputes-2026.json').read_text(encoding='utf-8'))['deputes']
     deputes = {x['pa']: x['prenom'] + ' ' + x['nom'] for x in dep}
     sen = json.loads((ROOT / 'data/senateurs-2026.json').read_text(encoding='utf-8'))['senateurs']
@@ -215,13 +257,8 @@ def main():
             parl.append(dict(nom=nom, chambre=ch, deposes=len(mine), adoptes=sum(a['statut'] == 'Adopté' for a in mine), cosignatures=cos[nom]))
     payload = dict(updated=dt.date.today().isoformat(), start=START,
                    sources={'an': SOURCES['an-amendements.zip'], 'senat': SOURCES['ameli.zip']},
-                   parlementaires=parl, amendements=amendements)
-    args.out.parent.mkdir(parents=True, exist_ok=True)
-    tmp = args.out.with_suffix('.tmp')
-    # Un amendement par ligne : historique Git lisible et différences légères d'un jour à l'autre.
-    dump = lambda x: json.dumps(x, ensure_ascii=False, separators=(',', ':'))
-    head = dump({k: v for k, v in payload.items() if k != 'amendements'})[:-1]
-    tmp.write_text(head + ',"amendements":[\n' + ',\n'.join(dump(a) for a in amendements) + '\n]}\n', encoding='utf-8'); tmp.replace(args.out)
+                   parlementaires=parl, definitif=appliquer_sorts(amendements, sorts), amendements=amendements)
+    ecrire(args.out, payload)
     c = collections.Counter(a['statut'] for a in amendements)
     print(f'{len(amendements)} amendements ({len(an)} Assemblée, {len(sn)} Sénat) · ' + ', '.join(f'{k} {v}' for k, v in c.most_common()))
 

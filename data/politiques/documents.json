@@ -267,6 +267,24 @@
    "themes": [
     "Budget et finances publiques"
    ]
+  },
+  {
+   "id": "meae:oles-2026-resultats",
+   "titre": "OLES : résultats de la campagne 2026, montants par association",
+   "institution": "MEAE",
+   "type": "Tableau officiel",
+   "date": "2026-05",
+   "source": "https://www.diplomatie.gouv.fr/files/files/pdf/oles-2026-tableau-des-resultats.pdf",
+   "resume": "Pays, poste, association et montant accordé."
+  },
+  {
+   "id": "meae:stafe-2026-resultats",
+   "titre": "STAFE : résultats de la campagne 2026, montants par projet",
+   "institution": "MEAE",
+   "type": "Tableau officiel",
+   "date": "2026-03",
+   "source": "https://www.diplomatie.gouv.fr/files/files/services/resultats_stafe_2026-1.pdf",
+   "resume": "Pays, poste, association, projet et montant retenu."
   }
  ]
 }
