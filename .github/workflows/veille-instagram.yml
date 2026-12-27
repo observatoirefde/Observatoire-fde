@@ -11,7 +11,13 @@ name: Veille Instagram
 
 on:
   schedule:
-    - cron: '23 6,7,8,17,18,19 * * *'   # en UTC ; collecteur/creneau-instagram.mjs ne garde qu'un passage par créneau (8 h à 19 h, 19 h à 8 h, heure de Paris), même si GitHub lance la tâche en retard
+    - cron: '23 * * * *'        # chaque heure, mais collecteur/creneau-instagram.mjs ne garde qu'une collecte par créneau (8 h à 19 h, 19 h à 8 h, heure de Paris)
+  # GitHub lance les tâches planifiées avec plusieurs heures de retard (constaté depuis le 21/12/2026) :
+  # la fin de chaque autre collecte sert aussi de déclencheur, sous le même contrôle de créneau.
+  workflow_run:
+    workflows: [Veille Bluesky, Veille contentieux, Actualiser le suivi législatif FDE, Veille institutionnelle]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:            # lancement manuel : onglet « Actions » → « Veille Instagram » → « Run workflow »
 
 permissions:
@@ -28,6 +34,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main             # dernier état enregistré : un passage resté en file d'attente ne doit pas collecter une seconde fois
 
       - uses: actions/setup-node@v4
         with:

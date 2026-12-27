@@ -139,3 +139,7 @@
 @media (max-width:640px){ .po-tuiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px} .po-tuiles b{font-size:18px} .po-carte-m{height:300px} .po-dom{padding:0 14px;scroll-margin-top:284px} #v-politiques .rtools select{max-width:100%} }
 .po-lien{color:#33506f}
 #pyZ,#pyF,#pyF+.po-sec{margin-top:14px}
+/* écran « Fiches par dispositif » : fond uni, sans le reflet en dégradé des surfaces de verre (demande de l'éditeur du 27/12/2026) */
+#v-politiques.po-uni .glass{background:#fbfcfe;-webkit-backdrop-filter:none;backdrop-filter:none}
+#v-politiques.po-uni .glass::before{content:none}
+#v-politiques.po-uni .po-theme:hover,#v-politiques.po-uni .po-theme.on,#v-politiques.po-uni .ch-carte:hover{background:#fff}

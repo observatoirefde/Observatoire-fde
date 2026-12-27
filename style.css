@@ -1002,3 +1002,15 @@ body.is-apropos #subtabs, body.is-apropos #methode{display:none}
 .ch-plus summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--ink2);min-height:24px;margin-bottom:4px}
 .ch-bloc .hint{margin-top:8px;font-size:12.5px}
 @media (max-width:640px){ .ch-table,.ch-table tbody,.ch-table tr,.ch-table tbody th,.ch-table td{display:block} .ch-table caption{display:block} .ch-table thead{display:none} .ch-table tr{padding:8px 0;border-top:1px solid var(--line2)} .ch-table tbody th{border:0;padding:2px 12px 4px;font-weight:600;color:var(--ink)} .ch-table td{display:flex;justify-content:space-between;border:0;padding:4px 12px} .ch-table td::before{content:attr(data-t);color:var(--ink2);font-weight:400} .ch-table .ch-def::before{font-weight:600} }
+
+/* ---------- Menu à cinq onglets (rubrique « Politiques publiques », présentée par politiques.css) ---------- */
+/* entre 1181 et 1350 px, le menu et la recherche se resserrent pour ne pas recouvrir le logo */
+@media (min-width:1181px) and (max-width:1350px){
+  .topbar{gap:12px}
+  #tabs button[data-r]{padding:8px 9px;font-size:13px}
+  .topbar .search{flex:0 1 190px;width:190px;min-width:0}
+  .topbar .search input{min-width:0;width:100%}
+}
+.po-court{display:none}
+@media (max-width:640px){ .po-long{display:none} .po-court{display:inline} #tabs button[data-r]{padding-left:4px;padding-right:4px} #tabs button[data-r="representants"]{flex:0 0 auto !important;-webkit-hyphens:none;hyphens:none;overflow-wrap:normal} #tabs button[data-r="politiques"]{flex:0 0 auto !important;padding-left:5px;padding-right:5px;-webkit-hyphens:none;hyphens:none;overflow-wrap:normal} }
+@media (max-width:374px){ #tabs{flex-wrap:wrap} #tabs button[data-r][data-r]{flex:1 0 auto !important;-webkit-hyphens:none;hyphens:none;overflow-wrap:normal} }
