@@ -200,8 +200,10 @@ def ecrire(out, payload):
     tmp = out.with_suffix('.tmp')
     # Un amendement par ligne : historique Git lisible et différences légères d'un jour à l'autre.
     dump = lambda x: json.dumps(x, ensure_ascii=False, separators=(',', ':'))
-    head = dump({k: v for k, v in payload.items() if k != 'amendements'})[:-1]
-    tmp.write_text(head + ',"amendements":[\n' + ',\n'.join(dump(a) for a in payload['amendements']) + '\n]}\n', encoding='utf-8'); tmp.replace(out)
+    head = dump({k: v for k, v in payload.items() if k not in ('amendements', 'definitif')})[:-1]
+    # Sorts définitifs en fin de fichier : la première ligne change chaque jour (date), les séparer évite des conflits de fusion.
+    fin = ',"definitif":' + dump(payload['definitif']) if 'definitif' in payload else ''
+    tmp.write_text(head + ',"amendements":[\n' + ',\n'.join(dump(a) for a in payload['amendements']) + '\n]' + fin + '}\n', encoding='utf-8'); tmp.replace(out)
 
 
 def appliquer_sorts(amendements, sorts):
