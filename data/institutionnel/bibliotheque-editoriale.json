@@ -38,6 +38,33 @@
    "resume": "Déposé en nouvelle lecture. Il réduit les crédits de la mission de 45,56 M€ par rapport au texte du Sénat."
   },
   {
+   "id": "an:plf-2027-amendement-1870",
+   "titre": "Amendement n° 1870 du Gouvernement au budget 2027 : article 3, abattement sur les pensions",
+   "institution": "Assemblée nationale",
+   "type": "Amendement du Gouvernement",
+   "date": "2026-12-11",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1870",
+   "resume": "Protection de certains foyers non imposés et rapport au Parlement sur la réversibilité de la mesure."
+  },
+  {
+   "id": "an:plf-2027-amendement-1845",
+   "titre": "Amendement n° 1845 du Gouvernement au budget 2027 : article 5, titres apportés à une société",
+   "institution": "Assemblée nationale",
+   "type": "Amendement du Gouvernement",
+   "date": "2026-12-11",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1845",
+   "resume": "Règles sur le report d'imposition, limitées aux apports réalisés à partir du 1er janvier 2027."
+  },
+  {
+   "id": "an:plf-2027-amendement-1703",
+   "titre": "Amendement n° 1703 du Gouvernement au budget 2027 : article 5 bis, délais de l'« exit tax »",
+   "institution": "Assemblée nationale",
+   "type": "Amendement du Gouvernement",
+   "date": "2026-12-10",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1703",
+   "resume": "Suppression de l'article ajouté par le Sénat, qui doublait certains délais de détention."
+  },
+  {
    "id": "an:plf-2027-amendement-1256",
    "titre": "Amendement n° 1256 du Gouvernement au budget 2027 : suppression de l'article 2 ter",
    "institution": "Assemblée nationale",

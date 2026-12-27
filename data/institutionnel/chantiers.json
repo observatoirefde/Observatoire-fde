@@ -2735,7 +2735,10 @@
      "senat:/dossier-legislatif/pjlf2027.html",
      "senat:/rap/l26-156-31/l26-156-31.html",
      "senat:/rap/a26-158-2/a26-158-2.html",
-     "senat:/rap/a26-161-1/a26-161-1.html"
+     "senat:/rap/a26-161-1/a26-161-1.html",
+     "an:plf-2027-amendement-1845",
+     "an:plf-2027-amendement-1870",
+     "an:plf-2027-amendement-1703"
     ],
     "amendements": [
      "SN-1346413",
@@ -2754,7 +2757,9 @@
      "SN-1348390",
      "SN-1348395",
      "SN-1346414",
-     "SN-1334461"
+     "SN-1334461",
+     "SN-1346415",
+     "AMANR5L17PO838901B3488P0D1N000458"
     ]
    },
    "recherche": {
@@ -2770,7 +2775,7 @@
      "^loi n.* de financement de la securite sociale pour 2027"
     ]
    },
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-26",
    "a_verifier": "décision du Conseil constitutionnel, texte promulgué et répartition des baisses de crédits entre l'AEFE, les bourses et les services.",
    "comparatif": {
     "etapes": [
@@ -2871,6 +2876,9 @@
       "SN-1348392",
       "SN-1348393",
       "an:plf-2027-amendement-1939"
+     ],
+     "domaines": [
+      "oles-stafe"
      ]
     },
     {
@@ -2880,6 +2888,9 @@
      "source": [
       "SN-1348395",
       "an:plf-2027-amendement-1939"
+     ],
+     "domaines": [
+      "protection"
      ]
     },
     {
@@ -2889,6 +2900,9 @@
      "source": [
       "SN-1348394",
       "an:plf-2027-amendement-1939"
+     ],
+     "domaines": [
+      "protection"
      ]
     },
     {
@@ -2898,6 +2912,9 @@
      "source": [
       "SN-1347527",
       "an:plf-2027-texte-definitif"
+     ],
+     "domaines": [
+      "bourses-aesh"
      ]
     },
     {
@@ -2908,6 +2925,10 @@
       "SN-1346577",
       "SN-1346413",
       "an:plf-2027-texte-definitif"
+     ],
+     "domaines": [
+      "aefe",
+      "bourses-aesh"
      ]
     },
     {
@@ -2917,6 +2938,9 @@
      "source": [
       "SN-1346414",
       "an:plf-2027-texte-definitif"
+     ],
+     "domaines": [
+      "services-consulaires"
      ]
     },
     {
@@ -2927,6 +2951,33 @@
       "an:plf-2027-texte-initial",
       "senat:/leg/tas26-040.html",
       "an:plf-2027-texte-definitif"
+     ],
+     "domaines": [
+      "elections"
+     ]
+    },
+    {
+     "issue": "retenue",
+     "texte": "Indicateur sur la performance énergétique du parc immobilier de l'État à l'étranger.",
+     "debats": "Amendement adopté par le Sénat le 3 décembre 2026.",
+     "source": [
+      "SN-1346415",
+      "an:plf-2027-texte-definitif"
+     ],
+     "domaines": [
+      "services-consulaires"
+     ]
+    },
+    {
+     "issue": "retenue",
+     "texte": "Collecte par l'administration fiscale de contenus publics en ligne, notamment pour contrôler les règles de domicile fiscal (article 101, ancien article 30).",
+     "debats": "Mesure du projet initial, complétée pendant l'examen. Elle ne vient pas d'un amendement des élus des Français de l'étranger.",
+     "source": [
+      "an:plf-2027-texte-initial",
+      "an:plf-2027-texte-definitif"
+     ],
+     "domaines": [
+      "fiscalite"
      ]
     },
     {
@@ -2937,6 +2988,39 @@
       "senat:/leg/tas26-040.html",
       "an:plf-2027-amendement-1939",
       "an:plf-2027-texte-definitif"
+     ],
+     "domaines": [
+      "services-consulaires",
+      "aides-sociales",
+      "oles-stafe"
+     ]
+    },
+    {
+     "issue": "modifiee",
+     "texte": "Plafond de l'abattement de 10 % sur les pensions de retraite : 1 000 €, contre 3 000 € dans le projet initial (article 7, ancien article 3).",
+     "debats": "Plafond abaissé par le Sénat. Le Gouvernement ajoute une protection pour les foyers qui n'étaient pas imposés au titre de 2025.",
+     "source": [
+      "an:plf-2027-texte-initial",
+      "senat:/leg/tas26-040.html",
+      "an:plf-2027-amendement-1870",
+      "an:plf-2027-texte-definitif"
+     ],
+     "domaines": [
+      "retraites",
+      "fiscalite"
+     ]
+    },
+    {
+     "issue": "modifiee",
+     "texte": "Report d'imposition des titres apportés à une société : une donation peut y mettre fin, y compris après un transfert du domicile fiscal hors de France (article 10, ancien article 5).",
+     "debats": "Règle limitée aux apports réalisés à partir du 1er janvier 2027. Le projet initial visait aussi des apports plus anciens.",
+     "source": [
+      "an:plf-2027-texte-initial",
+      "an:plf-2027-amendement-1845",
+      "an:plf-2027-texte-definitif"
+     ],
+     "domaines": [
+      "fiscalite"
      ]
     },
     {
@@ -2949,6 +3033,9 @@
       "SN-1348390",
       "an:plf-2027-amendement-1939",
       "an:plf-2027-texte-definitif"
+     ],
+     "domaines": [
+      "protection"
      ]
     },
     {
@@ -2959,6 +3046,9 @@
       "senat:amendement-plf-2027-I-2130",
       "an:plf-2027-amendement-1256",
       "an:plf-2027-texte-definitif"
+     ],
+     "domaines": [
+      "fiscalite"
      ]
     },
     {
@@ -2969,6 +3059,9 @@
       "AMANR5L17PO838901B3210P1D1N003514",
       "senat:/dossier-legislatif/pjlf2027.html",
       "an:plf-2027-texte-definitif"
+     ],
+     "domaines": [
+      "fiscalite"
      ]
     },
     {
@@ -2979,6 +3072,9 @@
       "SN-1334461",
       "an:plfss-2027-amendement-567",
       "an:plfss-2027-texte-definitif"
+     ],
+     "domaines": [
+      "cfe"
      ]
     },
     {
@@ -2991,6 +3087,36 @@
       "AMANR5L17PO59048B3210P2D1N002460",
       "AMANR5L17PO59048B3210P2D1N002456",
       "an:plf-2027-texte-definitif"
+     ],
+     "domaines": [
+      "aefe",
+      "bourses-aesh",
+      "aides-sociales"
+     ]
+    },
+    {
+     "issue": "ecartee",
+     "texte": "Doublement de certains délais de détention pour obtenir le dégrèvement de l'impôt dû au départ de France, dit « exit tax » (article 5 bis).",
+     "debats": "Article ajouté par le Sénat, supprimé en nouvelle lecture à l'initiative du Gouvernement.",
+     "source": [
+      "senat:/leg/tas26-040.html",
+      "an:plf-2027-amendement-1703",
+      "an:plf-2027-texte-definitif"
+     ],
+     "domaines": [
+      "fiscalite"
+     ]
+    },
+    {
+     "issue": "ecartee",
+     "texte": "Revalorisation des pensions réservée en 2027 aux retraités dont les pensions ne dépassent pas 1 260 € par mois (article 35 du budget de la sécurité sociale).",
+     "debats": "Mesure du projet initial supprimée par le Sénat. Le texte définitif conserve cette suppression.",
+     "source": [
+      "AMANR5L17PO838901B3488P0D1N000458",
+      "an:plfss-2027-texte-definitif"
+     ],
+     "domaines": [
+      "retraites"
      ]
     }
    ],
@@ -3003,6 +3129,9 @@
       "an:plf-2027-amendement-1939",
       "SN-1346400",
       "SN-1347530"
+     ],
+     "domaines": [
+      "aefe"
      ]
     },
     {
@@ -3013,6 +3142,9 @@
       "an:plf-2027-amendement-1939",
       "SN-1346401",
       "SN-1347525"
+     ],
+     "domaines": [
+      "bourses-aesh"
      ]
     },
     {
@@ -3023,6 +3155,9 @@
       "an:plf-2027-amendement-1939",
       "SN-1347572",
       "SN-1346404"
+     ],
+     "domaines": [
+      "bourses-aesh"
      ]
     },
     {
@@ -3033,6 +3168,9 @@
       "SN-1347536",
       "SN-1335296",
       "an:plfss-2027-texte-definitif"
+     ],
+     "domaines": [
+      "cfe"
      ]
     },
     {
@@ -3041,6 +3179,20 @@
      "source": [
       "senat:/rap/a26-158-2/a26-158-2.html",
       "an:plf-2027-amendement-1939"
+     ],
+     "domaines": [
+      "aides-sociales"
+     ]
+    },
+    {
+     "domaine": "OLES et STAFE",
+     "texte": "Le projet initial prévoyait 1,4 M€ pour les organismes d'entraide (OLES) et 1,44 M€ pour le STAFE. Les 160 000 € retirés au STAFE sont rétablis. Le montant définitif des OLES n'est pas précisé.",
+     "source": [
+      "senat:/rap/l26-156-31/l26-156-31.html",
+      "an:plf-2027-amendement-1939"
+     ],
+     "domaines": [
+      "oles-stafe"
      ]
     },
     {
@@ -3050,6 +3202,54 @@
       "an:plf-2027-amendement-1939",
       "an:plf-2027-texte-initial",
       "an:plf-2027-texte-definitif"
+     ],
+     "domaines": [
+      "services-consulaires"
+     ]
+    },
+    {
+     "domaine": "Élections et représentation",
+     "texte": "Après la promulgation, l'élection des députés des Français de l'étranger se fera sans vote par correspondance ni envoi postal de la propagande. Les circulaires seront en ligne et disponibles sur demande dans les consulats. Le projet initial prévoyait 17,71 M€ pour les élections de 2027 ; la part conservée n'est pas précisée. Aucune mesure sur l'Assemblée des Français de l'étranger ou les conseillers n'a été relevée.",
+     "source": [
+      "an:plf-2027-texte-definitif",
+      "senat:/rap/a26-158-2/a26-158-2.html"
+     ],
+     "domaines": [
+      "elections"
+     ]
+    },
+    {
+     "domaine": "Protection des Français à l'étranger",
+     "texte": "Les victimes de violences reçoivent 400 000 € de crédits nouveaux. Le fonds d'urgence de 1 M€ est supprimé. Le projet initial prévoyait 800 000 € pour les rapatriements et les hospitalisations d'urgence ; ce montant n'est pas confirmé dans le texte définitif.",
+     "source": [
+      "an:plf-2027-amendement-1939",
+      "senat:/rap/l26-156-31/l26-156-31.html"
+     ],
+     "domaines": [
+      "protection"
+     ]
+    },
+    {
+     "domaine": "Fiscalité des non-résidents",
+     "texte": "Le taux de CSG de 9,2 %, la « résidence d'attache » et l'allongement des délais de l'« exit tax » sont écartés. Le contrôle du domicile fiscal pourra s'appuyer sur des contenus publics en ligne. Le report d'imposition des titres apportés à une société est encadré, y compris après un départ de France.",
+     "source": [
+      "an:plf-2027-amendement-1256",
+      "an:plf-2027-amendement-1703",
+      "an:plf-2027-texte-definitif"
+     ],
+     "domaines": [
+      "fiscalite"
+     ]
+    },
+    {
+     "domaine": "Retraites et pensions",
+     "texte": "L'annexe du budget de la sécurité sociale prévoit la revalorisation intégrale des pensions en 2027, soit 1,8 % en moyenne annuelle. L'abattement fiscal de 10 % sur les pensions est plafonné à 1 000 €. Les documents consultés ne précisent pas l'effet de ces règles sur les retraités qui vivent hors de France.",
+     "source": [
+      "an:plfss-2027-texte-definitif",
+      "an:plf-2027-texte-definitif"
+     ],
+     "domaines": [
+      "retraites"
      ]
     },
     {
@@ -3060,6 +3260,10 @@
       "SN-1335594",
       "SN-1335595",
       "SN-1334468"
+     ],
+     "domaines": [
+      "cfe",
+      "retraites"
      ]
     }
    ]

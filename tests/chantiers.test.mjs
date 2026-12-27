@@ -79,6 +79,16 @@ await test('budget : totaux exacts, étapes sourcées, sort final de chaque mesu
   }
 });
 
+if (COMPLET) await test('budget 2027 : sort des mesures concordant avec le texte définitif des amendements cités, tous les domaines couverts', () => {
+  const am = new Map(JSON.parse(fs.readFileSync(new URL('../data/legislatif/amendements.json', import.meta.url), 'utf8')).amendements.map(a => [a.id, a]));
+  const { tableau } = JSON.parse(fs.readFileSync(new URL('../data/politiques/budget.json', import.meta.url), 'utf8')), c = base.chantiers.find(x => x.id === tableau.chantier), ids = new Set(tableau.domaines.map(d => d.id));
+  assert.equal(ids.size, 10);
+  for (const x of [...c.mesures, ...c.consequences]) assert.ok(x.domaines?.length && x.domaines.every(d => ids.has(d)), `domaine : ${x.texte}`);
+  for (const d of ids) assert.ok(c.consequences.some(e => e.domaines.includes(d)), `${d} : aucune conséquence`);
+  for (const m of c.mesures) { const s = m.source.map(id => am.get(id)?.final?.sort).filter(Boolean); if (!s.length) continue;
+    assert.ok(m.issue === 'ecartee' ? !s.includes('Retenu') : m.issue === 'retenue' ? s.some(x => x.startsWith('Retenu')) : true, `${m.issue}, amendements ${s.join(', ')} : ${m.texte}`); }
+});
+
 // ---------- Collecteur ----------
 const fiche = (o = {}) => ({ id: 'x', titre: 'X', statut: 'Annoncé', verifie_le: '2026-12-01', statut_justification: { source: 'afe:a' }, derniere_evolution: { source: 'SN-1' }, liens: { dossiers: ['SN-1'] }, recherche: { motifs: ['passeports?'], ecartes: ['b2'] }, ...o });
 const donnees = (o = {}) => ({ bibliotheque: [{ id: 'afe:a', titre: 'Rapport', institution: 'AFE', type: 'Rapport', date: '2026-01', source: 'https://www.assemblee-afe.fr/a.pdf' }, { id: 'b1', titre: 'Les Passeports à distance', institution: 'MEAE', type: 'Rapport', date: '2026-12-05', source: 'u' }, { id: 'b2', titre: 'Passeport écarté', institution: 'MEAE', type: 'Rapport', date: '2026-12-05', source: 'u' }],
