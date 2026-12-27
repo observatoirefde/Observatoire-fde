@@ -1,9 +1,10 @@
 // Chargement des données avant l’initialisation de la carte et des tableaux.
 async function demarrerObservatoire() {
   try {
-    const [repConsulaires, repLegislatives] = await Promise.all([
+    const [repConsulaires, repLegislatives, RECOURS] = await Promise.all([
       fetch('./data/consulaires-2026.json'),
-      fetch('./data/legislatives-2024.json')
+      fetch('./data/legislatives-2024.json'),
+      fetch('./data/contentieux/recours.json').then(r => r.ok ? r.json() : null).catch(() => null)   // facultatif : mention des élections annulées
     ]);
     if (!repConsulaires.ok || !repLegislatives.ok) {
       throw new Error('Un des fichiers de données est introuvable.');
@@ -22,6 +23,12 @@ async function demarrerObservatoire() {
     const CONF = {h:"●●●",m:"●●",l:"●"};
     const fmt = n => n.toLocaleString('fr-FR');
     const pct = x => (x*100).toLocaleString('fr-FR',{maximumFractionDigits:1})+' %';
+
+    // élections annulées par le Conseil d'État (data/contentieux/recours.json) : signalées, sans retirer ni les élus ni les résultats
+    const annulation = (scrutin, circ) => ((RECOURS && RECOURS.recours) || []).find(x => x.statut==='Annulation' && x.scrutin===scrutin && x.circonscription===circ);
+    const annulBadge = x => x ? '<span class="badge annul">Élection annulée</span>' : '';
+    const annulAvis = x => x ? `<div class="annul-avis"><b>${x.scrutin==='AFE' ? "Élection à l'AFE annulée" : 'Élection des CFDE annulée'} par le Conseil d'État le ${fmtDate(x.date_decision)}</b> (n°\u00a0${esc(x.numeros_ce.join(' et '))}). Les élus et les résultats affichés sont ceux du scrutin annulé.
+      <span class="annul-liens"><a href="${esc(x.source)}" target="_blank" rel="noopener">Lire la décision</a> <a href="#contentieux">Voir les recours recensés</a></span></div>` : '';
 
     // overrides
     let OV = {};
@@ -149,7 +156,7 @@ async function demarrerObservatoire() {
           formatter:p=>{ if(p.seriesType!=='scatter') return p.name; const c=DATA[p.data.id], a=circAgg(c);
             const parts=ORDER.filter(b=>a.s[b]).map(b=>`<span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${BLOCS[b].c};margin-right:4px"></span>${BLOCS[b].n.split(' (')[0]} ${a.s[b]}`).join('<br>');
             const pr = c.pres? '<br><i>Président : '+c.pres.map(x=>x.name).join(', ')+'</i>':'';
-            return `<b>${c.name}</b><br><span style="opacity:.75">${c.posts} · ${c.leg}e circ. législative</span><br>${a.ts} CFDE · ${fmt(a.tv)} voix<br>${parts}${pr}`; }},
+            return `<b>${c.name}</b>${annulation('CFDE',c.name)?'<br><b>Élection annulée par le Conseil d\'État</b>':''}<br><span style="opacity:.75">${c.posts} · ${c.leg}e circ. législative</span><br>${a.ts} CFDE · ${fmt(a.tv)} voix<br>${parts}${pr}`; }},
         geo:{map:'world', roam:true, scaleLimit:{min:1,max:14}, itemStyle:{areaColor:'#f1f4f8', borderColor:'#ffffff', borderWidth:.6},
           emphasis:{itemStyle:{areaColor:'#e4ebf2'}, label:{show:false}}, label:{show:false},
           regions: legRegions(g=>({area: LEGF ? (g===LEGF?'#bfcddd':'#e9eef4') : LEG_SHADE[g]}))},
@@ -181,6 +188,7 @@ async function demarrerObservatoire() {
         : `<span class="small">Président du conseil consulaire non renseigné ici : pas trouvé dans les sources consultées. Voir le site de l'ambassade ou du consulat.</span>`;
       document.getElementById('panel').innerHTML = `<h2>${c.name}</h2>
         <div class="meta">${c.posts} · ${c.leg}e circonscription législative (${LEG[c.leg]}) · ${a.ts} CFDE${c.uninominal?' · scrutin uninominal':''} · ${fmt(a.tv)} voix</div>
+        ${annulAvis(annulation('CFDE',c.name))}
         <div class="pres">Présidence du conseil consulaire<br>${pres}</div>
         <div class="small">Sièges CFDE par bloc</div>${stackHTML(a.s,a.ts)}
         <div class="small" style="margin-top:6px">Voix par bloc</div>${stackHTML(a.v,a.tv)}
@@ -230,7 +238,7 @@ async function demarrerObservatoire() {
       const rows=DATA.map(c=>({c,a:circAgg(c)}));
       rows.sort((x,y)=> sb==='seats'? y.a.ts-x.a.ts : sb==='votes'? y.a.tv-x.a.tv : sb==='leg'? x.c.leg-y.c.leg||x.c.name.localeCompare(y.c.name) : x.c.name.localeCompare(y.c.name,'fr'));
       document.getElementById('tbl').innerHTML = `<thead><tr><th>Circonscription consulaire</th><th>Circ. lég.</th><th class="num">CFDE</th><th class="num">Voix</th><th style="width:28%">Sièges par bloc</th><th>Bloc majoritaire</th><th>Président(e)</th></tr></thead><tbody>`+
-       rows.map(({c,a})=>`<tr data-id="${c.id}" style="cursor:pointer"><td><b>${c.name}</b><div class="small">${c.posts}</div></td><td>${c.leg}e</td><td class="num">${a.ts}</td><td class="num">${fmt(a.tv)}</td><td>${stackHTML(a.s,a.ts)}</td>
+       rows.map(({c,a})=>`<tr data-id="${c.id}" style="cursor:pointer"><td><b>${c.name}</b> ${annulBadge(annulation('CFDE',c.name))}<div class="small">${c.posts}</div></td><td>${c.leg}e</td><td class="num">${a.ts}</td><td class="num">${fmt(a.tv)}</td><td>${stackHTML(a.s,a.ts)}</td>
          <td><span class="tag"><span class="sw" style="background:${BLOCS[a.major].c}"></span>${BLOCS[a.major].n.split(' (')[0]}</span></td><td>${c.pres?c.pres.map(p=>p.name).join('<br>'):'<span class="small">n.r.</span>'}</td></tr>`).join('')+'</tbody>';
       document.querySelectorAll('#tbl tbody tr').forEach(tr=>tr.addEventListener('click',()=>{select(+tr.dataset.id); document.getElementById('map').scrollIntoView({behavior:'smooth',block:'center'});}));
     }
@@ -601,7 +609,7 @@ async function demarrerObservatoire() {
         <span class="rc-body"><span class="rc-name">${fullName(r)}</span>
           <span class="rc-sub">${esc(r.c.name)}</span>
           <span class="rc-meta"><span class="sw" style="background:${BLOCS[r.bloc].c}"></span>${esc(r.l.name)}</span>
-          ${r.pres||r.afe?`<span class="badges">${r.pres?`<span class="badge pres">${presLbl(r)}</span>`:''}${r.afe?`<span class="badge afe">${afeLbl(r)}</span>`:''}</span>`:''}
+          ${r.pres||r.afe||annulation('CFDE',r.c.name)?`<span class="badges">${annulBadge(annulation('CFDE',r.c.name))}${r.pres?`<span class="badge pres">${presLbl(r)}</span>`:''}${r.afe?`<span class="badge afe">${afeLbl(r)}</span>`:''}</span>`:''}
         </span></button>`;
     }
     function initCfdeFilters(){
@@ -629,6 +637,7 @@ async function demarrerObservatoire() {
       return `<div class="fiche-head"><span class="avatar big" style="--a:${BLOCS[r.bloc].c}">${ini(r.prenom,r.nom)}</span>
           <div><div class="dep-circ">Conseiller(e) des Français de l'étranger · 2026</div><h4 id="ficheTitle">${fullName(r)}</h4>
           ${r.pres||r.afe?`<div class="badges">${r.pres?`<span class="badge pres">${presLbl(r)}</span>`:''}${r.afe?`<span class="badge afe">${afeLbl(r)}</span>`:''}</div>`:''}</div></div>
+        ${annulAvis(annulation('CFDE',r.c.name))}${r.afe&&afeById[r.afe]?annulAvis(annulation('AFE',afeById[r.afe].circ_afe)):''}
         <dl class="dep-dl">
           <dt>Circonscription consulaire</dt><dd>${esc(r.c.name)}</dd>
           <dt>Postes</dt><dd>${esc(r.c.posts)}</dd>
@@ -652,7 +661,7 @@ async function demarrerObservatoire() {
         <span class="rc-body"><span class="rc-name">${fullName(a)}</span>
           <span class="rc-sub">${esc(a.circ_afe)}</span>
           <span class="rc-meta">${esc(KSHORT[a.commission]||'')} · ${esc(a.groupe==='NI'?'Non-inscrit':a.groupe==='IND'?'Les Indépendants':a.groupe==='SI'?'Solidaires et Indépendants':a.groupe==='PES'?'Progressistes, Écologistes et Solidaires':a.groupe)}</span>
-          ${a.fonctions.length?`<span class="badges">${a.fonctions.map(f=>`<span class="badge ${/AFE/.test(f)?'pres':'afe'}">${esc(f)}</span>`).join('')}</span>`:''}
+          ${a.fonctions.length||annulation('AFE',a.circ_afe)?`<span class="badges">${annulBadge(annulation('AFE',a.circ_afe))}${a.fonctions.map(f=>`<span class="badge ${/AFE/.test(f)?'pres':'afe'}">${esc(f)}</span>`).join('')}</span>`:''}
         </span></button>`;
     }
     function initCafeFilters(){
@@ -675,6 +684,7 @@ async function demarrerObservatoire() {
       const r=cfdeByAfe[a.id];
       return `<div class="fiche-head"><span class="avatar big neutral">${ini(a.prenom,a.nom)}</span>
           <div><div class="dep-circ">${a.civ==='Mme'?'Conseillère':'Conseiller'} à l'Assemblée des Français de l'étranger</div><h4 id="ficheTitle">${esc(a.civ)} ${fullName(a)}</h4></div></div>
+        ${annulAvis(annulation('AFE',a.circ_afe))}${r?annulAvis(annulation('CFDE',r.c.name)):''}
         <dl class="dep-dl">
           <dt>Circonscription AFE</dt><dd>${esc(a.circ_afe)}</dd>
           <dt>Commission</dt><dd>${esc(RAF.commissions[a.commission]||'—')}</dd>
@@ -729,6 +739,7 @@ async function demarrerObservatoire() {
           <button type="button" class="lnk hc-reset" hidden>Afficher tous les groupes</button></div>
         <div class="hc-body"><div class="hc-stage">${svg}<div class="hc-tip" role="tooltip" hidden></div></div><div class="hc-legend" aria-label="Groupes de l'AFE">${leg}</div></div>
         <p class="small hc-note">Survolez une pastille pour identifier l'élu ; cliquez pour ouvrir sa fiche, ou sur un groupe pour mettre ses élus en évidence. Groupes et effectifs : ${esc(RAF.source)}, consulté le ${fmtDate(RAF.maj)}. Ordre de gauche à droite : position moyenne des listes CFDE sur lesquelles les membres de chaque groupe ont été élus, selon le classement politique de l'Observatoire (listes indépendantes non prises en compte) ; les non-inscrits figurent à droite par convention. Ce classement est indicatif : les groupes de l'AFE n'ont pas d'étiquette partisane officielle.</p>`;
+      RAF.circonscriptions.map(c=>annulation('AFE',c)).filter(Boolean).forEach(x=>card.querySelector('.hc-body').insertAdjacentHTML('beforebegin', annulAvis(x).replace('<b>Élection', `<b>${esc(x.circonscription)}, ${AF.filter(a=>a.circ_afe===x.circonscription).length} sièges : élection`)));
       document.querySelector('#v-cafe .sec-head').insertAdjacentElement('afterend', card);
       setTimeout(()=>card.classList.add('hc-played'), N*11+600);   // apparition des sièges jouée une seule fois
       const tip = card.querySelector('.hc-tip'), stage = card.querySelector('.hc-stage');
