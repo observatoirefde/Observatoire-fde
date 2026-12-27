@@ -66,6 +66,7 @@
 
   function dessiner(){
     GRAPHES.forEach(g => g.dispose()); GRAPHES.clear(); if(SPY){ SPY.disconnect(); SPY=null; }
+    EL.classList.toggle('po-uni', VUE==='politiques');      // écran des fiches : cartes à fond uni, sans dégradé
     if(VUE==='pol-budget') vueBudget(); else if(VUE==='pol-positions') vuePositions(); else if(FICHE) vueFiche(fiche(FICHE)); else vueAccueil();
     if(MAJ) MAJ();
   }

@@ -104,6 +104,11 @@ await t('créneaux : bornes à 8 h et 19 h (Paris), hiver et été, nuit rattach
   assert.equal(c('2026-07-14T06:00:00Z'), '2026-07-14 matin'); assert.equal(c('2026-07-14T17:00:00Z'), '2026-07-14 soir');
   assert.equal(c('2026-12-31T23:30:00Z'), '2026-12-31 soir');  // 0 h 30 le 1er janvier à Paris
 });
+await t('créneaux : un lancement chaque demi-heure pendant trois jours donne deux collectes par jour au maximum', ()=>{
+  let etat = null; const faites = [];
+  for(let d = +new Date('2026-12-28T07:00:00Z'); d < +new Date('2026-12-31T07:00:00Z'); d += 18e5) if(aCollecter(etat, new Date(d))){ faites.push(new Date(d).toISOString().slice(0, 16)); etat = {journal:[{date:new Date(d).toISOString()}]}; }
+  assert.deepEqual(faites, ['28T07', '28T18', '29T07', '29T18', '30T07', '30T18'].map(x=>`2026-12-${x}:00`));
+});
 await t('créneaux : lancements tardifs du 22/12/2026 collectés, une seule fois par créneau', ()=>{
   const faits = []; let dernier = '2026-12-21T18:00:25Z';
   for(const d of ['2026-12-22T00:52:47Z','2026-12-22T14:26:16Z','2026-12-22T15:26:16Z','2026-12-22T22:14:34Z','2026-12-23T05:23:00Z'])
