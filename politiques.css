@@ -105,3 +105,37 @@
 .po-actu{margin-bottom:14px!important}
 .po-actu .ch-defile{margin-top:12px}
 .po-actu>.lnk{display:inline-block;color:#33506f;font-size:13px}
+/* tableau de bord du budget, analyses et carte */
+.po-volets{margin:0 0 14px}
+.po-volets button{font-size:13.5px;padding:8px 14px;font-weight:600}
+.po-tuiles{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:0}
+.po-tuiles em{display:block;font-style:normal;font-size:12.5px;font-weight:600;color:var(--ink)}
+#v-politiques .po-sh{margin-top:26px}
+.po-doms{display:grid;gap:10px}
+.po-dom{padding:0 18px;scroll-margin-top:130px}
+.po-dom>summary{cursor:pointer;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;padding:14px 0;list-style:none}
+.po-dom>summary::-webkit-details-marker{display:none}
+.po-dom>summary::after{content:'Ouvrir';margin-left:auto;font-size:12.5px;color:#33506f;text-decoration:underline}
+.po-dom[open]>summary::after{content:'Fermer'}
+.po-dom>summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
+.po-dom>summary h3{margin:0;font-size:16px}
+.po-dom[open]{padding-bottom:16px}
+.po-dom h4{margin:12px 0 6px;font-size:14px}
+.po-dom h5{margin:14px 0 4px;font-size:13px}
+.po-puces{display:flex;flex-wrap:wrap;gap:6px}
+.po-issue{display:inline-block;font-size:11.5px;font-weight:600;border-radius:999px;padding:1px 9px;border:1px solid var(--line2);background:#f4f6f9;color:#33414f;white-space:nowrap}
+.po-i-retenue,.po-m-retenue .po-issue{background:#e7f3ec;border-color:#bcdcc8;color:#20573a}
+.po-i-modifiee,.po-m-modifiee .po-issue{background:#fdf3dc;border-color:#ecd49a;color:#6b4a00}
+.po-i-ecartee,.po-m-ecartee .po-issue{background:#fbeaea;border-color:#ecc4c4;color:#7d2323}
+.po-mesures{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.po-mesures .vi-sub{display:block}
+.po-liens{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.po-liens .lnk{text-align:left}
+.po-final{display:inline-block;font-size:11.5px;font-weight:600;color:#33414f;background:#eef4fa;border-radius:6px;padding:0 6px}
+.po-carte-m{width:100%;height:440px}
+#v-politiques #paC{max-width:100%}
+#paEx2{margin-top:26px}
+@media (max-width:1180px){ .po-tuiles{grid-template-columns:repeat(2,minmax(0,1fr))} .po-dom{scroll-margin-top:200px} }
+@media (max-width:640px){ .po-tuiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px} .po-tuiles b{font-size:18px} .po-carte-m{height:300px} .po-dom{padding:0 14px;scroll-margin-top:284px} #v-politiques .rtools select{max-width:100%} }
+.po-lien{color:#33506f}
+#pyZ,#pyF,#pyF+.po-sec{margin-top:14px}

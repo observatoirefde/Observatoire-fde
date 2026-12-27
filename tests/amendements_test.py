@@ -98,6 +98,26 @@ def main():
     second = sen[1]['prenom'] + ' ' + R.nom_propre(sen[1]['nom'])
     assert P[second]['cosignatures'] == 1 and P[second]['deposes'] == 1
     assert R.nom_propre('CONWAY-MOURET') == 'Conway-Mouret' and R.nom_propre('LE GLEUT') == 'Le Gleut'
+    # sort dans la loi définitive : relevé vérifié, non adopté, première lecture rejetée, puis « Non établi »
+    ref = json.loads(R.SORTS.read_text(encoding='utf-8')); docs = {'d': {'titre': 'Texte', 'url': 'https://x'}}
+    am = [dict(id=i, texte='T', statut=s) for i, s in (('SN-1', 'Adopté'), ('SN-2', 'Rejeté'), ('AMB1N1', 'Adopté'), ('SN-3', R.SANS_SORT), ('SN-4', 'Adopté'))] + [dict(id='SN-9', texte='Autre', statut='Adopté')]
+    regle = lambda etat, censures=(): dict(documents=docs, textes=[dict(texte='T', cle='t', definitif='d', adopte_le='2026-12-18', conseil=dict(etat=etat, saisi_le=None, date=None, url=None, censures=list(censures)),
+        premiere_lecture=dict(motif='B1', sort='Non retenu', texte='rejet', source=['d']), verifies={i: dict(sort='Retenu', texte='x', source=['d']) for i in ('SN-1', 'SN-4')})])
+    etats = R.appliquer_sorts(am, regle('en_attente'))
+    assert [a['final']['sort'] for a in am[:5]] == ['Retenu', 'Non retenu', 'Non retenu', 'Non établi', 'Retenu'] and 'final' not in am[5]
+    assert am[0]['final']['conseil'] == 'En attente' and 'conseil' not in am[1]['final'] and etats[0]['sorts'] == {'Retenu': 2, 'Non retenu': 2, 'Non établi': 1}
+    R.appliquer_sorts(am, regle('rendue', ['SN-4']))
+    assert am[0]['final']['conseil'] == 'Non censuré' and am[4]['final']['conseil'] == 'Censuré'
+    # fichier éditorial : identifiants connus, sorts reconnus, sources définies, aucune décision sans date ni adresse
+    base = {a['id']: a for a in json.loads(R.OUT.read_text(encoding='utf-8'))['amendements']}
+    for t in ref['textes']:
+        for i, v in t['verifies'].items():
+            assert i in base and base[i]['texte'] == t['texte'], i
+            assert v['sort'] in ('Retenu', 'Retenu en partie', 'Non retenu', 'Non établi') and v['source'] and all(s in ref['documents'] for s in v['source']), i
+        c = t['conseil']; assert c['etat'] in ('en_attente', 'rendue') and (c['etat'] == 'en_attente' or (c['date'] and c['url'])), t['cle']
+        assert all(i in t['verifies'] for i in c['censures'])
+        # tout amendement adopté au Sénat doit avoir été vérifié un par un
+        assert not [i for i, a in base.items() if a['texte'] == t['texte'] and a['ch'] == 'SN' and a['statut'] == 'Adopté' and i not in t['verifies']]
     print('Tests des amendements : OK')
 
 

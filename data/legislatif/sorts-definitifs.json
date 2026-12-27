@@ -1,0 +1,502 @@
+{
+ "note": "Sort des amendements dans le texte définitif des lois suivies, puis après la décision du Conseil constitutionnel. Fichier éditorial, modifié par demande de fusion ; scripts/refresh_amendements.py l'applique à data/legislatif/amendements.json (option --sorts-seuls pour l'appliquer sans télécharger). Sorts : Retenu, Retenu en partie, Non retenu, Non établi. À la décision du Conseil : conseil.etat = rendue, puis date, url et censures (identifiants des amendements dont la mesure est censurée).",
+ "maj": "2026-12-26",
+ "documents": {
+  "an:plf-2027-texte-definitif": {
+   "titre": "Projet de loi de finances pour 2027 : texte définitif n° 413",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf"
+  },
+  "an:plf-2027-amendement-1939": {
+   "titre": "Amendement n° 1939 du Gouvernement au budget 2027 : crédits de l'action extérieure de l'État",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1939"
+  },
+  "an:plfss-2027-texte-definitif": {
+   "titre": "Projet de loi de financement de la sécurité sociale pour 2027 : texte définitif n° 412",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0412_texte-adopte-provisoire.pdf"
+  },
+  "an:plfss-2027-amendement-567": {
+   "titre": "Amendement n° 567 du Gouvernement au budget de la sécurité sociale 2027 : suppression de l'article 23 ter",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3488/AN/567"
+  },
+  "senat:/dossier-legislatif/pjlf2027.html": {
+   "titre": "Projet de loi de finances pour 2027 : dossier législatif",
+   "url": "https://www.senat.fr/dossier-legislatif/pjlf2027.html"
+  },
+  "senat:/dossier-legislatif/plfss2027.html": {
+   "titre": "Financement de la sécurité sociale pour 2027 : dossier législatif",
+   "url": "https://www.senat.fr/dossier-legislatif/plfss2027.html"
+  },
+  "an:plf-2027-amendement-1807": {
+   "titre": "Amendement n° 1807 du Gouvernement, plafonds des taxes affectées",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1807"
+  },
+  "an:plf-2027-amendement-1814": {
+   "titre": "Amendement n° 1814 du Gouvernement, article 9",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1814"
+  },
+  "an:plf-2027-amendement-1883": {
+   "titre": "Amendement n° 1883 du Gouvernement, indicateurs de performance",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1883"
+  },
+  "an:plf-2027-amendement-1906": {
+   "titre": "Amendement n° 1906 du Gouvernement, mission « Pouvoirs publics »",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1906"
+  },
+  "an:plf-2027-amendement-1909": {
+   "titre": "Amendement n° 1909 du Gouvernement, mission « Cohésion des territoires »",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1909"
+  },
+  "an:plf-2027-amendement-1911": {
+   "titre": "Amendement n° 1911 du Gouvernement, mission « Direction de l'action du Gouvernement »",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1911"
+  },
+  "an:plf-2027-amendement-1923": {
+   "titre": "Amendement n° 1923 du Gouvernement, mission « Santé »",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1923"
+  },
+  "an:plf-2027-amendement-1925": {
+   "titre": "Amendement n° 1925 du Gouvernement, mission « Solidarité, insertion et égalité des chances »",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1925"
+  },
+  "an:plf-2027-amendement-1926": {
+   "titre": "Amendement n° 1926 du Gouvernement, mission « Sport, jeunesse et vie associative »",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1926"
+  },
+  "an:plf-2027-amendement-1936": {
+   "titre": "Amendement n° 1936 du Gouvernement, mission « Recherche et enseignement supérieur »",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1936"
+  },
+  "an:plf-2027-amendement-1940": {
+   "titre": "Amendement n° 1940 du Gouvernement, mission « Aide publique au développement »",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1940"
+  },
+  "an:plf-2027-amendement-1941": {
+   "titre": "Amendement n° 1941 du Gouvernement, mission « Culture »",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1941"
+  }
+ },
+ "textes": [
+  {
+   "texte": "Projet de loi de finances pour 2027",
+   "cle": "plf-2027",
+   "definitif": "an:plf-2027-texte-definitif",
+   "adopte_le": "2026-12-18",
+   "conseil": {
+    "etat": "en_attente",
+    "saisi_le": "2026-12-18",
+    "date": null,
+    "url": null,
+    "censures": [],
+    "source": "senat:/dossier-legislatif/pjlf2027.html"
+   },
+   "premiere_lecture": {
+    "motif": "B3210",
+    "sort": "Non retenu",
+    "texte": "L'Assemblée nationale a rejeté l'ensemble du texte en première lecture le 4 novembre 2026. Cet amendement n'a pas été transmis au Sénat.",
+    "source": [
+     "senat:/dossier-legislatif/pjlf2027.html"
+    ]
+   },
+   "verifies": {
+    "SN-1348389": {
+     "sort": "Retenu",
+     "texte": "Les 160 000 € du STAFE sont repris par le Gouvernement.",
+     "source": [
+      "an:plf-2027-amendement-1939",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1348391": {
+     "sort": "Retenu",
+     "texte": "Les 160 000 € du STAFE sont repris par le Gouvernement.",
+     "source": [
+      "an:plf-2027-amendement-1939",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1348392": {
+     "sort": "Retenu",
+     "texte": "Les 160 000 € du STAFE sont repris par le Gouvernement.",
+     "source": [
+      "an:plf-2027-amendement-1939",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1348393": {
+     "sort": "Retenu",
+     "texte": "Les 160 000 € du STAFE sont repris par le Gouvernement.",
+     "source": [
+      "an:plf-2027-amendement-1939",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1348395": {
+     "sort": "Retenu",
+     "texte": "Les 200 000 € destinés aux victimes de violences à l'étranger sont repris par le Gouvernement.",
+     "source": [
+      "an:plf-2027-amendement-1939",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1348394": {
+     "sort": "Retenu",
+     "texte": "Les 200 000 € destinés aux enfants et adolescents victimes de violences sont repris par le Gouvernement.",
+     "source": [
+      "an:plf-2027-amendement-1939",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1347527": {
+     "sort": "Retenu",
+     "texte": "L'indicateur sur la quotité moyenne des bourses figure à l'état G.",
+     "source": [
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1346577": {
+     "sort": "Retenu",
+     "texte": "L'indicateur demandé sur l'enseignement français à l'étranger figure à l'état G.",
+     "source": [
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1346413": {
+     "sort": "Retenu",
+     "texte": "L'indicateur demandé sur l'enseignement français à l'étranger figure à l'état G.",
+     "source": [
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1346414": {
+     "sort": "Retenu",
+     "texte": "L'indicateur sur le délai de transcription des actes figure à l'état G.",
+     "source": [
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1346415": {
+     "sort": "Retenu",
+     "texte": "L'indicateur sur la performance énergétique du parc immobilier à l'étranger figure à l'état G.",
+     "source": [
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1349110": {
+     "sort": "Retenu",
+     "texte": "L'état D reprend le montant voté par le Sénat pour France Médias Monde : 311,98 M€, soit 5 M€ de plus que le projet initial.",
+     "source": [
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1341166": {
+     "sort": "Retenu",
+     "texte": "La mesure figure à l'article 88 (ancien article 26 sexies).",
+     "source": [
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1336940": {
+     "sort": "Retenu",
+     "texte": "L'article 54 du projet reste supprimé.",
+     "source": [
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1348305": {
+     "sort": "Retenu en partie",
+     "texte": "Le programme 137 reçoit 10 M€ contre les violences faites aux femmes. Le Gouvernement cite l'initiative de Marie-Ange Rousselot.",
+     "source": [
+      "an:plf-2027-amendement-1925",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1346345": {
+     "sort": "Non retenu",
+     "texte": "Le programme « Fonds d'urgence pour les Français de l'étranger » est supprimé.",
+     "source": [
+      "an:plf-2027-amendement-1939",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1347656": {
+     "sort": "Non retenu",
+     "texte": "Le programme « Fonds d'urgence pour les Français de l'étranger » est supprimé.",
+     "source": [
+      "an:plf-2027-amendement-1939",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1348390": {
+     "sort": "Non retenu",
+     "texte": "Le programme « Fonds d'urgence pour les Français de l'étranger » est supprimé.",
+     "source": [
+      "an:plf-2027-amendement-1939",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1346031": {
+     "sort": "Non retenu",
+     "texte": "L'indicateur sur la part française des achats financés par l'AFD est supprimé.",
+     "source": [
+      "an:plf-2027-amendement-1883",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1346029": {
+     "sort": "Non retenu",
+     "texte": "Le programme « Expérimentation de la carte Vitale biométrique » est supprimé.",
+     "source": [
+      "an:plf-2027-amendement-1923",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1347246": {
+     "sort": "Non retenu",
+     "texte": "Les crédits de la mission « Pouvoirs publics » reviennent aux montants du projet initial.",
+     "source": [
+      "an:plf-2027-amendement-1906",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1345570": {
+     "sort": "Non retenu",
+     "texte": "Les mouvements votés par le Sénat sur le programme 129 sont annulés.",
+     "source": [
+      "an:plf-2027-amendement-1911",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1348639": {
+     "sort": "Non retenu",
+     "texte": "Les mouvements votés par le Sénat sur le programme 137 sont annulés. Les 10 M€ ajoutés ensuite visent l'aide d'urgence aux victimes.",
+     "source": [
+      "an:plf-2027-amendement-1925",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1347861": {
+     "sort": "Non retenu",
+     "texte": "Les mouvements votés par le Sénat sur le programme 163 sont annulés. Une baisse de 1,8 M€, présentée comme un effort de fonctionnement, est décidée ensuite.",
+     "source": [
+      "an:plf-2027-amendement-1926",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1347550": {
+     "sort": "Non retenu",
+     "texte": "Les mouvements votés par le Sénat sur le programme 209 sont annulés, puis ce programme est réduit de 112 M€.",
+     "source": [
+      "an:plf-2027-amendement-1940",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1347461": {
+     "sort": "Non retenu",
+     "texte": "Les mouvements votés par le Sénat sur le programme 209 sont annulés, puis ce programme est réduit de 112 M€.",
+     "source": [
+      "an:plf-2027-amendement-1940",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1347509": {
+     "sort": "Non retenu",
+     "texte": "Les 29,2 M€ ajoutés au programme 177 sont retirés.",
+     "source": [
+      "an:plf-2027-amendement-1909",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1347411": {
+     "sort": "Non établi",
+     "texte": "Le programme 150 est réduit après le vote du Sénat. Le Gouvernement ne précise pas si les 48 M€ demandés pour les vacataires sont conservés.",
+     "source": [
+      "an:plf-2027-amendement-1936",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "SN-1347798": {
+     "sort": "Non établi",
+     "texte": "Le programme 175 est réduit après le vote du Sénat. Le Gouvernement ne mentionne pas les 3 M€ demandés pour la recherche de provenance.",
+     "source": [
+      "an:plf-2027-amendement-1941",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "AMANR5L17PO838901B3609P0D1N001390": {
+     "sort": "Non retenu",
+     "texte": "Le Gouvernement détaille les ajouts au programme 151 : aucun ne porte sur les bourses scolaires.",
+     "source": [
+      "an:plf-2027-amendement-1939",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "AMANR5L17PO838901B3609P0D1N001375": {
+     "sort": "Non retenu",
+     "texte": "Le Gouvernement détaille les ajouts au programme 151 : aucun ne porte sur les bourses scolaires.",
+     "source": [
+      "an:plf-2027-amendement-1939",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "AMANR5L17PO838901B3609P0D1N000587": {
+     "sort": "Non retenu",
+     "texte": "Le Gouvernement détaille les ajouts au programme 151 : aucun ne porte sur les bourses scolaires.",
+     "source": [
+      "an:plf-2027-amendement-1939",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "AMANR5L17PO838901B3609P0D1N001380": {
+     "sort": "Non retenu",
+     "texte": "Aucune hausse n'est retenue au programme 185, réduit de 20 M€.",
+     "source": [
+      "an:plf-2027-amendement-1939",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "AMANR5L17PO838901B3609P0D1N000589": {
+     "sort": "Non retenu",
+     "texte": "Aucune hausse n'est retenue au programme 185, réduit de 20 M€.",
+     "source": [
+      "an:plf-2027-amendement-1939",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "AMANR5L17PO838901B3609P0D1N001728": {
+     "sort": "Non retenu",
+     "texte": "L'intelligence artificielle ne figure pas dans la liste des biens éligibles (article 35, ancien article 9).",
+     "source": [
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "AMANR5L17PO838901B3609P0D1N001756": {
+     "sort": "Non retenu",
+     "texte": "L'ajout demandé ne figure pas à l'article 148 (ancien article 75).",
+     "source": [
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "AMANR5L17PO838901B3609P0D1N000586": {
+     "sort": "Non retenu",
+     "texte": "L'ajout demandé ne figure pas à l'article 148 (ancien article 75).",
+     "source": [
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "AMANR5L17PO838901B3609P0D1N000585": {
+     "sort": "Non retenu",
+     "texte": "L'ajout demandé ne figure pas à l'article 148 (ancien article 75).",
+     "source": [
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "AMANR5L17PO838901B3609P0D1N000584": {
+     "sort": "Non retenu",
+     "texte": "Le plafond définitif est de 1 000 €, et non de 2 500 € (article 7, ancien article 3).",
+     "source": [
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "AMANR5L17PO838901B3609P0D1N000583": {
+     "sort": "Non retenu",
+     "texte": "Les précisions demandées ne figurent pas dans l'article liminaire.",
+     "source": [
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "AMANR5L17PO838901B3609P0D1N001389": {
+     "sort": "Non retenu",
+     "texte": "Le Gouvernement détaille les ajouts à la mission « Action extérieure de l'État » : cette mesure n'y figure pas.",
+     "source": [
+      "an:plf-2027-amendement-1939",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "AMANR5L17PO838901B3609P0D1N001386": {
+     "sort": "Non retenu",
+     "texte": "Le Gouvernement détaille les ajouts à la mission « Action extérieure de l'État » : cette mesure n'y figure pas.",
+     "source": [
+      "an:plf-2027-amendement-1939",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "AMANR5L17PO838901B3609P0D1N001383": {
+     "sort": "Non retenu",
+     "texte": "Le Gouvernement détaille les ajouts à la mission « Action extérieure de l'État » : cette mesure n'y figure pas.",
+     "source": [
+      "an:plf-2027-amendement-1939",
+      "an:plf-2027-texte-definitif"
+     ]
+    },
+    "AMANR5L17PO838901B3609P0D1N000588": {
+     "sort": "Non retenu",
+     "texte": "Le Gouvernement détaille les ajouts à la mission « Action extérieure de l'État » : cette mesure n'y figure pas.",
+     "source": [
+      "an:plf-2027-amendement-1939",
+      "an:plf-2027-texte-definitif"
+     ]
+    }
+   }
+  },
+  {
+   "texte": "Projet de loi de financement de la sécurité sociale pour 2027",
+   "cle": "plfss-2027",
+   "definitif": "an:plfss-2027-texte-definitif",
+   "adopte_le": "2026-12-18",
+   "conseil": {
+    "etat": "en_attente",
+    "saisi_le": "2026-12-18",
+    "date": null,
+    "url": null,
+    "censures": [],
+    "source": "senat:/dossier-legislatif/plfss2027.html"
+   },
+   "premiere_lecture": {
+    "motif": "B3211",
+    "sort": "Non retenu",
+    "texte": "L'Assemblée nationale a rejeté l'ensemble du texte en première lecture le 23 octobre 2026. Cet amendement n'a pas été transmis au Sénat.",
+    "source": [
+     "senat:/dossier-legislatif/plfss2027.html"
+    ]
+   },
+   "verifies": {
+    "AMANR5L17PO838901B3488P0D1N000458": {
+     "sort": "Non retenu",
+     "texte": "L'article 35 reste supprimé.",
+     "source": [
+      "an:plfss-2027-texte-definitif"
+     ]
+    },
+    "AMANR5L17PO838901B3488P0D1N000459": {
+     "sort": "Non retenu",
+     "texte": "L'article 35 reste supprimé.",
+     "source": [
+      "an:plfss-2027-texte-definitif"
+     ]
+    },
+    "AMANR5L17PO838901B3488P0D1N000457": {
+     "sort": "Non établi",
+     "texte": "Les objectifs de dépenses de l'article 74 (ancien article 43) ont été modifiés, sans préciser la part des centres experts en santé mentale.",
+     "source": [
+      "an:plfss-2027-texte-definitif"
+     ]
+    },
+    "AMANR5L17PO838901B3488P0D1N000456": {
+     "sort": "Non établi",
+     "texte": "Les objectifs de dépenses de l'article 74 (ancien article 43) ont été modifiés, sans préciser la part des centres experts en santé mentale.",
+     "source": [
+      "an:plfss-2027-texte-definitif"
+     ]
+    },
+    "SN-1334461": {
+     "sort": "Non retenu",
+     "texte": "L'article 23 ter issu de cet amendement est supprimé en nouvelle lecture.",
+     "source": [
+      "an:plfss-2027-amendement-567",
+      "an:plfss-2027-texte-definitif"
+     ]
+    }
+   }
+  }
+ ]
+}
