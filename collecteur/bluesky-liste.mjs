@@ -8,6 +8,8 @@
 //   2. app.bsky.feed.getListFeed   → nouvelles publications des membres
 //   3. app.bsky.feed.getAuthorFeed → pour chaque membre : republications, rattrapage
 //      après une panne, historique initial d'un membre ajouté, suppressions
+//   4. app.bsky.actor.getProfiles → contrôle : le total de publications affiché par
+//      Bluesky est comparé à l'historique, pour signaler une publication manquante
 // Chaque élément est vérifié : il doit provenir d'un membre actif de la liste.
 // L'historique est conservé dans data/veille/bluesky/AAAA-MM.json (un fichier
 // par mois, sans doublon) et l'état dans data/veille/bluesky/etat.json.
@@ -16,6 +18,7 @@
 // mot de passe, sans aspiration de pages. Aucune dépendance : Node.js 20+.
 //
 // Utilisation : node collecteur/bluesky-liste.mjs [--simulation]
+//   ALERTE_FILE (variable d'environnement) : fichier Markdown écrit seulement s'il y a une alerte.
 //   --simulation : interroge Bluesky et affiche le bilan sans rien écrire.
 // =====================================================================
 import fs from 'node:fs/promises';
@@ -41,6 +44,7 @@ export async function synchroniser({config, get, lire, ecrire, supprimer, mainte
   const now = maintenant(), nowIso = now.toISOString();
   const etat = (await lire('etat.json')) || {version:1, membres:[], mois:{}, journal:[]};
   const run = {date:nowIso, ok:false, nouvelles:0, mises_a_jour:0, supprimees:0, rejetees:0, ajouts:[], retraits:[], erreurs:[]};
+  const alertes = [];
   const appel = async (nsid, params) => { run.requetes = (run.requetes||0)+1; return get(nsid, params); };
 
   // Historique existant (tous les mois) : indexé par identifiant pour éviter les doublons
@@ -127,19 +131,25 @@ export async function synchroniser({config, get, lire, ecrire, supprimer, mainte
         if(vus1 && min1!=null) for(const [id,p] of hist) if(p.did===m.did && new Date(p.indexe||p.date).getTime()>=min1 && !vus1.has(id)){ hist.delete(id); run.supprimees++; }
         const siens = [...hist.values()].filter(p=>p.did===m.did);
         m.derniere_vue = siens.length ? new Date(Math.max(...siens.map(p=>new Date(p.date).getTime()))).toISOString() : m.derniere_vue||null;
-        m.derniere_collecte = nowIso; m.derniere_erreur = null;
+        m.derniere_collecte = nowIso; m.derniere_erreur = null; m.echecs_suite = 0;
         if(initial && (atteint || !cur)) m.historique_fait = true;
       }catch(e){
         m.derniere_erreur = e.message; m.derniere_erreur_le = nowIso;
+        m.echecs_suite = (m.echecs_suite||0)+1;
+        if(m.echecs_suite===2) alertes.push(`${qui(m)} : compte non lu lors de deux passages de suite. Réponse de Bluesky : ${md(e.message)}`);
         run.erreurs.push(`@${m.handle} : ${e.message}`); log(`@${m.handle} : ${e.message}`);
       }
     }
+
+    // ---------- 4. Contrôle des publications manquantes ----------
+    try{ alertes.push(...await controler([...actifs.values()].filter(m=>m.historique_fait && m.derniere_collecte===nowIso), hist, appel)); }
+    catch(e){ run.erreurs.push('getProfiles : '+e.message); log('Contrôle indisponible : '+e.message); }
     run.ok = true;
   }catch(e){
     run.erreurs.push(e.message); log('Échec : '+e.message);
   }
 
-  // ---------- 4. Enregistrement : un fichier par mois, sans doublon ----------
+  // ---------- 5. Enregistrement : un fichier par mois, sans doublon ----------
   const parMois = {};
   for(const p of hist.values()){ const k = p.date.slice(0,7); (parMois[k] = parMois[k]||[]).push(p); }
   const fichiers = {};
@@ -160,7 +170,34 @@ export async function synchroniser({config, get, lire, ecrire, supprimer, mainte
   for(const [nom, txt] of Object.entries(fichiers)) await ecrire(nom, txt);
   for(const k of disparus) await supprimer(k+'.json');
   log(`Bilan : ${run.nouvelles} nouvelle(s), ${run.mises_a_jour} mise(s) à jour, ${run.supprimees} supprimée(s), ${run.rejetees} rejetée(s), ${hist.size} au total, ${run.requetes||0} requête(s)${run.erreurs.length?', '+run.erreurs.length+' erreur(s)':''}`);
-  return {run, etat, fichiers:Object.keys(fichiers), disparus};
+  const alerte = alertes.length ? `### Veille Bluesky : alerte du ${now.toLocaleString('fr-FR', {timeZone:'Europe/Paris', dateStyle:'short', timeStyle:'short'})} (heure de Paris)\n\n${alertes.map(a=>'- '+a).join('\n')}\n` : '';
+  return {run, etat, fichiers:Object.keys(fichiers), disparus, alerte};
+}
+
+const md = s => String(s).replace(/([\\`*_\[\]<>|@])/g, '\\$1');
+const qui = m => `${md(m.nom||m.handle)} ([${md(m.handle)}](https://bsky.app/profile/${encodeURIComponent(m.handle)}))`;
+
+// Contrôle : une requête pour 25 comptes. L'écart entre le total affiché par Bluesky (réponses comprises, republications
+// exclues) et l'historique doit rester stable. `reference` est le plus petit écart observé (publications antérieures à
+// l'historique). Une hausse n'est retenue qu'au second passage, puis annoncée une seule fois tant qu'elle n'augmente pas.
+async function controler(membres, hist, appel){
+  const alertes = [], enBase = {};
+  for(const p of hist.values()) if(p.type!=='repost') enBase[p.did] = (enBase[p.did]||0)+1;
+  for(let i=0;i<membres.length;i+=25){
+    const lot = membres.slice(i, i+25), r = await appel('app.bsky.actor.getProfiles', {actors:lot.map(m=>m.did)});
+    const totaux = new Map((r.profiles||[]).map(p=>[p.did, p.postsCount]));
+    for(const m of lot){
+      const total = totaux.get(m.did); if(!Number.isInteger(total)) continue;
+      const k = m.controle = Object.assign({manquantes:0, signalees:0}, m.controle), diff = total - (enBase[m.did]||0);
+      k.reference = k.reference==null ? diff : Math.min(k.reference, diff);
+      const ecart = diff - k.reference;
+      k.manquantes = Math.min(ecart, k.ecart||0); k.ecart = ecart;
+      const n = k.manquantes, s = n>1 ? 's' : '';
+      if(n>k.signalees) alertes.push(`${qui(m)} : ${n} publication${s} comptée${s} par Bluesky et non enregistrée${s} depuis le début du contrôle.`);
+      k.signalees = n;
+    }
+  }
+  return alertes;
 }
 
 // Une publication par ligne : fichiers lisibles et différences Git compactes
@@ -174,7 +211,7 @@ function serialiser(mois, list){
 export function clientBluesky({base = VB.API, pause = 250, essais = 4} = {}){
   let dernier = 0;
   return async function get(nsid, params){
-    const q = new URLSearchParams(); for(const [k,v] of Object.entries(params||{})) if(v!=null && v!=='') q.set(k, String(v));
+    const q = new URLSearchParams(); for(const [k,v] of Object.entries(params||{})) if(v!=null && v!=='') [].concat(v).forEach(x=>q.append(k, String(x)));   // liste : paramètre répété
     const url = base+nsid+'?'+q;
     let err;
     for(let i=0;i<essais;i++){
@@ -213,6 +250,7 @@ async function main(){
     ecrire: async (nom, txt) => { if(simulation) return console.log('[simulation] écrirait '+nom); await fs.writeFile(path.join(dossier, nom), txt); },
     supprimer: async (nom) => { if(simulation) return console.log('[simulation] supprimerait '+nom); await fs.rm(path.join(dossier, nom), {force:true}); }
   });
+  if(res.alerte){ console.log('\n'+res.alerte); if(process.env.ALERTE_FILE && !simulation) await fs.writeFile(process.env.ALERTE_FILE, res.alerte); }
   if(!res.run.ok) process.exitCode = 1;   // la liste est inaccessible : GitHub Actions signale l'échec
 }
 if(process.argv[1] && path.resolve(process.argv[1])===fileURLToPath(import.meta.url)) main().catch(e=>{ console.error(e); process.exit(1); });

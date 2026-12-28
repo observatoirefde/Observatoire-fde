@@ -11,6 +11,7 @@ on:
 
 permissions:
   contents: write               # nécessaire pour enregistrer les données collectées
+  issues: write                 # publier une alerte (publication manquante, compte non lu)
 
 concurrency:
   group: veille-bluesky         # jamais deux collectes en même temps
@@ -31,6 +32,8 @@ jobs:
         run: node tests/veille.test.mjs && node tests/collecteur.test.mjs
 
       - name: Collecte Bluesky
+        env:
+          ALERTE_FILE: ${{ runner.temp }}/alerte.md
         run: node collecteur/bluesky-liste.mjs
 
       - name: Enregistrement de l'historique
@@ -46,3 +49,22 @@ jobs:
             sleep $((i * 10))
           done
           echo "Impossible d'enregistrer les données après 4 tentatives." && exit 1
+
+      # Seulement s'il y a une alerte ; un échec complet est déjà signalé par GitHub (passage en erreur)
+      - name: Alerte (commentaire de l'issue « Veille Bluesky »)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ALERTE_FILE: ${{ runner.temp }}/alerte.md
+        run: |
+          if [ ! -s "$ALERTE_FILE" ]; then echo "Aucune alerte."; exit 0; fi
+          cat "$ALERTE_FILE" >> "$GITHUB_STEP_SUMMARY"
+          gh label create veille-bluesky --color 1185FE --description "Alertes de la veille Bluesky" 2>/dev/null || true
+          N=$(gh issue list --label veille-bluesky --state open --limit 1 --json number --jq '.[0].number')
+          if [ -z "$N" ]; then
+            BODY="La veille Bluesky ajoute ici un commentaire lorsqu'une publication paraît manquante ou lorsqu'un compte n'est pas lu deux fois de suite. Vous recevez chaque commentaire par e-mail tant que vous êtes abonné à cette issue. Ne la fermez pas ; si elle est fermée, une nouvelle sera créée."
+            gh issue create --title "Veille Bluesky : alertes" --label veille-bluesky --assignee "$GITHUB_REPOSITORY_OWNER" --body "$BODY" \
+              || gh issue create --title "Veille Bluesky : alertes" --label veille-bluesky --body "$BODY"
+            N=$(gh issue list --label veille-bluesky --state open --limit 1 --json number --jq '.[0].number')
+          fi
+          gh issue comment "$N" --body-file "$ALERTE_FILE"
