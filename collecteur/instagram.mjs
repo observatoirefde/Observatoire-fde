@@ -30,9 +30,13 @@ const CHAMPS = 'id,caption,media_type,media_product_type,permalink,timestamp';
 // « 2026-11-20T21:23:53+0000 » → ISO
 const isoDate = s => { const d = new Date(String(s||'').replace(/([+-]\d{2})(\d{2})$/, '$1:$2')); return isNaN(d) ? null : d.toISOString(); };
 
+// Motif d'une publication reçue de Meta mais inutilisable (null si elle est exploitable)
+export const motifEcart = m => { const l = [!m.permalink && 'sans lien', !isoDate(m.timestamp) && 'sans date valide'].filter(Boolean); return l.length ? l.join(' et ') : null; };
+
 // Publication Instagram → format commun de la veille
 export function toPost(m, compte){
-  const date = isoDate(m.timestamp); if(!date || !m.permalink) return null;
+  if(motifEcart(m)) return null;
+  const date = isoDate(m.timestamp);
   const reel = m.media_product_type==='REELS';
   return {id:'instagram:'+m.id, platform:'instagram', compte, uri:m.id, url:m.permalink, date,
     type: reel ? 'reel' : 'original', format: m.media_type||null, text: m.caption||'', facets:[], author:null, replyTo:null, embed:null, labels:[]};
@@ -83,12 +87,13 @@ export async function synchroniser({comptes, config, get, lire, ecrire, supprime
     if(arret){ continue; }
     const initial = !e.historique_fait, seuil = now - C.historique_initial_jours*J;
     try{
-      let after = null, page = 0, vus1 = null, min1 = null, fin = false;
+      let after = null, page = 0, vus1 = null, min1 = null, fin = false; const ecartees = [];
       do{
         run.requetes++;
         const bd = await get(c.username, {limit:C.par_page, after});
         const media = (bd.media && bd.media.data) || [];
         if(page===0){ e.media_count = bd.media_count ?? null; e.nom_instagram = bd.name || null; }
+        for(const m of media){ const motif = motifEcart(m); if(motif) ecartees.push({id:String(m.id), motif, date:isoDate(m.timestamp), url:m.permalink||null}); }
         const posts = media.map(m=>toPost(m, u)).filter(Boolean);
         let neufs = 0;
         for(const p of posts){
@@ -108,6 +113,7 @@ export async function synchroniser({comptes, config, get, lire, ecrire, supprime
         absents[id] = (absents[id]||0)+1;
         if(absents[id]>=2){ hist.delete(id); delete absents[id]; run.supprimees++; }
       }
+      controler(e, ecartees, [...hist.values()].filter(p=>p.compte===u && !absents[p.id]).length);
       if(initial) run.nouveaux_comptes.push({username:c.username, nom:c.nom, verifie:c.verifie!==false, nom_instagram:e.nom_instagram, publications:[...hist.values()].filter(p=>p.compte===u).length});
       Object.assign(e, {statut:'ok', erreur:null, derniere_collecte:nowIso, historique_fait:true});
       run.comptes_lus++;
@@ -130,6 +136,14 @@ export async function synchroniser({comptes, config, get, lire, ecrire, supprime
     etat.a_recapituler = []; etat.comptes_a_signaler = []; etat.dernier_recap = nowIso;
   }
   if(arret) run.arret = arret;
+  // Contrôle : chaque écart est annoncé une fois, dans le premier récapitulatif qui suit
+  const manques = [];
+  if(faireRecap) for(const e of Object.values(etat.comptes)){
+    const k = e.controle; if(!k || e.actif===false) continue;
+    const nouv = k.ecartees.filter(x=>!(k.ecartees_signalees||[]).includes(x.id)), plus = k.manquantes > (k.manquantes_signalees||0);
+    if(nouv.length || plus) manques.push({username:e.username, nom:e.nom, manquantes:plus?k.manquantes:0, ecartees:nouv, recues:k.ecartees.length});
+    k.manquantes_signalees = k.manquantes; k.ecartees_signalees = k.ecartees.map(x=>x.id);
+  }
 
   // Enregistrement : un fichier par mois
   for(const e of Object.values(etat.comptes)) e.publications = [...hist.values()].filter(p=>p.compte===(e.username||'').toLowerCase()).length;
@@ -150,7 +164,19 @@ export async function synchroniser({comptes, config, get, lire, ecrire, supprime
   for(const [nom, txt] of Object.entries(fichiers)) await ecrire(nom, txt);
   for(const k of disparus) await supprimer(k+'.json');
   log(`Bilan : ${run.nouvelles} nouvelle(s), ${run.supprimees} supprimée(s), ${run.comptes_lus}/${comptes.length} compte(s) lu(s), ${run.requetes} requête(s)${run.erreurs.length?', '+run.erreurs.length+' erreur(s)':''}`);
-  return {run, etat, nouvelles, recap: faireRecap ? recapitulatif({run, etat, nouvelles:aRecap, nouveauxComptes:comptesRecap, comptes, C}) : ''};
+  return {run, etat, nouvelles, recap: faireRecap ? recapitulatif({run, etat, nouvelles:aRecap, nouveauxComptes:comptesRecap, manques, comptes, C}) : ''};
+}
+
+// Contrôle des publications manquantes, sans requête supplémentaire : l'écart entre le total annoncé par Meta
+// et les publications enregistrées doit rester stable. `reference` est le plus petit écart observé (publications
+// antérieures à l'historique). Une hausse n'est retenue qu'au second passage : Meta transmet parfois avec retard.
+function controler(e, ecartees, enregistrees){
+  const k = e.controle = Object.assign({manquantes:0}, e.controle, {ecartees});
+  if(e.media_count==null) return;
+  const diff = e.media_count - enregistrees;
+  k.reference = k.reference==null ? diff : Math.min(k.reference, diff);
+  const ecart = diff - k.reference;
+  k.manquantes = Math.min(ecart, k.ecart||0); k.ecart = ecart;
 }
 
 // ---------------------------------------------------------------------
@@ -159,8 +185,8 @@ export async function synchroniser({comptes, config, get, lire, ecrire, supprime
 const PARIS = d => new Date(d).toLocaleString('fr-FR', {timeZone:'Europe/Paris', day:'2-digit', month:'2-digit', year:'numeric', hour:'2-digit', minute:'2-digit'});
 const extrait = t => { const s = String(t||'').replace(/\s+/g,' ').trim(); return s.length>110 ? s.slice(0,110)+'…' : s; };
 const md = s => String(s).replace(/([\\`*_\[\]<>|])/g, '\\$1');
-export function recapitulatif({run, etat, nouvelles, nouveauxComptes = [], comptes, C}){
-  if(!nouvelles.length && !nouveauxComptes.length && !run.erreurs.length && !C.recap_vide) return '';
+export function recapitulatif({run, etat, nouvelles, nouveauxComptes = [], manques = [], comptes, C}){
+  if(!nouvelles.length && !nouveauxComptes.length && !manques.length && !run.erreurs.length && !C.recap_vide) return '';
   const reels = nouvelles.filter(p=>p.type==='reel').length;
   let s = `### Récapitulatif Instagram du ${PARIS(run.date)} (heure de Paris)\n\n`;
   if(run.arret) s += `> ⚠️ **Collecte interrompue : ${md(run.arret)}**\n\n`;
@@ -177,6 +203,14 @@ export function recapitulatif({run, etat, nouvelles, nouveauxComptes = [], compt
   if(nouveauxComptes.length){
     s += `\n**Comptes collectés pour la première fois : vérifiez qu'il s'agit bien du parlementaire**\n`;
     for(const n of nouveauxComptes) s += `- @${md(n.username)} → ${md(n.nom)}${n.verifie===false?' (compte non vérifié dans comptes.json)':''} · nom affiché par Instagram : « ${md(n.nom_instagram||'non renseigné')} » · ${n.publications} publication${n.publications>1?'s':''} récupérée${n.publications>1?'s':''} (historique, non listées ci-dessus)\n`;
+  }
+  if(manques.length){
+    s += `\n**Publications manquantes**\n`;
+    for(const m of manques){
+      const qui = `- @${md(m.username)} (${md(m.nom||'')}) : `, n = m.manquantes, k = m.ecartees.length;
+      if(n) s += `${qui}${n} publication${n>1?'s':''} comptée${n>1?'s':''} par Meta et non enregistrée${n>1?'s':''} depuis le début du contrôle (${m.recues?`reçues mais écartées par le collecteur : ${m.recues}`:'aucune reçue puis écartée par le collecteur'}). À vérifier sur https://www.instagram.com/${encodeURIComponent(m.username)}/\n`;
+      if(k) s += `${qui}${k} publication${k>1?'s':''} reçue${k>1?'s':''} de Meta mais écartée${k>1?'s':''} : ${m.ecartees.map(x=>`${x.motif}${x.date?', '+PARIS(x.date):''} (identifiant ${md(x.id)})`).join(' ; ')}\n`;
+    }
   }
   const pb = Object.values(etat.comptes).filter(e=>e.actif!==false && e.statut && e.statut!=='ok');
   if(pb.length){ s += `\n**Comptes non lus**\n`; for(const e of pb) s += `- @${md(e.username)} (${md(e.nom||'')}) : ${md(e.erreur||e.statut)}\n`; }

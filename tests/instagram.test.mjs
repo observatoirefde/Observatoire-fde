@@ -3,7 +3,7 @@
 // exemples de structure réservés aux tests, jamais écrits dans data/.
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {synchroniser, toPost, analyserErreur, comptesSuivis} from '../collecteur/instagram.mjs';
+import {synchroniser, toPost, motifEcart, analyserErreur, comptesSuivis} from '../collecteur/instagram.mjs';
 import {creneau, aCollecter} from '../collecteur/creneau-instagram.mjs';
 let n = 0; const t = async (name, fn) => { await fn(); n++; console.log('ok -', name); };
 
@@ -96,6 +96,41 @@ await t('compte retiré du registre : historique conservé, plus de collecte', a
   const {etat} = await synchroniser({comptes:[comptes[1]], config, get, ...D, maintenant:()=>new Date('2026-11-25T17:17:00Z')});
   assert.equal(etat.comptes.compte_a.actif, false); assert.ok(!S.calls.includes('compte_a'));
   assert.ok(all(D).some(p=>p.compte==='compte_a'));
+});
+await t('contrôle : publication comptée par Meta et jamais transmise, annoncée une fois au second passage', async ()=>{
+  const d = disque(), cs = [comptes[0]], liste = [media('b1','2026-12-01T08:00:00+0000')]; let total = 11, req = 0, h = 0;
+  const g = async () => { req++; return {username:'compte_a', name:'A', media_count:total, media:{data:liste.slice()}}; };
+  const passe = (recap = true) => synchroniser({comptes:cs, config, get:g, ...d, recap, maintenant:()=>new Date(+new Date('2026-12-02T08:00:00Z') + 12*36e5*h++)});
+  const muet = r => assert.doesNotMatch(r.recap, /Publications manquantes/);
+  muet(await passe()); muet(await passe());                              // dix publications antérieures à l'historique : pas une alerte
+  liste.unshift(media('b2','2026-12-03T08:00:00+0000')); total++; muet(await passe()); muet(await passe());
+  total++; muet(await passe());                                          // retard possible : on attend le passage suivant
+  liste.unshift(media('b3','2026-12-04T08:00:00+0000')); muet(await passe()); muet(await passe());
+  total += 2; muet(await passe());
+  assert.equal((await passe(false)).recap, '');                          // sans récapitulatif : l'alerte est gardée pour le suivant
+  const r = await passe(); assert.match(r.recap, /Publications manquantes/); assert.match(r.recap, /@compte\\_a .* : 2 publications comptées par Meta et non enregistrées .*aucune reçue puis écartée/);
+  muet(await passe());                                                   // annoncée une seule fois
+  assert.equal(req, h);                                                  // aucune requête supplémentaire
+});
+await t('contrôle : une suppression ne crée pas de fausse alerte', async ()=>{
+  const d = disque(); let liste = ['04','03','02','01'].map(j=>media('c'+j,`2026-12-${j}T08:00:00+0000`)), h = 0;
+  const g = async () => ({media_count:liste.length+5, media:{data:liste.slice()}});
+  const passe = () => synchroniser({comptes:[comptes[0]], config, get:g, ...d, maintenant:()=>new Date(+new Date('2026-12-05T08:00:00Z') + 12*36e5*h++)});
+  await passe(); liste = liste.filter(m=>m.id!=='c03');
+  for(let i=0;i<4;i++) assert.doesNotMatch((await passe()).recap, /Publications manquantes/);
+  assert.equal(all(d).length, 3);
+});
+await t('contrôle : publication reçue sans lien ou sans date, signalée avec son motif', async ()=>{
+  assert.equal(motifEcart(media('x','2026-12-01T08:00:00+0000')), null); assert.equal(motifEcart({id:'x'}), 'sans lien et sans date valide');
+  const d = disque(), liste = [media('e2','2026-12-02T08:00:00+0000',{permalink:undefined}), media('e1','2026-12-01T08:00:00+0000')];
+  const g = async () => ({media_count:2, media:{data:liste}});
+  let r = await synchroniser({comptes:[comptes[0]], config, get:g, ...d, maintenant:()=>new Date('2026-12-03T08:00:00Z')});
+  assert.match(r.recap, /1 publication reçue de Meta mais écartée : sans lien, 02\/12\/2026 09:00 \(identifiant e2\)/); assert.equal(all(d).length, 1);
+  r = await synchroniser({comptes:[comptes[0]], config, get:g, ...d, maintenant:()=>new Date('2026-12-03T20:00:00Z')});
+  assert.doesNotMatch(r.recap, /Publications manquantes/);
+  liste.unshift({id:'e3'}); const g2 = async () => ({media_count:3, media:{data:liste}}); const passe = j => synchroniser({comptes:[comptes[0]], config, get:g2, ...d, maintenant:()=>new Date(j)});
+  assert.match((await passe('2026-12-04T08:00:00Z')).recap, /écartée : sans lien et sans date valide \(identifiant e3\)/);
+  assert.match((await passe('2026-12-04T20:00:00Z')).recap, /1 publication comptée .*\(reçues mais écartées par le collecteur : 2\)/);
 });
 await t('créneaux : bornes à 8 h et 19 h (Paris), hiver et été, nuit rattachée à la veille', ()=>{
   const c = d => creneau(new Date(d));
