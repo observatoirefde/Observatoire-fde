@@ -481,6 +481,7 @@ async function demarrerObservatoire() {
       CT_LOAD.then(go).catch(()=>{ CT_LOAD=null; document.getElementById('v-contentieux').innerHTML='<section class="first"><div class="glass notes">La rubrique n\'a pas pu être chargée. Rechargez la page.</div></section>'; });
     }
     const VIEWS_ALL = ['home','leg22','cfde','leg24','scen','dep','sim','contentieux','rep-cfde','cafe','sen','veille','veille-comptes','legislatif','institutionnel','politiques','apropos','soon'];
+    const AVEC_METHODE = ['cfde','leg22','leg24','sim','rep-cfde'];   // pages fondées sur les résultats ou le classement politique expliqués dans « Méthode et limites »
     let CUR_ROUTE = 'cfde';
     function renderSubtabs(r){
       const el=document.getElementById('subtabs');
@@ -495,6 +496,7 @@ async function demarrerObservatoire() {
       document.body.classList.toggle('is-apropos', v==='apropos');
       document.body.classList.toggle('is-veille', rt.r==='veille'||rt.r==='legislatif');
       document.body.classList.toggle('is-politiques', rt.r==='politiques');
+      document.getElementById('methode').hidden = !AVEC_METHODE.includes(v);
       document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x.dataset.r===rt.r));
       renderSubtabs(rt.r);
       const show = rt.soon ? ['soon'] : rt.r==='politiques' ? ['politiques'] : [v];

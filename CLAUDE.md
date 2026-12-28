@@ -50,6 +50,8 @@ Site statique sans compilation : HTML, CSS et JavaScript, bibliothèques par CDN
 
 Navigation (`app.js`, objet `NAV`) : un onglet principal par rubrique, des sous-onglets par section ; route = `#clé` (`home`, `leg22`, `leg24`, `cfde`, `sim`, `contentieux`, `rep-cfde`, `cafe`, `dep`, `sen`, `politiques`, `pol-budget`, `pol-positions`, `veille`, `legislatif`, `institutionnel`). `showTab(v)` affiche la vue et appelle son rendu ; `HERO` définit le bandeau d'en-tête ; `openFiche(type, id)` ouvre la fenêtre de fiche.
 
+Bloc « Méthode et limites » (`#methode`, `index.html`) : affiché seulement sur les pages de la constante `AVEC_METHODE` (`app.js`), celles qui reposent sur les résultats ou le classement politique qu'il explique.
+
 Rubrique « Élections » : textes de présentation des scrutins dans `data/elections-presentations.json` (modifiables sans code).
 
 Page « À propos et mentions légales » (route `#apropos`, hors onglets, lien ajouté au pied de page par `app.js`) : texte dans `data/a-propos.json` (modifiable sans code). Éditeur : particulier, anonyme (LCEN) ; contact `observatoirefde@gmail.com` ; hébergeur GitHub, Inc. (adresse tirée de la déclaration de confidentialité de GitHub, qui ne fournit pas d'assistance téléphonique).
