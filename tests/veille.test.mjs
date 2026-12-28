@@ -44,6 +44,14 @@ t('Bluesky : citation', ()=>{ const p=T.bskyPost({post:{...base, record:{text:'V
 t('Bluesky : publication épinglée ignorée', ()=>assert.equal(T.bskyPost({post:{...base,record:{}}, reason:{$type:'app.bsky.feed.defs#reasonPin'}},acc), null));
 t('Bluesky : date future ramenée à la date d\'indexation', ()=>{ const p=T.bskyPost({post:{...base, record:{text:'x',createdAt:'2030-01-01T00:00:00Z'}}},acc); assert.equal(p.date, base.indexedAt); });
 
+t('Bluesky : lecture directe limitée aux publications nouvelles des membres actifs', ()=>{
+  const el=(did,rk,d)=>({post:{uri:`at://${did}/app.bsky.feed.post/${rk}`, author:{did,handle:'h.test'}, indexedAt:d, record:{text:rk,createdAt:d}}});
+  const comptes={'did:plc:a':{key:'A',pid:'PA1',actif:true}, 'did:plc:r':{key:'R',pid:'PA2',actif:false}};
+  const feed=[el('did:plc:a','neuve','2026-12-28T10:06:00Z'), el('did:plc:a','connue','2026-12-28T09:00:00Z'), el('did:plc:a','ancienne','2026-12-20T09:00:00Z'), el('did:plc:r','retire','2026-12-28T10:00:00Z'), el('did:plc:x','inconnu','2026-12-28T10:00:00Z')];
+  const r=T.recentes(feed,'2026-12-28T09:40:00Z',comptes,new Map([['bluesky:at://did:plc:a/app.bsky.feed.post/connue',1]]));
+  assert.equal(r.length,1); assert.equal(r[0].text,'neuve'); assert.equal(r[0].pid,'PA1'); assert.equal(r[0].direct,true);
+  assert.equal(T.recentes(undefined,'2026-12-28T09:40:00Z',comptes,new Map()).length,0); });
+
 // Sélection manuelle : lecture des adresses (exemples de format uniquement)
 const LI = T.MANUAL.linkedin.parse, IG = T.MANUAL.instagram.parse;
 t('LinkedIn : adresse de publication, identifiant et date déduite', ()=>{ const r=LI('https://www.linkedin.com/posts/amelialkf_bonjour-activity-7262110445398417408-AbCd?utm_source=share');
