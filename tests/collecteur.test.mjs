@@ -19,6 +19,7 @@ function api(state){
     if(nsid==='app.bsky.graph.getList') return {list:{name:'Liste test', creator:{handle:'obs.test'}}, items:state.members.map(s=>({subject:s}))};
     if(nsid==='app.bsky.feed.getListFeed') return {feed:state.listFeed};
     if(nsid==='app.bsky.feed.getAuthorFeed') return {feed:state.author[p.actor]||[]};
+    if(nsid==='app.bsky.actor.getProfiles') return {profiles:p.actors.map(did=>({did, postsCount:(state.totaux||{})[did]}))};
     throw new Error('appel inattendu '+nsid);
   };
 }
@@ -112,5 +113,29 @@ await t('panne d\'un seul compte : les autres sont collectés', async ()=>{
   assert.equal(run.ok, true); assert.equal(run.erreurs.length, 1);
   assert.ok(etat.membres.find(m=>m.did===X.did).derniere_erreur);
   assert.ok(all(D).some(p=>p.id.endsWith('/a9')));
+});
+
+await t('contrôle : publication manquante annoncée une fois, au second passage ; republications non comptées', async ()=>{
+  const d = disque(), repost = post(X,'r1','2026-11-19T08:00:00Z', {item:{reason:{$type:'app.bsky.feed.defs#reasonRepost', by:A, indexedAt:'2026-11-19T11:00:00Z'}}});
+  const s = {calls:[], members:[A], listFeed:[], author:{[A.did]:[post(A,'c1','2026-11-19T10:00:00Z')]}, totaux:{[A.did]:11}}; let h = 0;
+  const passe = () => synchroniser({config, get:api(s), ...d, maintenant:()=>new Date(+new Date('2026-11-20T12:00:00Z')+h++*36e5)});
+  const muet = async () => assert.equal((await passe()).alerte, '');
+  await muet(); await muet();                                            // dix publications antérieures à l'historique : pas une alerte
+  assert.equal(s.calls.filter(c=>c==='app.bsky.actor.getProfiles').length, 2);
+  s.author[A.did].unshift(repost); await muet(); await muet();
+  s.author[A.did].unshift(post(A,'c2','2026-11-20T15:00:00Z')); s.totaux[A.did]++; await muet(); await muet();
+  s.totaux[A.did]++; await muet();                                       // retard possible : on attend le passage suivant
+  assert.match((await passe()).alerte, /Député A .* : 1 publication comptée par Bluesky et non enregistrée/);
+  await muet();
+  s.author[A.did] = s.author[A.did].filter(x=>!x.post.uri.endsWith('/c2')); s.totaux[A.did]--; await muet(); await muet();   // suppression
+});
+await t('contrôle : compte illisible annoncé au second passage ; panne du contrôle sans effet sur la collecte', async ()=>{
+  const d = disque(), s = {calls:[], members:[A], listFeed:[], author:{[A.did]:[post(A,'d1','2026-11-19T10:00:00Z')]}, totaux:{[A.did]:1}}, g = api(s); let panne = 'getProfiles', h = 0;
+  const get = async (nsid, p) => { if(panne && nsid.endsWith(panne)) throw new Error('HTTP 400 '+panne); return g(nsid, p); };
+  const passe = () => synchroniser({config, get, ...d, maintenant:()=>new Date(+new Date('2026-11-20T12:00:00Z')+h++*36e5)});
+  let r = await passe(); assert.equal(r.run.ok, true); assert.equal(r.alerte, ''); assert.equal(all(d).length, 1); assert.match(r.run.erreurs[0], /getProfiles/);
+  panne = 'getAuthorFeed';
+  assert.equal((await passe()).alerte, ''); assert.match((await passe()).alerte, /compte non lu lors de deux passages de suite/); assert.equal((await passe()).alerte, '');
+  panne = null; assert.equal((await passe()).alerte, '');
 });
 console.log(`\n${n} tests réussis`);
