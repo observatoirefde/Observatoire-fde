@@ -1,7 +1,7 @@
 {
  "note": "Produit par collecteur/chantiers.mjs (workflow « Veille institutionnelle »). Ne pas modifier à la main : les fiches sont dans chantiers.json.",
- "controle_le": "2026-12-27",
- "questions_le": "2026-12-27",
+ "controle_le": "2026-12-28",
+ "questions_le": "2026-12-28",
  "erreurs": [],
  "fiches": {
   "cfe-reforme": {
@@ -71,7 +71,14 @@
   },
   "oles": {
    "etapes": {},
-   "suggestions": {},
+   "suggestions": {
+    "bibliotheque": {
+     "total": 1,
+     "ids": [
+      "meae:oles-2026-resultats"
+     ]
+    }
+   },
    "a_revoir": [],
    "echues": [],
    "introuvables": []
@@ -82,6 +89,13 @@
     "SN-2024-863": "Première lecture (Sénat)|2025-07-21"
    },
    "suggestions": {
+    "bibliotheque": {
+     "total": 2,
+     "ids": [
+      "meae:aah-aeh",
+      "meae:handicap-expatriation"
+     ]
+    },
     "amendements": {
      "total": 9,
      "ids": [
@@ -187,6 +201,12 @@
     "AMANR5L17PO838901B3609P0D1N001390": "Sans sort enregistré"
    },
    "suggestions": {
+    "bibliotheque": {
+     "total": 1,
+     "ids": [
+      "meae:bourses-scolaires-demande"
+     ]
+    },
     "amendements": {
      "total": 19,
      "ids": [
@@ -572,9 +592,20 @@
    },
    "suggestions": {
     "bibliotheque": {
-     "total": 1,
+     "total": 18,
      "ids": [
-      "senat:/rap/a26-158-1/a26-158-1.html"
+      "an:plf-2027-dossier",
+      "senat:/rap/a26-158-1/a26-158-1.html",
+      "senat:/rap/l25-139-31/l25-139-31.html",
+      "senat:/rap/l24-144-31/l24-144-31.html",
+      "senat:/rap/l23-128-31/l23-128-31.html",
+      "senat:/rap/l22-115-31/l22-115-31.html",
+      "senat:/rap/l21-163-31/l21-163-31.html",
+      "senat:/rap/l20-138-31/l20-138-31.html",
+      "senat:/rap/l19-140-31/l19-140-31.html",
+      "senat:/rap/l18-147-31/l18-147-31.html",
+      "senat:/rap/l17-108-31/l17-108-31.html",
+      "senat:/rap/l16-140-31/l16-140-31.html"
      ]
     },
     "amendements": {
@@ -609,6 +640,23 @@
     "SN-1346577": "Adopté"
    },
    "suggestions": {
+    "bibliotheque": {
+     "total": 16,
+     "ids": [
+      "senat:/rap/l25-139-31/l25-139-31.html",
+      "senat:/rap/l24-144-31/l24-144-31.html",
+      "senat:/rap/l23-128-31/l23-128-31.html",
+      "senat:/rap/l22-115-31/l22-115-31.html",
+      "senat:/rap/l21-163-31/l21-163-31.html",
+      "senat:/rap/l20-138-31/l20-138-31.html",
+      "senat:/rap/l19-140-31/l19-140-31.html",
+      "senat:/rap/l18-147-31/l18-147-31.html",
+      "senat:/rap/l17-108-31/l17-108-31.html",
+      "senat:/rap/l16-140-31/l16-140-31.html",
+      "senat:/rap/l15-164-31/l15-164-31.html",
+      "senat:/rap/l14-108-31/l14-108-31.html"
+     ]
+    },
     "amendements": {
      "total": 65,
      "ids": [
@@ -3485,6 +3533,14 @@
    "date": "2026-12-14",
    "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1939"
   },
+  "an:plf-2027-dossier": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2027 : dossier législatif",
+   "institution": "Assemblée nationale",
+   "type": "Dossier législatif",
+   "date": "2026-12-18",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027"
+  },
   "an:plf-2027-texte-definitif": {
    "famille": "bibliotheque",
    "titre": "Projet de loi de finances pour 2027 : texte définitif n° 413",
@@ -3549,6 +3605,22 @@
    "date": "2026-06-12",
    "url": "https://www.igas.gouv.fr/evaluation-du-modele-economique-de-la-caisse-des-francais-de-letranger"
   },
+  "meae:aah-aeh": {
+   "famille": "bibliotheque",
+   "titre": "Demander l'allocation aux adultes handicapés ou aux enfants handicapés",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-12-23",
+   "url": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/sante-handicap-et-protection-sociale/demander-l-allocation-aux-adultes-handicapes-aah-ou-aux-enfants-handicapes-aeh"
+  },
+  "meae:bourses-scolaires-demande": {
+   "famille": "bibliotheque",
+   "titre": "Demander une bourse scolaire",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-12-23",
+   "url": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/famille-scolarite/scolarite-en-francais/demander-une-bourse-scolaire"
+  },
   "meae:campagne-oles-2027": {
    "famille": "bibliotheque",
    "titre": "Campagne de soutien 2027 aux organismes locaux d'entraide et de solidarité (OLES)",
@@ -3565,6 +3637,14 @@
    "date": "2026-08-19",
    "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/francais-de-l-etranger-aidez-nous-a-ameliorer-l-acces-a-vos-services-bancaires-en-france"
   },
+  "meae:handicap-expatriation": {
+   "famille": "bibliotheque",
+   "titre": "Handicap et expatriation",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-12-23",
+   "url": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/sante-handicap-et-protection-sociale/handicap-et-expatriation"
+  },
   "meae:mission-laique-francaise": {
    "famille": "bibliotheque",
    "titre": "Mission laïque française : présentation et liens avec l'AEFE",
@@ -3572,6 +3652,14 @@
    "type": "Page d'information",
    "date": "2026-04-01",
    "url": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/famille-scolarite/scolarite-en-francais/mission-laique-francaise"
+  },
+  "meae:oles-2026-resultats": {
+   "famille": "bibliotheque",
+   "titre": "OLES : résultats de la campagne 2026, montants par association",
+   "institution": "MEAE",
+   "type": "Tableau officiel",
+   "date": "2026-05",
+   "url": "https://www.diplomatie.gouv.fr/files/files/pdf/oles-2026-tableau-des-resultats.pdf"
   },
   "meae:reforme-aefe-decembre-2025": {
    "famille": "bibliotheque",
@@ -3653,6 +3741,102 @@
    "date": "2026-11-11",
    "url": "https://www.senat.fr/rap/a26-161-1/a26-161-1.html"
   },
+  "senat:/rap/l14-108-31/l14-108-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2015 : Action extérieure de l'État (rapport général n° 108, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2014-11-20",
+   "url": "https://www.senat.fr/rap/l14-108-31/l14-108-31.html"
+  },
+  "senat:/rap/l15-164-31/l15-164-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2016 : Action extérieure de l'État (rapport général n° 164, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2015-11-19",
+   "url": "https://www.senat.fr/rap/l15-164-31/l15-164-31.html"
+  },
+  "senat:/rap/l16-140-31/l16-140-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2017 : Action extérieure de l'État (rapport général n° 140, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2016-11-24",
+   "url": "https://www.senat.fr/rap/l16-140-31/l16-140-31.html"
+  },
+  "senat:/rap/l17-108-31/l17-108-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2018 : Action extérieure de l'État (rapport général n° 108, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2017-11-23",
+   "url": "https://www.senat.fr/rap/l17-108-31/l17-108-31.html"
+  },
+  "senat:/rap/l18-147-31/l18-147-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2019 : Action extérieure de l'État (rapport général n° 147, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2018-11-22",
+   "url": "https://www.senat.fr/rap/l18-147-31/l18-147-31.html"
+  },
+  "senat:/rap/l19-140-31/l19-140-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2020 : Action extérieure de l'État (rapport général n° 140, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2019-11-21",
+   "url": "https://www.senat.fr/rap/l19-140-31/l19-140-31.html"
+  },
+  "senat:/rap/l20-138-31/l20-138-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2021 : Action extérieure de l'État (rapport général n° 138, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2020-11-19",
+   "url": "https://www.senat.fr/rap/l20-138-31/l20-138-31.html"
+  },
+  "senat:/rap/l21-163-31/l21-163-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2022 : Action extérieure de l'État (rapport général n° 163, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2021-11-18",
+   "url": "https://www.senat.fr/rap/l21-163-31/l21-163-31.html"
+  },
+  "senat:/rap/l22-115-31/l22-115-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2023 : Action extérieure de l'État (rapport général n° 115, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2022-11-17",
+   "url": "https://www.senat.fr/rap/l22-115-31/l22-115-31.html"
+  },
+  "senat:/rap/l23-128-31/l23-128-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2024 : Action extérieure de l'État (rapport général n° 128, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2023-11-23",
+   "url": "https://www.senat.fr/rap/l23-128-31/l23-128-31.html"
+  },
+  "senat:/rap/l24-144-31/l24-144-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2025 : Action extérieure de l'État (rapport général n° 144, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2024-11-21",
+   "url": "https://www.senat.fr/rap/l24-144-31/l24-144-31.html"
+  },
+  "senat:/rap/l25-139-31/l25-139-31.html": {
+   "famille": "bibliotheque",
+   "titre": "Projet de loi de finances pour 2026 : Action extérieure de l'État (rapport général n° 139, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2025-11-24",
+   "url": "https://www.senat.fr/rap/l25-139-31/l25-139-31.html"
+  },
   "senat:/rap/l25-581/l25-581.html": {
    "famille": "bibliotheque",
    "titre": "Accès au compte bancaire pour les Français établis hors de France - Rapport n° 581",
@@ -3687,6 +3871,38 @@
   }
  },
  "alertes": [
+  {
+   "chantier": "handicap-etranger",
+   "titre": "Prise en charge du handicap à l'étranger",
+   "type": "suggestion",
+   "id": "meae:aah-aeh",
+   "message": "À rapprocher ? Page d'information : Demander l'allocation aux adultes handicapés ou aux enfants handicapés",
+   "le": "2026-12-28"
+  },
+  {
+   "chantier": "handicap-etranger",
+   "titre": "Prise en charge du handicap à l'étranger",
+   "type": "suggestion",
+   "id": "meae:handicap-expatriation",
+   "message": "À rapprocher ? Page d'information : Handicap et expatriation",
+   "le": "2026-12-28"
+  },
+  {
+   "chantier": "bourses-scolaires",
+   "titre": "Révision du dispositif des bourses scolaires",
+   "type": "suggestion",
+   "id": "meae:bourses-scolaires-demande",
+   "message": "À rapprocher ? Page d'information : Demander une bourse scolaire",
+   "le": "2026-12-28"
+  },
+  {
+   "chantier": "budget-2027",
+   "titre": "Budget 2027 des Français de l'étranger",
+   "type": "suggestion",
+   "id": "an:plf-2027-dossier",
+   "message": "À rapprocher ? Dossier législatif : Projet de loi de finances pour 2027 : dossier législatif",
+   "le": "2026-12-28"
+  },
   {
    "chantier": "aefe-modele-gouvernance",
    "titre": "Réforme du modèle économique et de la gouvernance de l'AEFE",

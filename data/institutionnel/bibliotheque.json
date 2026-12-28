@@ -1,11 +1,83 @@
 {
  "note": "Produit par collecteur/institutionnel.mjs. Entrées manuelles : bibliotheque-editoriale.json.",
- "derniere_verification": "2026-12-27",
- "avertissements": [
-  "Sénat : https://www.senat.fr/rss/rapports.rss : fetch failed",
-  "Sénat : https://www.senat.fr/themes/rss/therss4.rss : fetch failed"
- ],
+ "derniere_verification": "2026-12-28",
+ "avertissements": [],
  "documents": [
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Autres"
+   ],
+   "annee": "2026",
+   "id": "cfe:categorie-aidee",
+   "titre": "Catégorie aidée : cotisation réduite sous condition de ressources",
+   "institution": "CFE",
+   "type": "Page d'information",
+   "date": "2026-12-23",
+   "source": "https://www.cfe.fr/categorie-aidee",
+   "resume": "Conditions, montant et dépôt de la demande au consulat. Page consultée le 23 décembre 2026 ; la date est celle de la consultation.",
+   "collecte_le": "2026-12-28"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Protection sociale et santé"
+   ],
+   "annee": "2026",
+   "id": "meae:aah-aeh",
+   "titre": "Demander l'allocation aux adultes handicapés ou aux enfants handicapés",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-12-23",
+   "source": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/sante-handicap-et-protection-sociale/demander-l-allocation-aux-adultes-handicapes-aah-ou-aux-enfants-handicapes-aeh",
+   "resume": "Conditions des allocations consulaires. Page consultée le 23 décembre 2026 ; la date est celle de la consultation.",
+   "collecte_le": "2026-12-28"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Enseignement et jeunesse"
+   ],
+   "annee": "2026",
+   "id": "meae:bourses-scolaires-demande",
+   "titre": "Demander une bourse scolaire",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-12-23",
+   "source": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/famille-scolarite/scolarite-en-francais/demander-une-bourse-scolaire",
+   "resume": "Conditions, dépôt du dossier et décision. Page consultée le 23 décembre 2026 ; la date est celle de la consultation.",
+   "collecte_le": "2026-12-28"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Fiscalité"
+   ],
+   "annee": "2026",
+   "id": "meae:fiscalite",
+   "titre": "Fiscalité des Français de l'étranger",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-12-23",
+   "source": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/vie-administrative-et-elections/fiscalite",
+   "resume": "Résidence fiscale, départ de France et déclarations. Page consultée le 23 décembre 2026 ; la date est celle de la consultation.",
+   "collecte_le": "2026-12-28"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Protection sociale et santé"
+   ],
+   "annee": "2026",
+   "id": "meae:handicap-expatriation",
+   "titre": "Handicap et expatriation",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-12-23",
+   "source": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/sante-handicap-et-protection-sociale/handicap-et-expatriation",
+   "resume": "Prestations, scolarité et accompagnement à l'étranger. Page consultée le 23 décembre 2026 ; la date est celle de la consultation.",
+   "collecte_le": "2026-12-28"
+  },
   {
    "origine": "Sélection éditoriale",
    "themes": [
@@ -20,6 +92,21 @@
    "source": "https://www.senat.fr/dossier-legislatif/plfss2027.html",
    "resume": "Étapes de l'examen et saisine du Conseil constitutionnel.",
    "collecte_le": "2026-12-23"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Autres"
+   ],
+   "annee": "2026",
+   "id": "insee:ipc-hors-tabac",
+   "titre": "Indice des prix à la consommation, jeu de données principal",
+   "institution": "Insee",
+   "type": "Données ouvertes",
+   "date": "2026-12-18",
+   "source": "https://www.data.gouv.fr/datasets/indice-des-prix-a-la-consommation-jeu-de-donnees-principal",
+   "resume": "Moyennes annuelles, ensemble hors tabac, base 100 en 2025. Fichier du 18 décembre 2026.",
+   "collecte_le": "2026-12-28"
   },
   {
    "origine": "Sélection éditoriale",
@@ -50,6 +137,21 @@
    "source": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
    "resume": "Étapes, textes, rapports et amendements du budget 2027.",
    "collecte_le": "2026-12-23"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "annee": "2026",
+   "id": "an:plf-2027-dossier",
+   "titre": "Projet de loi de finances pour 2027 : dossier législatif",
+   "institution": "Assemblée nationale",
+   "type": "Dossier législatif",
+   "date": "2026-12-18",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027",
+   "resume": "Étapes de l'examen : engagements de responsabilité, motions de censure, texte définitif et saisines du Conseil constitutionnel.",
+   "collecte_le": "2026-12-28"
   },
   {
    "origine": "Sélection éditoriale",
@@ -102,6 +204,37 @@
     "Budget et finances publiques"
    ],
    "annee": "2026",
+   "id": "an:plf-2027-amendement-1845",
+   "titre": "Amendement n° 1845 du Gouvernement au budget 2027 : article 5, titres apportés à une société",
+   "institution": "Assemblée nationale",
+   "type": "Amendement du Gouvernement",
+   "date": "2026-12-11",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1845",
+   "resume": "Règles sur le report d'imposition, limitées aux apports réalisés à partir du 1er janvier 2027.",
+   "collecte_le": "2026-12-28"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Protection sociale et santé",
+    "Budget et finances publiques"
+   ],
+   "annee": "2026",
+   "id": "an:plf-2027-amendement-1870",
+   "titre": "Amendement n° 1870 du Gouvernement au budget 2027 : article 3, abattement sur les pensions",
+   "institution": "Assemblée nationale",
+   "type": "Amendement du Gouvernement",
+   "date": "2026-12-11",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1870",
+   "resume": "Protection de certains foyers non imposés et rapport au Parlement sur la réversibilité de la mesure.",
+   "collecte_le": "2026-12-28"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "annee": "2026",
    "id": "an:plf-2027-amendement-1256",
    "titre": "Amendement n° 1256 du Gouvernement au budget 2027 : suppression de l'article 2 ter",
    "institution": "Assemblée nationale",
@@ -110,6 +243,21 @@
    "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1256",
    "resume": "L'article 2 ter, ajouté par le Sénat, portait sur le taux de CSG des revenus immobiliers des non-résidents.",
    "collecte_le": "2026-12-23"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "annee": "2026",
+   "id": "an:plf-2027-amendement-1703",
+   "titre": "Amendement n° 1703 du Gouvernement au budget 2027 : article 5 bis, délais de l'« exit tax »",
+   "institution": "Assemblée nationale",
+   "type": "Amendement du Gouvernement",
+   "date": "2026-12-10",
+   "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3609/AN/1703",
+   "resume": "Suppression de l'article ajouté par le Sénat, qui doublait certains délais de détention.",
+   "collecte_le": "2026-12-28"
   },
   {
    "origine": "Sélection éditoriale",
@@ -141,6 +289,21 @@
    "source": "https://www.assemblee-nationale.fr/dyn/17/amendements/3488/AN/567",
    "resume": "L'article 23 ter, ajouté par le Sénat, portait sur la reprise en charge des soins après un retour en France.",
    "collecte_le": "2026-12-23"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Autres"
+   ],
+   "annee": "2026",
+   "id": "meae:stafe-campagne-2027",
+   "titre": "Dispositif de soutien au tissu associatif des Français à l'étranger (STAFE) : campagne 2027",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-12-03",
+   "source": "https://www.diplomatie.gouv.fr/fr/dispositif-de-soutien-au-tissu-associatif-des-francais-a-l-etranger-stafe",
+   "resume": "Conditions d'éligibilité, plafonds et calendrier.",
+   "collecte_le": "2026-12-28"
   },
   {
    "id": "afe:afe audition dg morois commission enseignement cr 24 novembre 2026",
@@ -333,6 +496,21 @@
   {
    "origine": "Sélection éditoriale",
    "themes": [
+    "Autres"
+   ],
+   "annee": "2026",
+   "id": "meae:que-font-les-consulats",
+   "titre": "Que font les consulats pour vous ?",
+   "institution": "MEAE",
+   "type": "Page d'information",
+   "date": "2026-09-30",
+   "source": "https://www.diplomatie.gouv.fr/fr/services-aux-francaises-et-aux-francais/role-des-services-consulaires/que-font-les-consulats-pour-vous",
+   "resume": "Missions, réseau et chiffres d'activité des consulats.",
+   "collecte_le": "2026-12-28"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
     "Droits et vie quotidienne"
    ],
    "annee": "2026",
@@ -455,6 +633,21 @@
    "source": "https://www.assemblee-afe.fr/wp-content/uploads/2026/05/43e-AFE-resolutions_compressed.pdf",
    "origine": "Site de l'AFE (API publique)",
    "collecte_le": "2026-11-23"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Autres"
+   ],
+   "annee": "2026",
+   "id": "meae:oles-2026-resultats",
+   "titre": "OLES : résultats de la campagne 2026, montants par association",
+   "institution": "MEAE",
+   "type": "Tableau officiel",
+   "date": "2026-05",
+   "source": "https://www.diplomatie.gouv.fr/files/files/pdf/oles-2026-tableau-des-resultats.pdf",
+   "resume": "Pays, poste, association et montant accordé.",
+   "collecte_le": "2026-12-28"
   },
   {
    "id": "afe:rapport ens mars 2026 03",
@@ -645,6 +838,21 @@
    "source": "https://www.assemblee-afe.fr/wp-content/uploads/2026/03/Rapport-Assises-protection-sociale-Mars-2026.pdf",
    "origine": "Site de l'AFE (API publique)",
    "collecte_le": "2026-11-23"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Autres"
+   ],
+   "annee": "2026",
+   "id": "meae:stafe-2026-resultats",
+   "titre": "STAFE : résultats de la campagne 2026, montants par projet",
+   "institution": "MEAE",
+   "type": "Tableau officiel",
+   "date": "2026-03",
+   "source": "https://www.diplomatie.gouv.fr/files/files/services/resultats_stafe_2026-1.pdf",
+   "resume": "Pays, poste, association, projet et montant retenu.",
+   "collecte_le": "2026-12-28"
   },
   {
    "id": "afe:06012026 synthese des arguments",
@@ -963,6 +1171,21 @@
    "source": "https://www.assemblee-afe.fr/wp-content/uploads/2025/12/RAPPORT-COMM-LOIS-43eAFE-Octobre-2025.pdf",
    "origine": "Site de l'AFE (API publique)",
    "collecte_le": "2026-11-23"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "annee": "2025",
+   "id": "senat:/rap/l25-139-31/l25-139-31.html",
+   "titre": "Projet de loi de finances pour 2026 : Action extérieure de l'État (rapport général n° 139, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2025-11-24",
+   "source": "https://www.senat.fr/rap/l25-139-31/l25-139-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "collecte_le": "2026-12-28"
   },
   {
    "id": "afe:42eafe rapport commission des finances mars 2025",
@@ -1351,6 +1574,21 @@
   {
    "origine": "Sélection éditoriale",
    "themes": [
+    "Budget et finances publiques"
+   ],
+   "annee": "2024",
+   "id": "senat:/rap/l24-144-31/l24-144-31.html",
+   "titre": "Projet de loi de finances pour 2025 : Action extérieure de l'État (rapport général n° 144, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2024-11-21",
+   "source": "https://www.senat.fr/rap/l24-144-31/l24-144-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "collecte_le": "2026-12-28"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
     "Administration consulaire et état civil"
    ],
    "annee": "2024",
@@ -1396,6 +1634,21 @@
    "collecte_le": "2026-11-23"
   },
   {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "annee": "2023",
+   "id": "senat:/rap/l23-128-31/l23-128-31.html",
+   "titre": "Projet de loi de finances pour 2024 : Action extérieure de l'État (rapport général n° 128, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2023-11-23",
+   "source": "https://www.senat.fr/rap/l23-128-31/l23-128-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "collecte_le": "2026-12-28"
+  },
+  {
    "id": "afe:39e afe role des reponses aux questions orales 261023",
    "titre": "39e AFE – Rôle des réponses aux questions orales 261023",
    "institution": "AFE",
@@ -1410,6 +1663,21 @@
    "source": "https://www.assemblee-afe.fr/wp-content/uploads/2023/10/39e-AFE-Role-des-reponses-aux-questions-orales-261023.pdf",
    "origine": "Site de l'AFE (API publique)",
    "collecte_le": "2026-11-23"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "annee": "2022",
+   "id": "senat:/rap/l22-115-31/l22-115-31.html",
+   "titre": "Projet de loi de finances pour 2023 : Action extérieure de l'État (rapport général n° 115, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2022-11-17",
+   "source": "https://www.senat.fr/rap/l22-115-31/l22-115-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "collecte_le": "2026-12-28"
   },
   {
    "id": "afe:37afe rapport commission enseignement",
@@ -1490,6 +1758,186 @@
    "source": "https://www.assemblee-afe.fr/wp-content/uploads/2022/03/Questions-Reponses-Orales-et-dActualites-34eme-sessions-de-lAFE.pdf",
    "origine": "Site de l'AFE (API publique)",
    "collecte_le": "2026-11-23"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "annee": "2021",
+   "id": "senat:/rap/l21-163-31/l21-163-31.html",
+   "titre": "Projet de loi de finances pour 2022 : Action extérieure de l'État (rapport général n° 163, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2021-11-18",
+   "source": "https://www.senat.fr/rap/l21-163-31/l21-163-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "collecte_le": "2026-12-28"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "annee": "2020",
+   "id": "senat:/rap/l20-138-31/l20-138-31.html",
+   "titre": "Projet de loi de finances pour 2021 : Action extérieure de l'État (rapport général n° 138, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2020-11-19",
+   "source": "https://www.senat.fr/rap/l20-138-31/l20-138-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "collecte_le": "2026-12-28"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "annee": "2019",
+   "id": "senat:/rap/l19-140-31/l19-140-31.html",
+   "titre": "Projet de loi de finances pour 2020 : Action extérieure de l'État (rapport général n° 140, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2019-11-21",
+   "source": "https://www.senat.fr/rap/l19-140-31/l19-140-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "collecte_le": "2026-12-28"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "annee": "2018",
+   "id": "senat:/rap/l18-147-31/l18-147-31.html",
+   "titre": "Projet de loi de finances pour 2019 : Action extérieure de l'État (rapport général n° 147, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2018-11-22",
+   "source": "https://www.senat.fr/rap/l18-147-31/l18-147-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "collecte_le": "2026-12-28"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "annee": "2017",
+   "id": "senat:/rap/l17-108-31/l17-108-31.html",
+   "titre": "Projet de loi de finances pour 2018 : Action extérieure de l'État (rapport général n° 108, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2017-11-23",
+   "source": "https://www.senat.fr/rap/l17-108-31/l17-108-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "collecte_le": "2026-12-28"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "annee": "2016",
+   "id": "senat:/rap/l16-140-31/l16-140-31.html",
+   "titre": "Projet de loi de finances pour 2017 : Action extérieure de l'État (rapport général n° 140, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2016-11-24",
+   "source": "https://www.senat.fr/rap/l16-140-31/l16-140-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "collecte_le": "2026-12-28"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "annee": "2015",
+   "id": "senat:/rap/l15-164-31/l15-164-31.html",
+   "titre": "Projet de loi de finances pour 2016 : Action extérieure de l'État (rapport général n° 164, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2015-11-19",
+   "source": "https://www.senat.fr/rap/l15-164-31/l15-164-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "collecte_le": "2026-12-28"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "annee": "2014",
+   "id": "senat:/rap/l14-108-31/l14-108-31.html",
+   "titre": "Projet de loi de finances pour 2015 : Action extérieure de l'État (rapport général n° 108, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2014-11-20",
+   "source": "https://www.senat.fr/rap/l14-108-31/l14-108-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "collecte_le": "2026-12-28"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "annee": "2013",
+   "id": "senat:/rap/l13-156-31/l13-156-31.html",
+   "titre": "Projet de loi de finances pour 2014 : Action extérieure de l'État (rapport général n° 156, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2013-11-21",
+   "source": "https://www.senat.fr/rap/l13-156-31/l13-156-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "collecte_le": "2026-12-28"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "annee": "2012",
+   "id": "senat:/rap/l12-148-31/l12-148-31.html",
+   "titre": "Projet de loi de finances pour 2013 : Action extérieure de l'État (rapport général n° 148, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2012-11-22",
+   "source": "https://www.senat.fr/rap/l12-148-31/l12-148-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "collecte_le": "2026-12-28"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "annee": "2011",
+   "id": "senat:/rap/l11-107-31/l11-107-31.html",
+   "titre": "Projet de loi de finances pour 2012 : Action extérieure de l'État (rapport général n° 107, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2011-11-17",
+   "source": "https://www.senat.fr/rap/l11-107-31/l11-107-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "collecte_le": "2026-12-28"
+  },
+  {
+   "origine": "Sélection éditoriale",
+   "themes": [
+    "Budget et finances publiques"
+   ],
+   "annee": "2010",
+   "id": "senat:/rap/l10-111-31/l10-111-31.html",
+   "titre": "Projet de loi de finances pour 2011 : Action extérieure de l'État (rapport général n° 111, tome III, annexe 1)",
+   "institution": "Sénat",
+   "type": "Rapport spécial (budget)",
+   "date": "2010-11-18",
+   "source": "https://www.senat.fr/rap/l10-111-31/l10-111-31.html",
+   "resume": "Rapport spécial de la commission des finances : crédits des programmes 105, 151 et 185.",
+   "collecte_le": "2026-12-28"
   },
   {
    "origine": "Sélection éditoriale",
