@@ -4,9 +4,10 @@
 //
 // Bluesky : la source de référence est la liste Bluesky indiquée dans
 // data/veille/config.json. Trois modes, choisis automatiquement :
-//   « historique » : le site lit l'historique tenu à jour toutes les 30 minutes
+//   « historique » : le site lit l'historique tenu à jour
 //                    par le collecteur (collecteur/bluesky-liste.mjs, GitHub Actions),
-//                    fichiers data/veille/bluesky/etat.json et AAAA-MM.json ;
+//                    fichiers data/veille/bluesky/etat.json et AAAA-MM.json, puis
+//                    demande à Bluesky les publications parues depuis ;
 //   « direct »     : secours si l'historique est absent : le navigateur lit la
 //                    liste et les fils des membres via l'API publique ;
 //   « comptes »    : sans liste configurée, comptes « collecte: true » de comptes.json.
@@ -21,7 +22,7 @@
 
 // ---------- Réseaux : état réel de l'accès (novembre 2026) ----------
 const PLATFORMS = {
-  bluesky:  {label:'Bluesky',   why:"API publique officielle de Bluesky, gratuite et sans clé. Les publications sont lues directement à chaque visite."},
+  bluesky:  {label:'Bluesky',   why:"API publique officielle de Bluesky, gratuite et sans clé. L'historique est enregistré automatiquement, puis complété par les publications récentes à l'ouverture de la page."},
   x:        {label:'X',         why:"L'API de X est payante à l'usage depuis février 2026 (pas d'offre gratuite). Collecte non activée : lien vers le profil uniquement."},
   facebook: {label:'Facebook',  why:"Lire les pages publiques d'autres personnes exige un agrément de Meta (« Page Public Content Access ») : lien vers le profil uniquement."},
   instagram:{label:'Instagram', why:"API officielle Business Discovery de Meta : collecte automatique deux fois par jour des comptes professionnels vérifiés (les comptes personnels et les Stories ne sont pas accessibles). Les publications s'affichent via l'intégration officielle d'Instagram, après un clic."},
@@ -327,6 +328,30 @@ function paintHistoryState(){
     st.n = [...POSTS.values()].filter(p=>p.acc===a.key).length; });
   LAST_SYNC = (ETAT && ETAT.derniere_synchro_reussie) || null;
 }
+// Publications parues depuis la dernière collecte : GitHub la lance parfois avec plusieurs heures de retard.
+// Une seule requête pour toute la liste (getListFeed, sans republications), après l'affichage de l'historique.
+// En cas d'échec, le fil reste celui de l'historique.
+const CHEVAUCHEMENT = 2*3600e3;
+function recentes(feed, depuis, comptes, connues){
+  const seuil = Date.parse(depuis) - CHEVAUCHEMENT, out = [];
+  (feed||[]).forEach(it=>{
+    const did = VB.actorOf(it), a = did && comptes[did]; if(!a || a.actif===false) return;   // provenance vérifiée : membre actif de la liste
+    const p = VB.toPost(it, did); if(!p || !(Date.parse(p.indexe)>=seuil) || connues.has(p.id)) return;
+    p.acc = a.key; p.pid = a.pid; p.direct = true; out.push(p);
+  });
+  return out;
+}
+async function lireRecentes(){
+  const uri = LIST_INFO && LIST_INFO.uri, depuis = ETAT && ETAT.derniere_synchro_reussie; if(!uri || !depuis) return;
+  try{
+    const r = await fetchJSON(VB.API+'app.bsky.feed.getListFeed?'+new URLSearchParams({list:uri, limit:'100'}), 1);
+    const avant = [...POSTS.values()].filter(p=>p.direct); avant.forEach(p=>POSTS.delete(p.id));   // relues à chaque passage : une publication supprimée disparaît
+    const neuves = recentes(r.feed, depuis, ACC_BY_DID, POSTS);
+    neuves.forEach(p=>{ p.themes = classify(p); POSTS.set(p.id, p); });
+    if(neuves.map(p=>p.id).sort().join()===avant.map(p=>p.id).sort().join()) return;             // rien de neuf : le fil n'est pas redessiné
+    paintHistoryState(); refresh();
+  }catch(e){ console.warn('Lecture directe de Bluesky impossible :', e.message); }
+}
 const unionMois = () => [...new Set([...Object.keys((ETAT&&ETAT.mois)||{}), ...Object.keys((IG&&IG.mois)||{})])].sort().reverse();
 async function syncHistory(force){
   if(force){
@@ -405,7 +430,7 @@ async function pool(list, fn, n=3){
 function syncAll(force){
   if(LOADING) return LOADING;
   if(MODE==='historique'){
-    LOADING = syncHistory(force).finally(()=>{ FETCHED_AT = Date.now(); LOADING = null; refresh(); });
+    LOADING = syncHistory(force).finally(()=>{ FETCHED_AT = Date.now(); LOADING = null; refresh(); lireRecentes(); });
     return LOADING;
   }
   if(!force && loadCache()){ FETCHED_AT = Date.now(); refresh(); return Promise.resolve(); }
@@ -759,6 +784,6 @@ window.VEILLE = {
   ficheMounted,
   has(id){ return !!BYID[id]; },
   // exposé pour les tests automatisés (aucune écriture possible vers une source)
-  _test:{classify, compileThemes, richText, bskyPost, nrm, MANUAL}
+  _test:{classify, compileThemes, richText, bskyPost, nrm, MANUAL, recentes}
 };
 })();
