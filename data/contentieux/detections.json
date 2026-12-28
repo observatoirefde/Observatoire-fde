@@ -1,7 +1,7 @@
 {
  "note": "Fichier produit automatiquement par collecteur/contentieux.mjs (workflow « Veille contentieux »). Ne pas modifier à la main : les décisions confirmées vont dans recours.json, les décisions hors sujet dans ecartees.json.",
  "source": "https://opendata.justice-administrative.fr/DCE/",
- "derniere_verification": "2026-12-25T11:45:50.463Z",
+ "derniere_verification": "2026-12-28T08:17:31.879Z",
  "ecartees_masquees": 0,
  "archives": {
   "202605": 469,
@@ -33,7 +33,7 @@
    ],
    "score": 6,
    "extrait": "1°) d’annuler les opérations électorales qui se sont déroulées le 27 juin 2026 en vue de l’élection de sept conseillers à l’Assemblée des Français de l’étranger dans la circonscription « Amérique latine et Caraïbes » et dont les résultats ont été proclamés le même jour ;",
-   "recours": null,
+   "recours": "afe-2026-amerique-latine-caraibes",
    "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-23/517365",
    "archive": "202612",
    "premiere_detection": "2026-12-24"
@@ -54,7 +54,7 @@
    ],
    "score": 6,
    "extrait": "demande au Conseil d'Etat d’annuler l’élection de la conseillère des Français de l’étranger, Mme B...",
-   "recours": null,
+   "recours": "cfde-2026-panama-cuba-jamaique",
    "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-22/516614",
    "archive": "202612",
    "premiere_detection": "2026-12-23"
@@ -75,7 +75,7 @@
    ],
    "score": 6,
    "extrait": "demande au Conseil d'Etat d’annuler les opérations électorales qui se sont déroulées du 22 au 27 mai 2026 et le 31 mai 2026 dans la circonscription de Thaïlande, Birmanie pour l’élection des conseillers des Français de l’étranger ou, subsidiairement d’annuler l’élection de M.",
-   "recours": null,
+   "recours": "cfde-2026-thailande-birmanie",
    "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-22/516610",
    "archive": "202612",
    "premiere_detection": "2026-12-24"
@@ -94,7 +94,7 @@
    "circonscriptions": [],
    "score": 5,
    "extrait": "A l’issue des opérations électorales qui se sont déroulées du 22 au 27 mai 2026 pour le vote électronique et le 31 mai 2026 pour le vote à l’urne dans la circonscription Iran, Pakistan, Afghanistan, Azerbaïdjan, Turkménistan, F..., P..., J..., E..., en vue de l’élection d’un conseiller des Français de l’étranger, Mm…",
-   "recours": null,
+   "recours": "cfde-2026-iran-pakistan",
    "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-22/516609",
    "archive": "202612",
    "premiere_detection": "2026-12-24"
@@ -115,7 +115,7 @@
    ],
    "score": 6,
    "extrait": "demande au Conseil d'Etat d’annuler les opérations électorales qui se sont déroulées du 22 au 27 mai 2026 et le 31 mai 2026 dans la première circonscription d’Algérie (Oran) pour l’élection des conseillers des Français de l’étranger.",
-   "recours": null,
+   "recours": "cfde-2026-algerie-1",
    "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-22/516608",
    "archive": "202612",
    "premiere_detection": "2026-12-23"
@@ -136,7 +136,7 @@
    ],
    "score": 6,
    "extrait": "demande au Conseil d’Etat d’annuler les opérations électorales qui se sont déroulées du 22 au 27 mai et le 31 mai 2026 en vue de l’élection des conseillers des Français de l’étranger dans la circonscription des Comores.",
-   "recours": null,
+   "recours": "cfde-2026-comores",
    "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-22/516579",
    "archive": "202612",
    "premiere_detection": "2026-12-23"
@@ -157,7 +157,7 @@
    ],
    "score": 6,
    "extrait": "1°) à titre principal, d’annuler, dans leur ensemble, les opérations électorales relatives à l'élection des conseillers des Français de l'étranger qui se sont déroulées du 22 au 27 mai et le 31 mai 2026 dans la circonscription consulaire de Tunisie-Libye ;",
-   "recours": null,
+   "recours": "cfde-2026-tunisie-libye",
    "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-22/516366",
    "archive": "202612",
    "premiere_detection": "2026-12-24"
@@ -178,7 +178,7 @@
    ],
    "score": 6,
    "extrait": "demande au Conseil d'Etat de réformer le résultat des opérations électorales qui se sont déroulées entre les 22 et 27 mai et le 30 mai 2026 en vue de l’élection de trois conseillers des Français de l’étranger dans la circonscription de l’Equateur et dont les résultats ont été proclamés le 2 juin 2026, en ne comptabi…",
-   "recours": null,
+   "recours": "cfde-2026-equateur",
    "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-10/516619",
    "archive": "202612",
    "premiere_detection": "2026-12-16"
@@ -200,7 +200,7 @@
    ],
    "score": 6,
    "extrait": "demande au Conseil d'Etat d’annuler les opérations électorales qui se sont déroulées en mai 2026 en vue de l’élection de trois conseillers des Français de l’étranger dans la circonscription « Mali » et dont les résultats ont été proclamés le 1er juin 2026.",
-   "recours": null,
+   "recours": "cfde-2026-mali",
    "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-10/516615",
    "archive": "202612",
    "premiere_detection": "2026-12-16"
@@ -222,7 +222,7 @@
    ],
    "score": 6,
    "extrait": "F..., alias Z..., demande au Conseil d’Etat d’annuler les opérations électorales qui se sont tenues le 31 mai 2026 en vue de l’élection des conseillers des Français de l’étranger pour la circonscription du Cambodge.",
-   "recours": null,
+   "recours": "cfde-2026-cambodge",
    "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-10/516544",
    "archive": "202612",
    "premiere_detection": "2026-12-16"
@@ -243,7 +243,7 @@
    ],
    "score": 5,
    "extrait": "O..., qui conduisait la liste « Liste de Rassemblement des patriotes » pour les élections des conseillers des Français de l’étranger et d’un délégué consulaire dans la 7ème circonscription des Etats-Unis, dont les opérations se sont déroulées du 22 au 27 mai 2026 par vote par correspondance électronique et le 31 mai…",
-   "recours": null,
+   "recours": "cfde-2026-etats-unis-7",
    "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-01/517548",
    "archive": "202612",
    "premiere_detection": "2026-12-03"
@@ -265,7 +265,7 @@
    ],
    "score": 6,
    "extrait": "demande au Conseil d’Etat d’annuler les opérations électorales qui se sont déroulées le 28 juin 2026 dans la circonscription de l’Europe du Nord pour la désignation des conseillers à l’Assemblée des Français de l’étranger.",
-   "recours": null,
+   "recours": "afe-2026-europe-du-nord",
    "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-01/517489",
    "archive": "202612",
    "premiere_detection": "2026-12-03"
@@ -286,7 +286,7 @@
    ],
    "score": 6,
    "extrait": "demande au Conseil d’Etat d’annuler les opérations électorales qui se sont déroulées entre les 22 et 27 mai et le 31 mai 2026 en vue de l’élection des conseillers des Français de l’étranger dans la 4ème circonscription du Maroc (Marrakech).",
-   "recours": null,
+   "recours": "cfde-2026-maroc-4",
    "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-01/516739",
    "archive": "202612",
    "premiere_detection": "2026-12-03"
@@ -308,7 +308,7 @@
    ],
    "score": 6,
    "extrait": "demande au Conseil d’Etat d’annuler les opérations électorales qui se sont déroulées du 22 au 27 mai et le 30 mai 2026 en vue de l’élection des conseillers des Français de l’étranger dans la circonscription du Paraguay et à ce que soit enjoint au ministre de l’Europe et des affaires étrangères, d’une part, d’organis…",
-   "recours": null,
+   "recours": "cfde-2026-paraguay",
    "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-01/516728",
    "archive": "202612",
    "premiere_detection": "2026-12-03"
@@ -330,7 +330,7 @@
    ],
    "score": 6,
    "extrait": "en qualité de conseillère des Français de l’étranger à l’issue des opérations électorales qui se sont déroulées du 22 au 27 mai et le 31 mai 2026 dans la circonscription de l’Irlande.",
-   "recours": null,
+   "recours": "cfde-2026-irlande",
    "source": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-01/516527",
    "archive": "202612",
    "premiere_detection": "2026-12-03"
