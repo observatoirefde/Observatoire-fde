@@ -129,6 +129,14 @@ test('data/contentieux/recours.json valide', () => {
     if (r.statut !== 'En cours') assert.ok(/^\d{4}-\d{2}-\d{2}$/.test(r.date_decision || ''), r.id + ' : date de décision');
   }
 });
+test('annulations : circonscription écrite comme dans les résultats (mention affichée par app.js)', () => {
+  const lire = f => JSON.parse(fs.readFileSync(new URL('../data/' + f, import.meta.url)));
+  const noms = { CFDE: lire('consulaires-2026.json').map(c => c.name), AFE: lire('cafe-2026.json').circonscriptions };
+  for (const r of lire('contentieux/recours.json').recours.filter(r => r.statut === 'Annulation')) {
+    assert.ok(noms[r.scrutin].includes(r.circonscription), r.id + ' : circonscription inconnue « ' + r.circonscription + ' »');
+    assert.ok(r.numeros_ce.length && r.date_decision, r.id + ' : numéro et date obligatoires');
+  }
+});
 test('data/contentieux/ecartees.json valide', () => {
   const j = JSON.parse(fs.readFileSync(new URL('../data/contentieux/ecartees.json', import.meta.url)));
   assert.ok(Array.isArray(j.ecartees));

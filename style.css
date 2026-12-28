@@ -1013,3 +1013,8 @@ body.is-apropos #subtabs, body.is-apropos #methode{display:none}
 .ch-plus summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--ink2);min-height:24px;margin-bottom:4px}
 .ch-bloc .hint{margin-top:8px;font-size:12.5px}
 @media (max-width:640px){ .ch-table,.ch-table tbody,.ch-table tr,.ch-table tbody th,.ch-table td{display:block} .ch-table caption{display:block} .ch-table thead{display:none} .ch-table tr{padding:8px 0;border-top:1px solid var(--line2)} .ch-table tbody th{border:0;padding:2px 12px 4px;font-weight:600;color:var(--ink)} .ch-table td{display:flex;justify-content:space-between;border:0;padding:4px 12px} .ch-table td::before{content:attr(data-t);color:var(--ink2);font-weight:400} .ch-table .ch-def::before{font-weight:600} }
+/* élection annulée par le Conseil d'État : pastille et avis (annuaires, résultats CFDE) */
+.badge.annul{color:#9b2c3a;background:rgba(246,220,224,.92)}
+.annul-avis{margin:10px 0;padding:10px 12px;border-radius:12px;border-left:3px solid #9b2c3a;background:rgba(246,220,224,.55);color:var(--ink);font-size:13px;line-height:1.5}
+.annul-liens{display:flex;flex-wrap:wrap;gap:2px 16px;margin-top:4px}
+.annul-liens a{color:#9b2c3a;font-weight:600;display:inline-block;min-height:24px;line-height:24px}
