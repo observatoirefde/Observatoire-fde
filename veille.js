@@ -446,6 +446,12 @@ function syncAll(force){
   })().finally(()=>{ FETCHED_AT = Date.now(); LOADING = null; refresh(); });
   return LOADING;
 }
+// Onglet déjà ouvert, retrouvé plus tard (fréquent sur téléphone) : le fil est relu s'il date de plus de 10 minutes
+function auRetour(){
+  if(document.hidden || !REG || LOADING || !FETCHED_AT || Date.now()-FETCHED_AT <= CACHE_TTL) return;
+  if($('v-veille').hidden && $('v-veille-comptes').hidden) return;      // autre page : relecture à l'ouverture de la rubrique
+  syncAll(true);
+}
 async function syncOne(pid){
   if(MODE==='historique') return;
   const list = ACCS.filter(a=>a.pid===pid && !ST[a.key].at && ST[a.key].state!=='en cours');
@@ -756,6 +762,8 @@ function refresh(){
 window.VEILLE = {
   init(obs){
     OBS = obs;
+    document.addEventListener('visibilitychange', auRetour);
+    ['pageshow','focus'].forEach(e=>window.addEventListener(e, auRetour));
     READY = (async()=>{
       const get = async u => { const r = await fetch(u); if(!r.ok) throw new Error(u+' introuvable'); return r.json(); };
       const [reg, th] = await Promise.all([get('./data/veille/comptes.json'), get('./data/veille/themes.json')]);
