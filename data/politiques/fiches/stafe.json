@@ -5,7 +5,7 @@
  "thematique": "citoyennete-representation",
  "nature": "Subvention aux associations",
  "resume": "Subventions du ministère à des projets d'associations locales utiles aux Français de l'étranger, créées après la fin de la réserve parlementaire.",
- "verifie_le": "2026-12-23",
+ "verifie_le": "2026-12-31",
  "institutions": [
   "MEAE",
   "Consulats et conseils consulaires"
@@ -81,11 +81,17 @@
    {
     "date": "2026-12-18",
     "type": "decision",
-    "texte": "Le texte définitif du budget 2027 conserve ces 160 000 €. Il n'est pas encore promulgué.",
+    "texte": "Le texte définitif du budget 2027 reprend l'amendement du Gouvernement qui conserve ces 160 000 €.",
     "source": [
      "an:plf-2027-amendement-1939",
      "an:plf-2027-texte-definitif"
     ]
+   },
+   {
+    "date": "2026-12-31",
+    "type": "decision",
+    "texte": "La loi de finances pour 2027 est publiée. Elle fixe le total du programme 151, sans détailler la dotation du STAFE.",
+    "source": "JORFTEXT000055398620"
    }
   ],
   "gouvernance": [
@@ -171,6 +177,13 @@
      "source": [
       "senat:/rap/l25-139-31/l25-139-31.html",
       "senat:/rap/l26-156-31/l26-156-31.html"
+     ]
+    },
+    {
+     "texte": "Le Gouvernement a rétabli 160 000 € par amendement, ce qui correspond à 1,6 M€ selon le calcul de l'Observatoire. La loi promulguée ne détaille pas cette dotation. Montants disponibles et dépensés en 2027 : donnée non disponible.",
+     "source": [
+      "an:plf-2027-amendement-1939",
+      "JORFTEXT000055398620"
      ]
     },
     {
@@ -353,6 +366,7 @@
   ]
  },
  "a_verifier": [
+  "Dotation notifiée pour 2027, non précisée par la loi de finances.",
   "Positions des associations bénéficiaires : aucune publication directe relevée à ce jour."
  ]
 }

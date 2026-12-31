@@ -5,7 +5,7 @@
  "thematique": "protection-sociale",
  "nature": "Subvention aux associations",
  "resume": "Associations locales qui aident les Français en difficulté dans leur pays de résidence, avec une subvention annuelle du ministère.",
- "verifie_le": "2026-12-23",
+ "verifie_le": "2026-12-31",
  "institutions": [
   "MEAE",
   "Consulats et conseils consulaires",
@@ -170,6 +170,13 @@
       "afe:fae rapport gouvernement 2026",
       "afe:resolutions afe 44"
      ]
+    },
+    {
+     "texte": "Pour 2027, le projet de loi prévoyait 1,4 M€. La loi promulguée fixe seulement le total du programme 151 : le montant voté pour les OLES n'est pas disponible.",
+     "source": [
+      "senat:/rap/l26-156-31/l26-156-31.html",
+      "JORFTEXT000055398620"
+     ]
     }
    ],
    "series": [
@@ -256,6 +263,7 @@
   ]
  },
  "a_verifier": [
+  "Dotation pour 2027, non précisée par la loi de finances.",
   "Texte de référence du plafond d'un tiers des ressources.",
   "Positions des associations bénéficiaires : aucune publication directe relevée à ce jour."
  ]

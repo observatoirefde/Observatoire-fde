@@ -5,7 +5,7 @@
  "thematique": "enseignement-jeunesse",
  "nature": "Aide financière sans condition de ressources",
  "resume": "Aide versée aux familles françaises pour rémunérer l'accompagnant d'un élève handicapé dans un établissement homologué à l'étranger.",
- "verifie_le": "2026-12-23",
+ "verifie_le": "2026-12-31",
  "institutions": [
   "AEFE",
   "MEAE",
@@ -92,6 +92,12 @@
      "an:plf-2027-amendement-1939",
      "an:plf-2027-texte-definitif"
     ]
+   },
+   {
+    "date": "2026-12-31",
+    "type": "decision",
+    "texte": "La loi de finances pour 2027 ouvre 162,2 M€ au programme 151, sans fixer de montant pour cette aide.",
+    "source": "JORFTEXT000055398620"
    }
   ],
   "gouvernance": [
@@ -177,6 +183,13 @@
     {
      "texte": "En 2025, 2,41 M€ étaient disponibles après une mise en réserve et des redéploiements.",
      "source": "afe:fae rapport gouvernement 2026"
+    },
+    {
+     "texte": "Pour 2027, le projet de loi prévoyait 2,5 M€. La loi promulguée fixe seulement le total du programme 151. Montants votés, disponibles et dépensés pour cette aide : donnée non disponible.",
+     "source": [
+      "senat:/rap/l26-156-31/l26-156-31.html",
+      "JORFTEXT000055398620"
+     ]
     }
    ],
    "series": [
@@ -334,6 +347,7 @@
   ]
  },
  "a_verifier": [
+  "Montant prévu pour cette aide en 2027, non précisé par la loi de finances.",
   "Voies de recours contre un refus.",
   "Positions directes des associations de familles d'élèves handicapés."
  ]

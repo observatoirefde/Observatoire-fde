@@ -1,6 +1,6 @@
 {
  "note": "Produit par collecteur/politiques.mjs (workflow « Veille institutionnelle »). Ne pas modifier à la main : les fiches sont dans data/politiques/fiches/.",
- "controle_le": "2026-12-30",
+ "controle_le": "2026-12-31",
  "fiches": {
   "cfe": {
    "etapes": {
@@ -1405,6 +1405,22 @@
    "type": "ARRETE",
    "date": "2026-12-29",
    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364872"
+  },
+  "JORFTEXT000055398620": {
+   "famille": "jo",
+   "titre": "LOI n° 2026-1330 du 30 décembre 2026 de finances pour 2027 (1)",
+   "institution": "Journal officiel",
+   "type": "LOI",
+   "date": "2026-12-31",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055398620"
+  },
+  "JORFTEXT000055399939": {
+   "famille": "jo",
+   "titre": "LOI n° 2026-1331 du 30 décembre 2026 de financement de la sécurité sociale pour 2027 (1)",
+   "institution": "Journal officiel",
+   "type": "LOI",
+   "date": "2026-12-31",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055399939"
   },
   "QANR5L17QE10871": {
    "famille": "questions",
@@ -2900,6 +2916,22 @@
    "date": "1958-10-04",
    "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur"
   },
+  "cc:decision-2026-918-dc": {
+   "famille": "bibliotheque",
+   "titre": "Décision n° 2026-918 DC du 30 décembre 2026 : loi de financement de la sécurité sociale pour 2027",
+   "institution": "Conseil constitutionnel",
+   "type": "Décision",
+   "date": "2026-12-30",
+   "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026918DC.htm"
+  },
+  "cc:decision-2026-919-dc": {
+   "famille": "bibliotheque",
+   "titre": "Décision n° 2026-919 DC du 30 décembre 2026 : loi de finances pour 2027",
+   "institution": "Conseil constitutionnel",
+   "type": "Décision",
+   "date": "2026-12-30",
+   "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm"
+  },
   "ccomptes:services-consulaires-2024": {
    "famille": "bibliotheque",
    "titre": "Les services consulaires rendus aux Français à l'étranger",
@@ -2931,6 +2963,22 @@
    "type": "Données ouvertes",
    "date": "2026-12-18",
    "url": "https://www.data.gouv.fr/datasets/indice-des-prix-a-la-consommation-jeu-de-donnees-principal"
+  },
+  "jo:decret-2026-1365": {
+   "famille": "bibliotheque",
+   "titre": "Décret n° 2026-1365 du 30 décembre 2026 de répartition des crédits de la loi de finances pour 2027",
+   "institution": "Journal officiel",
+   "type": "Décret",
+   "date": "2026-12-31",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055402447"
+  },
+  "jo:loi-2026-1330-article-155": {
+   "famille": "bibliotheque",
+   "titre": "Loi n° 2026-1330 de finances pour 2027, article 155 : élection des députés",
+   "institution": "Journal officiel",
+   "type": "Article de loi",
+   "date": "2026-12-31",
+   "url": "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000055399744"
   },
   "meae:aah-aeh": {
    "famille": "bibliotheque",
@@ -3041,7 +3089,7 @@
    "titre": "Projet de loi de finances pour 2027 : dossier législatif",
    "institution": "Sénat",
    "type": "Dossier législatif",
-   "date": "2026-12-18",
+   "date": "2026-12-31",
    "url": "https://www.senat.fr/dossier-legislatif/pjlf2027.html"
   },
   "senat:/leg/tas26-040.html": {

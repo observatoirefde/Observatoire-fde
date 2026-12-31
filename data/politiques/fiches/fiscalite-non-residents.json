@@ -4,7 +4,7 @@
  "thematique": "fiscalite-droits-economiques",
  "nature": "Règles fiscales",
  "resume": "Impôts dus en France par les personnes qui vivent à l'étranger et gardent des revenus ou des biens français. Une direction spécialisée les gère.",
- "verifie_le": "2026-12-23",
+ "verifie_le": "2026-12-31",
  "institutions": [
   "Direction des impôts des non-résidents",
   "Ministères économiques et financiers",
@@ -102,6 +102,12 @@
     "type": "decision",
     "texte": "La loi autorisant l'approbation de l'avenant à la convention fiscale avec l'Inde est publiée.",
     "source": "JORFTEXT000055279248"
+   },
+   {
+    "date": "2026-12-31",
+    "type": "etape",
+    "texte": "La loi de finances pour 2027 est publiée sans l'article du Sénat sur le taux de CSG des revenus immobiliers des non-résidents.",
+    "source": "JORFTEXT000055398620"
    }
   ],
   "gouvernance": [

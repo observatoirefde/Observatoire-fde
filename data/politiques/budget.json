@@ -1,34 +1,36 @@
 {
- "note": "Séries budgétaires et indicateurs, saisis à la main d'après les documents cités. Une valeur absente n'est jamais estimée. Mesures : plf (projet), senat (vote d'une chambre), definitif (texte définitif non promulgué), lfi (loi promulguée), ouverts (après réserve), execute (consommé).",
- "maj": "2026-12-26",
+ "note": "Séries budgétaires et indicateurs, saisis à la main d'après les documents cités. Une valeur absente n'est jamais estimée. Mesures : plf (projet), senat (vote d'une chambre), definitif (texte adopté, avant promulgation), lfi (loi promulguée), ouverts (après réserve), execute (consommé).",
+ "maj": "2026-12-31",
  "actualite": {
-  "titre": "Budget 2027 : adopté par l'article 49, alinéa 3",
+  "titre": "Budget 2027 : loi promulguée le 30 décembre 2026",
   "chantier": "budget-2027",
   "textes": [
    {
-    "texte": "Le Gouvernement a engagé sa responsabilité sur le projet de budget (article 49, alinéa 3, de la Constitution). Dans ce cas, le texte est considéré comme adopté, sauf si une motion de censure est votée.",
+    "texte": "Le budget a été considéré comme adopté le 18 décembre 2026, sans vote sur le texte lui-même : le Gouvernement avait engagé sa responsabilité (article 49, alinéa 3, de la Constitution) et l'Assemblée nationale a rejeté les deux motions de censure.",
     "source": [
      "an:plf-2027-dossier",
      "cc:constitution-1958"
     ]
    },
    {
-    "texte": "L'Assemblée nationale a rejeté les deux motions de censure le 18 décembre 2026. Le budget 2027 est donc considéré comme adopté définitivement, sans vote sur le texte lui-même.",
+    "texte": "Le Conseil constitutionnel a déclaré la loi de finances et la loi de financement de la sécurité sociale partiellement conformes le 30 décembre. Aucun des articles censurés ne porte sur les crédits de l'action extérieure de l'État ou sur l'élection des députés des Français de l'étranger.",
     "source": [
-     "an:plf-2027-dossier"
+     "cc:decision-2026-919-dc",
+     "cc:decision-2026-918-dc"
     ]
    },
    {
-    "texte": "Le texte retenu réduit les programmes 105, 151 et 185 par rapport au projet initial. Le fonds d'urgence de 1 M€ voté par le Sénat n'y figure pas ; les 160 000 € rétablis pour le STAFE sont conservés.",
+    "texte": "Les lois n° 2026-1330 et n° 2026-1331 sont publiées au Journal officiel du 31 décembre 2026. Les crédits des programmes 105, 151 et 185 y sont inférieurs au projet initial. Le fonds d'urgence de 1 M€ voté par le Sénat n'y figure pas.",
     "source": [
-     "an:plf-2027-texte-definitif",
-     "an:plf-2027-amendement-1939"
+     "JORFTEXT000055398620",
+     "JORFTEXT000055399939"
     ]
    },
    {
-    "texte": "Le Premier ministre, des députés et des sénateurs ont saisi le Conseil constitutionnel. Aucune promulgation n'était publiée au Journal officiel du 24 décembre 2026 : ces montants restent provisoires.",
+    "texte": "La loi fixe un total par programme et le décret de répartition désigne le ministre qui en dispose. Aucun des deux ne donne la part de l'AEFE, des bourses, des AESH, des aides sociales ou du STAFE. Les montants disponibles et consommés en 2027 ne sont pas encore connus.",
     "source": [
-     "an:plf-2027-dossier"
+     "JORFTEXT000055398620",
+     "jo:decret-2026-1365"
     ]
    }
   ]
@@ -277,7 +279,7 @@
     },
     {
      "k": "definitif",
-     "nom": "Texte définitif, non promulgué"
+     "nom": "Texte définitif, avant promulgation"
     },
     {
      "k": "lfi",
@@ -366,7 +368,15 @@
      "v": 162.24462,
      "ae": 162.03362,
      "source": "an:plf-2027-texte-definitif",
-     "note": "texte considéré comme adopté le 18 décembre 2026, en attente de promulgation"
+     "note": "texte considéré comme adopté le 18 décembre 2026, montant repris par la loi promulguée"
+    },
+    {
+     "x": "2027",
+     "m": "lfi",
+     "v": 162.24462,
+     "ae": 162.03362,
+     "source": "JORFTEXT000055398620",
+     "note": "état B de la loi n° 2026-1330"
     }
    ],
    "ruptures": [
@@ -377,8 +387,8 @@
     }
    ],
    "absences": [
-    "Loi de finances promulguée pour 2027 : donnée non disponible au 23 décembre 2026.",
-    "Crédits consommés en 2024 sur ce périmètre et en 2026 : donnée non disponible."
+    "Crédits consommés en 2024 sur ce périmètre et en 2026 : donnée non disponible.",
+    "Crédits disponibles et consommés en 2027 : donnée non disponible au 31 décembre 2026."
    ]
   },
   {
@@ -698,7 +708,7 @@
     },
     {
      "k": "definitif",
-     "nom": "Texte définitif, non promulgué"
+     "nom": "Texte définitif, avant promulgation"
     },
     {
      "k": "lfi",
@@ -895,7 +905,15 @@
      "m": "definitif",
      "v": 586.126,
      "source": "an:plf-2027-texte-definitif",
-     "note": "en attente de promulgation"
+     "note": "montant repris par la loi promulguée"
+    },
+    {
+     "x": "2027",
+     "m": "lfi",
+     "v": 586.126,
+     "ae": 586.126,
+     "source": "JORFTEXT000055398620",
+     "note": "état B de la loi n° 2026-1330, hors personnel"
     }
    ],
    "ruptures": [
@@ -1086,8 +1104,11 @@
     },
     {
      "x": "2027",
-     "texte": "Le texte définitif réduit de 20 M€ le programme 185 sans préciser la part de l'AEFE. Le montant de la subvention pour 2027 n'est pas encore connu.",
-     "source": "an:plf-2027-amendement-1939"
+     "texte": "La loi de finances retire 20 M€ au programme 185 par rapport au projet, sans préciser la part de l'AEFE. Le montant de la subvention pour 2027 n'est pas connu.",
+     "source": [
+      "an:plf-2027-amendement-1939",
+      "JORFTEXT000055398620"
+     ]
     }
    ],
    "absences": [
@@ -1218,7 +1239,7 @@
    ],
    "absences": [
     "Dotation des bourses seules de 2019 à 2024 : donnée non reprise ici, car les rapports consultés donnent des périmètres différents.",
-    "Loi de finances promulguée pour 2027 : donnée non disponible au 23 décembre 2026."
+    "Montant voté pour 2027 : donnée non disponible. La loi de finances fixe le total du programme 151, sans montant pour les bourses."
    ]
   },
   {
@@ -1866,13 +1887,13 @@
      "m": "plf",
      "v": 1.44,
      "source": "senat:/rap/l26-156-31/l26-156-31.html",
-     "note": "160 000 € rétablis ensuite dans le texte définitif, non promulgué"
+     "note": "l'amendement n° 1939 du Gouvernement rétablit ensuite 160 000 € ; la loi promulguée ne détaille pas cette dotation"
     }
    ],
    "ruptures": [],
    "absences": [
     "Dotation de 2020 et 2021 : donnée non relevée dans les rapports consultés.",
-    "Loi de finances promulguée pour 2027 : donnée non disponible au 23 décembre 2026."
+    "Montant voté pour 2027 : donnée non disponible. La loi de finances fixe le total du programme 151, sans montant pour le STAFE."
    ]
   },
   {
@@ -2347,7 +2368,7 @@
    "ruptures": [],
    "absences": [
     "Dotation de 2023 : donnée non relevée dans les documents consultés.",
-    "Loi de finances promulguée pour 2027 : donnée non disponible au 23 décembre 2026."
+    "Montant voté pour 2027 : donnée non disponible. La loi de finances fixe le total du programme 151, sans montant pour l'aide aux AESH."
    ]
   },
   {
@@ -2461,7 +2482,7 @@
    "ruptures": [],
    "absences": [
     "Années 2011, 2015, 2016, 2018 à 2022 et 2025 : montant non donné, ou donné sous une autre forme, dans les rapports consultés.",
-    "Part des élections dans le texte définitif pour 2027 : donnée non disponible."
+    "Part des élections dans la loi de finances pour 2027 : donnée non disponible."
    ],
    "fiches": [
     "representation-institutionnelle",
@@ -3618,19 +3639,19 @@
  "inflation": {
   "titre": "Inflation hors tabac",
   "prix": 2027,
-  "definition": "Jusqu'en 2025 : indice annuel des prix à la consommation hors tabac de l'Insee, France, ensemble des ménages. Pour 2026 et 2027 : prévisions de l'annexe du budget de la sécurité sociale pour 2027.",
+  "definition": "Jusqu'en 2025 : indice annuel des prix à la consommation hors tabac de l'Insee, France, ensemble des ménages. Pour 2026 et 2027 : prévisions annexées à la loi de financement de la sécurité sociale pour 2027.",
   "points": [
    {
     "annee": 2026,
     "taux": 2.2,
     "etat": "prévision",
-    "source": "an:plfss-2027-texte-definitif"
+    "source": "JORFTEXT000055399939"
    },
    {
     "annee": 2027,
     "taux": 2.3,
     "etat": "prévision",
-    "source": "an:plfss-2027-texte-definitif"
+    "source": "JORFTEXT000055399939"
    }
   ],
   "indices": [

@@ -5,7 +5,7 @@
  "thematique": "protection-sociale",
  "nature": "Organisme de sécurité sociale",
  "resume": "Caisse de sécurité sociale à adhésion volontaire pour les Français qui vivent hors de France. Elle est en déficit d'exploitation depuis 2018.",
- "verifie_le": "2026-12-23",
+ "verifie_le": "2026-12-31",
  "institutions": [
   "Caisse des Français de l'étranger",
   "Ministères chargés de la sécurité sociale et du budget",
@@ -115,6 +115,15 @@
     "source": [
      "an:plf-2027-texte-definitif",
      "an:plfss-2027-texte-definitif"
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "type": "etape",
+    "texte": "Les lois de finances et de financement de la sécurité sociale pour 2027 sont publiées. Aucune ne mentionne la caisse.",
+    "source": [
+     "JORFTEXT000055398620",
+     "JORFTEXT000055399939"
     ]
    }
   ],
@@ -227,6 +236,10 @@
     {
      "texte": "La caisse a clos cinq exercices sur neuf en résultat net positif entre 2016 et 2024. Son résultat d'exploitation est négatif chaque année depuis 2018.",
      "source": "igas:cfe-modele-economique-2026"
+    },
+    {
+     "texte": "Participation de l'État à la catégorie aidée en 2027 : donnée non disponible. La loi de finances fixe le total du programme 151, sans ce détail.",
+     "source": "JORFTEXT000055398620"
     }
    ],
    "series": [
@@ -449,7 +462,7 @@
   "reformes": {
    "textes": [
     {
-     "texte": "Aucune réforme n'était adoptée au 23 décembre 2026. Les ministères de tutelle étudient des scénarios, sans calendrier publié.",
+     "texte": "Aucune réforme n'était adoptée au 31 décembre 2026. Les ministères de tutelle étudient des scénarios, sans calendrier publié.",
      "source": [
       "QANR5L17QOSD666",
       "meae:senat-vote-cfe-aefe-2026-05-21"

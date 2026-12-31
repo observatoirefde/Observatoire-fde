@@ -43,11 +43,11 @@
     "Assemblée des Français de l'étranger"
    ],
    "derniere_evolution": {
-    "date": "2026-12-18",
-    "texte": "Les budgets définitifs de l'État et de la sécurité sociale pour 2027 ne prévoient aucun nouveau financement de la CFE.",
+    "date": "2026-12-31",
+    "texte": "Les lois de finances et de financement de la sécurité sociale pour 2027 sont publiées. Aucune ne mentionne la CFE.",
     "source": [
-     "an:plf-2027-texte-definitif",
-     "an:plfss-2027-texte-definitif"
+     "JORFTEXT000055398620",
+     "JORFTEXT000055399939"
     ]
    },
    "chronologie": [
@@ -98,6 +98,15 @@
       "an:plf-2027-texte-definitif",
       "an:plfss-2027-texte-definitif"
      ]
+    },
+    {
+     "date": "2026-12-31",
+     "type": "etape",
+     "texte": "Les lois de finances et de financement de la sécurité sociale pour 2027 sont publiées. Aucune ne mentionne la CFE.",
+     "source": [
+      "JORFTEXT000055398620",
+      "JORFTEXT000055399939"
+     ]
     }
    ],
    "decisions": [],
@@ -147,6 +156,10 @@
     ],
     "questions": [
      "QANR5L17QOSD666"
+    ],
+    "jo": [
+     "JORFTEXT000055398620",
+     "JORFTEXT000055399939"
     ]
    },
    "recherche": {
@@ -159,7 +172,7 @@
     ],
     "ecartes": []
    },
-   "verifie_le": "2026-12-23"
+   "verifie_le": "2026-12-31"
   },
   {
    "id": "assises-protection-sociale",
@@ -298,12 +311,9 @@
     "AFE"
    ],
    "derniere_evolution": {
-    "date": "2026-12-18",
-    "texte": "Le texte définitif du budget 2027 réduit le programme qui finance les aides sociales ; leur montant définitif n'est pas précisé.",
-    "source": [
-     "an:plf-2027-amendement-1939",
-     "an:plf-2027-texte-definitif"
-    ]
+    "date": "2026-12-31",
+    "texte": "La loi de finances pour 2027 ouvre 162,2 M€ au programme 151, qui finance les aides sociales. Elle ne fixe pas leur montant.",
+    "source": "JORFTEXT000055398620"
    },
    "chronologie": [
     {
@@ -332,6 +342,12 @@
       "an:plf-2027-amendement-1939",
       "an:plf-2027-texte-definitif"
      ]
+    },
+    {
+     "date": "2026-12-31",
+     "type": "etape",
+     "texte": "La loi de finances pour 2027 ouvre 162,2 M€ au programme 151, qui finance les aides sociales. Elle ne fixe pas leur montant.",
+     "source": "JORFTEXT000055398620"
     }
    ],
    "decisions": [
@@ -367,6 +383,9 @@
     ],
     "questions": [
      "QANR5L17QE15410"
+    ],
+    "jo": [
+     "JORFTEXT000055398620"
     ]
    },
    "recherche": {
@@ -378,8 +397,8 @@
     "exclure": [],
     "ecartes": []
    },
-   "verifie_le": "2026-12-23",
-   "a_verifier": "montant définitif des aides sociales pour 2027."
+   "verifie_le": "2026-12-31",
+   "a_verifier": "montant des aides sociales pour 2027, non précisé par la loi de finances."
   },
   {
    "id": "oles",
@@ -610,12 +629,9 @@
     "AFE"
    ],
    "derniere_evolution": {
-    "date": "2026-12-18",
-    "texte": "Le texte définitif du budget 2027 réduit de 20 M€ le programme qui finance l'AEFE ; la part de l'agence n'est pas précisée.",
-    "source": [
-     "an:plf-2027-amendement-1939",
-     "an:plf-2027-texte-definitif"
-    ]
+    "date": "2026-12-31",
+    "texte": "La loi de finances pour 2027 ouvre 586,1 M€ au programme 185, qui finance l'AEFE. Elle ne fixe pas la subvention de l'agence.",
+    "source": "JORFTEXT000055398620"
    },
    "chronologie": [
     {
@@ -683,6 +699,12 @@
       "an:plf-2027-amendement-1939",
       "an:plf-2027-texte-definitif"
      ]
+    },
+    {
+     "date": "2026-12-31",
+     "type": "etape",
+     "texte": "La loi de finances pour 2027 ouvre 586,1 M€ au programme 185, qui finance l'AEFE. Elle ne fixe pas la subvention de l'agence.",
+     "source": "JORFTEXT000055398620"
     }
    ],
    "decisions": [
@@ -747,7 +769,8 @@
     ],
     "jo": [
      "JORFTEXT000055273513",
-     "JORFTEXT000055088972"
+     "JORFTEXT000055088972",
+     "JORFTEXT000055398620"
     ],
     "dossiers": [
      "SN-2026-174",
@@ -782,8 +805,8 @@
     ],
     "ecartes": []
    },
-   "verifie_le": "2026-12-23",
-   "a_verifier": "subvention définitive de l'AEFE pour 2027."
+   "verifie_le": "2026-12-31",
+   "a_verifier": "subvention de l'AEFE pour 2027, non précisée par la loi de finances."
   },
   {
    "id": "bourses-scolaires",
@@ -816,12 +839,9 @@
     "AFE"
    ],
    "derniere_evolution": {
-    "date": "2026-12-18",
-    "texte": "Le texte définitif du budget 2027 réduit le programme qui finance les bourses ; leur montant définitif n'est pas précisé.",
-    "source": [
-     "an:plf-2027-amendement-1939",
-     "an:plf-2027-texte-definitif"
-    ]
+    "date": "2026-12-31",
+    "texte": "La loi de finances pour 2027 ouvre 162,2 M€ au programme 151, qui finance les bourses. Elle ne fixe pas leur montant.",
+    "source": "JORFTEXT000055398620"
    },
    "chronologie": [
     {
@@ -865,6 +885,12 @@
       "an:plf-2027-amendement-1939",
       "an:plf-2027-texte-definitif"
      ]
+    },
+    {
+     "date": "2026-12-31",
+     "type": "etape",
+     "texte": "La loi de finances pour 2027 ouvre 162,2 M€ au programme 151, qui finance les bourses. Elle ne fixe pas leur montant.",
+     "source": "JORFTEXT000055398620"
     }
    ],
    "decisions": [
@@ -914,6 +940,9 @@
      "SN-1346401",
      "SN-1346352",
      "AMANR5L17PO838901B3609P0D1N001390"
+    ],
+    "jo": [
+     "JORFTEXT000055398620"
     ]
    },
    "recherche": {
@@ -926,8 +955,8 @@
     ],
     "ecartes": []
    },
-   "verifie_le": "2026-12-23",
-   "a_verifier": "montant définitif des bourses scolaires pour 2027."
+   "verifie_le": "2026-12-31",
+   "a_verifier": "montant des bourses scolaires pour 2027, non précisé par la loi de finances."
   },
   {
    "id": "aesh",
@@ -961,12 +990,9 @@
     "AFE"
    ],
    "derniere_evolution": {
-    "date": "2026-12-18",
-    "texte": "Le texte définitif du budget 2027 réduit le programme qui finance l'aide aux AESH ; le montant de cette aide n'est pas précisé.",
-    "source": [
-     "an:plf-2027-amendement-1939",
-     "an:plf-2027-texte-definitif"
-    ]
+    "date": "2026-12-31",
+    "texte": "La loi de finances pour 2027 ouvre 162,2 M€ au programme 151, qui finance l'aide aux AESH. Elle ne fixe pas le montant de cette aide.",
+    "source": "JORFTEXT000055398620"
    },
    "chronologie": [
     {
@@ -1010,6 +1036,12 @@
       "an:plf-2027-amendement-1939",
       "an:plf-2027-texte-definitif"
      ]
+    },
+    {
+     "date": "2026-12-31",
+     "type": "etape",
+     "texte": "La loi de finances pour 2027 ouvre 162,2 M€ au programme 151, qui finance l'aide aux AESH. Elle ne fixe pas le montant de cette aide.",
+     "source": "JORFTEXT000055398620"
     }
    ],
    "decisions": [
@@ -1048,6 +1080,9 @@
      "SN-1347572",
      "SN-1346404",
      "AMANR5L17PO59048B3210P2D1N002459"
+    ],
+    "jo": [
+     "JORFTEXT000055398620"
     ]
    },
    "recherche": {
@@ -1058,8 +1093,8 @@
     "exclure": [],
     "ecartes": []
    },
-   "verifie_le": "2026-12-23",
-   "a_verifier": "montant définitif de l'aide aux AESH pour 2027."
+   "verifie_le": "2026-12-31",
+   "a_verifier": "montant de l'aide aux AESH pour 2027, non précisé par la loi de finances."
   },
   {
    "id": "cap-2030",
@@ -1240,11 +1275,14 @@
    "nature": "Propositions",
    "statut": "Adopté",
    "statut_justification": {
-    "date": "2026-12-18",
-    "texte": "La fin du vote par correspondance aux législatives figure dans le texte définitif du budget 2027, soumis au Conseil constitutionnel et non promulgué. Aucune réforme d'ensemble n'a été trouvée pour le vote par internet.",
-    "source": "an:plf-2027-texte-definitif"
+    "date": "2026-12-31",
+    "texte": "La loi n° 2026-1330 est publiée. La fin du vote par correspondance sous pli fermé est inscrite dans le code électoral ; la mise en ligne des circulaires attend un décret en Conseil d'État. Aucune réforme d'ensemble n'a été trouvée pour le vote par internet.",
+    "source": [
+     "jo:loi-2026-1330-article-155",
+     "JORFTEXT000055398620"
+    ]
    },
-   "resume": "Le texte définitif du budget 2027, non promulgué, supprime le vote par correspondance et l'envoi postal de la propagande aux élections législatives. Les circulaires seraient publiées en ligne et consultables dans les consulats.",
+   "resume": "Aux élections législatives, la loi de finances pour 2027 supprime le vote par correspondance sous pli fermé et maintient le vote par internet. Les circulaires passent en ligne, avec une version imprimée sur demande dans les ambassades et les consulats.",
    "contexte": "Une nouvelle solution de vote par internet, homologuée en avril 2026, a servi aux élections consulaires de mai 2026. Des difficultés de réception des SMS ont été signalées au Sénat.",
    "contexte_sources": [
     "senat:/rap/l26-156-31/l26-156-31.html",
@@ -1265,9 +1303,12 @@
     "AFE"
    ],
    "derniere_evolution": {
-    "date": "2026-12-18",
-    "texte": "Le texte définitif du budget 2027 supprime le vote par correspondance et l'envoi postal de la propagande pour l'élection des députés des Français de l'étranger.",
-    "source": "an:plf-2027-texte-definitif"
+    "date": "2026-12-31",
+    "texte": "L'article 155 de la loi de finances pour 2027 supprime le vote par correspondance sous pli fermé pour l'élection des députés des Français de l'étranger. Le vote par internet est maintenu.",
+    "source": [
+     "jo:loi-2026-1330-article-155",
+     "JORFTEXT000055398620"
+    ]
    },
    "chronologie": [
     {
@@ -1320,9 +1361,24 @@
     },
     {
      "date": "2026-12-18",
-     "type": "decision",
+     "type": "etape",
      "texte": "Le texte définitif du budget 2027 supprime le vote par correspondance et l'envoi postal de la propagande pour l'élection des députés des Français de l'étranger.",
      "source": "an:plf-2027-texte-definitif"
+    },
+    {
+     "date": "2026-12-30",
+     "type": "etape",
+     "texte": "Le Conseil constitutionnel juge que l'article 155 a sa place dans une loi de finances. Il ne se prononce pas sur sa conformité aux autres exigences constitutionnelles.",
+     "source": "cc:decision-2026-919-dc"
+    },
+    {
+     "date": "2026-12-31",
+     "type": "decision",
+     "texte": "L'article 155 de la loi de finances pour 2027 supprime le vote par correspondance sous pli fermé pour l'élection des députés des Français de l'étranger. Le vote par internet est maintenu. L'article prévoit aussi la mise en ligne des circulaires des candidats.",
+     "source": [
+      "jo:loi-2026-1330-article-155",
+      "JORFTEXT000055398620"
+     ]
     }
    ],
    "decisions": [
@@ -1332,23 +1388,25 @@
      "source": "senat:/rap/l26-156-31/l26-156-31.html"
     },
     {
-     "date": "2026-12-18",
-     "texte": "Suppression du vote par correspondance aux élections législatives, avant décision du Conseil constitutionnel.",
-     "source": "an:plf-2027-texte-definitif"
+     "date": "2026-12-31",
+     "texte": "Article L. 330-13 du code électoral : suppression du vote par correspondance sous pli fermé aux élections législatives.",
+     "source": "jo:loi-2026-1330-article-155"
+    },
+    {
+     "date": "2026-12-31",
+     "texte": "Article L. 330-6 du code électoral : circulaires des candidats mises à disposition en ligne, et imprimées pour les électeurs qui le demandent dans les locaux des ambassades et des postes consulaires.",
+     "source": "jo:loi-2026-1330-article-155"
     }
    ],
    "en_attente": [
     {
-     "type": "etape",
-     "texte": "Décision du Conseil constitutionnel et promulgation, puis décret sur la mise en ligne des circulaires.",
-     "source": [
-      "senat:/dossier-legislatif/pjlf2027.html",
-      "an:plf-2027-texte-definitif"
-     ]
+     "type": "mise_en_oeuvre",
+     "texte": "Décret en Conseil d'État fixant les conditions de mise à disposition des circulaires en ligne. Aucune date n'est annoncée.",
+     "source": "jo:loi-2026-1330-article-155"
     },
     {
      "type": "proposition",
-     "texte": "Trois propositions de loi renvoyées en commission.",
+     "texte": "Trois propositions de loi renvoyées en commission. L'article 155 reprend l'objet de celle déposée au Sénat le 6 février 2025.",
      "source": [
       "SN-2024-316",
       "DLR5L17N53274",
@@ -1364,6 +1422,8 @@
    "echeances": [],
    "liens": {
     "bibliotheque": [
+     "jo:loi-2026-1330-article-155",
+     "cc:decision-2026-919-dc",
      "senat:/rap/l26-156-31/l26-156-31.html",
      "meae:senat-vote-cfe-aefe-2026-05-21",
      "afe:fae rapport gouvernement 2026",
@@ -1382,6 +1442,9 @@
      "QANR5L17QE19740",
      "QANR5L17QE15995",
      "QANR5L17QE15357"
+    ],
+    "jo": [
+     "JORFTEXT000055398620"
     ]
    },
    "recherche": {
@@ -1396,8 +1459,8 @@
      "^loi n.* de finances pour 2027"
     ]
    },
-   "verifie_le": "2026-12-23",
-   "a_verifier": "résultat du test du vote par internet prévu en novembre 2026."
+   "verifie_le": "2026-12-31",
+   "a_verifier": "décret sur la mise en ligne des circulaires ; résultat du test du vote par internet prévu en novembre 2026."
   },
   {
    "id": "elections-2027",
@@ -1406,9 +1469,12 @@
    "nature": "Organisation des scrutins",
    "statut": "En cours de mise en œuvre",
    "statut_justification": {
-    "date": "2026-11-19",
-    "texte": "Le projet initial de budget 2027 prévoyait 17,7 M€ pour les scrutins à l'étranger, dont 7,31 M€ pour la présidentielle. La répartition définitive n'est pas précisée.",
-    "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    "date": "2026-12-31",
+    "texte": "La loi de finances pour 2027 est publiée. Le projet initial prévoyait 17,7 M€ pour les scrutins à l'étranger, dont 7,31 M€ pour la présidentielle ; la loi ne précise pas ces montants.",
+    "source": [
+     "JORFTEXT000055398620",
+     "senat:/rap/l26-156-31/l26-156-31.html"
+    ]
    },
    "resume": "Près de 1,8 million d'électeurs seront appelés à voter pour la présidentielle les 18 avril et 2 mai 2027. Le projet initial de budget prévoyait une provision pour d'éventuelles législatives anticipées.",
    "contexte": "Dans le projet initial, l'organisation des élections était le seul facteur de hausse du programme 151. Le décret du 7 septembre 2026 porte sur les listes électorales consulaires.",
@@ -1430,12 +1496,9 @@
     "Postes diplomatiques et consulaires"
    ],
    "derniere_evolution": {
-    "date": "2026-12-18",
-    "texte": "Le texte définitif du budget 2027 met fin au vote par correspondance pour les législatives ; la présidentielle n'est pas concernée.",
-    "source": [
-     "an:plf-2027-texte-definitif",
-     "senat:/rap/l26-156-31/l26-156-31.html"
-    ]
+    "date": "2026-12-31",
+    "texte": "La loi de finances pour 2027 met fin au vote par correspondance sous pli fermé pour les législatives et y maintient le vote par internet. Cet article ne modifie pas les règles de la présidentielle.",
+    "source": "jo:loi-2026-1330-article-155"
    },
    "chronologie": [
     {
@@ -1458,12 +1521,18 @@
     },
     {
      "date": "2026-12-18",
-     "type": "decision",
+     "type": "etape",
      "texte": "Le texte définitif du budget 2027 met fin au vote par correspondance pour les législatives ; la présidentielle n'est pas concernée.",
      "source": [
       "an:plf-2027-texte-definitif",
       "senat:/rap/l26-156-31/l26-156-31.html"
      ]
+    },
+    {
+     "date": "2026-12-31",
+     "type": "decision",
+     "texte": "La loi de finances pour 2027 met fin au vote par correspondance sous pli fermé pour les législatives et y maintient le vote par internet.",
+     "source": "jo:loi-2026-1330-article-155"
     }
    ],
    "decisions": [
@@ -1471,9 +1540,20 @@
      "date": "2026-09-08",
      "texte": "Décret n° 2026-845 du 7 septembre 2026 modifiant les règles des listes électorales consulaires.",
      "source": "JORFTEXT000054804222"
+    },
+    {
+     "date": "2026-12-31",
+     "texte": "Loi n° 2026-1330, article 155 : fin du vote par correspondance sous pli fermé aux législatives et circulaires des candidats en ligne.",
+     "source": "jo:loi-2026-1330-article-155"
     }
    ],
-   "en_attente": [],
+   "en_attente": [
+    {
+     "type": "mise_en_oeuvre",
+     "texte": "Décret en Conseil d'État sur la mise en ligne des circulaires pour l'élection des députés.",
+     "source": "jo:loi-2026-1330-article-155"
+    }
+   ],
    "echeances": [
     {
      "date": "2027-04-18",
@@ -1488,12 +1568,14 @@
    ],
    "liens": {
     "bibliotheque": [
+     "jo:loi-2026-1330-article-155",
      "senat:/rap/l26-156-31/l26-156-31.html",
      "senat:/rap/a26-158-2/a26-158-2.html",
      "an:plf-2027-texte-definitif"
     ],
     "jo": [
-     "JORFTEXT000054804222"
+     "JORFTEXT000054804222",
+     "JORFTEXT000055398620"
     ],
     "questions": [
      "QANR5L17QE19740"
@@ -1508,8 +1590,8 @@
     "exclure": [],
     "ecartes": []
    },
-   "verifie_le": "2026-12-23",
-   "a_verifier": "part des élections dans les crédits définitifs du programme 151."
+   "verifie_le": "2026-12-31",
+   "a_verifier": "part des élections dans les crédits votés du programme 151."
   },
   {
    "id": "representation-institutionnelle",
@@ -2284,12 +2366,9 @@
     "France Horizon"
    ],
    "derniere_evolution": {
-    "date": "2026-12-18",
-    "texte": "Le texte définitif du budget de la sécurité sociale supprime l'article du Sénat sur la reprise en charge des soins après un retour en France.",
-    "source": [
-     "an:plfss-2027-amendement-567",
-     "an:plfss-2027-texte-definitif"
-    ]
+    "date": "2026-12-31",
+    "texte": "La loi de financement de la sécurité sociale pour 2027 est publiée sans l'article du Sénat sur la reprise en charge des soins après un retour en France.",
+    "source": "JORFTEXT000055399939"
    },
    "chronologie": [
     {
@@ -2321,6 +2400,12 @@
       "an:plfss-2027-amendement-567",
       "an:plfss-2027-texte-definitif"
      ]
+    },
+    {
+     "date": "2026-12-31",
+     "type": "etape",
+     "texte": "La loi de financement de la sécurité sociale pour 2027 est publiée sans l'article du Sénat sur la reprise en charge des soins après un retour en France.",
+     "source": "JORFTEXT000055399939"
     }
    ],
    "decisions": [],
@@ -2351,6 +2436,9 @@
     ],
     "amendements": [
      "SN-1334461"
+    ],
+    "jo": [
+     "JORFTEXT000055399939"
     ]
    },
    "recherche": {
@@ -2362,7 +2450,7 @@
     "exclure": [],
     "ecartes": []
    },
-   "verifie_le": "2026-12-23"
+   "verifie_le": "2026-12-31"
   },
   {
    "id": "entrepreneurs-francais-etranger",
@@ -2474,11 +2562,11 @@
     "AFE"
    ],
    "derniere_evolution": {
-    "date": "2026-12-18",
-    "texte": "Le texte définitif du budget 2027 conserve 400 000 € pour l'accompagnement des victimes de violences, dont 200 000 € pour les enfants.",
+    "date": "2026-12-31",
+    "texte": "La loi de finances pour 2027 est publiée. Le Gouvernement avait inscrit 400 000 € au programme 151 pour les victimes de violences ; la loi fixe le total du programme, sans ce détail.",
     "source": [
-     "an:plf-2027-amendement-1939",
-     "an:plf-2027-texte-definitif"
+     "JORFTEXT000055398620",
+     "an:plf-2027-amendement-1939"
     ]
    },
    "chronologie": [
@@ -2536,6 +2624,15 @@
       "an:plf-2027-amendement-1939",
       "an:plf-2027-texte-definitif"
      ]
+    },
+    {
+     "date": "2026-12-31",
+     "type": "etape",
+     "texte": "La loi de finances pour 2027 est publiée. Le Gouvernement avait inscrit 400 000 € au programme 151 pour les victimes de violences ; la loi fixe le total du programme, sans ce détail.",
+     "source": [
+      "JORFTEXT000055398620",
+      "an:plf-2027-amendement-1939"
+     ]
     }
    ],
    "decisions": [
@@ -2582,6 +2679,9 @@
      "AMANR5L17PO838901BTC3190P0D1N001170",
      "AMANR5L17PO884839B3106P0D1N000332",
      "SN-1334850"
+    ],
+    "jo": [
+     "JORFTEXT000055398620"
     ]
    },
    "recherche": {
@@ -2592,24 +2692,26 @@
     "exclure": [],
     "ecartes": []
    },
-   "verifie_le": "2026-12-23",
-   "a_verifier": "promulgation du budget 2027 et mise en place des deux dispositifs."
+   "verifie_le": "2026-12-31",
+   "a_verifier": "mise en place des deux dispositifs."
   },
   {
    "id": "budget-2027",
    "titre": "Budget 2027 des Français de l'étranger",
    "thematique": "Finances publiques",
-   "nature": "Projet de loi",
+   "nature": "Loi promulguée",
    "statut": "Adopté",
    "statut_justification": {
-    "date": "2026-12-18",
-    "texte": "Le texte est considéré comme adopté définitivement en application de l'article 49, alinéa 3. Le Conseil constitutionnel est saisi ; la promulgation n'est pas confirmée.",
+    "date": "2026-12-31",
+    "texte": "Les lois n° 2026-1330 (finances) et n° 2026-1331 (financement de la sécurité sociale) du 30 décembre 2026 sont publiées au Journal officiel du 31 décembre. Le Conseil constitutionnel les a déclarées partiellement conformes.",
     "source": [
-     "an:plf-2027-texte-definitif",
-     "senat:/dossier-legislatif/pjlf2027.html"
+     "JORFTEXT000055398620",
+     "JORFTEXT000055399939",
+     "cc:decision-2026-919-dc",
+     "cc:decision-2026-918-dc"
     ]
    },
-   "resume": "Le texte définitif du 18 décembre 2026 accorde 162,2 M€ au programme 151 et 586,1 M€ au programme 185. Ces montants, inférieurs au projet initial, restent soumis au Conseil constitutionnel.",
+   "resume": "La loi de finances pour 2027 accorde 162,2 M€ au programme 151 et 586,1 M€ au programme 185, moins que le projet initial. Elle ne fixe pas de montant propre à l'AEFE, aux bourses ou aux aides sociales.",
    "contexte": "Les crédits des Français de l'étranger relèvent de la mission « Action extérieure de l'État ». Ils financent les services consulaires, les aides sociales, les bourses et l'enseignement français.",
    "contexte_sources": [
     "senat:/rap/l26-156-31/l26-156-31.html",
@@ -2630,10 +2732,11 @@
     "MEAE"
    ],
    "derniere_evolution": {
-    "date": "2026-12-18",
-    "texte": "Adoption définitive du budget 2027, avec 55 M€ de moins que le projet initial pour l'action extérieure de l'État.",
+    "date": "2026-12-31",
+    "texte": "Publication au Journal officiel des deux lois, promulguées le 30 décembre. Les crédits de l'action extérieure de l'État sont inférieurs de 55 M€ au projet initial.",
     "source": [
-     "an:plf-2027-texte-definitif",
+     "JORFTEXT000055398620",
+     "JORFTEXT000055399939",
      "an:plf-2027-texte-initial"
     ]
    },
@@ -2684,45 +2787,89 @@
     {
      "date": "2026-12-18",
      "type": "decision",
-     "texte": "Adoption définitive du budget et du budget de la sécurité sociale, puis saisine du Conseil constitutionnel sur les deux textes.",
+     "texte": "Adoption définitive du budget et du budget de la sécurité sociale.",
      "source": [
       "senat:/dossier-legislatif/pjlf2027.html",
       "senat:/dossier-legislatif/plfss2027.html"
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "type": "etape",
+     "texte": "Le Conseil constitutionnel est saisi des deux textes par des députés et des sénateurs, et par le Premier ministre pour la loi de finances.",
+     "source": [
+      "cc:decision-2026-919-dc",
+      "cc:decision-2026-918-dc"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "type": "decision",
+     "texte": "Le Conseil constitutionnel déclare les deux lois partiellement conformes. Aucun des articles censurés ne porte sur les crédits de l'action extérieure de l'État ou sur l'élection des députés des Français de l'étranger.",
+     "source": [
+      "cc:decision-2026-919-dc",
+      "cc:decision-2026-918-dc"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "type": "decision",
+     "texte": "Publication au Journal officiel des lois n° 2026-1330 et n° 2026-1331 du 30 décembre 2026, et du décret de répartition des crédits.",
+     "source": [
+      "JORFTEXT000055398620",
+      "JORFTEXT000055399939",
+      "jo:decret-2026-1365"
      ]
     }
    ],
    "decisions": [
     {
      "date": "2026-12-18",
-     "texte": "Adoption définitive par le Parlement, avant décision du Conseil constitutionnel.",
+     "texte": "Adoption définitive par le Parlement.",
      "source": [
       "an:plf-2027-texte-definitif",
       "senat:/dossier-legislatif/pjlf2027.html"
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "texte": "Décisions n° 2026-919 DC et n° 2026-918 DC : conformité partielle des deux lois.",
+     "source": [
+      "cc:decision-2026-919-dc",
+      "cc:decision-2026-918-dc"
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "texte": "Publication des lois n° 2026-1330 de finances et n° 2026-1331 de financement de la sécurité sociale pour 2027.",
+     "source": [
+      "JORFTEXT000055398620",
+      "JORFTEXT000055399939"
      ]
     }
    ],
    "en_attente": [
     {
      "type": "etape",
-     "texte": "Décision du Conseil constitutionnel, puis promulgation des deux lois.",
+     "texte": "Partage entre l'AEFE, les bourses, les AESH, les aides sociales et les associations : la loi fixe un total par programme et le décret de répartition ne le détaille pas.",
      "source": [
-      "senat:/dossier-legislatif/pjlf2027.html",
-      "senat:/dossier-legislatif/plfss2027.html"
+      "JORFTEXT000055398620",
+      "jo:decret-2026-1365"
      ]
-    }
-   ],
-   "echeances": [
+    },
     {
-     "date": "2027-01-18",
-     "texte": "Terme du délai d'un mois laissé au Conseil constitutionnel, saisi le 18 décembre 2026. Ce délai est de huit jours si le Gouvernement déclare l'urgence.",
-     "source": [
-      "cc:constitution-1958",
-      "senat:/dossier-legislatif/pjlf2027.html"
-     ]
+     "type": "etape",
+     "texte": "Décret en Conseil d'État sur la mise en ligne des circulaires électorales, prévu par l'article 155.",
+     "source": "jo:loi-2026-1330-article-155"
     }
    ],
+   "echeances": [],
    "liens": {
     "bibliotheque": [
+     "cc:decision-2026-919-dc",
+     "cc:decision-2026-918-dc",
+     "jo:loi-2026-1330-article-155",
+     "jo:decret-2026-1365",
      "an:plf-2027-texte-definitif",
      "senat:/leg/tas26-040.html",
      "an:plf-2027-texte-initial",
@@ -2760,6 +2907,10 @@
      "SN-1334461",
      "SN-1346415",
      "AMANR5L17PO838901B3488P0D1N000458"
+    ],
+    "jo": [
+     "JORFTEXT000055398620",
+     "JORFTEXT000055399939"
     ]
    },
    "recherche": {
@@ -2775,8 +2926,8 @@
      "^loi n.* de financement de la securite sociale pour 2027"
     ]
    },
-   "verifie_le": "2026-12-26",
-   "a_verifier": "décision du Conseil constitutionnel, texte promulgué et répartition des baisses de crédits entre l'AEFE, les bourses et les services.",
+   "verifie_le": "2026-12-31",
+   "a_verifier": "répartition des crédits votés entre l'AEFE, les bourses, les AESH, les aides sociales et le STAFE ; montants disponibles après la mise en réserve ; exécution en 2027.",
    "comparatif": {
     "etapes": [
      {
@@ -2790,9 +2941,9 @@
       "source": "senat:/leg/tas26-040.html"
      },
      {
-      "nom": "Texte définitif",
-      "date": "2026-12-18",
-      "source": "an:plf-2027-texte-definitif"
+      "nom": "Texte définitif promulgué",
+      "date": "2026-12-30",
+      "source": "JORFTEXT000055398620"
      }
     ],
     "lignes": [
@@ -2863,7 +3014,7 @@
       ]
      }
     ],
-    "note": "Texte définitif provisoire, non promulgué. Le projet initial et le texte du Sénat sont affichés pour comparaison : leurs montants ne s'appliquent pas."
+    "note": "La dernière colonne reprend l'état B de la loi n° 2026-1330. Le projet initial et le texte du Sénat sont affichés pour comparaison : leurs montants ne s'appliquent pas. Il s'agit de crédits votés : les montants disponibles après la mise en réserve, puis consommés, ne sont pas encore connus."
    },
    "mesures": [
     {
@@ -2911,7 +3062,7 @@
      "debats": "Amendement adopté par le Sénat le 3 décembre 2026.",
      "source": [
       "SN-1347527",
-      "an:plf-2027-texte-definitif"
+      "JORFTEXT000055398620"
      ],
      "domaines": [
       "bourses-aesh"
@@ -2924,7 +3075,7 @@
      "source": [
       "SN-1346577",
       "SN-1346413",
-      "an:plf-2027-texte-definitif"
+      "JORFTEXT000055398620"
      ],
      "domaines": [
       "aefe",
@@ -2937,7 +3088,7 @@
      "debats": "Amendement adopté par le Sénat le 3 décembre 2026.",
      "source": [
       "SN-1346414",
-      "an:plf-2027-texte-definitif"
+      "JORFTEXT000055398620"
      ],
      "domaines": [
       "services-consulaires"
@@ -2945,12 +3096,13 @@
     },
     {
      "issue": "retenue",
-     "texte": "Fin du vote par correspondance et de l'envoi postal de la propagande pour l'élection des députés des Français de l'étranger (article 155, ancien article 76).",
-     "debats": "Mesure du projet initial, conservée par le Sénat. Elle ne vient pas d'un amendement.",
+     "texte": "Fin du vote par correspondance sous pli fermé et de l'envoi postal des circulaires pour l'élection des députés des Français de l'étranger (article 155, ancien article 76). Le vote par internet est maintenu.",
+     "debats": "Mesure du projet initial, conservée par le Sénat. Elle ne vient pas d'un amendement. Le Conseil constitutionnel a jugé qu'elle avait sa place dans une loi de finances.",
      "source": [
       "an:plf-2027-texte-initial",
       "senat:/leg/tas26-040.html",
-      "an:plf-2027-texte-definitif"
+      "jo:loi-2026-1330-article-155",
+      "cc:decision-2026-919-dc"
      ],
      "domaines": [
       "elections"
@@ -2962,7 +3114,7 @@
      "debats": "Amendement adopté par le Sénat le 3 décembre 2026.",
      "source": [
       "SN-1346415",
-      "an:plf-2027-texte-definitif"
+      "JORFTEXT000055398620"
      ],
      "domaines": [
       "services-consulaires"
@@ -2971,10 +3123,11 @@
     {
      "issue": "retenue",
      "texte": "Collecte par l'administration fiscale de contenus publics en ligne, notamment pour contrôler les règles de domicile fiscal (article 101, ancien article 30).",
-     "debats": "Mesure du projet initial, complétée pendant l'examen. Elle ne vient pas d'un amendement des élus des Français de l'étranger.",
+     "debats": "Mesure du projet initial, complétée pendant l'examen. Elle ne vient pas d'un amendement des élus des Français de l'étranger. Le Conseil constitutionnel a déclaré conforme l'article du livre des procédures fiscales qui l'autorise.",
      "source": [
       "an:plf-2027-texte-initial",
-      "an:plf-2027-texte-definitif"
+      "JORFTEXT000055398620",
+      "cc:decision-2026-919-dc"
      ],
      "domaines": [
       "fiscalite"
@@ -2987,7 +3140,7 @@
      "source": [
       "senat:/leg/tas26-040.html",
       "an:plf-2027-amendement-1939",
-      "an:plf-2027-texte-definitif"
+      "JORFTEXT000055398620"
      ],
      "domaines": [
       "services-consulaires",
@@ -2998,12 +3151,13 @@
     {
      "issue": "modifiee",
      "texte": "Plafond de l'abattement de 10 % sur les pensions de retraite : 1 000 €, contre 3 000 € dans le projet initial (article 7, ancien article 3).",
-     "debats": "Plafond abaissé par le Sénat. Le Gouvernement ajoute une protection pour les foyers qui n'étaient pas imposés au titre de 2025.",
+     "debats": "Plafond abaissé par le Sénat. Le Gouvernement ajoute une protection pour les foyers qui n'étaient pas imposés au titre de 2025. Le Conseil constitutionnel a déclaré ce plafond conforme.",
      "source": [
       "an:plf-2027-texte-initial",
       "senat:/leg/tas26-040.html",
       "an:plf-2027-amendement-1870",
-      "an:plf-2027-texte-definitif"
+      "JORFTEXT000055398620",
+      "cc:decision-2026-919-dc"
      ],
      "domaines": [
       "retraites",
@@ -3017,7 +3171,7 @@
      "source": [
       "an:plf-2027-texte-initial",
       "an:plf-2027-amendement-1845",
-      "an:plf-2027-texte-definitif"
+      "JORFTEXT000055398620"
      ],
      "domaines": [
       "fiscalite"
@@ -3032,7 +3186,7 @@
       "SN-1347656",
       "SN-1348390",
       "an:plf-2027-amendement-1939",
-      "an:plf-2027-texte-definitif"
+      "JORFTEXT000055398620"
      ],
      "domaines": [
       "protection"
@@ -3045,7 +3199,7 @@
      "source": [
       "senat:amendement-plf-2027-I-2130",
       "an:plf-2027-amendement-1256",
-      "an:plf-2027-texte-definitif"
+      "JORFTEXT000055398620"
      ],
      "domaines": [
       "fiscalite"
@@ -3058,7 +3212,7 @@
      "source": [
       "AMANR5L17PO838901B3210P1D1N003514",
       "senat:/dossier-legislatif/pjlf2027.html",
-      "an:plf-2027-texte-definitif"
+      "JORFTEXT000055398620"
      ],
      "domaines": [
       "fiscalite"
@@ -3071,7 +3225,7 @@
      "source": [
       "SN-1334461",
       "an:plfss-2027-amendement-567",
-      "an:plfss-2027-texte-definitif"
+      "JORFTEXT000055399939"
      ],
      "domaines": [
       "cfe"
@@ -3080,13 +3234,13 @@
     {
      "issue": "ecartee",
      "texte": "Hausses des crédits de l'AEFE, des bourses scolaires, des AESH et des aides sociales.",
-     "debats": "Amendements adoptés le 22 octobre 2026 par la commission des finances de l'Assemblée nationale, absents du texte définitif.",
+     "debats": "Amendements adoptés le 22 octobre 2026 par la commission des finances de l'Assemblée nationale, absents de la loi promulguée.",
      "source": [
       "AMANR5L17PO59048B3210P2D1N002450",
       "AMANR5L17PO59048B3210P2D1N001127",
       "AMANR5L17PO59048B3210P2D1N002460",
       "AMANR5L17PO59048B3210P2D1N002456",
-      "an:plf-2027-texte-definitif"
+      "JORFTEXT000055398620"
      ],
      "domaines": [
       "aefe",
@@ -3101,7 +3255,7 @@
      "source": [
       "senat:/leg/tas26-040.html",
       "an:plf-2027-amendement-1703",
-      "an:plf-2027-texte-definitif"
+      "JORFTEXT000055398620"
      ],
      "domaines": [
       "fiscalite"
@@ -3110,10 +3264,10 @@
     {
      "issue": "ecartee",
      "texte": "Revalorisation des pensions réservée en 2027 aux retraités dont les pensions ne dépassent pas 1 260 € par mois (article 35 du budget de la sécurité sociale).",
-     "debats": "Mesure du projet initial supprimée par le Sénat. Le texte définitif conserve cette suppression.",
+     "debats": "Mesure du projet initial supprimée par le Sénat. La loi promulguée conserve cette suppression.",
      "source": [
       "AMANR5L17PO838901B3488P0D1N000458",
-      "an:plfss-2027-texte-definitif"
+      "JORFTEXT000055399939"
      ],
      "domaines": [
       "retraites"
@@ -3123,9 +3277,10 @@
    "consequences": [
     {
      "domaine": "AEFE",
-     "texte": "Le projet initial prévoyait une subvention de 398,64 M€, inscrite au programme 185. Ce programme perd 20 M€ dans le texte définitif. Le Gouvernement indique seulement que les bourses des étudiants étrangers sont préservées ; la part supportée par l'AEFE n'est pas précisée. Les amendements du Sénat compensant les pensions civiles ont été rejetés.",
+     "texte": "Le projet initial prévoyait une subvention de 398,64 M€, inscrite au programme 185. La loi promulguée retire 20 M€ à ce programme. Le Gouvernement indique seulement que les bourses des étudiants étrangers sont préservées ; la part supportée par l'AEFE n'est pas précisée. Les amendements du Sénat compensant les pensions civiles ont été rejetés.",
      "source": [
       "senat:/rap/l26-156-31/l26-156-31.html",
+      "JORFTEXT000055398620",
       "an:plf-2027-amendement-1939",
       "SN-1346400",
       "SN-1347530"
@@ -3136,9 +3291,10 @@
     },
     {
      "domaine": "Bourses scolaires",
-     "texte": "Le projet initial prévoyait 103,6 M€ au sein du programme 151. Les hausses proposées au Sénat ont été rejetées. Le programme perd 4,44 M€ par rapport au projet initial, sans répartition précisée : le montant définitif des bourses n'est pas connu.",
+     "texte": "Le projet initial prévoyait 103,6 M€ au sein du programme 151. Les hausses proposées au Sénat ont été rejetées. La loi promulguée fixe ce programme à 4,44 M€ de moins que le projet initial, sans répartition : la part des bourses n'est pas connue.",
      "source": [
       "senat:/rap/l26-156-31/l26-156-31.html",
+      "JORFTEXT000055398620",
       "an:plf-2027-amendement-1939",
       "SN-1346401",
       "SN-1347525"
@@ -3149,9 +3305,10 @@
     },
     {
      "domaine": "AESH",
-     "texte": "Le projet initial prévoyait 2,5 M€ au sein du programme 151, avec la même incertitude. Aucune nouvelle condition de prise en charge n'est retenue. Le Sénat a rejeté la mise sous condition de ressources et l'ouverture aux taux d'incapacité inférieurs à 50 %.",
+     "texte": "Le projet initial prévoyait 2,5 M€ au sein du programme 151. La loi promulguée ne précise pas ce montant. Aucune nouvelle condition de prise en charge n'est retenue. Le Sénat a rejeté la mise sous condition de ressources et l'ouverture aux taux d'incapacité inférieurs à 50 %.",
      "source": [
       "senat:/rap/a26-158-2/a26-158-2.html",
+      "JORFTEXT000055398620",
       "an:plf-2027-amendement-1939",
       "SN-1347572",
       "SN-1346404"
@@ -3162,12 +3319,13 @@
     },
     {
      "domaine": "CFE",
-     "texte": "Aucun crédit supplémentaire n'est retenu. Le Sénat a rejeté les amendements finançant la catégorie aidée, ainsi qu'un financement pérenne dans le budget de la sécurité sociale. Le texte définitif de ce dernier ne mentionne pas la CFE.",
+     "texte": "Aucun crédit supplémentaire n'est retenu. Le Sénat a rejeté les amendements finançant la catégorie aidée, ainsi qu'un financement pérenne dans le budget de la sécurité sociale. Aucune des deux lois promulguées ne mentionne la CFE.",
      "source": [
       "SN-1346418",
       "SN-1347536",
       "SN-1335296",
-      "an:plfss-2027-texte-definitif"
+      "JORFTEXT000055399939",
+      "JORFTEXT000055398620"
      ],
      "domaines": [
       "cfe"
@@ -3175,9 +3333,10 @@
     },
     {
      "domaine": "Aides sociales",
-     "texte": "Le projet initial prévoyait 19,6 M€ pour les affaires sociales. Leur montant définitif n'est pas précisé, pour la même raison que les bourses. Les seuls ajouts identifiés sont les 160 000 € du STAFE et les 400 000 € destinés aux victimes de violences.",
+     "texte": "Le projet initial prévoyait 19,6 M€ pour les affaires sociales. La loi promulguée ne précise pas leur montant, comme pour les bourses. Les seuls ajouts identifiés sont les 160 000 € du STAFE et les 400 000 € destinés aux victimes de violences.",
      "source": [
       "senat:/rap/a26-158-2/a26-158-2.html",
+      "JORFTEXT000055398620",
       "an:plf-2027-amendement-1939"
      ],
      "domaines": [
@@ -3186,10 +3345,11 @@
     },
     {
      "domaine": "OLES et STAFE",
-     "texte": "Le projet initial prévoyait 1,4 M€ pour les organismes d'entraide (OLES) et 1,44 M€ pour le STAFE. Les 160 000 € retirés au STAFE sont rétablis. Le montant définitif des OLES n'est pas précisé.",
+     "texte": "Le projet initial prévoyait 1,4 M€ pour les organismes d'entraide (OLES) et 1,44 M€ pour le STAFE. L'amendement du Gouvernement rétablit les 160 000 € retirés au STAFE. La loi promulguée ne détaille aucune des deux dotations.",
      "source": [
       "senat:/rap/l26-156-31/l26-156-31.html",
-      "an:plf-2027-amendement-1939"
+      "an:plf-2027-amendement-1939",
+      "JORFTEXT000055398620"
      ],
      "domaines": [
       "oles-stafe"
@@ -3201,7 +3361,7 @@
      "source": [
       "an:plf-2027-amendement-1939",
       "an:plf-2027-texte-initial",
-      "an:plf-2027-texte-definitif"
+      "JORFTEXT000055398620"
      ],
      "domaines": [
       "services-consulaires"
@@ -3209,9 +3369,10 @@
     },
     {
      "domaine": "Élections et représentation",
-     "texte": "Après la promulgation, l'élection des députés des Français de l'étranger se fera sans vote par correspondance ni envoi postal de la propagande. Les circulaires seront en ligne et disponibles sur demande dans les consulats. Le projet initial prévoyait 17,71 M€ pour les élections de 2027 ; la part conservée n'est pas précisée. Aucune mesure sur l'Assemblée des Français de l'étranger ou les conseillers n'a été relevée.",
+     "texte": "L'élection des députés des Français de l'étranger se fait désormais sans vote par correspondance sous pli fermé ni envoi postal des circulaires. Le vote par internet reste prévu. Les circulaires seront en ligne, selon des conditions fixées par un décret en Conseil d'État attendu, et imprimées sur demande dans les ambassades et les consulats. Le projet initial prévoyait 17,71 M€ pour les élections de 2027 ; la loi ne précise pas ce montant. Aucune mesure sur l'Assemblée des Français de l'étranger ou les conseillers n'a été relevée.",
      "source": [
-      "an:plf-2027-texte-definitif",
+      "jo:loi-2026-1330-article-155",
+      "JORFTEXT000055398620",
       "senat:/rap/a26-158-2/a26-158-2.html"
      ],
      "domaines": [
@@ -3220,10 +3381,11 @@
     },
     {
      "domaine": "Protection des Français à l'étranger",
-     "texte": "Les victimes de violences reçoivent 400 000 € de crédits nouveaux. Le fonds d'urgence de 1 M€ est supprimé. Le projet initial prévoyait 800 000 € pour les rapatriements et les hospitalisations d'urgence ; ce montant n'est pas confirmé dans le texte définitif.",
+     "texte": "Les victimes de violences reçoivent 400 000 € de crédits nouveaux. Le fonds d'urgence de 1 M€ est supprimé. Le projet initial prévoyait 800 000 € pour les rapatriements et les hospitalisations d'urgence ; la loi promulguée ne précise pas ce montant.",
      "source": [
       "an:plf-2027-amendement-1939",
-      "senat:/rap/l26-156-31/l26-156-31.html"
+      "senat:/rap/l26-156-31/l26-156-31.html",
+      "JORFTEXT000055398620"
      ],
      "domaines": [
       "protection"
@@ -3235,7 +3397,7 @@
      "source": [
       "an:plf-2027-amendement-1256",
       "an:plf-2027-amendement-1703",
-      "an:plf-2027-texte-definitif"
+      "JORFTEXT000055398620"
      ],
      "domaines": [
       "fiscalite"
@@ -3245,8 +3407,8 @@
      "domaine": "Retraites et pensions",
      "texte": "L'annexe du budget de la sécurité sociale prévoit la revalorisation intégrale des pensions en 2027, soit 1,8 % en moyenne annuelle. L'abattement fiscal de 10 % sur les pensions est plafonné à 1 000 €. Les documents consultés ne précisent pas l'effet de ces règles sur les retraités qui vivent hors de France.",
      "source": [
-      "an:plfss-2027-texte-definitif",
-      "an:plf-2027-texte-definitif"
+      "JORFTEXT000055399939",
+      "JORFTEXT000055398620"
      ],
      "domaines": [
       "retraites"
@@ -3254,9 +3416,9 @@
     },
     {
      "domaine": "Budget de la sécurité sociale",
-     "texte": "Le texte définitif ne comporte aucune disposition propre aux Français établis hors de France. Les amendements sur la CSG et la CRDS des non-résidents et sur la cotisation maladie des retraités ont été rejetés au Sénat.",
+     "texte": "La loi promulguée ne comporte aucune disposition propre aux Français établis hors de France. Les amendements sur la CSG et la CRDS des non-résidents et sur la cotisation maladie des retraités ont été rejetés au Sénat.",
      "source": [
-      "an:plfss-2027-texte-definitif",
+      "JORFTEXT000055399939",
       "SN-1335594",
       "SN-1335595",
       "SN-1334468"
@@ -3275,11 +3437,14 @@
    "nature": "Suivi budgétaire",
    "statut": "Adopté",
    "statut_justification": {
-    "date": "2026-12-18",
-    "texte": "Les crédits figurent dans l'état B du texte définitif. Ils s'appliqueront après la décision du Conseil constitutionnel et la promulgation, non confirmées à ce jour.",
-    "source": "an:plf-2027-texte-definitif"
+    "date": "2026-12-31",
+    "texte": "Les crédits figurent à l'état B de la loi n° 2026-1330 du 30 décembre 2026. Le décret de répartition les met à la disposition du ministre de l'Europe et des affaires étrangères.",
+    "source": [
+     "JORFTEXT000055398620",
+     "jo:decret-2026-1365"
+    ]
    },
-   "resume": "Dans le texte définitif, le programme 151 reçoit 162,2 M€, soit 4,4 M€ de moins que le projet initial. Le programme 185 perd 20 M€ et le programme 105, 30,6 M€.",
+   "resume": "Dans la loi de finances pour 2027, le programme 151 reçoit 162,2 M€, soit 4,4 M€ de moins que le projet initial. Le programme 185 perd 20 M€ et le programme 105, 30,6 M€.",
    "contexte": "Le programme 151 finance les services aux Français de l'étranger. Le programme 185 porte la diplomatie culturelle, dont la subvention de l'AEFE. Le programme 105 finance l'action diplomatique et les moyens du réseau.",
    "contexte_sources": [
     "senat:/rap/l26-156-31/l26-156-31.html",
@@ -3300,12 +3465,9 @@
     "AEFE"
    ],
    "derniere_evolution": {
-    "date": "2026-12-18",
-    "texte": "Le texte définitif fixe les crédits des programmes 105, 151 et 185 à un niveau inférieur au projet initial.",
-    "source": [
-     "an:plf-2027-texte-definitif",
-     "an:plf-2027-texte-initial"
-    ]
+    "date": "2026-12-31",
+    "texte": "La loi promulguée ouvre 2 661 M€ au programme 105, 162,2 M€ au programme 151 et 586,1 M€ au programme 185.",
+    "source": "JORFTEXT000055398620"
    },
    "chronologie": [
     {
@@ -3352,34 +3514,43 @@
      "type": "decision",
      "texte": "Le texte définitif fixe le programme 105 à 2 661 M€, le programme 151 à 162,2 M€ et le programme 185 à 586,1 M€.",
      "source": "an:plf-2027-texte-definitif"
+    },
+    {
+     "date": "2026-12-31",
+     "type": "decision",
+     "texte": "Publication de la loi de finances et du décret de répartition. Les crédits des trois programmes sont ceux du texte adopté le 18 décembre.",
+     "source": [
+      "JORFTEXT000055398620",
+      "jo:decret-2026-1365"
+     ]
     }
    ],
    "decisions": [
     {
      "date": "2026-12-18",
-     "texte": "Crédits des trois programmes fixés par le texte définitif, avant décision du Conseil constitutionnel.",
+     "texte": "Crédits des trois programmes fixés par le texte définitif.",
      "source": "an:plf-2027-texte-definitif"
+    },
+    {
+     "date": "2026-12-31",
+     "texte": "Loi n° 2026-1330 de finances pour 2027 : crédits des trois programmes ouverts à l'état B.",
+     "source": "JORFTEXT000055398620"
     }
    ],
    "en_attente": [
     {
      "type": "etape",
-     "texte": "Décision du Conseil constitutionnel, puis promulgation.",
-     "source": "senat:/dossier-legislatif/pjlf2027.html"
-    }
-   ],
-   "echeances": [
-    {
-     "date": "2027-01-18",
-     "texte": "Terme du délai d'un mois laissé au Conseil constitutionnel, saisi le 18 décembre 2026. Ce délai est de huit jours si le Gouvernement déclare l'urgence.",
+     "texte": "Partage de chaque programme entre ses dispositifs, mise en réserve et exécution des crédits de 2027.",
      "source": [
-      "cc:constitution-1958",
-      "senat:/dossier-legislatif/pjlf2027.html"
+      "JORFTEXT000055398620",
+      "jo:decret-2026-1365"
      ]
     }
    ],
+   "echeances": [],
    "liens": {
     "bibliotheque": [
+     "jo:decret-2026-1365",
      "an:plf-2027-texte-definitif",
      "senat:/leg/tas26-040.html",
      "an:plf-2027-texte-initial",
@@ -3397,6 +3568,9 @@
      "AMANR5L17PO838901B3434P0D1N000093",
      "SN-1346413",
      "SN-1346577"
+    ],
+    "jo": [
+     "JORFTEXT000055398620"
     ]
    },
    "recherche": {
@@ -3409,8 +3583,8 @@
      "^loi n.* de finances pour 2027"
     ]
    },
-   "verifie_le": "2026-12-23",
-   "a_verifier": "crédits promulgués et répartition des baisses à l'intérieur de chaque programme.",
+   "verifie_le": "2026-12-31",
+   "a_verifier": "répartition des crédits votés à l'intérieur de chaque programme.",
    "comparatif": {
     "etapes": [
      {
@@ -3424,9 +3598,9 @@
       "source": "senat:/leg/tas26-040.html"
      },
      {
-      "nom": "Texte définitif",
-      "date": "2026-12-18",
-      "source": "an:plf-2027-texte-definitif"
+      "nom": "Texte définitif promulgué",
+      "date": "2026-12-30",
+      "source": "JORFTEXT000055398620"
      }
     ],
     "lignes": [
@@ -3497,16 +3671,16 @@
       ]
      }
     ],
-    "note": "Texte définitif provisoire, non promulgué. Le projet initial et le texte du Sénat sont affichés pour comparaison : leurs montants ne s'appliquent pas."
+    "note": "La dernière colonne reprend l'état B de la loi n° 2026-1330. Le projet initial et le texte du Sénat sont affichés pour comparaison : leurs montants ne s'appliquent pas. Il s'agit de crédits votés : les montants disponibles après la mise en réserve, puis consommés, ne sont pas encore connus."
    },
    "consequences": [
     {
      "domaine": "Programme 151",
-     "texte": "Le texte définitif conserve les 560 000 € ajoutés par le Sénat et retire 5 M€. Par rapport à 2026, le programme progresse encore d'environ 9,3 M€, selon un calcul de l'Observatoire fondé sur les hausses publiées par le Sénat. Le rapport du Sénat relie la hausse initiale aux élections de 2027.",
+     "texte": "La loi promulguée conserve les 560 000 € ajoutés par le Sénat et retire 5 M€. Par rapport à 2026, le programme progresse encore d'environ 9,3 M€, selon un calcul de l'Observatoire fondé sur les hausses publiées par le Sénat. Le rapport du Sénat relie la hausse initiale aux élections de 2027.",
      "source": [
       "an:plf-2027-amendement-1939",
       "senat:/rap/l26-156-31/l26-156-31.html",
-      "an:plf-2027-texte-definitif"
+      "JORFTEXT000055398620"
      ]
     },
     {
@@ -3523,7 +3697,7 @@
      "source": [
       "senat:/leg/tas26-040.html",
       "an:plf-2027-amendement-1939",
-      "an:plf-2027-texte-definitif"
+      "JORFTEXT000055398620"
      ]
     }
    ]
@@ -3542,7 +3716,7 @@
      "SN-1335595"
     ]
    },
-   "resume": "Les demandes portent sur la CSG et la CRDS, la taxe d'habitation et les doubles impositions. Aucun des amendements suivis ici n'est repris dans les budgets définitifs pour 2027.",
+   "resume": "Les demandes portent sur la CSG et la CRDS, la taxe d'habitation et les doubles impositions. Aucun des amendements suivis ici n'est repris dans les lois promulguées pour 2027.",
    "contexte": "Les personnes affiliées dans l'Espace économique européen, en Suisse ou au Royaume-Uni sont exonérées de CSG et de CRDS sur leurs revenus fonciers et plus-values. Les autres non-résidents y restent soumis.",
    "contexte_sources": [
     "afe:rapport 44 session"
@@ -3562,12 +3736,9 @@
     "AFE"
    ],
    "derniere_evolution": {
-    "date": "2026-12-18",
-    "texte": "Le texte définitif du budget 2027 ne reprend pas l'article du Sénat sur le taux de CSG des revenus immobiliers des non-résidents.",
-    "source": [
-     "an:plf-2027-amendement-1256",
-     "an:plf-2027-texte-definitif"
-    ]
+    "date": "2026-12-31",
+    "texte": "La loi de finances pour 2027 est publiée sans l'article du Sénat sur le taux de CSG des revenus immobiliers des non-résidents.",
+    "source": "JORFTEXT000055398620"
    },
    "chronologie": [
     {
@@ -3623,6 +3794,12 @@
       "an:plf-2027-amendement-1256",
       "an:plf-2027-texte-definitif"
      ]
+    },
+    {
+     "date": "2026-12-31",
+     "type": "etape",
+     "texte": "La loi de finances pour 2027 est publiée sans l'article du Sénat sur le taux de CSG des revenus immobiliers des non-résidents.",
+     "source": "JORFTEXT000055398620"
     }
    ],
    "decisions": [
@@ -3656,7 +3833,8 @@
     ],
     "jo": [
      "JORFTEXT000055279248",
-     "JORFTEXT000055053563"
+     "JORFTEXT000055053563",
+     "JORFTEXT000055398620"
     ],
     "amendements": [
      "SN-1335594",
@@ -3681,7 +3859,7 @@
     "exclure": [],
     "ecartes": []
    },
-   "verifie_le": "2026-12-23",
+   "verifie_le": "2026-12-31",
    "a_verifier": "mise en service du simulateur d'impôt."
   }
  ]
