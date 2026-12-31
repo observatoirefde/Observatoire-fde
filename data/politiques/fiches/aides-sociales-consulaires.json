@@ -4,7 +4,7 @@
  "thematique": "protection-sociale",
  "nature": "Aide financière directe",
  "resume": "Allocations versées par les consulats aux Français âgés, handicapés ou en difficulté qui vivent hors de France. Elles relèvent d'une décision gracieuse du ministre.",
- "verifie_le": "2026-12-23",
+ "verifie_le": "2026-12-31",
  "institutions": [
   "MEAE",
   "Consulats et conseils consulaires",
@@ -98,6 +98,12 @@
      "an:plf-2027-amendement-1939",
      "an:plf-2027-texte-definitif"
     ]
+   },
+   {
+    "date": "2026-12-31",
+    "type": "decision",
+    "texte": "La loi de finances pour 2027 ouvre 162,2 M€ au programme 151, sans fixer de montant pour les aides sociales.",
+    "source": "JORFTEXT000055398620"
    }
   ],
   "gouvernance": [
@@ -190,6 +196,10 @@
       "afe:rapport caseac afe 43",
       "AMANR5L17PO59048B3210P2D1N002456"
      ]
+    },
+    {
+     "texte": "La loi promulguée pour 2027 fixe seulement le total du programme 151. Montants votés, disponibles et dépensés pour les aides sociales en 2027 : donnée non disponible.",
+     "source": "JORFTEXT000055398620"
     },
     {
      "texte": "En 2025, 13 880 172 € ont été dépensés.",
@@ -376,6 +386,7 @@
   ]
  },
  "a_verifier": [
+  "Montant prévu pour les aides sociales en 2027, non précisé par la loi de finances.",
   "Âge minimal pour l'allocation de solidarité.",
   "Voies de recours contre un refus."
  ]

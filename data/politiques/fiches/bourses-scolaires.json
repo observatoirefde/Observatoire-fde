@@ -4,7 +4,7 @@
  "thematique": "enseignement-jeunesse",
  "nature": "Aide financière sous condition de ressources",
  "resume": "Aide de l'État aux familles françaises pour payer les frais de scolarité dans les établissements homologués. Le nombre de boursiers baisse depuis 2021.",
- "verifie_le": "2026-12-23",
+ "verifie_le": "2026-12-31",
  "institutions": [
   "AEFE",
   "MEAE",
@@ -94,6 +94,12 @@
      "an:plf-2027-amendement-1939",
      "an:plf-2027-texte-definitif"
     ]
+   },
+   {
+    "date": "2026-12-31",
+    "type": "decision",
+    "texte": "La loi de finances pour 2027 ouvre 162,2 M€ au programme 151, sans fixer de montant pour les bourses.",
+    "source": "JORFTEXT000055398620"
    }
   ],
   "gouvernance": [
@@ -178,8 +184,15 @@
      ]
     },
     {
-     "texte": "La dotation est de 103,6 M€ en 2026. Le projet de loi pour 2027 reconduisait ce montant.",
+     "texte": "La dotation est de 103,6 M€ en 2026.",
      "source": "senat:/rap/l26-156-31/l26-156-31.html"
+    },
+    {
+     "texte": "Pour 2027, le projet de loi prévoyait 103,6 M€. La loi promulguée fixe seulement le total du programme 151. Montants votés, disponibles et dépensés pour les bourses : donnée non disponible.",
+     "source": [
+      "senat:/rap/l26-156-31/l26-156-31.html",
+      "JORFTEXT000055398620"
+     ]
     }
    ],
    "series": [
@@ -414,6 +427,7 @@
   ]
  },
  "a_verifier": [
+  "Montant prévu pour les bourses en 2027, non précisé par la loi de finances.",
   "Voies et délais de recours contre un refus de bourse."
  ]
 }

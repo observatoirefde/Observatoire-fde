@@ -7,7 +7,7 @@
  ],
  "nature": "Service public",
  "resume": "État civil, passeports, inscription au registre, élections et protection des personnes : le réseau consulaire compte 208 postes à l'étranger.",
- "verifie_le": "2026-12-23",
+ "verifie_le": "2026-12-31",
  "institutions": [
   "MEAE",
   "Consulats et conseils consulaires",
@@ -203,8 +203,11 @@
      "source": "senat:/rap/l24-144-31/l24-144-31.html"
     },
     {
-     "texte": "Le budget 2027 prévoit des crédits particuliers pour les élections présidentielle et législatives.",
-     "source": "senat:/rap/l26-156-31/l26-156-31.html"
+     "texte": "La loi de finances pour 2027 ouvre 162,24 M€ au programme 151. Le projet initial, à 166,68 M€, prévoyait des crédits pour les élections présidentielle et législatives ; la loi ne précise pas leur montant.",
+     "source": [
+      "JORFTEXT000055398620",
+      "senat:/rap/l26-156-31/l26-156-31.html"
+     ]
     }
    ],
    "series": [

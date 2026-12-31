@@ -5,7 +5,7 @@
  "thematique": "enseignement-jeunesse",
  "nature": "Établissement public",
  "resume": "Établissement public qui anime 640 établissements scolaires dans 140 pays. Son financement et sa gouvernance font l'objet d'une réforme depuis décembre 2025.",
- "verifie_le": "2026-12-23",
+ "verifie_le": "2026-12-31",
  "institutions": [
   "AEFE",
   "MEAE",
@@ -106,6 +106,12 @@
      "an:plf-2027-amendement-1939",
      "an:plf-2027-texte-definitif"
     ]
+   },
+   {
+    "date": "2026-12-31",
+    "type": "decision",
+    "texte": "La loi de finances pour 2027 ouvre 586,1 M€ au programme 185, sans fixer la subvention de l'agence.",
+    "source": "JORFTEXT000055398620"
    }
   ],
   "gouvernance": [
@@ -208,6 +214,14 @@
     {
      "texte": "La contribution employeur aux pensions civiles atteint 195,04 M€ en 2026, contre 164,99 M€ en 2021. Son taux est passé de 78,28 % à 82,28 % en 2026.",
      "source": "senat:/rap/r25-829/r25-829.html"
+    },
+    {
+     "texte": "Pour 2027, le projet de loi prévoyait 398,64 M€. La loi promulguée retire 20 M€ au programme 185 sans indiquer si la subvention est réduite. Montant voté et montant versé : donnée non disponible.",
+     "source": [
+      "senat:/rap/l26-156-31/l26-156-31.html",
+      "JORFTEXT000055398620",
+      "an:plf-2027-amendement-1939"
+     ]
     }
    ],
    "series": [
@@ -470,7 +484,7 @@
   ]
  },
  "a_verifier": [
-  "Montant de la subvention 2027 après la baisse de 20 M€ du programme 185.",
+  "Montant de la subvention pour 2027, non précisé par la loi de finances.",
   "Voies de recours des familles selon le statut de l'établissement."
  ]
 }

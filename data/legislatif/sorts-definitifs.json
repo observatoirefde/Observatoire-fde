@@ -1,6 +1,6 @@
 {
  "note": "Sort des amendements dans le texte définitif des lois suivies, puis après la décision du Conseil constitutionnel. Fichier éditorial, modifié par demande de fusion ; scripts/refresh_amendements.py l'applique à data/legislatif/amendements.json (option --sorts-seuls pour l'appliquer sans télécharger). Sorts : Retenu, Retenu en partie, Non retenu, Non établi. À la décision du Conseil : conseil.etat = rendue, puis date, url et censures (identifiants des amendements dont la mesure est censurée).",
- "maj": "2026-12-26",
+ "maj": "2026-12-31",
  "documents": {
   "an:plf-2027-texte-definitif": {
    "titre": "Projet de loi de finances pour 2027 : texte définitif n° 413",
@@ -82,10 +82,10 @@
    "definitif": "an:plf-2027-texte-definitif",
    "adopte_le": "2026-12-18",
    "conseil": {
-    "etat": "en_attente",
-    "saisi_le": "2026-12-18",
-    "date": null,
-    "url": null,
+    "etat": "rendue",
+    "saisi_le": "2026-12-21",
+    "date": "2026-12-30",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm",
     "censures": [],
     "source": "senat:/dossier-legislatif/pjlf2027.html"
    },
@@ -444,10 +444,10 @@
    "definitif": "an:plfss-2027-texte-definitif",
    "adopte_le": "2026-12-18",
    "conseil": {
-    "etat": "en_attente",
-    "saisi_le": "2026-12-18",
-    "date": null,
-    "url": null,
+    "etat": "rendue",
+    "saisi_le": "2026-12-21",
+    "date": "2026-12-30",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026918DC.htm",
     "censures": [],
     "source": "senat:/dossier-legislatif/plfss2027.html"
    },

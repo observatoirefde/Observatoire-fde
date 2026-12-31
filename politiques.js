@@ -184,7 +184,7 @@
   const tableP = (l, avecFiche, nom) => defile(nom, `<table class="ch-table po-large po-pos"><thead><tr><th scope="col">Acteur</th>${avecFiche ? '<th scope="col">Dispositif</th>' : ''}<th scope="col">Date</th><th scope="col">Nature</th><th scope="col">Argument principal</th><th scope="col">Proposition</th><th scope="col">Source et sort du texte</th></tr></thead><tbody>${ACTEURS.map(([k,t]) => { const x=l.filter(p => p.type===k); return x.length ? `<tr class="po-grp"><th colspan="${avecFiche?7:6}" scope="colgroup">${t}</th></tr>${x.map(p => ligneP(p, avecFiche&&p.f)).join('')}` : ''; }).join('')}</tbody></table>`);
   function positionsFiche(f){
     const p=f.sections.positions, vides=ACTEURS.filter(([k]) => !p.liste.some(x => x.type===k)).map(x => x[1].charAt(0).toLowerCase()+x[1].slice(1));
-    return `<p class="hint">Les arguments résument la source citée. La date d'un amendement est celle de son dépôt ; le premier sort concerne le texte en discussion dans une chambre. La mention « Texte définitif » concerne le budget 2027, avant la décision du Conseil constitutionnel.</p>${tableP(p.liste, false, 'Positions des acteurs')}
+    return `<p class="hint">Les arguments résument la source citée. La date d'un amendement est celle de son dépôt ; le premier sort concerne le texte en discussion dans une chambre. La mention « Texte définitif » concerne le budget 2027, promulgué le 30 décembre 2026.</p>${tableP(p.liste, false, 'Positions des acteurs')}
       ${vides.length ? `<p class="ch-vide">Position non relevée dans les sources consultées (donnée non disponible) : ${esc(vides.join(', '))}.</p>` : ''}
       <div class="po-duo"><div><h4>Convergences</h4>${puces(p.convergences)}</div><div><h4>Divergences</h4>${puces(p.divergences)}</div></div>`;
   }
@@ -269,7 +269,7 @@
     const m = v => v==null ? '–' : nombre(v/1e6,'M€')+'\u00a0M€', diff = v => v[0]==null||v[der]==null ? '–' : (v[der]>v[0]?'+':'')+m(v[der]-v[0]);
     return `<div class="glass po-sec po-actu"><h3>${esc(ACTU.titre)}</h3>${ACTU.textes.map(t => `<p>${esc(t.texte)} ${sources(t.source)}</p>`).join('')}
       ${k ? defile('Crédits de paiement par étape', `<table class="ch-table po-etapes"><caption>Crédits de paiement par étape</caption><thead><tr><th scope="col">Crédits</th>${k.etapes.map(e => `<th scope="col">${esc(e.nom)}</th>`).join('')}<th scope="col">Écart avec le projet</th></tr></thead><tbody>${k.lignes.map(l => `<tr><th scope="row">${esc(l.programme)}</th>${l.cp.map((v,i) => `<td data-t="${esc(k.etapes[i].nom)}">${m(v)}</td>`).join('')}<td data-t="Écart avec le projet"><b>${diff(l.cp)}</b></td></tr>`).join('')}</tbody></table>`)+`<p class="hint">${esc(k.note)} ${sources(k.etapes.map(e => e.source))}</p>` : ''}
-      ${c ? `<a class="lnk" href="./?chantier=${encodeURIComponent(c.id)}#institutionnel">Suivre l'examen du budget dans la Veille</a>` : ''}</div>`;
+      ${c ? `<a class="lnk" href="./?chantier=${encodeURIComponent(c.id)}#institutionnel">Ouvrir le chantier du budget dans la Veille</a>` : ''}</div>`;
   }
   // ---------- Budgets : quatre volets ----------
   const VOLETS=[['synthese','Budget 2027'],['series','Séries par année'],['analyses','Analyses'],['pays','Financements par pays']];
@@ -305,12 +305,12 @@
     const der=k.etapes.length-1, D=BUD.tableau.domaines.map(domaine), nb=i => c.mesures.filter(m => m.issue===i).length;
     const tuile = l => { const f=l.cp[der], d=f-l.cp[0]; return `<div><b>${avecUnite(f/1e6,'M€')}</b><span>${esc(court(l))}</span><em>${signe(d/1e6,'M€')} par rapport au projet</em></div>`; };
     z.innerHTML = `<div class="po-chiffres po-tuiles">${[...k.lignes].sort((a,b) => (b.total?1:0)-(a.total?1:0)).filter(l => l.cp[der]!=null).map(tuile).join('')}</div>
-      <p class="hint">Crédits de paiement du texte définitif. La loi n'est pas promulguée : ces montants restent provisoires. ${sources(k.etapes[der].source)}</p>
+      <p class="hint">Crédits de paiement votés dans la loi de finances promulguée. Les montants disponibles après la mise en réserve, puis consommés, peuvent être différents. ${sources(k.etapes[der].source)}</p>
       ${encadre()}
       <div class="sh po-sh"><div><h2>Mesures et conséquences par domaine</h2><p class="lead">${c.mesures.length} mesures relevées : ${nb('retenue')} retenues, ${nb('modifiee')} modifiées, ${nb('ecartee')} écartées. Une mesure peut concerner plusieurs domaines.</p></div></div>
       <div class="glass rtools"><select id="pdI" aria-label="Sort de la mesure">${options(ISSUES.map(x => [x[0],x[1]]),'Tous les sorts')}</select><select id="pdD" aria-label="Domaine">${options(D.map(d => [d.id,d.nom]),'Tous les domaines')}</select><button type="button" class="lnk" id="pdTout">Ouvrir tous les domaines</button><button type="button" class="lnk ch-csv" id="pdCsv">Exporter les mesures en CSV</button></div>
       <p class="small ch-nb" id="pdNb" aria-live="polite"></p><div id="pdListe" class="po-doms"></div>
-      <p class="hint">Le sort est celui du texte définitif, avant la décision du Conseil constitutionnel. Les amendements des élus se consultent dans la <a class="po-lien" href="./suivi-legislatif-fde.html?vue=amendements&amp;texte=plf-2027">base des amendements</a>. Cette présentation ne remplace pas l'avis d'un professionnel du droit.</p>`;
+      <p class="hint">Le sort est celui de la loi promulguée, après la décision du Conseil constitutionnel. Les amendements des élus se consultent dans la <a class="po-lien" href="./suivi-legislatif-fde.html?vue=amendements&amp;texte=plf-2027">base des amendements</a>. Cette présentation ne remplace pas l'avis d'un professionnel du droit.</p>`;
     if(DOMAINE && D.some(d => d.id===DOMAINE)) $('pdD').value=DOMAINE;
     const carteD = (d,ouvert,i) => { const ms=d.mesures.filter(m => !i||m.issue===i);
       return `<details class="glass po-dom" id="pd-${d.id}"${ouvert?' open':''}><summary><h3>${esc(d.nom)}</h3><span class="po-puces">${ISSUES.map(([x,,s]) => { const n=d.mesures.filter(m => m.issue===x).length; return n ? `<span class="po-issue po-i-${x}">${pluriel(n,s)}</span>` : ''; }).join('')||'<span class="ch-vide">Aucune mesure relevée</span>'}</span></summary>
@@ -334,7 +334,7 @@
   function budgetFiche(f){
     const c=chantierBudget(), D=(BUD.tableau&&c ? BUD.tableau.domaines : []).filter(d => d.fiches.includes(f.id)); if(!D.length) return '';
     const l=(c.mesures||[]).filter(m => (m.domaines||[]).some(x => D.some(d => d.id===x)));
-    return `<h4>Budget 2027 : mesures relevées</h4>${l.length ? `<ul class="po-mesures">${l.map(ligneMesure).join('')}</ul>` : '<p class="ch-vide">Aucune mesure relevée.</p>'}<p class="hint">Sort dans le texte définitif, avant la décision du Conseil constitutionnel.</p>${D.map(d => `<button type="button" class="lnk" data-domaine="${d.id}">Afficher les conséquences : ${esc(d.nom)}</button>`).join(' ')}`;
+    return `<h4>Budget 2027 : mesures relevées</h4>${l.length ? `<ul class="po-mesures">${l.map(ligneMesure).join('')}</ul>` : '<p class="ch-vide">Aucune mesure relevée.</p>'}<p class="hint">Sort dans la loi promulguée, après la décision du Conseil constitutionnel.</p>${D.map(d => `<button type="button" class="lnk" data-domaine="${d.id}">Afficher les conséquences : ${esc(d.nom)}</button>`).join(' ')}`;
   }
 
   // ---------- Volet « Séries par année » ----------

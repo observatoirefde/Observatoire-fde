@@ -8,7 +8,7 @@
    "type": "Texte adopté",
    "date": "2026-12-18",
    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire.pdf",
-   "resume": "Texte considéré comme adopté en application de l'article 49, alinéa 3, de la Constitution. Document provisoire, avant décision du Conseil constitutionnel et promulgation."
+   "resume": "Texte considéré comme adopté en application de l'article 49, alinéa 3, de la Constitution. Version antérieure à la décision du Conseil constitutionnel ; la loi promulguée porte le n° 2026-1330."
   },
   {
    "id": "senat:/leg/tas26-040.html",
@@ -89,16 +89,16 @@
    "type": "Texte adopté",
    "date": "2026-12-18",
    "source": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0412_texte-adopte-provisoire.pdf",
-   "resume": "Document provisoire, avant décision du Conseil constitutionnel et promulgation."
+   "resume": "Version antérieure à la décision du Conseil constitutionnel ; la loi promulguée porte le n° 2026-1331."
   },
   {
    "id": "senat:/dossier-legislatif/plfss2027.html",
    "titre": "Financement de la sécurité sociale pour 2027 : dossier législatif",
    "institution": "Sénat",
    "type": "Dossier législatif",
-   "date": "2026-12-18",
+   "date": "2026-12-31",
    "source": "https://www.senat.fr/dossier-legislatif/plfss2027.html",
-   "resume": "Étapes de l'examen et saisine du Conseil constitutionnel."
+   "resume": "Étapes de l'examen, décision du Conseil constitutionnel et publication de la loi n° 2026-1331 au Journal officiel du 31 décembre 2026."
   },
   {
    "id": "an:plfss-2027-amendement-567",
@@ -222,9 +222,9 @@
    "titre": "Projet de loi de finances pour 2027 : dossier législatif",
    "institution": "Sénat",
    "type": "Dossier législatif",
-   "date": "2026-12-18",
+   "date": "2026-12-31",
    "source": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
-   "resume": "Étapes, textes, rapports et amendements du budget 2027."
+   "resume": "Étapes de l'examen, décision du Conseil constitutionnel et publication de la loi n° 2026-1330 au Journal officiel du 31 décembre 2026."
   },
   {
    "id": "senat:/rap/l10-111-31/l10-111-31.html",
@@ -519,6 +519,55 @@
    "date": "2026-12-18",
    "source": "https://www.data.gouv.fr/datasets/indice-des-prix-a-la-consommation-jeu-de-donnees-principal",
    "resume": "Moyennes annuelles, ensemble hors tabac, base 100 en 2025. Fichier du 18 décembre 2026."
+  },
+  {
+   "id": "cc:decision-2026-919-dc",
+   "titre": "Décision n° 2026-919 DC du 30 décembre 2026 : loi de finances pour 2027",
+   "institution": "Conseil constitutionnel",
+   "type": "Décision",
+   "date": "2026-12-30",
+   "source": "https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm",
+   "resume": "Conformité partielle. Sont censurés les articles 95, 100, 166, 167, 169 et 180, ainsi qu'une partie des articles 80 et 147.",
+   "themes": [
+    "Budget et finances publiques"
+   ]
+  },
+  {
+   "id": "cc:decision-2026-918-dc",
+   "titre": "Décision n° 2026-918 DC du 30 décembre 2026 : loi de financement de la sécurité sociale pour 2027",
+   "institution": "Conseil constitutionnel",
+   "type": "Décision",
+   "date": "2026-12-30",
+   "source": "https://www.conseil-constitutionnel.fr/decision/2026/2026918DC.htm",
+   "resume": "Conformité partielle. Sont censurés les articles 34 et 54, ainsi qu'une partie de l'article 14.",
+   "themes": [
+    "Budget et finances publiques",
+    "Protection sociale et santé"
+   ]
+  },
+  {
+   "id": "jo:loi-2026-1330-article-155",
+   "titre": "Loi n° 2026-1330 de finances pour 2027, article 155 : élection des députés",
+   "institution": "Journal officiel",
+   "type": "Article de loi",
+   "date": "2026-12-31",
+   "source": "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000055399744",
+   "resume": "Modifie les articles L. 330-6 et L. 330-13 du code électoral : circulaires des candidats en ligne, fin du vote par correspondance sous pli fermé.",
+   "themes": [
+    "Élections et représentation"
+   ]
+  },
+  {
+   "id": "jo:decret-2026-1365",
+   "titre": "Décret n° 2026-1365 du 30 décembre 2026 de répartition des crédits de la loi de finances pour 2027",
+   "institution": "Journal officiel",
+   "type": "Décret",
+   "date": "2026-12-31",
+   "source": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055402447",
+   "resume": "Désigne le ministre qui dispose des crédits de chaque programme. Il ne détaille pas les dispositifs financés.",
+   "themes": [
+    "Budget et finances publiques"
+   ]
   }
  ]
 }

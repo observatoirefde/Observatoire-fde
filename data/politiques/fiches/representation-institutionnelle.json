@@ -4,7 +4,7 @@
  "thematique": "citoyennete-representation",
  "nature": "Institutions élues",
  "resume": "433 conseillers, 90 élus à l'AFE, 11 députés et 12 sénateurs représentent les Français établis hors de France.",
- "verifie_le": "2026-12-23",
+ "verifie_le": "2026-12-31",
  "institutions": [
   "Assemblée des Français de l'étranger",
   "Conseils consulaires",
@@ -100,9 +100,18 @@
    },
    {
     "date": "2026-12-18",
-    "type": "decision",
-    "texte": "Le texte définitif du budget 2027 supprime le vote par correspondance et l'envoi postal des documents électoraux aux législatives. Il attend sa promulgation.",
+    "type": "etape",
+    "texte": "Le texte définitif du budget 2027 supprime le vote par correspondance et l'envoi postal des circulaires aux législatives.",
     "source": "an:plf-2027-texte-definitif"
+   },
+   {
+    "date": "2026-12-31",
+    "type": "decision",
+    "texte": "La loi de finances pour 2027 supprime le vote par correspondance sous pli fermé aux législatives et maintient le vote par internet. Les circulaires des candidats passent en ligne.",
+    "source": [
+     "jo:loi-2026-1330-article-155",
+     "JORFTEXT000055398620"
+    ]
    }
   ],
   "gouvernance": [
@@ -153,9 +162,14 @@
    },
    {
     "ref": "Code électoral, article L. 330-13",
-    "portee": "Modes de vote pour l'élection des députés",
-    "source": "an:plf-2027-texte-definitif",
+    "portee": "Modes de vote pour l'élection des députés, modifiés par l'article 155 de la loi n° 2026-1330",
+    "source": "jo:loi-2026-1330-article-155",
     "texte_id": "legi:elec-l330-13"
+   },
+   {
+    "ref": "Code électoral, article L. 330-6",
+    "portee": "Circulaires des candidats en ligne, et imprimées sur demande dans les ambassades et les postes consulaires",
+    "source": "jo:loi-2026-1330-article-155"
    }
   ],
   "beneficiaires": [
@@ -176,6 +190,10 @@
       "legi:elec-l330-13",
       "meae:que-font-les-consulats"
      ]
+    },
+    {
+     "texte": "Pour l'élection des députés, le vote par correspondance sous pli fermé est supprimé. Les circulaires imprimées sont remises aux électeurs qui les demandent dans les locaux des ambassades et des postes consulaires. Un décret en Conseil d'État doit fixer les conditions de leur mise en ligne.",
+     "source": "jo:loi-2026-1330-article-155"
     },
     {
      "texte": "Un électeur peut saisir le conseiller de sa circonscription ou assister aux travaux publics du conseil consulaire ; les règles de publicité restent à vérifier.",
@@ -361,8 +379,8 @@
   "reformes": {
    "textes": [
     {
-     "texte": "La suppression du vote par correspondance dépend de la décision du Conseil constitutionnel et de la promulgation de la loi de finances.",
-     "source": "an:plf-2027-texte-definitif"
+     "texte": "La fin du vote par correspondance sous pli fermé est promulguée. Le décret sur la mise en ligne des circulaires n'est pas publié au 31 décembre 2026.",
+     "source": "jo:loi-2026-1330-article-155"
     }
    ],
    "chantiers": [
@@ -393,6 +411,7 @@
   ]
  },
  "a_verifier": [
+  "Décret en Conseil d'État sur la mise en ligne des circulaires électorales.",
   "Règles de publicité des conseils consulaires.",
   "Montants détaillés du coût des élections depuis 2010."
  ]
