@@ -1,0 +1,27 @@
+{
+ "note": "Délais limites de dépôt des amendements relevés par l'éditeur sur la page officielle « L'ordre du jour » du Sénat. La base Ameli ne publie le délai de séance qu'après le dépôt du texte de la commission et jamais le délai de commission. Clé : référence du dossier législatif (adresse https://www.senat.fr/dossier-legislatif/<clé>.html). « commission » et « seance » : date et heure de Paris. Un délai publié ensuite par la base Ameli remplace celui de ce fichier.",
+ "releve_le": "2027-01-01",
+ "source": "https://www.senat.fr/ordre-du-jour/ordre-du-jour.html",
+ "page_mise_a_jour_le": "2026-12-24",
+ "textes": {
+  "pjl25-953": {"seance": "2027-01-04T12:00"},
+  "pjl26-163": {"commission": "2027-01-04T12:00", "seance": "2027-01-11T12:00"},
+  "pjl26-164": {"commission": "2027-01-04T12:00", "seance": "2027-01-11T12:00"},
+  "ppr26-274": {"commission": "2027-01-04T12:00", "seance": "2027-01-11T12:00"},
+  "pjl25-801": {"commission": "2027-01-04T12:00", "seance": "2027-01-11T12:00", "lecture": "5"},
+  "ppl26-208": {"commission": "2027-01-04T12:00", "seance": "2027-01-11T12:00"},
+  "ppl25-402": {"commission": "2027-01-04T12:00", "seance": "2027-01-11T12:00"},
+  "ppl25-708": {"commission": "2027-01-04T12:00", "seance": "2027-01-11T12:00"},
+  "pjl26-165": {"commission": "2027-01-11T12:00", "seance": "2027-01-15T16:00"},
+  "ppl26-045": {"commission": "2027-01-11T12:00", "seance": "2027-01-15T18:00"},
+  "ppl26-046": {"commission": "2027-01-11T12:00", "seance": "2027-01-15T18:00"},
+  "ppl26-191": {"commission": "2027-01-18T12:00", "seance": "2027-01-25T12:00"},
+  "ppl26-105": {"commission": "2027-01-18T12:00", "seance": "2027-01-25T12:00"},
+  "ppl25-566": {"commission": "2027-01-18T17:00", "seance": "2027-01-25T12:00"},
+  "ppl26-210": {"commission": "2027-01-18T12:00", "seance": "2027-01-25T12:00"},
+  "ppl25-211": {"commission": "2027-01-18T12:00", "seance": "2027-01-25T12:00"},
+  "ppl24-763": {"commission": "2027-01-18T12:00", "seance": "2027-01-25T12:00"},
+  "ppl26-199": {"commission": "2027-01-18T12:00", "seance": "2027-01-25T12:00"},
+  "ppl24-700": {"commission": "2027-01-18T12:00", "seance": "2027-01-25T12:00"}
+ }
+}

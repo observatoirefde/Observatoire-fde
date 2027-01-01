@@ -33,11 +33,16 @@ MIN = {'dossiers': 1000, 'amendements_an': 50000, 'signatures_senat': 100000}
 
 
 def fetch(name, cache, tmp):
-    """Fichier local (--cache) ou téléchargement en flux vers un fichier temporaire (archives de plusieurs centaines de Mo)."""
-    if cache: return cache / name
-    path = Path(tmp) / name
-    with urlopen(Request(SOURCES[name], headers={'User-Agent': 'ObservatoireFDE/1.0 (open data)'}), timeout=300) as r, open(path, 'wb') as f:
+    """Fichier du dossier partagé (--cache), téléchargé une seule fois pour tous les scripts, ou fichier temporaire sans --cache."""
+    path = Path(cache or tmp) / name
+    if path.exists(): return path
+    path.parent.mkdir(parents=True, exist_ok=True); part = path.with_suffix('.part')
+    with urlopen(Request(SOURCES[name], headers={'User-Agent': 'ObservatoireFDE/1.0 (open data)'}), timeout=300) as r, open(part, 'wb') as f:
         shutil.copyfileobj(r, f, 1 << 20)
+    # en maintenance, l'Assemblée renvoie une page HTML avec un code HTTP 200 : elle n'est jamais rangée comme une archive
+    if open(part, 'rb').read(15).lstrip().lower().startswith((b'<!doctype', b'<html')) or name.endswith('.zip') and not zipfile.is_zipfile(part):
+        part.unlink(); raise RuntimeError(f"{name} : le site a renvoyé une page au lieu du fichier (maintenance probable)")
+    part.replace(path)
     return path
 
 

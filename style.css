@@ -1023,3 +1023,35 @@ body.is-apropos #subtabs{display:none}
 .qp-en_attente{color:#7a4a08;background:rgba(250,234,206,.95)}
 .vi-meta .vi-pill{white-space:normal}
 #qpPanne:empty{display:none}
+
+/* agenda législatif : délais de dépôt des amendements */
+.ag-delai{margin:4px 0 0;padding:7px 10px;border-radius:10px;border-left:3px solid #7f93a8;background:rgba(255,255,255,.55);font-size:12.5px;color:var(--ink2);max-width:none}
+.ag-delai b{color:var(--ink)}
+.ag-delai small{display:block;font-size:11.5px;color:var(--muted)}
+.ag-ouvert{border-left-color:#2f7a53}
+.ag-proche{border-left-color:#b4690e;background:rgba(250,234,206,.6)}
+.ag-clos{border-left-color:#c3cbd5;color:var(--muted)}
+.ag-clos b{color:var(--ink2);font-weight:600}
+.ag-fde{color:#1f5a3c;background:rgba(214,238,225,.95)}
+.ag-actions{margin-top:4px}
+#agPanne:empty{display:none}
+
+/* recherche par politique publique */
+.rp-politiques{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:14px}
+.rp-politiques button{font:inherit;background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.9);box-shadow:0 1px 6px rgba(40,62,92,.08);font-size:12.5px;font-weight:600;color:var(--ink2);padding:7px 12px;border-radius:999px;cursor:pointer;text-align:left}
+.rp-politiques button span{font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums}
+.rp-politiques button:hover{background:#fff}
+.rp-politiques button.on{background:#2b3a4e;border-color:#2b3a4e}
+.rp-politiques button.on,.rp-politiques button.on span{color:#fff}
+.rp-politiques button:focus-visible{outline:3px solid #5b84b1;outline-offset:2px}
+#v-pol-recherche .vi-resume a,#v-agenda .vi-resume a,.ag-delai a,.dc-mesures a,#viDC .vi-resume-doc a{color:#2f5b86;font-weight:600}
+.rp-sources{display:flex;max-width:100%;overflow-x:auto;margin-bottom:12px}
+@media (max-width:640px){ .rp-politiques{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px} .rp-politiques button{flex:0 0 auto} }
+
+/* application des lois */
+.dc-pris{color:#1f5a3c;background:rgba(214,238,225,.95)}
+.dc-attente{color:#7a4a08;background:rgba(250,234,206,.95)}
+.dc-mesures{font-size:12.5px;color:var(--ink2)}
+.dc-mesures summary{cursor:pointer;font-weight:600;min-height:24px}
+.dc-mesures ul{margin:6px 0 4px;padding-left:18px;max-height:420px;overflow:auto}
+.dc-mesures li{margin-bottom:8px;line-height:1.5}

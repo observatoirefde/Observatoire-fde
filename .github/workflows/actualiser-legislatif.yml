@@ -23,7 +23,7 @@ concurrency:
 jobs:
   actualisation:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
 
@@ -39,13 +39,21 @@ jobs:
 
       - name: Collecte des amendements des parlementaires FDE
         continue-on-error: true     # une panne de cette source n'empêche pas d'enregistrer les propositions de loi
-        run: python3 scripts/refresh_amendements.py
+        run: python3 scripts/refresh_amendements.py --cache "$RUNNER_TEMP/parlement"
+
+      - name: Tests du collecteur des travaux du Parlement
+        run: python3 tests/parlement_test.py
+
+      - name: Agenda, textes, amendements et rapports, tous auteurs
+        if: ${{ !cancelled() }}
+        continue-on-error: true     # module isolé ; les archives déjà téléchargées à l'étape précédente sont relues
+        run: python3 scripts/refresh_parlement.py --cache "$RUNNER_TEMP/parlement"
 
       - name: Enregistrement
         run: |
           git config user.name "suivi-legislatif[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add legislatif-data.json suivi-legislatif-fde.html data/legislatif/amendements.json
+          git add legislatif-data.json suivi-legislatif-fde.html data/legislatif/amendements.json data/legislatif/agenda.json data/legislatif/textes-fde.json data/legislatif/amendements-fde.json data/legislatif/rapports.json
           if git diff --cached --quiet; then echo "Aucun changement."; exit 0; fi
           git commit -q -m "Suivi législatif : actualisation du $(date -u +'%Y-%m-%d')"
           for i in 1 2 3 4; do

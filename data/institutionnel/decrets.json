@@ -1,0 +1,2305 @@
+{
+ "note": "Produit par collecteur/decrets.mjs (workflow « Veille institutionnelle »). Ne pas modifier à la main : réglages dans application-lois.json.",
+ "sources": {
+  "dole": {
+   "statut": "ok",
+   "derniere_verification": "2027-01-01",
+   "fichier": "DOLE_20261231-234256.tar.gz"
+  },
+  "jo": {
+   "statut": "ok",
+   "derniere_verification": "2027-01-01",
+   "dernier_fichier": "JORF_20270101-002514.tar.gz"
+  }
+ },
+ "echeanciers": {
+  "derniere_annee": "2023",
+  "lois_posterieures": 163
+ },
+ "lois": [
+  {
+   "dole": "JORFDOLE000054936525",
+   "id": "JORFTEXT000055399939",
+   "titre": "Loi n° 2026-1331 du 30 décembre 2026 de financement de la sécurité sociale pour 2027",
+   "date": "2026-12-30",
+   "echeancier_maj": "",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055399939",
+   "portee": "partielle",
+   "raison": "Protection sociale des Français établis hors de France.",
+   "total_mesures": 0,
+   "mesures": [],
+   "themes": [
+    "Protection sociale et santé"
+   ]
+  },
+  {
+   "dole": "JORFDOLE000054936498",
+   "id": "JORFTEXT000055398620",
+   "titre": "Loi n° 2026-1330 du 30 décembre 2026 de finances pour 2027",
+   "date": "2026-12-30",
+   "echeancier_maj": "",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055398620",
+   "portee": "partielle",
+   "raison": "Crédits de l'action extérieure de l'État et fiscalité des non-résidents.",
+   "total_mesures": 0,
+   "mesures": [],
+   "themes": [
+    "Autres"
+   ]
+  },
+  {
+   "dole": "JORFDOLE000053497270",
+   "id": "JORFTEXT000054103538",
+   "titre": "Loi n° 2026-373 du 15 mai 2026 facilitant l'exercice en France des médecins diplômés au Royaume-Uni ayant débuté leurs études avant le Brexit",
+   "date": "2026-05-15",
+   "echeancier_maj": "",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054103538",
+   "portee": "entiere",
+   "raison": "Texte issu d'une proposition de loi de Vincent Caure, député des Français établis hors de France.",
+   "total_mesures": 0,
+   "mesures": [],
+   "themes": [
+    "Autres"
+   ]
+  },
+  {
+   "dole": "JORFDOLE000045081921",
+   "id": "JORFTEXT000045268755",
+   "titre": "Loi n° 2022-272 du 28 février 2022 visant à faire évoluer la gouvernance de l'Agence pour l'enseignement français à l'étranger et à créer les instituts régionaux de formation",
+   "date": "2022-02-28",
+   "echeancier_maj": "",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000045268755",
+   "portee": "entiere",
+   "raison": "Le titre de la loi vise les Français de l'étranger.",
+   "total_mesures": 0,
+   "mesures": [],
+   "themes": [
+    "Enseignement et jeunesse"
+   ]
+  },
+  {
+   "dole": "JORFDOLE000043426698",
+   "id": "JORFTEXT000043567200",
+   "titre": "Loi n° 2021-689 du 31 mai 2021 relative à la gestion de la sortie de crise sanitaire",
+   "date": "2021-05-31",
+   "echeancier_maj": "2021-10-20",
+   "rapport": {
+    "titre": "Rapport sur la mise en application de la loi transmis au Parlement par le Gouvernement le 18 mai 2022",
+    "url": "https://www.legifrance.gouv.fr/contenu/Media/files/autour-de-la-loi/legislatif-et-reglementaire/application-des-lois/rapports-sur-la-mise-en-application-des-lois/2021/rapport_art67_prmx2214719x_loi_2021_689.pdf"
+   },
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043567200",
+   "portee": "partielle",
+   "raison": "Certaines mesures visent les Français de l'étranger ou les postes consulaires.",
+   "total_mesures": 11,
+   "mesures": [
+    {
+     "n": "11",
+     "article": "Article 18, III",
+     "base": "",
+     "objet": "Convocation des électeurs pour l'élection consulaire dans les circonscriptions où l'élection consulaire des 29 et 30 mai 2021 n'a pas pu être organisée du fait de la situation locale",
+     "mention": "Décret non pris, les élections consulaires se sont tenues les 29 et 30 mai 2021.",
+     "etat": "sans_objet"
+    }
+   ],
+   "themes": [
+    "Élections et représentation",
+    "Administration consulaire et état civil",
+    "Sécurité et crises"
+   ]
+  },
+  {
+   "dole": "JORFDOLE000041923269",
+   "id": "JORFTEXT000042197218",
+   "titre": "Loi organique n° 2020-976 du 3 août 2020 portant report de l'élection de six sénateurs représentant les Français établis hors de France et des élections partielles pour les députés et les sénateurs représentant les Français établis hors de France",
+   "date": "2020-08-03",
+   "echeancier_maj": "",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000042197218",
+   "portee": "entiere",
+   "raison": "Le titre de la loi vise les Français de l'étranger.",
+   "total_mesures": 0,
+   "mesures": [],
+   "themes": [
+    "Élections et représentation"
+   ]
+  },
+  {
+   "dole": "JORFDOLE000041923270",
+   "id": "JORFTEXT000042025624",
+   "titre": "Loi n° 2020-760 du 22 juin 2020 tendant à sécuriser l'organisation du second tour des élections municipales et communautaires de juin 2020 et à reporter les élections consulaires",
+   "date": "2020-06-22",
+   "echeancier_maj": "2023-03-06",
+   "rapport": {
+    "titre": "Rapport sur la mise en application de la loi transmis au Parlement par le Gouvernement le 6 mai 2024",
+    "url": "https://www.legifrance.gouv.fr/contenu/Media/files/autour-de-la-loi/legislatif-et-reglementaire/application-des-lois/rapports-sur-la-mise-en-application-des-lois/2024/rapport-loi-report-mun-2020vbep.pdf"
+   },
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000042025624",
+   "portee": "partielle",
+   "raison": "Report des élections consulaires de 2020 et droits des conseillers des Français de l'étranger.",
+   "total_mesures": 9,
+   "mesures": [
+    {
+     "n": "1",
+     "article": "Article 13, I, 1°",
+     "base": "Article 21, I, loi n° 2020-290 du 23/03/2020",
+     "objet": "Convocation des électeurs pour les élections des conseillers consulaires.",
+     "mention": "Décret n° 2021-231 du 26/02/2021",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043190336"
+    },
+    {
+     "n": "2",
+     "article": "Article 13, II, 4°",
+     "base": "Article 3-2, ordonnance n° 2020-307 du 25/03/2020",
+     "objet": "Modalités d'application de l'article 3-2 de l'ordonnance n° 2020-307 du 25 mars 2020 relatif au remboursement forfaitaire des candidats ou listes de candidats dont la candidature a été enregistrée pour les élections consulaires.",
+     "mention": "Décret n° 2020-1360 du 6/11/2020",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000042506296"
+    },
+    {
+     "n": "3",
+     "article": "Article 15, I , 1°",
+     "base": "Article 4-1, II, loi n° 2013-659 du 22/07/2013",
+     "objet": "Modalités selon lesquelles le conseiller des Français de l'étranger informe son employeur de la date de la réunion dès qu'il en a connaissance.",
+     "mention": "Aucune mesure réglementaire n'est nécessaire. Les dispositions de la loi sont d’application directe",
+     "etat": "sans_objet"
+    }
+   ],
+   "themes": [
+    "Élections et représentation",
+    "Administration consulaire et état civil",
+    "Organisation de l'État"
+   ]
+  },
+  {
+   "dole": "JORFDOLE000036568526",
+   "id": "JORFTEXT000037851904",
+   "titre": "Loi n° 2018-1214 du 24 décembre 2018 relative à la réforme de la Caisse des Français de l'étranger",
+   "date": "2018-12-24",
+   "echeancier_maj": "2019-07-02",
+   "rapport": {
+    "titre": "Rapport sur la mise en application de la loi transmis au Parlement par le Gouvernement le 1 avril 2020",
+    "url": "https://www.legifrance.gouv.fr/contenu/Media/Files/autour-de-la-loi/legislatif-et-reglementaire/application-des-lois/rapports-art-67/2018/rapport_art67_prmx2007262x_loi_2018_1214.pdf"
+   },
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037851904",
+   "portee": "entiere",
+   "raison": "Le titre de la loi vise les Français de l'étranger.",
+   "total_mesures": 9,
+   "mesures": [
+    {
+     "n": "1",
+     "article": "Article 3",
+     "base": "Article L762-2, code de la sécurité sociale",
+     "objet": "Conditions dans lesquelles les entreprises peuvent, pour le compte des travailleurs salariés et des collaborateurs assimilés qu’elles emploient à l’étranger, effectuer les formalités nécessaires à l’adhésion de ces personnes aux assurances volontaires mentionnées à l’article L. 762-1.",
+     "mention": "Décret n° 2019-604 du 18/06/2019",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038649090"
+    },
+    {
+     "n": "2",
+     "article": "Article 4, 6°",
+     "base": "Article L762-6-5, code de la sécurité sociale",
+     "objet": "Conditions de la prise en charge d'un Français résident dans un Etat situé hors de l'Espace économique européen et ne disposant pas de la totalité des ressources nécessaires pour acquitter, à titre d’adhérent individuel, la cotisation mentionnée à l’article L. 762-6-4, ainsi que les modalités d’application du présent article.",
+     "mention": "Décret n° 2019-604 du 18/06/2019",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038649090"
+    },
+    {
+     "n": "3",
+     "article": "Article 5, 2°",
+     "base": "Article L762-7, code de la sécurité sociale",
+     "objet": "Nature des prestations supplémentaires, notamment les prestations en espèces définies à l’article L. 321-1 et la prestation d’invalidité prévue au titre IV du livre III, qui peuvent être instituées ainsi que les modalités selon lesquelles sont déterminés les taux et les assiettes des cotisations.",
+     "mention": "Décret n° 2019-604 du 18/06/2019",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038649090"
+    },
+    {
+     "n": "4",
+     "article": "Article 5, 2°",
+     "base": "Article L762-7-1, code de la sécurité sociale",
+     "objet": "Conditions selon lesquelles la pension de vieillesse substituée à la pension d’invalidité prévue à l’article L. 341-15 peut être liquidée au profit du titulaire d’une pension d’invalidité accordée au titre de cette assurance volontaire.",
+     "mention": "Décret n° 2019-603 du 18/06/2019",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038636844"
+    },
+    {
+     "n": "5",
+     "article": "Article 5, 2°",
+     "base": "Article L762-7-1, code de la sécurité sociale",
+     "objet": "Conditions selon lesquelles la pension de vieillesse de veuve ou de veuf substituée à la pension d’invalidité de veuve ou de veuf prévue à l’article L. 342-6 peut être liquidée au profit du conjoint survivant.",
+     "mention": "Décret n° 2019-603 du 18/06/2019",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038636844"
+    },
+    {
+     "n": "6",
+     "article": "Article 6",
+     "base": "Article L762-10, code de la sécurité sociale",
+     "objet": "Conditions selon lesquelles la couverture des charges résultant de l’application de la présente section 3 est assurée par une cotisation calculée sur la base d’un niveau de salaire choisi par l’intéressé entre un minimum et un maximum.",
+     "mention": "Décret n° 2019-604 du 18/06/2019",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038649090"
+    },
+    {
+     "n": "7",
+     "article": "Article 7",
+     "base": "Article L762-10, code de la sécurité sociale",
+     "objet": "Modalités selon lesquelles la Caisse des Français de l’étranger peut accorder des ristournes sur le taux de la cotisation, tenant compte des accidents du travail reconnus dont ont été victimes les salariés d’entreprises mandataires d’un nombre minimum d’adhérents, dans la mesure où l’équilibre financier du risque est respecté.",
+     "mention": "Décret n° 2019-604 du 18/06/2019",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038649090"
+    },
+    {
+     "n": "8",
+     "article": "Article 9, 1°, b",
+     "base": "Article L766-4, code de la sécurité sociale",
+     "objet": "Conditions d'application des articles L. 114-12, L. 114-12-2, L. 114-17-1, L. 114-25 et L. 161-1-5 à la Caisse des Français de l’étranger.",
+     "mention": "Décret n° 2019-604 du 18/06/2019",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038649090"
+    },
+    {
+     "n": "9",
+     "article": "Article 9, 3°",
+     "base": "Article L766-4-3, code de la sécurité sociale",
+     "objet": "Conditions de rémunération des intermédiaires par la Caisse des Français de l'étranger.",
+     "mention": "Décret n° 2019-604 du 18/06/2019",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038649090"
+    }
+   ],
+   "themes": [
+    "Protection sociale et santé",
+    "Droits et vie quotidienne",
+    "Associations et entreprises"
+   ]
+  },
+  {
+   "dole": "JORFDOLE000036100205",
+   "id": "JORFTEXT000037307624",
+   "titre": "Loi n° 2018-727 du 10 août 2018 pour un Etat au service d'une société de confiance",
+   "date": "2018-08-10",
+   "echeancier_maj": "2021-07-08",
+   "rapport": {
+    "titre": "Rapport sur la mise en application de la loi transmis au Parlement par le Gouvernement le 12 mars 2019",
+    "url": "https://www.legifrance.gouv.fr/contenu/Media/Files/autour-de-la-loi/legislatif-et-reglementaire/application-des-lois/rapports-art-67/2018/rapport_art67_loi_2018_727.pdf"
+   },
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037307624",
+   "portee": "partielle",
+   "raison": "Certaines mesures visent les Français de l'étranger ou les postes consulaires.",
+   "total_mesures": 33,
+   "mesures": [
+    {
+     "n": "22",
+     "article": "Article 45, I",
+     "base": "",
+     "objet": "Modalités de délivrance par un poste diplomatique ou consulaire d'une attestation de résidence de moins de trois mois pour les Français établis hors de France. A titre expérimental, cette attestation se substitue à toute demande de justificatif de domicile ou de résidence pour les demandes de duplicata d’un permis de conduire français.",
+     "mention": "Décret n° 2018-1250 du 26/12/2018",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037864428"
+    },
+    {
+     "n": "23",
+     "article": "Article 45, III",
+     "base": "",
+     "objet": "Modalités d'application de l'expérimentation menée dans l'ensemble du réseau consulaire français pour une durée de dix-huit mois à compter de la publication du décret, relative à l'attestation de résidence comme justificatif de domicile pour les Français établis hors de France.",
+     "mention": "Décret n° 2018-1250 du 26/12/2018",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037864428"
+    }
+   ],
+   "themes": [
+    "Administration consulaire et état civil",
+    "Droits et vie quotidienne"
+   ]
+  },
+  {
+   "dole": "JORFDOLE000033192588",
+   "id": "JORFTEXT000033680665",
+   "titre": "Loi n° 2016-1827 du 23 décembre 2016 de financement de la sécurité sociale pour 2017 (ECFX1623944L)",
+   "date": "2016-12-23",
+   "echeancier_maj": "2019-11-04",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000033680665",
+   "portee": "partielle",
+   "raison": "Certaines mesures visent les Français de l'étranger ou les postes consulaires.",
+   "total_mesures": 69,
+   "mesures": [
+    {
+     "n": "39",
+     "article": "Article 64, I, 11°",
+     "base": "Article L161-36-5, code de la sécurité sociale",
+     "objet": "Modalités d'application à la Caisse des Français de l'étranger des dispositions aux systèmes d'information de l'assurance maladie et tiers payant pour l'application de la dispense de restitution de la carte électronique individuelle inter-régimes",
+     "mention": "Publication envisagée en juin 2017",
+     "etat": "attente"
+    }
+   ],
+   "themes": [
+    "Protection sociale et santé",
+    "Droits et vie quotidienne"
+   ]
+  },
+  {
+   "dole": "JORFDOLE000032619296",
+   "id": "JORFTEXT000032958058",
+   "titre": "Loi organique n° 2016-1047 du 1er août 2016 rénovant les modalités d'inscription sur les listes électorales des Français établis hors de France",
+   "date": "2016-08-01",
+   "echeancier_maj": "2018-06-19",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000032958058",
+   "portee": "entiere",
+   "raison": "Le titre de la loi vise les Français de l'étranger.",
+   "total_mesures": 6,
+   "mesures": [
+    {
+     "n": "1",
+     "article": "Article 1er, 1°",
+     "base": "Article 2, loi organique n° 76-97 du 31 janvier 1976 relative aux listes électorales consulaires et au vote des Français établis hors de France pour l'élection du Président de la République",
+     "objet": "Tenue des listes électorales consulaires par une ambassade",
+     "mention": "Décret n° 2018-450 du 6/06/2018",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037018846"
+    },
+    {
+     "n": "2",
+     "article": "Article 1er, 2°",
+     "base": "Article 4, IV, loi organique n° 76-97 du 31 janvier 1976 relative aux listes électorales consulaires et au vote des Français établis hors de France pour l'élection du Président de la République",
+     "objet": "Conditions d'inscription sur les listes électorales consulaires",
+     "mention": "Décret n° 2018-450 du 6/06/2018",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037018846"
+    },
+    {
+     "n": "3",
+     "article": "Article 1er, 2°",
+     "base": "Article 8, III, loi organique n° 76-97 du 31 janvier 1976 relative aux listes électorales consulaires et au vote des Français établis hors de France pour l'élection du Président de la République",
+     "objet": "Publicité relative à la composition de la commission de contrôle",
+     "mention": "Décret n° 2018-450 du 6/06/2018",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037018846"
+    },
+    {
+     "n": "4",
+     "article": "Article 1er, 2°",
+     "base": "Article 8-1, loi organique n° 76-97 du 31 janvier 1976 relative aux listes électorales consulaires et au vote des Français établis hors de France pour l'élection du Président de la République",
+     "objet": "Publicité relative à la liste des électeurs de la circonscription consulaire",
+     "mention": "Décret n° 2018-450 du 6/06/2018",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037018846"
+    },
+    {
+     "n": "5",
+     "article": "Article 4, I",
+     "base": "",
+     "objet": "Entrée en vigueur de la loi",
+     "mention": "Décret n° 2018-451 du 6/06/2018",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037018896"
+    },
+    {
+     "n": "6",
+     "article": "Article 4, III",
+     "base": "",
+     "objet": "Délai durant lequel un électeur choisit sa liste d'inscription",
+     "mention": "Décret n° 2018-451 du 6/06/2018",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037018896"
+    }
+   ],
+   "themes": [
+    "Élections et représentation",
+    "Administration consulaire et état civil"
+   ]
+  },
+  {
+   "dole": "JORFDOLE000027943352",
+   "id": "JORFTEXT000028333587",
+   "titre": "Loi n° 2013-1159 du 16 décembre 2013 transposant la directive 2013/1/UE du Conseil, du 20 décembre 2012, modifiant la directive 93/109/CE en ce qui concerne certaines modalités de l'exercice du droit d'éligibilité aux élections au Parlement européen pour les citoyens de l'Union résidant dans un Etat membre dont ils ne sont pas ressortissants",
+   "date": "2013-12-16",
+   "echeancier_maj": "2014-02-25",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028333587",
+   "portee": "partielle",
+   "raison": "Certaines mesures visent les Français de l'étranger ou les postes consulaires.",
+   "total_mesures": 1,
+   "mesures": [
+    {
+     "n": "1",
+     "article": "",
+     "base": "article 23, loi n°77-729 du 7 juillet 1977 relative à l’élection des représentants au Parlement européen",
+     "objet": "Règles relatives à l’exercice du droit d’éligibilité aux élections au Parlement européen pour les citoyens de l’Union résidant dans un État membre dont ils ne sont pas ressortissants et fixer les règles relatives au vote des Français établis hors de France.",
+     "mention": "Décret n° 2014-112 du 6/02/2014",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028571671"
+    }
+   ],
+   "themes": [
+    "Élections et représentation"
+   ]
+  },
+  {
+   "dole": "JORFDOLE000027090394",
+   "id": "JORFTEXT000027734839",
+   "titre": "Loi n° 2013-659 du 22 juillet 2013 relative à la représentation des Français établis hors de France",
+   "date": "2013-07-22",
+   "echeancier_maj": "2014-03-27",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000027734839",
+   "portee": "entiere",
+   "raison": "Le titre de la loi vise les Français de l'étranger.",
+   "total_mesures": 5,
+   "mesures": [
+    {
+     "n": "1",
+     "article": "Article 5",
+     "base": "",
+     "objet": "Modalités relatives au mandat des conseillers consulaires.",
+     "mention": "Décret n° 2014-144 du 18/02/2014",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028621562"
+    },
+    {
+     "n": "2",
+     "article": "Article 13",
+     "base": "",
+     "objet": "Modalités relatives au mandat des conseillers à l'Assemblée des Français de l'étranger.",
+     "mention": "Décret n° 2014-144 du 18/02/2014",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028621562"
+    },
+    {
+     "n": "3",
+     "article": "Article 39",
+     "base": "",
+     "objet": "Dispositions relatives à l'élection des conseillers consulaires et des conseillers à l'Assemblée des Français de l'étranger.",
+     "mention": "Décret n° 2014-290 du 4/03/2014",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028684485"
+    },
+    {
+     "n": "4",
+     "article": "Article 51",
+     "base": "",
+     "objet": "Conditions de l'enregistrement, de la conservation et du transfert du pli au bureau de vote, de nature à respecter le secret du vote et la sincérité du scrutin.",
+     "mention": "Décret n° 2014-290 du 4/03/2014",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028684485"
+    },
+    {
+     "n": "5",
+     "article": "Article 56",
+     "base": "",
+     "objet": "Election des sénateurs représentant les français établis hors de France.",
+     "mention": "Décret n° 2014-290 du 4/03/2014",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028684485"
+    }
+   ],
+   "themes": [
+    "Élections et représentation",
+    "Administration consulaire et état civil"
+   ]
+  },
+  {
+   "dole": "JORFDOLE000027007274",
+   "id": "JORFTEXT000027541643",
+   "titre": "Loi n° 2013-498 du 13 juin 2013 portant prorogation du mandat des membres de l'Assemblée des Français de l'étranger",
+   "date": "2013-06-13",
+   "echeancier_maj": "",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000027541643",
+   "portee": "entiere",
+   "raison": "Le titre de la loi vise les Français de l'étranger.",
+   "total_mesures": 0,
+   "mesures": [],
+   "themes": [
+    "Autres"
+   ]
+  },
+  {
+   "dole": "JORFDOLE000023483021",
+   "id": "JORFTEXT000024185260",
+   "titre": "Loi n° 2011-663 du 15 juin 2011 prorogeant le mandat des conseillers à l'Assemblée des Français de l'étranger",
+   "date": "2011-06-15",
+   "echeancier_maj": "",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000024185260",
+   "portee": "entiere",
+   "raison": "Le titre de la loi vise les Français de l'étranger.",
+   "total_mesures": 0,
+   "mesures": [],
+   "themes": [
+    "Autres"
+   ]
+  },
+  {
+   "dole": "JORFDOLE000021088914",
+   "id": "JORFTEXT000023877109",
+   "titre": "Loi n° 2011-411 du 14 avril 2011 ratifiant l'ordonnance n° 2009-936 du 29 juillet 2009 relative à l'élection de députés par les Français établis hors de France",
+   "date": "2011-04-14",
+   "echeancier_maj": "2012-11-12",
+   "rapport": {
+    "titre": "Rapport sur la mise en application de la loi transmis au Parlement par le Gouvernement le 27 décembre 2011",
+    "url": "https://www.legifrance.gouv.fr/contenu/Media/Files/autour-de-la-loi/legislatif-et-reglementaire/application-des-lois/rapports-art-67/2011/loi_2011-411.pdf.pdf"
+   },
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000023877109",
+   "portee": "entiere",
+   "raison": "Le titre de la loi vise les Français de l'étranger.",
+   "total_mesures": 2,
+   "mesures": [
+    {
+     "n": "",
+     "article": "Article 2, 4°, b",
+     "base": "Article L 330-6, code électoral",
+     "objet": "Participation des ambassades et des postes consulaires à l'envoi aux électeurs des circulaires et des bulletins de vote des candidats",
+     "mention": "Décret n° 2011-843 du 15/07/2011",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000024363576"
+    },
+    {
+     "n": "",
+     "article": "Article 2, 5°",
+     "base": "Article L 330-6-1, code électoral",
+     "objet": "Compte de campagne : règlement des dépenses par un tiers",
+     "mention": "Décret n° 2011-843 du 15/07/2011",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000024363576"
+    }
+   ],
+   "themes": [
+    "Élections et représentation",
+    "Administration consulaire et état civil"
+   ]
+  },
+  {
+   "dole": "JORFDOLE000021983722",
+   "id": "JORFTEXT000023776687",
+   "titre": "Loi n° 2011-331 du 28 mars 2011 de modernisation des professions judiciaires ou juridiques et certaines professions réglementées",
+   "date": "2011-03-28",
+   "echeancier_maj": "2014-03-31",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000023776687",
+   "portee": "partielle",
+   "raison": "Certaines mesures visent les Français de l'étranger ou les postes consulaires.",
+   "total_mesures": 17,
+   "mesures": [
+    {
+     "n": "",
+     "article": "Chapitre III, article 14",
+     "base": "Article 5, loi du 25 ventôse an XI contenant organisation du notariat",
+     "objet": "Exercice par un notaire des pouvoirs notariaux des agents diplomatiques et consulaires - Modalités de rémunération du notaire par les intéressés",
+     "mention": "Décret n° 2012-723 du 9/05/2012",
+     "etat": "pris",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000025835310"
+    }
+   ],
+   "themes": [
+    "Administration consulaire et état civil"
+   ]
+  }
+ ],
+ "textes": [
+  {
+   "id": "JORFTEXT000055009445",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 21 octobre 2026 fixant la liste des titres de formation de médecin délivrés par le Royaume-Uni visés au 3° de l'article L. 4131-1 du code de la santé publique",
+   "date": "2026-10-23",
+   "nor": "SFHH2628301A",
+   "objet": "l'arrêté liste les titres de formation délivrés au Royaume-Uni pouvant bénéficier d'une reconnaissance automatique en France. Les praticiens doivent pour cela avoir débuté leur formation ou obtenu leur titre de formation avant le 31 décembre 2020.",
+   "lois": [
+    "JORFTEXT000054103538"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055009445"
+  },
+  {
+   "id": "JORFTEXT000054855689",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 17 septembre 2026 modifiant l'arrêté du 10 septembre 2026 établissant l'état des listes de candidats pour les élections sénatoriales du 27 septembre 2026",
+   "date": "2026-09-18",
+   "nor": "EAEF2624645A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054855689"
+  },
+  {
+   "id": "JORFTEXT000054834190",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 10 septembre 2026 établissant l'état des listes de candidats pour les élections sénatoriales du 27 septembre 2026",
+   "date": "2026-09-12",
+   "nor": "EAEF2624129A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054834190"
+  },
+  {
+   "id": "JORFTEXT000054804222",
+   "nature": "DECRET",
+   "titre": "Décret n° 2026-845 du 7 septembre 2026 modifiant le décret n° 2016-1924 du 28 décembre 2016 relatif à la tenue de listes électorales consulaires et à l'organisation d'opérations de vote hors de France",
+   "date": "2026-09-08",
+   "nor": "EAEF2622976D",
+   "objet": "le décret met à jour la liste des ambassades et postes consulaires chargés de tenir, outre leur liste électorale consulaire, celles qui sont dressées au titre d'une ou plusieurs autres circonscriptions consulaires ainsi que la liste des ambassades et consulats chargés d'organiser les opérations de vote pour le compte de la circonscription consulaire d'une autre ambassade ou consulat.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054804222"
+  },
+  {
+   "id": "JORFTEXT000054695669",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 17 août 2026 modifiant l'arrêté du 23 août 2024 portant aménagement de la compétence territoriale des conseils consulaires",
+   "date": "2026-08-18",
+   "nor": "EAEF2622255A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054695669"
+  },
+  {
+   "id": "JORFTEXT000054632639",
+   "nature": "DECRET",
+   "titre": "Décret n° 2026-743 du 6 août 2026 portant convocation du collège électoral pour l'élection des sénateurs représentant les français établis hors de France",
+   "date": "2026-08-07",
+   "nor": "EAEF2618149D",
+   "objet": "le présent décret : convoque le collège électoral en vue de l'élection des sénateurs représentant les français établis hors de France ; fixe la date du dimanche 27 septembre 2026 pour la convocation de ce collège électoral en vue de procéder à cette élection conformément à l'article LO 276 du code électoral et précise les dates de dépôt des déclarations de candidature au ministère de l'Europe et d",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054632639"
+  },
+  {
+   "id": "JORFTEXT000054632655",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 5 août 2026 pris pour l'application de l'article L. 330-6-1 du code électoral dans le cadre de l'élection des sénateurs représentant les Français établis hors de France",
+   "date": "2026-08-07",
+   "nor": "EAEF2621424A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054632655"
+  },
+  {
+   "id": "JORFTEXT000054632679",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 5 août 2026 pris pour l'application de l'article L. 330-9 du code électoral dans le cadre de l'élection des sénateurs représentant les Français établis hors de France",
+   "date": "2026-08-07",
+   "nor": "EAEF2621426A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054632679"
+  },
+  {
+   "id": "JORFTEXT000054280763",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 17 juin 2026 modifiant l'arrêté du 23 août 2024 portant aménagement de la compétence territoriale des conseils consulaires",
+   "date": "2026-06-20",
+   "nor": "EAEF2615632A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054280763"
+  },
+  {
+   "id": "JORFTEXT000054190907",
+   "nature": "DECRET",
+   "titre": "Décret n° 2026-437 du 2 juin 2026 portant convocation des électeurs pour l'élection des conseillers à l'Assemblée des Français de l'étranger",
+   "date": "2026-06-04",
+   "nor": "EAEF2614446D",
+   "objet": "aux termes de l'article 18 de la loi n° 2013-659 du 22 juillet 2013 modifiée relative à la représentation des Français établis hors de France : « les électeurs sont convoqués par décret publié : […] 2° Vingt et un jours au moins avant la date du scrutin, pour l'élection des conseillers à l'Assemblée des Français de l'étranger ». Les élections des conseillers des Français de l'étranger se sont tenu",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054190907"
+  },
+  {
+   "id": "JORFTEXT000054050640",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 5 mai 2026 fixant la liste des bureaux de vote ouverts par les ambassades et les postes consulaires pour l'élection des conseillers des Français de l'étranger et des délégués consulaires",
+   "date": "2026-05-10",
+   "nor": "EAEF2610243A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054050640"
+  },
+  {
+   "id": "JORFTEXT000054048338",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 7 mai 2026 modifiant l'arrêté du 16 mars 2022 relatif au traitement automatisé de données à caractère personnel prévu à l'article R. 176-3 du code électoral",
+   "date": "2026-05-08",
+   "nor": "EAEF2612347A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054048338"
+  },
+  {
+   "id": "JORFTEXT000053981366",
+   "nature": "DECRET",
+   "titre": "Décret n° 2026-329 du 28 avril 2026 modifiant le décret n° 2016-1924 du 28 décembre 2016 relatif à la tenue de listes électorales consulaires et à l'organisation d'opérations de vote hors de France",
+   "date": "2026-04-30",
+   "nor": "EAEF2608862D",
+   "objet": "le présent décret met à jour la liste des ambassades et postes consulaires chargés de tenir, outre leur liste électorale consulaire, celles qui sont dressées au titre d'une ou plusieurs autres circonscriptions consulaires ainsi que la liste des ambassades et consulats chargés d'organiser les opérations de vote pour le compte de la circonscription consulaire d'une autre ambassade ou consulat.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053981366"
+  },
+  {
+   "id": "JORFTEXT000053568690",
+   "nature": "DECRET",
+   "titre": "Décret n° 2026-129 du 24 février 2026 portant convocation des électeurs pour l'élection des conseillers des Français de l'étranger et des délégués consulaires",
+   "date": "2026-02-25",
+   "nor": "EAEF2535859D",
+   "objet": "convocation des électeurs pour l'élection des conseillers des Français de l'étranger et des délégués consulaires prévue en mai 2026. Le décret fixe la date du vote à l'urne au 30 mai 2026 pour le continent américain et les Caraïbes et au 31 mai 2026 pour le reste du monde. Les électeurs pourront également voter par procuration et par internet dans les conditions prévues par la loi n° 2013-659 du 2",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053568690"
+  },
+  {
+   "id": "JORFTEXT000053499197",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 13 février 2026 fixant les modèles de déclaration de candidature et de retrait de candidature pour l'élection des conseillers des Français de l'étranger et des délégués consulaires",
+   "date": "2026-02-18",
+   "nor": "EAEF2602376A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053499197"
+  },
+  {
+   "id": "JORFTEXT000053484057",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 13 février 2026 modifiant l'arrêté du 13 janvier 2014 fixant les chefs-lieux de circonscription pour l'élection des conseillers des Français de l'étranger et des conseillers à l'Assemblée des Français de l'étranger",
+   "date": "2026-02-15",
+   "nor": "EAEF2603979A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053484057"
+  },
+  {
+   "id": "JORFTEXT000053482772",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 10 février 2026 relatif aux compétences du consul général de France à Nuuk",
+   "date": "2026-02-14",
+   "nor": "EAEF2604175A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053482772"
+  },
+  {
+   "id": "JORFTEXT000053395692",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 22 janvier 2026 fixant le nombre de conseillers des Français de l'étranger et de délégués consulaires à élire",
+   "date": "2026-01-23",
+   "nor": "EAEF2535806A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053395692"
+  },
+  {
+   "id": "JORFTEXT000052987723",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 1er décembre 2025 portant démission d'office d'un conseiller à l'Assemblée des Français de l'étranger",
+   "date": "2025-12-04",
+   "nor": "EAEF2533598A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052987723"
+  },
+  {
+   "id": "JORFTEXT000052103494",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 31 juillet 2025 relatif aux compétences du consul général de France à Edimbourg",
+   "date": "2025-08-17",
+   "nor": "EAEF2522500A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052103494"
+  },
+  {
+   "id": "JORFTEXT000052103531",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 31 juillet 2025 relatif aux compétences du consul général de France à Monterrey",
+   "date": "2025-08-17",
+   "nor": "EAEF2522504A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052103531"
+  },
+  {
+   "id": "JORFTEXT000052103569",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 31 juillet 2025 relatif aux compétences du consul général de France à Thessalonique",
+   "date": "2025-08-17",
+   "nor": "EAEF2522508A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052103569"
+  },
+  {
+   "id": "JORFTEXT000052103607",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 31 juillet 2025 relatif aux compétences du consul de France à Moncton et Halifax",
+   "date": "2025-08-17",
+   "nor": "EAEF2522511A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052103607"
+  },
+  {
+   "id": "JORFTEXT000051575875",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 5 mai 2025 fixant la liste des bureaux de vote ouverts par les ambassades et les postes consulaires pour l'élection d'un conseiller des Français de l'étranger dans la circonscription Afrique du Sud, Mozambique, Namibie, Botswana",
+   "date": "2025-05-10",
+   "nor": "EAEF2513157A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051575875"
+  },
+  {
+   "id": "JORFTEXT000051234566",
+   "nature": "DECRET",
+   "titre": "Décret n° 2025-171 du 21 février 2025 portant convocation des électeurs pour l'élection d'un conseiller des Français de l'étranger dans la circonscription Afrique du Sud, Mozambique, Namibie, Botswana",
+   "date": "2025-02-22",
+   "nor": "EAEF2505009D",
+   "objet": "convocation des électeurs pour l'élection d'un conseiller des Français de l'étranger dans la circonscription Afrique du Sud, Mozambique, Namibie, Botswana. Le décret fixe la date du vote à l'urne au 25 mai 2025. Les électeurs pourront également voter par procuration dans les conditions prévues par la loi n° 2013-659 du 22 juillet 2013 relative à la représentation des Français établis hors de Franc",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051234566"
+  },
+  {
+   "id": "JORFTEXT000050143398",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 23 août 2024 portant aménagement de la compétence territoriale des conseils consulaires",
+   "date": "2024-08-28",
+   "nor": "EAEF2422647A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000050143398"
+  },
+  {
+   "id": "JORFTEXT000050085367",
+   "nature": "DECRET",
+   "titre": "Décret n° 2024-864 du 9 août 2024 portant convocation des électeurs pour l'élection partielle d'un conseiller à l'Assemblée des Français de l'étranger (circonscription électorale d'Allemagne, Autriche, Slovaquie, Slovénie, Suisse)",
+   "date": "2024-08-10",
+   "nor": "EAEF2421302D",
+   "objet": "convocation des électeurs pour l'élection partielle d'un conseiller à l'Assemblée des Français de l'étranger en 2024.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000050085367"
+  },
+  {
+   "id": "JORFTEXT000050085386",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 7 août 2024 relatif aux compétences du consul général de France à Melbourne",
+   "date": "2024-08-10",
+   "nor": "EAEF2422136A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000050085386"
+  },
+  {
+   "id": "JORFTEXT000050085419",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 7 août 2024 relatif aux compétences du consul général de France à Séville",
+   "date": "2024-08-10",
+   "nor": "EAEF2422137A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000050085419"
+  },
+  {
+   "id": "JORFTEXT000050081970",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 6 août 2024 fixant le modèle de déclaration de candidature pour l'élection partielle d'un conseiller à l'Assemblée des Français de l'étranger au scrutin uninominal majoritaire",
+   "date": "2024-08-09",
+   "nor": "EAEF2421307A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000050081970"
+  },
+  {
+   "id": "JORFTEXT000049502517",
+   "nature": "DECRET",
+   "titre": "Décret n° 2024-408 du 3 mai 2024 modifiant le décret n° 2016-1924 du 28 décembre 2016 relatif à la tenue de listes électorales consulaires et à l'organisation d'opérations de vote hors de France",
+   "date": "2024-05-04",
+   "nor": "EAEF2409105D",
+   "objet": "actualisation des dispositions relatives à la tenue des listes électorales consulaires.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049502517"
+  },
+  {
+   "id": "JORFTEXT000048999051",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 19 janvier 2024 pris pour l'application de l'article 35 du décret n° 2014-144 du 18 février 2014 relatif aux conseils consulaires, à l'Assemblée des Français de l'étranger et à leurs membres révisant les montants prévus au 1° de l'article 34 du même décret",
+   "date": "2024-01-24",
+   "nor": "EAEF2401908A",
+   "objet": "le présent arrêté fixe les nouveaux montants de remboursement, sur une base forfaitaire, des frais de déplacement et de séjour, des conseillers à l'Assemblée des Français de l'étranger.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048999051"
+  },
+  {
+   "id": "JORFTEXT000048999065",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 19 janvier 2024 pris pour l'application de l'article 23 du décret n° 2014-144 du 18 février 2014 relatif aux conseils consulaires, à l'Assemblée des Français de l'étranger et à leurs membres révisant l'indemnité semestrielle forfaitaire prévue à l'article 20 du même décret",
+   "date": "2024-01-24",
+   "nor": "EAEF2401919A",
+   "objet": "le présent arrêté fixe les nouveaux montants de l'indemnité semestrielle destinée à couvrir forfaitairement les frais exposés par les conseillers des Français de l'étranger à l'occasion de l'exercice de leur mandat.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048999065"
+  },
+  {
+   "id": "JORFTEXT000048052928",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 6 septembre 2023 établissant l'état des listes de candidats pour les élections sénatoriales du 24 septembre 2023",
+   "date": "2023-09-08",
+   "nor": "EAEF2323968A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048052928"
+  },
+  {
+   "id": "JORFTEXT000047977866",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 4 août 2023 pris pour l'application de l'article L. 330-6-1 du code électoral dans le cadre de l'élection des sénateurs représentant les Français établis hors de France",
+   "date": "2023-08-18",
+   "nor": "EAEF2321864A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047977866"
+  },
+  {
+   "id": "JORFTEXT000047911516",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 24 juillet 2023 pris pour l'application de l'article L. 330-9 du code électoral dans le cadre de l'élection des sénateurs représentant les Français établis hors de France",
+   "date": "2023-08-01",
+   "nor": "EAEF2320654A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047911516"
+  },
+  {
+   "id": "JORFTEXT000047781622",
+   "nature": "DECRET",
+   "titre": "Décret n° 2023-556 du 3 juillet 2023 portant convocation du collège électoral pour l'élection des sénateurs représentant les Français établis hors de France",
+   "date": "2023-07-04",
+   "nor": "EAEF2316651D",
+   "objet": "convocation du collège électoral en vue de l'élection des sénateurs représentant les Français établis hors de France.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047781622"
+  },
+  {
+   "id": "JORFTEXT000047269145",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 3 mars 2023 modifiant l'arrêté du 23 juin 2021 portant aménagement de la compétence territoriale des conseils consulaires",
+   "date": "2023-03-07",
+   "nor": "EAEF2305732A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047269145"
+  },
+  {
+   "id": "JORFTEXT000047208619",
+   "nature": "DECRET",
+   "titre": "Décret n° 2023-118 du 20 février 2023 relatif à la composition du conseil d'administration de l'Agence pour l'enseignement français à l'étranger",
+   "date": "2023-02-22",
+   "nor": "EAEM2300570D",
+   "objet": "modalités de désignation des membres du conseil d'administration de l'Agence pour l'enseignement français à l'étranger.",
+   "lois": [
+    "JORFTEXT000045268755"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047208619"
+  },
+  {
+   "id": "JORFTEXT000047017319",
+   "nature": "DECRET",
+   "titre": "Décret n° 2023-19 du 19 janvier 2023 modifiant le décret n° 2016-1924 du 28 décembre 2016 relatif à la tenue de listes électorales consulaires et à l'organisation d'opérations de vote hors de France",
+   "date": "2023-01-21",
+   "nor": "EAEF2301234D",
+   "objet": "actualisation des dispositions relatives à la tenue des listes électorales consulaires.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047017319"
+  },
+  {
+   "id": "JORFTEXT000046253623",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 29 août 2022 fixant la liste des bureaux de vote ouverts par les ambassades et les postes consulaires pour l'élection des sept conseillers des Français de l'étranger de la quatrième circonscription électorale du Canada",
+   "date": "2022-09-03",
+   "nor": "EAEF2224744A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046253623"
+  },
+  {
+   "id": "JORFTEXT000046220755",
+   "nature": "DECRET",
+   "titre": "Décret n° 2022-1183 du 25 août 2022 relatif au fonctionnement de l'Agence pour l'enseignement français à l'étranger",
+   "date": "2022-08-27",
+   "nor": "EAEM2221480D",
+   "objet": "modification du fonctionnement de l'Agence pour l'enseignement français à l'étranger.",
+   "lois": [
+    "JORFTEXT000045268755"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046220755"
+  },
+  {
+   "id": "JORFTEXT000046180299",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 9 août 2022 relatif aux compétences du consul général de France à Florence",
+   "date": "2022-08-14",
+   "nor": "EAEF2215331A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046180299"
+  },
+  {
+   "id": "JORFTEXT000046102767",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 25 juillet 2022 fixant les modèles de déclaration de candidature et de retrait de candidature pour l'élection partielle des conseillers des Français de l'étranger de la quatrième circonscription du Canada",
+   "date": "2022-07-28",
+   "nor": "EAEF2221069A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046102767"
+  },
+  {
+   "id": "JORFTEXT000046103043",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 25 juillet 2022 portant démission d'office d'un conseiller à l'Assemblée des Français de l'étranger",
+   "date": "2022-07-28",
+   "nor": "EAEF2221871A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046103043"
+  },
+  {
+   "id": "JORFTEXT000046076853",
+   "nature": "DECRET",
+   "titre": "Décret n° 2022-1030 du 21 juillet 2022 portant convocation des électeurs pour l'élection de sept conseillers des Français de l'étranger de la quatrième circonscription électorale du Canada pour l'élection des conseillers des Français établis hors de France (Montréal et Moncton)",
+   "date": "2022-07-22",
+   "nor": "EAEF2219597D",
+   "objet": "convocation des électeurs pour l'élection de sept conseillers des Français de l'étranger et quatre délégués consulaires dans la quatrième circonscription du Canada pour l'élection des conseillers des Français établis hors de France.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046076853"
+  },
+  {
+   "id": "JORFTEXT000046070071",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 11 juillet 2022 relatif aux compétences du consul général de France à Mossoul",
+   "date": "2022-07-21",
+   "nor": "EAEF2215328A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046070071"
+  },
+  {
+   "id": "JORFTEXT000045441745",
+   "nature": "DECRET",
+   "titre": "Décret n° 2022-445 du 30 mars 2022 modifiant le décret n° 2016-1924 du 28 décembre 2016 relatif à la tenue de listes électorales consulaires et à l'organisation d'opérations de vote hors de France",
+   "date": "2022-03-31",
+   "nor": "EAEF2209104D",
+   "objet": "actualisation des dispositions relatives à la tenue des listes électorales consulaires.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000045441745"
+  },
+  {
+   "id": "JORFTEXT000045294311",
+   "nature": "DECRET",
+   "titre": "Décret n° 2022-311 du 2 mars 2022 modifiant le décret n° 2016-1924 du 28 décembre 2016 relatif à la tenue de listes électorales consulaires et à l'organisation d'opérations de vote hors de France",
+   "date": "2022-03-04",
+   "nor": "EAEF2205163D",
+   "objet": "actualisation des dispositions relatives à la tenue des listes électorales consulaires.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000045294311"
+  },
+  {
+   "id": "JORFTEXT000044318050",
+   "nature": "DECRET",
+   "titre": "Décret n° 2021-1472 du 12 novembre 2021 portant convocation des électeurs pour l'élection des conseillers à l'Assemblée des Français de l'étranger",
+   "date": "2021-11-13",
+   "nor": "EAEF2131099D",
+   "objet": "convocation des électeurs pour l'élection des conseillers à l'Assemblée des Français de l'étranger en 2021.",
+   "lois": [
+    "JORFTEXT000027734839",
+    "JORFTEXT000043567200"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000044318050"
+  },
+  {
+   "id": "JORFTEXT000044239167",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 19 octobre 2021 fixant le modèle de déclaration de candidature pour l'élection des conseillers à l'Assemblée des Français de l'étranger de décembre 2021",
+   "date": "2021-10-24",
+   "nor": "EAEF2115045A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000044239167"
+  },
+  {
+   "id": "JORFTEXT000044237412",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 19 octobre 2021 fixant la liste des bureaux de vote ouverts par les ambassades et les postes consulaires pour l'élection de dix conseillers des Français de l'étranger dans les circonscriptions électorales d'Inde et de Madagascar",
+   "date": "2021-10-23",
+   "nor": "EAEF2129258A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839",
+    "JORFTEXT000043567200"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000044237412"
+  },
+  {
+   "id": "JORFTEXT000044087553",
+   "nature": "DECRET",
+   "titre": "Décret n° 2021-1212 du 22 septembre 2021 portant convocation des électeurs pour l'élection de dix conseillers des Français de l'étranger dans les circonscriptions électorales d'Inde et de Madagascar",
+   "date": "2021-09-23",
+   "nor": "EAEF2127867D",
+   "objet": "convocation des électeurs pour l'élection de dix conseillers des Français de l'étranger dans les circonscriptions électorales d'Inde et de Madagascar.",
+   "lois": [
+    "JORFTEXT000027734839",
+    "JORFTEXT000043567200"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000044087553"
+  },
+  {
+   "id": "JORFTEXT000044053681",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 14 septembre 2021 modifiant l'arrêté du 13 septembre 2021 établissant l'état des listes de candidats pour les élections sénatoriales du 26 septembre 2021",
+   "date": "2021-09-17",
+   "nor": "EAEF2127883A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000044053681"
+  },
+  {
+   "id": "JORFTEXT000044039436",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 13 septembre 2021 établissant l'état des listes de candidats pour les élections sénatoriales du 26 septembre 2021",
+   "date": "2021-09-14",
+   "nor": "EAEF2127641A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000044039436"
+  },
+  {
+   "id": "JORFTEXT000043950782",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 2 août 2021 pris pour l'application de l'article L. 330-9 du code électoral dans le cadre de l'élection des sénateurs représentant les Français établis hors de France",
+   "date": "2021-08-22",
+   "nor": "EAEF2123242A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043950782"
+  },
+  {
+   "id": "JORFTEXT000043950789",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 2 août 2021 pris pour l'application de l'article L. 330-6-1 du code électoral dans le cadre de l'élection des sénateurs représentant les Français établis hors de France",
+   "date": "2021-08-22",
+   "nor": "EAEF2123250A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043950789"
+  },
+  {
+   "id": "JORFTEXT000043933906",
+   "nature": "DECRET",
+   "titre": "Décret n° 2021-1072 du 12 août 2021 portant convocation du collège électoral pour l'élection des sénateurs représentant les Français établis hors de France",
+   "date": "2021-08-13",
+   "nor": "EAEF2123671D",
+   "objet": "convoquer le collège électoral en vue de l'élection des sénateurs représentant les Français établis hors de France.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043933906"
+  },
+  {
+   "id": "JORFTEXT000043914818",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 23 juin 2021 portant aménagement de la compétence territoriale des conseils consulaires",
+   "date": "2021-08-08",
+   "nor": "EAEF2117175A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043914818"
+  },
+  {
+   "id": "JORFTEXT000043813961",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 6 juillet 2021 relatif aux compétences du consul général de France à Monterrey",
+   "date": "2021-07-21",
+   "nor": "EAEF2120841A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043813961"
+  },
+  {
+   "id": "JORFTEXT000043567271",
+   "nature": "DECRET",
+   "titre": "Décret n° 2021-691 du 31 mai 2021 relatif à l'organisation et au fonctionnement des conseils consulaires",
+   "date": "2021-06-01",
+   "nor": "EAEF2005887D",
+   "objet": "remplacement de la mention « conseillers consulaires » par « conseillers des Français de l'étranger » dans les textes réglementaires et mise en œuvre de nouvelles dispositions concernant les conditions d'exercice du mandat des élus et le fonctionnement des conseils consulaires.",
+   "lois": [
+    "JORFTEXT000027734839",
+    "JORFTEXT000042025624"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043567271"
+  },
+  {
+   "id": "JORFTEXT000043567306",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 31 mai 2021 substituant la dénomination « conseiller des Français de l'étranger » à la dénomination « conseiller consulaire »",
+   "date": "2021-06-01",
+   "nor": "EAEF2104690A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000042025624"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043567306"
+  },
+  {
+   "id": "JORFTEXT000043541581",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 27 mai 2021 modifiant l'arrêté du 4 mai 2021 fixant la liste des bureaux de vote ouverts par les ambassades et les postes consulaires pour l'élection des conseillers des Français de l'étranger et des délégués consulaires",
+   "date": "2021-05-28",
+   "nor": "EAEF2116333A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043541581"
+  },
+  {
+   "id": "JORFTEXT000043534743",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 26 mai 2021 modifiant l'arrêté du 4 mai 2021 fixant la liste des bureaux de vote ouverts par les ambassades et les postes consulaires pour l'élection des conseillers des Français de l'étranger et des délégués consulaires",
+   "date": "2021-05-27",
+   "nor": "EAEF2115749A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043534743"
+  },
+  {
+   "id": "JORFTEXT000043530480",
+   "nature": "DECRET",
+   "titre": "Décret n° 2021-647 du 25 mai 2021 portant report de l'élection des conseillers des Français de l'étranger et des délégués consulaires dans certaines circonscriptions",
+   "date": "2021-05-26",
+   "nor": "EAEF2115865D",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839",
+    "JORFTEXT000042025624"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043530480"
+  },
+  {
+   "id": "JORFTEXT000043490089",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 4 mai 2021 fixant la liste des bureaux de vote ouverts par les ambassades et les postes consulaires pour l'élection des conseillers des Français de l'étranger et des délégués consulaires",
+   "date": "2021-05-11",
+   "nor": "EAEF2113955A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043490089"
+  },
+  {
+   "id": "JORFTEXT000043490098",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 4 mai 2021 retardant l'heure de clôture du scrutin dans certains bureaux de vote ouverts par les ambassades et les postes consulaires pour l'élection des conseillers des Français de l'étranger et des délégués consulaires",
+   "date": "2021-05-11",
+   "nor": "EAEF2113981A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043490098"
+  },
+  {
+   "id": "JORFTEXT000043339242",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 25 mars 2021 relatif à la mise en œuvre du traitement automatisé de données à caractère personnel prévu à l'article R. 176-3 du code électoral pour l'élection des conseillers des Français de l'étranger et des délégués consulaires",
+   "date": "2021-04-09",
+   "nor": "EAEF2109746A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043339242"
+  },
+  {
+   "id": "JORFTEXT000043190336",
+   "nature": "DECRET",
+   "titre": "Décret n° 2021-231 du 26 février 2021 portant convocation des électeurs pour l'élection des conseillers des Français de l'étranger et des délégués consulaires",
+   "date": "2021-02-28",
+   "nor": "EAEF2105120D",
+   "objet": "convocation des électeurs pour l'élection des conseillers des Français de l'étranger et des délégués consulaires prévue en mai 2021.",
+   "lois": [
+    "JORFTEXT000027734839",
+    "JORFTEXT000042025624"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043190336"
+  },
+  {
+   "id": "JORFTEXT000043121105",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 3 février 2021 modifiant l'arrêté du 21 janvier 2021 fixant le nombre de conseillers des Français de l'étranger et de délégués consulaires à élire",
+   "date": "2021-02-12",
+   "nor": "EAEF2103937A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043121105"
+  },
+  {
+   "id": "JORFTEXT000043075458",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 21 janvier 2021 fixant le nombre de conseillers des Français de l'étranger et de délégués consulaires à élire",
+   "date": "2021-01-29",
+   "nor": "EAEF2101961A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043075458"
+  },
+  {
+   "id": "JORFTEXT000042592383",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 25 novembre 2020 fixant les modèles de déclaration de candidature et de retrait de candidature pour l'élection des conseillers des Français de l'étranger et des délégués consulaires de mai 2021",
+   "date": "2020-12-02",
+   "nor": "EAEF2032654A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000042592383"
+  },
+  {
+   "id": "JORFTEXT000042576606",
+   "nature": "DECRET",
+   "titre": "Décret n° 2020-1460 du 27 novembre 2020 portant application de l'article 112 de la loi n° 2019-1461 du 27 décembre 2019 relative à l'engagement dans la vie locale et à la proximité de l'action publique et relatif à l'inscription sur les listes électorales et au vote par correspondance des personnes détenues",
+   "date": "2020-11-29",
+   "nor": "INTA2027256D",
+   "objet": "inscription sur les listes électorales et vote par correspondance des personnes placées en détention provisoire et des personnes condamnées purgeant une peine n'entraînant pas une incapacité électorale incarcérées dans un établissement pénitentiaire situé sur le territoire de la République.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000042576606"
+  },
+  {
+   "id": "JORFTEXT000042506296",
+   "nature": "DECRET",
+   "titre": "Décret n° 2020-1360 du 6 novembre 2020 fixant les modalités du remboursement des candidats à l'élection des conseillers des Français de l'étranger et des délégués consulaires prévu à l'article 3-2 de l'ordonnance n° 2020-307 du 25 mars 2020",
+   "date": "2020-11-08",
+   "nor": "EAEF2022035D",
+   "objet": "remboursement des bulletins et affiches imprimés dans le cadre du scrutin consulaire prévu initialement les 16 et 17 mai.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000042506296"
+  },
+  {
+   "id": "JORFTEXT000041759287",
+   "nature": "DECRET",
+   "titre": "Décret n° 2020-334 du 26 mars 2020 abrogeant le décret n° 2020-83 du 4 février 2020 portant convocation des électeurs pour l'élection des conseillers des Français de l'étranger et des délégués consulaires",
+   "date": "2020-03-27",
+   "nor": "EAEF2007980D",
+   "objet": "annulation de la convocation des électeurs pour l'élection des conseillers des Français de l'étranger et des délégués consulaires en considération de la situation d'urgence de santé publique constituée par le coronavirus (covid-19).",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000041759287"
+  },
+  {
+   "id": "JORFTEXT000041717299",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 6 mars 2020 fixant la liste des bureaux de vote ouverts par les ambassades et les postes consulaires pour l'élection des conseillers des Français de l'étranger et des délégués consulaires",
+   "date": "2020-03-13",
+   "nor": "EAEF2003825A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000041717299"
+  },
+  {
+   "id": "JORFTEXT000041609710",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 10 février 2020 fixant les modèles de déclaration de candidature et de retrait de candidature pour l'élection des conseillers des Français de l'étranger et des délégués consulaires",
+   "date": "2020-02-21",
+   "nor": "EAEF2004285A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000041609710"
+  },
+  {
+   "id": "JORFTEXT000041539496",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 30 janvier 2020 fixant le nombre de conseillers des Français de l'étranger et de délégués consulaires à élire",
+   "date": "2020-02-07",
+   "nor": "EAEF2002893A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000041539496"
+  },
+  {
+   "id": "JORFTEXT000041529125",
+   "nature": "DECRET",
+   "titre": "Décret n° 2020-83 du 4 février 2020 portant convocation des électeurs pour l'élection des conseillers des Français de l'étranger et des délégués consulaires",
+   "date": "2020-02-05",
+   "nor": "EAEF2002263D",
+   "objet": "convocation des électeurs pour l'élection des conseillers des Français de l'étranger et des délégués consulaires.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000041529125"
+  },
+  {
+   "id": "JORFTEXT000041450794",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 17 janvier 2020 relatif aux compétences de l'ambassadrice de France en Principauté d'Andorre",
+   "date": "2020-01-23",
+   "nor": "EAEF2001455A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000041450794"
+  },
+  {
+   "id": "JORFTEXT000039666845",
+   "nature": "DECRET",
+   "titre": "Décret n° 2019-1429 du 23 décembre 2019 modifiant le décret n° 2014-290 du 4 mars 2014 portant dispositions électorales relatives à la représentation des Français établis hors de France",
+   "date": "2019-12-26",
+   "nor": "EAEF1931121D",
+   "objet": "les modifications du décret n° 2014-290 du 4 mars 2014 portant dispositions électorales relatives à la représentation des Français établis hors de France concernent les dispositions relatives, d'une part, au dépôt de candidature et à la propagande électorale pour l'élection des conseillers et délégués consulaires et des conseillers à l'Assemblée des Français de l'étranger et, d'autre part, à l'org",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000039666845"
+  },
+  {
+   "id": "JORFTEXT000039480837",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 4 décembre 2019 relatif aux compétences du consul général de France à Naples",
+   "date": "2019-12-12",
+   "nor": "EAEF1934460A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000039480837"
+  },
+  {
+   "id": "JORFTEXT000039480864",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 4 décembre 2019 relatif aux compétences du consul de France à Moncton et Halifax",
+   "date": "2019-12-12",
+   "nor": "EAEF1934467A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000039480864"
+  },
+  {
+   "id": "JORFTEXT000039480893",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 4 décembre 2019 relatif aux compétences du consul général de France à Kyoto",
+   "date": "2019-12-12",
+   "nor": "EAEF1934470A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000039480893"
+  },
+  {
+   "id": "JORFTEXT000039480922",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 4 décembre 2019 relatif aux compétences du consul général de France à Karachi",
+   "date": "2019-12-12",
+   "nor": "EAEF1934473A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000039480922"
+  },
+  {
+   "id": "JORFTEXT000039480951",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 4 décembre 2019 relatif aux compétences du consul de France à Haïfa",
+   "date": "2019-12-12",
+   "nor": "EAEF1934488A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000039480951"
+  },
+  {
+   "id": "JORFTEXT000039480980",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 4 décembre 2019 relatif aux compétences des consuls généraux de France à Ekaterinbourg et à Saint-Pétersbourg",
+   "date": "2019-12-12",
+   "nor": "EAEF1934489A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000039480980"
+  },
+  {
+   "id": "JORFTEXT000039481009",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 4 décembre 2019 relatif aux compétences du consul général de France à Cracovie",
+   "date": "2019-12-12",
+   "nor": "EAEF1934491A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000039481009"
+  },
+  {
+   "id": "JORFTEXT000039481032",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 4 décembre 2019 relatif aux compétences du consul général de France à Thessalonique",
+   "date": "2019-12-12",
+   "nor": "EAEF1934493A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000039481032"
+  },
+  {
+   "id": "JORFTEXT000039481059",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 4 décembre 2019 relatif aux compétences du consul général de France à Bilbao",
+   "date": "2019-12-12",
+   "nor": "EAEF1934494A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000039481059"
+  },
+  {
+   "id": "JORFTEXT000039481086",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 4 décembre 2019 relatif aux compétences du consul général de France à La Nouvelle-Orléans",
+   "date": "2019-12-12",
+   "nor": "EAEF1934496A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000039481086"
+  },
+  {
+   "id": "JORFTEXT000039481115",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 4 décembre 2019 relatif aux compétences des consuls généraux de France à Düsseldorf, Hambourg, Sarrebruck et Stuttgart",
+   "date": "2019-12-12",
+   "nor": "EAEF1934499A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000039481115"
+  },
+  {
+   "id": "JORFTEXT000039138086",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 20 septembre 2019 révisant les montants prévus au 1° de l'article 34 du décret n° 2014-144 du 18 février 2014 relatif aux conseils consulaires à l'Assemblée des Français de l'étranger et à leurs membres",
+   "date": "2019-09-27",
+   "nor": "EAEA1927119A",
+   "objet": "le présent arrêté fixe les nouveaux montants de remboursement, sur une base forfaitaire, des frais de déplacement et de séjour, des conseillers à l'Assemblée des Français de l'étranger.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000039138086"
+  },
+  {
+   "id": "JORFTEXT000039001414",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 28 août 2019 modifiant l'arrêté du 20 mai 2014 portant aménagement de la compétence territoriale des conseils consulaires",
+   "date": "2019-08-31",
+   "nor": "EAEF1920775A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000039001414"
+  },
+  {
+   "id": "JORFTEXT000038947472",
+   "nature": "DECRET",
+   "titre": "Décret n° 2019-865 du 21 août 2019 modifiant le décret n° 2016-1924 du 28 décembre 2016 relatif à la tenue de listes électorales consulaires et à l'organisation d'opérations de vote hors de France",
+   "date": "2019-08-23",
+   "nor": "EAEF1920771D",
+   "objet": "actualisation des dispositions relatives à la tenue des listes électorales consulaires et à l'organisation d'opérations de vote hors de France.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038947472"
+  },
+  {
+   "id": "JORFTEXT000038900120",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 29 juillet 2019 relatif aux compétences de l'ambassadeur de France auprès de l'Etat des Emirats arabes unis",
+   "date": "2019-08-09",
+   "nor": "EAEF1922648A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038900120"
+  },
+  {
+   "id": "JORFTEXT000038636844",
+   "nature": "DECRET",
+   "titre": "Décret n° 2019-603 du 18 juin 2019 relatif à la réforme de la Caisse des Français de l'étranger",
+   "date": "2019-06-19",
+   "nor": "SSAS1903472D",
+   "objet": "modernisation de la Caisse des Français de l'étranger et réforme de sa gouvernance.",
+   "lois": [
+    "JORFTEXT000037851904"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038636844"
+  },
+  {
+   "id": "JORFTEXT000038649090",
+   "nature": "DECRET",
+   "titre": "Décret n° 2019-604 du 18 juin 2019 relatif à la réforme de la Caisse des Français de l'étranger",
+   "date": "2019-06-19",
+   "nor": "SSAS1903624D",
+   "objet": "modernisation de la Caisse des Français de l'étranger et réforme de sa gouvernance.",
+   "lois": [
+    "JORFTEXT000037851904"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038649090"
+  },
+  {
+   "id": "JORFTEXT000038353863",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 3 avril 2019 abrogeant l'arrêté du 18 avril 2014 fixant la liste des bureaux de vote ouverts par les ambassades et les postes consulaires pour l'élection des conseillers consulaires et des délégués consulaires et celle des représentants au Parlement européen",
+   "date": "2019-04-10",
+   "nor": "EAEF1909568A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038353863"
+  },
+  {
+   "id": "JORFTEXT000038114826",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 29 janvier 2019 fixant le modèle de déclaration sur l'honneur mentionnée à l'article 1er du décret n° 2018-1250 du 26 décembre 2018 relatif à la délivrance d'une attestation de résidence par les autorités diplomatiques et consulaires pour les demandes de remplacement du titre du permis de conduire français présentées par les Français établis hors de France",
+   "date": "2019-02-12",
+   "nor": "EAEF1902063A",
+   "objet": "le présent arrêté fixe le modèle de l'attestation sur l'honneur devant être joint aux dossiers de demande de remplacement du permis de conduire français présentés par les ressortissants français établis hors de France éligibles à ce remplacement.",
+   "lois": [
+    "JORFTEXT000037307624"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038114826"
+  },
+  {
+   "id": "JORFTEXT000038029211",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 15 janvier 2019 relatif aux compétences du consul général de France à Almaty",
+   "date": "2019-01-20",
+   "nor": "EAEF1901204A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038029211"
+  },
+  {
+   "id": "JORFTEXT000038029232",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 15 janvier 2019 relatif aux compétences du consul général de France à Alexandrie",
+   "date": "2019-01-20",
+   "nor": "EAEF1901305A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038029232"
+  },
+  {
+   "id": "JORFTEXT000037864428",
+   "nature": "DECRET",
+   "titre": "Décret n° 2018-1250 du 26 décembre 2018 relatif à la délivrance d'une attestation de résidence par les autorités diplomatiques et consulaires pour les demandes de remplacement du titre du permis de conduire français présentées par les Français établis hors de France",
+   "date": "2018-12-28",
+   "nor": "EAEF1830582D",
+   "objet": "le texte prévoit la possibilité, à titre expérimental, pendant une durée de dix-huit mois à compter de sa publication, de délivrer une attestation de résidence qui se substitue aux justificatifs de résidence pour les demandes de remplacement du permis de conduire français présentées par les ressortissants français établis hors de France éligibles, et ce dans l'ensemble du réseau consulaire françai",
+   "lois": [
+    "JORFTEXT000037307624"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037864428"
+  },
+  {
+   "id": "JORFTEXT000037308917",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 8 août 2018 modifiant l'arrêté du 18 avril 2014 fixant la liste des bureaux de vote ouverts par les ambassades et les postes consulaires pour l'élection des conseillers consulaires et des délégués consulaires et celle des représentants au Parlement européen",
+   "date": "2018-08-12",
+   "nor": "EAEF1822306A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037308917"
+  },
+  {
+   "id": "JORFTEXT000037290886",
+   "nature": "DECRET",
+   "titre": "Décret n° 2018-713 du 3 août 2018 portant modification du décret n° 2018-677 du 30 juillet 2018 portant convocation des électeurs pour l'élection d'un délégué consulaire dans la circonscription électorale des Pays-Bas",
+   "date": "2018-08-07",
+   "nor": "EAEF1821798D",
+   "objet": "convocation des électeurs pour l'élection d'un délégué consulaire dans la circonscription électorale des Pays-Bas.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037290886"
+  },
+  {
+   "id": "JORFTEXT000037285092",
+   "nature": "DECRET",
+   "titre": "Décret n° 2018-708 du 3 août 2018 portant convocation des électeurs pour l'élection d'un conseiller consulaire dans la circonscription électorale des Philippines",
+   "date": "2018-08-05",
+   "nor": "EAEF1819345D",
+   "objet": "convocation des électeurs pour l'élection d'un conseiller consulaire dans la circonscription électorale des Philippines.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037285092"
+  },
+  {
+   "id": "JORFTEXT000037270093",
+   "nature": "DECRET",
+   "titre": "Décret n° 2018-677 du 30 juillet 2018 portant convocation des électeurs pour l'élection d'un délégué consulaire dans la circonscription électorale des Pays-Bas",
+   "date": "2018-08-01",
+   "nor": "EAEF1820823D",
+   "objet": "convocation des électeurs pour l'élection d'un délégué consulaire dans la circonscription électorale des Pays-Bas.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037270093"
+  },
+  {
+   "id": "JORFTEXT000037248326",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 20 juillet 2018 portant abrogation de l'arrêté du 18 avril 2014 retardant l'heure de clôture du scrutin dans certains bureaux de vote ouverts par les ambassades et les postes consulaires pour l'élection des conseillers consulaires et des délégués consulaires et celle des représentants au Parlement européen",
+   "date": "2018-07-26",
+   "nor": "EAEF1820538A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037248326"
+  },
+  {
+   "id": "JORFTEXT000037186702",
+   "nature": "DECRET",
+   "titre": "Décret n° 2018-605 du 11 juillet 2018 portant convocation des électeurs pour l'élection d'un conseiller consulaire dans la circonscription électorale d'Haïti",
+   "date": "2018-07-13",
+   "nor": "EAEF1818479D",
+   "objet": "convocation des électeurs pour l'élection d'un conseiller consulaire dans la circonscription électorale d'Haïti.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037186702"
+  },
+  {
+   "id": "JORFTEXT000037096588",
+   "nature": "DECRET",
+   "titre": "Décret n° 2018-503 du 21 juin 2018 portant convocation des électeurs pour l'élection de deux conseillers consulaires dans la circonscription électorale du Qatar et de Bahreïn",
+   "date": "2018-06-24",
+   "nor": "EAEF1816040D",
+   "objet": "convocation des électeurs pour l'élection de deux conseillers consulaires dans la circonscription électorale du Qatar et de Bahreïn.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037096588"
+  },
+  {
+   "id": "JORFTEXT000036739947",
+   "nature": "DECRET",
+   "titre": "Décret n° 2018-198 du 23 mars 2018 portant convocation des électeurs pour l'élection d'un conseiller consulaire dans la quatrième circonscription électorale de la Chine (Shanghai)",
+   "date": "2018-03-25",
+   "nor": "EAEF1807782D",
+   "objet": "convocation des électeurs pour l'élection d'un conseiller consulaire dans la quatrième circonscription électorale de la Chine (Shanghai).",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000036739947"
+  },
+  {
+   "id": "JORFTEXT000036203554",
+   "nature": "DECRET",
+   "titre": "Décret n° 2017-1686 du 13 décembre 2017 modifiant le décret n° 2016-1924 du 28 décembre 2016 relatif à la tenue de listes électorales consulaires et à l'organisation d'opérations de vote hors de France",
+   "date": "2017-12-15",
+   "nor": "EAEF1732023D",
+   "objet": "actualisation des dispositions relatives à la tenue des listes électorales consulaires.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000036203554"
+  },
+  {
+   "id": "JORFTEXT000035526428",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 6 septembre 2017 établissant l'état des listes de candidats pour les élections sénatoriales du 24 septembre 2017",
+   "date": "2017-09-08",
+   "nor": "EAEF1725308A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000035526428"
+  },
+  {
+   "id": "JORFTEXT000035439172",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 9 août 2017 pris pour l'application de l'article L. 330-9 du code électoral dans le cadre de l'élection des sénateurs représentant les Français établis hors de France",
+   "date": "2017-08-19",
+   "nor": "EAEF1717924A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000035439172"
+  },
+  {
+   "id": "JORFTEXT000035418545",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 9 août 2017 pris pour l'application de l'article L. 330-6-1 du code électoral dans le cadre de l'élection des sénateurs représentant les Français établis hors de France",
+   "date": "2017-08-15",
+   "nor": "EAEF1717696A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000035418545"
+  },
+  {
+   "id": "JORFTEXT000035130570",
+   "nature": "DECRET",
+   "titre": "Décret n° 2017-1138 du 5 juillet 2017 portant convocation du collège électoral pour l'élection des sénateurs représentant les Français établis hors de France",
+   "date": "2017-07-07",
+   "nor": "EAEF1717616D",
+   "objet": "convoquer le collège électoral en vue de l'élection des sénateurs représentant les Français établis hors de France.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000035130570"
+  },
+  {
+   "id": "JORFTEXT000035104083",
+   "nature": "DECRET",
+   "titre": "Décret n° 2017-1133 du 4 juillet 2017 modifiant le décret n° 2014-290 du 4 mars 2014 portant dispositions électorales relatives à la représentation des Français établis hors de France",
+   "date": "2017-07-06",
+   "nor": "EAEF1709278D",
+   "objet": "modalités de transmission des procurations et de remise des votes en mains propres à l'ambassadeur ou au chef de poste consulaire pour l'élection des sénateurs représentant les Français établis hors de France.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000035104083"
+  },
+  {
+   "id": "JORFTEXT000033734794",
+   "nature": "DECRET",
+   "titre": "Décret n° 2016-1924 du 28 décembre 2016 relatif à la tenue de listes électorales consulaires et à l'organisation d'opérations de vote hors de France",
+   "date": "2016-12-30",
+   "nor": "MAEF1634652D",
+   "objet": "actualisation des dispositions relatives à la tenue des listes électorales consulaires et à l'organisation d'opérations de vote hors de France.",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000033734794"
+  },
+  {
+   "id": "JORFTEXT000030902466",
+   "nature": "DECRET",
+   "titre": "Décret n° 2015-865 du 15 juillet 2015 portant convocation des électeurs pour l'élection des conseillers à l'Assemblée des Français de l'étranger (circonscription électorale d'Afrique du Nord)",
+   "date": "2015-07-17",
+   "nor": "MAEF1515196D",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000030902466"
+  },
+  {
+   "id": "JORFTEXT000030508870",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 9 avril 2015 fixant la liste des bureaux de vote ouverts par l'ambassade de France au Paraguay pour l'élection d'un conseiller consulaire",
+   "date": "2015-04-21",
+   "nor": "MAEF1508643A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000030508870"
+  },
+  {
+   "id": "JORFTEXT000030313326",
+   "nature": "DECRET",
+   "titre": "Décret n° 2015-247 du 3 mars 2015 portant convocation des électeurs pour l'élection d'un conseiller consulaire (circonscription électorale du Paraguay)",
+   "date": "2015-03-05",
+   "nor": "MAEF1504401D",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000030313326"
+  },
+  {
+   "id": "JORFTEXT000030130504",
+   "nature": "DECRET",
+   "titre": "Décret n° 2015-37 du 19 janvier 2015 portant convocation des électeurs pour l'élection des conseillers à l'Assemblée des Français de l'étranger (circonscription électorale des Etats-Unis d'Amérique)",
+   "date": "2015-01-21",
+   "nor": "MAEF1431366D",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000030130504"
+  },
+  {
+   "id": "JORFTEXT000029440247",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 9 septembre 2014 établissant l'état des listes de candidats pour les élections sénatoriales du 28 septembre 2014",
+   "date": "2014-09-12",
+   "nor": "MAEF1420936A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029440247"
+  },
+  {
+   "id": "JORFTEXT000029368186",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 6 août 2014 fixant le montant de l'allocation visée aux articles 22 et 34 du décret n° 2014-144 du 18 février 2014 relatif aux conseils consulaires à l'Assemblée des Français de l'étranger et à leurs membres",
+   "date": "2014-08-19",
+   "nor": "MAEF1410333A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029368186"
+  },
+  {
+   "id": "JORFTEXT000029368195",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 6 août 2014 portant abrogation de diverses mesures relatives à la représentation des Français établis hors de France",
+   "date": "2014-08-19",
+   "nor": "MAEF1412403A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029368195"
+  },
+  {
+   "id": "JORFTEXT000029135243",
+   "nature": "DECRET",
+   "titre": "Décret n° 2014-671 du 24 juin 2014 portant diverses mesures relatives à la représentation des Français établis hors de France",
+   "date": "2014-06-26",
+   "nor": "MAEF1400984D",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029135243"
+  },
+  {
+   "id": "JORFTEXT000029095738",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 12 juin 2014 pris pour l'application de l'article L. 330-6-1 du code électoral",
+   "date": "2014-06-15",
+   "nor": "INTA1412352A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029095738"
+  },
+  {
+   "id": "JORFTEXT000029095749",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 12 juin 2014 pris pour l'application de l'article L. 330-9 du code électoral",
+   "date": "2014-06-15",
+   "nor": "INTA1412380A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000029095749"
+  },
+  {
+   "id": "JORFTEXT000028986846",
+   "nature": "DECRET",
+   "titre": "Décret n° 2014-533 du 26 mai 2014 portant convocation du collège électoral pour l'élection des sénateurs représentant les Français établis hors de France",
+   "date": "2014-05-27",
+   "nor": "INTA1410556D",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028986846"
+  },
+  {
+   "id": "JORFTEXT000028969569",
+   "nature": "DECRET",
+   "titre": "Décret n° 2014-521 du 22 mai 2014 portant convocation des électeurs pour l'élection des conseillers à l'Assemblée des Français de l'étranger",
+   "date": "2014-05-24",
+   "nor": "MAEF1410875D",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028969569"
+  },
+  {
+   "id": "JORFTEXT000028870418",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 11 avril 2014 modifiant l'arrêté du 20 juillet 2007 portant diverses dispositions relatives aux listes électorales consulaires et aux opérations électorales à l'étranger",
+   "date": "2014-04-25",
+   "nor": "MAEF1407673A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028870418"
+  },
+  {
+   "id": "JORFTEXT000028870435",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 18 avril 2014 fixant la liste des bureaux de vote ouverts par les ambassades et les postes consulaires pour l'élection des conseillers consulaires et des délégués consulaires et celle des représentants au Parlement européen",
+   "date": "2014-04-25",
+   "nor": "MAEF1409348A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028870435"
+  },
+  {
+   "id": "JORFTEXT000028684485",
+   "nature": "DECRET",
+   "titre": "Décret n° 2014-290 du 4 mars 2014 portant dispositions électorales relatives à la représentation des Français établis hors de France",
+   "date": "2014-03-06",
+   "nor": "MAEF1331059D",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028684485"
+  },
+  {
+   "id": "JORFTEXT000028684688",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 4 mars 2014 relatif à la mise en œuvre du traitement automatisé de données à caractère personnel prévu à l'article R. 176-3 du code électoral pour l'élection des conseillers consulaires et délégués consulaires",
+   "date": "2014-03-06",
+   "nor": "MAEF1403124A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028684688"
+  },
+  {
+   "id": "JORFTEXT000028684731",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 4 mars 2014 fixant le montant du remboursement forfaitaire des documents électoraux pour les élections des conseillers consulaires et des conseillers à l'Assemblée des Français de l'étranger",
+   "date": "2014-03-06",
+   "nor": "MAEF1404320A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028684731"
+  },
+  {
+   "id": "JORFTEXT000028684741",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 4 mars 2014 fixant les caractéristiques techniques et les modalités de transmission des circulaires dématérialisées prévues aux articles 4 et 25 du décret n° 2014-290 du 4 mars 2014 portant dispositions électorales relatives à la représentation des Français établis hors de France",
+   "date": "2014-03-06",
+   "nor": "MAEF1404339A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028684741"
+  },
+  {
+   "id": "JORFTEXT000028621562",
+   "nature": "DECRET",
+   "titre": "Décret n° 2014-144 du 18 février 2014 relatif aux conseils consulaires à l'Assemblée des Français de l'étranger et à leurs membres",
+   "date": "2014-02-20",
+   "nor": "MAEF1328756D",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028621562"
+  },
+  {
+   "id": "JORFTEXT000028600690",
+   "nature": "DECRET",
+   "titre": "Décret n° 2014-127 du 14 février 2014 portant convocation des électeurs pour l'élection des conseillers consulaires et des délégués consulaires",
+   "date": "2014-02-16",
+   "nor": "MAEF1403410D",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028600690"
+  },
+  {
+   "id": "JORFTEXT000028534558",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 21 janvier 2014 fixant le nombre de conseillers consulaires et de délégués consulaires à élire",
+   "date": "2014-01-30",
+   "nor": "MAEF1401740A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028534558"
+  },
+  {
+   "id": "JORFTEXT000028478488",
+   "nature": "ARRETE",
+   "titre": "Arrêté du 13 janvier 2014 fixant les chefs-lieux de circonscription pour l'élection des conseillers consulaires et des conseillers à l'Assemblée des Français de l'étranger",
+   "date": "2014-01-18",
+   "nor": "MAEF1400324A",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000027734839"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000028478488"
+  },
+  {
+   "id": "JORFTEXT000026457385",
+   "nature": "DECRET",
+   "titre": "Décret n° 2012-1124 du 4 octobre 2012 modifiant l'article D. 531-50 du code de l'éducation",
+   "date": "2012-10-05",
+   "nor": "MAEA1235063D",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000023877109"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000026457385"
+  },
+  {
+   "id": "JORFTEXT000025835310",
+   "nature": "DECRET",
+   "titre": "Décret n° 2012-723 du 9 mai 2012 relatif à la rémunération des notaires assistant les agents diplomatiques et consulaires dans l'exercice de leurs pouvoirs notariaux",
+   "date": "2012-05-10",
+   "nor": "JUSC1203472D",
+   "objet": "",
+   "lois": [
+    "JORFTEXT000023776687"
+   ],
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000025835310"
+  }
+ ]
+}
