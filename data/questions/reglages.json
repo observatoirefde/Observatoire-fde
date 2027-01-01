@@ -1,0 +1,33 @@
+{
+ "note": "Réglages de la collecte des questions parlementaires (collecteur/questions.mjs). Les motifs sont des expressions régulières appliquées aux textes en minuscules, sans accents (é → e) et avec l'apostrophe droite ('). « ecartees » : questions hors sujet, à retirer du site, sous la forme \"identifiant\": \"raison\". « ajoutees » : questions à afficher bien qu'aucun motif ne les retienne, sous la même forme.",
+ "depuis": "2024-07-01",
+ "motifs_forts": [
+  "(francais(es)?|compatriotes|concitoyens) ((et francais(es)? )?(etablie?s|residants?|residents?|vivants?|installes|expatries|domicilies|nes|detenus|scolarises) )(de l'etranger|hors de france|a l'etranger|hors du territoire)",
+  "francais(es)? (de l'etranger|hors de france)",
+  "(compatriotes|concitoyens|(ressortissants|retraites|enfants|eleves|jeunes|victimes|familles|communautes|citoyens|etudiants) francais(es)?) (a|de) l'etranger",
+  "(les|des|aux|nos|ces) francais a l'etranger",
+  "(francais|compatriotes) expatries",
+  "expatries francais",
+  "assemblee des francais de l'etranger",
+  "conseillers? (des francais de l'etranger|consulaires?)",
+  "(elections?|listes? electorales?|conseils?) consulaires?",
+  "enseignement francais a l'etranger",
+  "\\baefe\\b",
+  "mission laique francaise",
+  "(lycees?|ecoles?|etablissements?( scolaires?)?|reseau scolaire) francais(es)? (a|de) l'etranger",
+  "caisse des francais de l'etranger",
+  "certificats? (de vie|d'existence)",
+  "(retraites?|pensionnes) (francais )?(residant|vivant|etablis|installes) (a l'etranger|hors de france)",
+  "volontariats? international|volontaires? internationa",
+  "entrepreneurs francais (de|a) l'etranger"
+ ],
+ "motifs_moyens": [
+  "\\bconsulats?\\b",
+  "(postes?|services?|reseau|administration|agents?|protection|affaires|tournees?) (diplomatiques? et )?consulaires?",
+  "(contribuables|proprietaires|fiscalite des|imposition des|revenus des) non[- ]residents",
+  "certificats? de nationalite",
+  "etat civil.{0,40}(etranger|consulaire)"
+ ],
+ "ecartees": {},
+ "ajoutees": {}
+}

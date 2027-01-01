@@ -40,15 +40,16 @@ Site statique sans compilation : HTML, CSS et JavaScript, bibliothèques par CDN
 | `veille-bluesky.js` | Lecture des publications Bluesky, partagée entre le site et le collecteur |
 | `veille.js` | Rubrique « Veille » (anciennement « Activité des parlementaires des Français de l'étranger ») : sous-rubrique « Réseaux sociaux » (fil, filtres, fiches) |
 | `institutionnel.js`, `collecteur/institutionnel.mjs`, `data/institutionnel/` | Sous-rubrique « Veille institutionnelle » (Veille, route `#institutionnel`) : chargée à la demande par `app.js`, qui crée la vue `v-institutionnel` (voir section dédiée) |
+| `questions.js`, `collecteur/questions.mjs`, `data/questions/` | Sous-rubrique « Questions parlementaires » (Veille, route `#questions`) : chargée à la demande par `app.js`, qui crée la vue `v-questions` (voir section dédiée) |
 | `chantiers.js`, `collecteur/chantiers.mjs`, `data/institutionnel/chantiers.json` | Module « Chantiers institutionnels » de la Veille institutionnelle : chargé par `institutionnel.js` (voir section dédiée) |
 | `suivi-legislatif-fde.html`, `legislatif-data.json`, `scripts/refresh_legislatif.py` | Sous-rubrique « Activité législative » (voir `LISEZMOI-suivi-legislatif.md`) ; onglet « Amendements des élus FDE » alimenté par `scripts/refresh_amendements.py` → `data/legislatif/amendements.json` |
 | `collecteur/bluesky-liste.mjs`, `collecteur/instagram.mjs` | Collecteurs automatiques (Node 20, sans dépendance) |
 | `politiques.js`, `collecteur/politiques.mjs`, `data/politiques/` | Rubrique « Politiques publiques » (routes `#politiques`, `#pol-budget`, `#pol-positions`) : `politiques.js` et `politiques.css` sont chargés à la demande par `app.js`, qui crée l'onglet et la vue unique `v-politiques` (voir section dédiée) ; `politiques-publiques.html` ne fait plus que rediriger |
 | `contentieux.js`, `collecteur/contentieux.mjs`, `data/contentieux/` | Sous-rubrique « Contentieux électoral » (Élections, route `#contentieux`) : `contentieux.js` est chargé à la demande par `app.js`, qui crée la vue `v-contentieux` ; `contentieux.html` ne fait plus que rediriger vers `./#contentieux` |
-| `tests/*.test.mjs`, `tests/amendements_test.py` | Tests : `node tests/veille.test.mjs && node tests/collecteur.test.mjs && node tests/instagram.test.mjs && node tests/contentieux.test.mjs && node tests/institutionnel.test.mjs && node tests/chantiers.test.mjs && node tests/politiques.test.mjs && python3 tests/amendements_test.py` |
+| `tests/*.test.mjs`, `tests/amendements_test.py` | Tests : `node tests/veille.test.mjs && node tests/collecteur.test.mjs && node tests/instagram.test.mjs && node tests/contentieux.test.mjs && node tests/institutionnel.test.mjs && node tests/chantiers.test.mjs && node tests/questions.test.mjs && node tests/politiques.test.mjs && python3 tests/amendements_test.py` |
 | `netlify.toml`, `README.txt`, `Dossier` | Héritages d'un ancien déploiement Netlify ; `Dossier` est un fichier JavaScript isolé, non chargé par le site |
 
-Navigation (`app.js`, objet `NAV`) : un onglet principal par rubrique, des sous-onglets par section ; route = `#clé` (`home`, `leg22`, `leg24`, `cfde`, `sim`, `contentieux`, `rep-cfde`, `cafe`, `dep`, `sen`, `politiques`, `pol-budget`, `pol-positions`, `veille`, `legislatif`, `institutionnel`). `showTab(v)` affiche la vue et appelle son rendu ; `HERO` définit le bandeau d'en-tête ; `openFiche(type, id)` ouvre la fenêtre de fiche.
+Navigation (`app.js`, objet `NAV`) : un onglet principal par rubrique, des sous-onglets par section ; route = `#clé` (`home`, `leg22`, `leg24`, `cfde`, `sim`, `contentieux`, `rep-cfde`, `cafe`, `dep`, `sen`, `politiques`, `pol-budget`, `pol-positions`, `veille`, `legislatif`, `questions`, `institutionnel`). `showTab(v)` affiche la vue et appelle son rendu ; `HERO` définit le bandeau d'en-tête ; `openFiche(type, id)` ouvre la fenêtre de fiche.
 
 Bloc « Méthode et limites » (`#methode`, `index.html`) : affiché seulement sur les pages de la constante `AVEC_METHODE` (`app.js`), celles qui reposent sur les résultats ou le classement politique qu'il explique.
 
@@ -94,7 +95,7 @@ Page « À propos et mentions légales » (route `#apropos`, hors onglets, lien 
 - Workflow `.github/workflows/veille-institutionnelle.yml`, **un passage par jour** (5 h 53 UTC) ; chaque module est isolé (une source en panne garde ses données précédentes, l'erreur est notée dans `data/institutionnel/etat.json`) ; nouveautés et erreurs en commentaire de l'issue « Veille institutionnelle : nouveautés ».
 - **JO** : fichiers quotidiens de la DILA (`echanges.dila.gouv.fr/OPENDATA/JORF/`), lus après `dernier_fichier`. Le répertoire ne garde que les fichiers postérieurs au dernier export complet : la reprise depuis le 1er septembre 2026 a lu une fois `Freemium_jorf_global_….tar.gz` (1,6 Go, lu en flux). Les fichiers du jour contiennent aussi d'anciens textes republiés : filtre sur `DATE_PUBLI`. Pertinence « forte » : titre visant les Français de l'étranger ou NOR `EAEF` (direction des Français à l'étranger) ; « moyenne » : autre texte du MEAE hors mesures individuelles, accords internationaux utiles. Les réglages (`data/institutionnel/config.json`) se réappliquent à chaque passage aux textes déjà collectés.
 - **Bibliothèque** : rapports du Sénat (flux RSS, encodage ISO-8859-15 ; propositions de loi exclues, déjà dans « Activité législative »), documents PDF de l'AFE via l'API publique WordPress (`/wp-json/wp/v2/media`, délai de 10 s demandé par le site ; ne pas lire les pages HTML), entrées manuelles vérifiées dans `bibliotheque-editoriale.json`. Pour l'AFE, la date est celle de la mise en ligne (dossier `uploads/AAAA/MM`).
-- Fichiers réécrits par le workflow (`jo.json`, `bibliotheque.json`, `etat.json`, `chantiers-liens.json`) : ne pas les modifier à la main.
+- Fichiers réécrits par le workflow (`jo.json`, `bibliotheque.json`, `etat.json`, `chantiers-liens.json`, `data/questions/questions.json`) : ne pas les modifier à la main.
 
 ### Chantiers institutionnels
 
@@ -106,6 +107,16 @@ Page « À propos et mentions légales » (route `#apropos`, hors onglets, lien 
 - **`collecteur/chantiers.mjs`** (dans le workflow quotidien, étape isolée) : résout les identifiants, cherche des rapprochements par `motifs` (affichés comme non vérifiés), signale nouvelles étapes et échéances passées dans l'issue de la veille. Il n'écrit que `chantiers-liens.json`. Pour écarter un rapprochement hors sujet : `recherche.ecartes`.
 - Après modification d'une fiche : mettre à jour `verifie_le`, lancer `node collecteur/chantiers.mjs` (option `--archives dossier` avec les fichiers `Questions_*.json.zip` déjà téléchargés) puis les tests, et livrer `chantiers-liens.json` avec la fiche.
 - Lien direct vers une fiche : `?chantier=identifiant#institutionnel`.
+
+## Questions parlementaires
+
+- Étape 1 de la feuille de route validée par l'éditeur le 01/01/2027 (socle commun et questions des deux chambres). Les étapes suivantes attendent une nouvelle validation.
+- **`collecteur/questions.mjs`** (workflow « Veille institutionnelle », étape isolée placée avant les chantiers) : trois archives de l'Assemblée, et base complète du Sénat (`data.senat.fr/data/questions/questions.zip`), lue en flux et interrompue à la fin de la table `tam_questions` (environ 130 Mo sur 285). Questions déposées depuis le 1er juillet 2024, tous auteurs.
+- **Une seule collecte** : les archives de l'Assemblée sont rangées dans un dossier temporaire que `collecteur/chantiers.mjs` relit (`--archives`), sans second téléchargement.
+- **Sélection** : `niveau` = `forte` (vise les Français de l'étranger, affiché par défaut), `moyenne` (consulats, nationalité, non-résidents) ou `elu` (autre sujet, auteur élu des Français de l'étranger). `motif` et `extrait` gardent le passage qui a fait retenir la question. Les intitulés de ministres et de circonscriptions sont ignorés.
+- **`data/questions/reglages.json`** (éditorial) : motifs, `ecartees` et `ajoutees` (`"identifiant": "raison"`, identifiants `QANR5L17…` ou `SN-SEQ…`).
+- **Classement unique** : les thèmes viennent de `data/institutionnel/config.json`, partagés avec le Journal officiel et la bibliothèque. Encadrer les motifs courts par `\b` (« traite » reconnaissait « retraite »).
+- **Panne** : chaque chambre garde ses données précédentes ; `sources.<chambre>` porte `statut`, `derniere_verification` et `en_panne_depuis`, la page affiche la date des données, et l'issue de la veille signale une fois la panne puis le rétablissement. En maintenance, l'Assemblée renvoie une page HTML avec un code HTTP 200 : `ouvrirArchive()` la refuse. Une baisse de plus de 30 % des questions retenues bloque le remplacement.
 
 ## Politiques publiques
 
