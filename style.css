@@ -1055,3 +1055,7 @@ body.is-apropos #subtabs{display:none}
 .dc-mesures summary{cursor:pointer;font-weight:600;min-height:24px}
 .dc-mesures ul{margin:6px 0 4px;padding-left:18px;max-height:420px;overflow:auto}
 .dc-mesures li{margin-bottom:8px;line-height:1.5}
+
+/* ---------- Navigation (navigation.js, navigation.css) ---------- */
+/* les onglets écrits dans index.html sont remplacés au chargement : masqués d'ici là pour éviter un clignotement */
+.topbar:not(.nv-bar)>*,#subtabs{visibility:hidden}

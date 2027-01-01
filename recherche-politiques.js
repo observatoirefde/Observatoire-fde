@@ -1,4 +1,4 @@
-// Rubrique « Politiques publiques » → sous-onglet « Recherche par politique publique » (route #pol-recherche).
+// Rubrique « Ressources » → page « Recherche documentaire » (route #pol-recherche, paramètres ?recherche=politique et ?q=mots).
 // Chargé à la demande par app.js. Réunit les données déjà publiées par le site ; politiques et motifs : data/politiques/recherche.json.
 (function(){
   'use strict';
@@ -16,7 +16,7 @@
     {k:'questions', l:'Questions', f:'questions/questions.json', lire:j => j.questions.filter(q => q.niveau!=='elu').map(q => ({date:q.depot, titre:q.titre, url:q.url, type:QTYPES[q.type]||'Question', lieu:CH[q.chambre], etat:QETATS[q.etat]||'', auteur:q.auteur, texte:q.extrait}))},
     {k:'jo', l:'Journal officiel', f:'institutionnel/jo.json', lire:j => j.textes.map(t => ({date:t.date_publication, titre:t.titre, url:t.source, type:maj(t.nature.toLowerCase().replace(/_/g,' ')), lieu:'Journal officiel', etat:'', auteur:t.ministere, texte:''}))},
     {k:'documents', l:'Rapports et documents', f:'institutionnel/bibliotheque.json', f2:'legislatif/rapports.json', lire:(j, r) => { const vus=new Set(), L=[...((r&&r.rapports)||[]), ...j.documents].filter(d => !vus.has(d.id) && vus.add(d.id)); return L.map(d => ({date:d.date, titre:d.titre, url:d.source, type:d.type, lieu:d.institution, etat:'', auteur:(d.auteurs||[]).join(', '), texte:d.resume||''})); }},
-    {k:'chantiers', l:'Chantiers', f:'institutionnel/chantiers.json', lire:j => j.chantiers.map(c => ({date:c.derniere_evolution.date, titre:c.titre, url:`?chantier=${encodeURIComponent(c.id)}#institutionnel`, interne:true, type:'Chantier institutionnel', lieu:c.thematique, etat:c.statut, auteur:'', texte:c.resume}))},
+    {k:'chantiers', l:'Chantiers', f:'institutionnel/chantiers.json', lire:j => j.chantiers.map(c => ({date:c.derniere_evolution.date, titre:c.titre, url:`?chantier=${encodeURIComponent(c.id)}#chantiers`, interne:true, type:'Chantier institutionnel', lieu:c.thematique, etat:c.statut, auteur:'', texte:c.resume}))},
     {k:'application', l:'Application des lois', f:'institutionnel/decrets.json', lire:j => [...j.lois.flatMap(l => l.mesures.map(m => ({date:l.date, titre:`${m.article} : ${m.objet}`, sous:l.titre, url:m.url||l.url, type:"Mesure d'application", lieu:'Légifrance', etat:DECRET[m.etat], auteur:'', texte:m.mention}))), ...j.textes.map(t => ({date:t.date, titre:t.titre, url:t.url, type:"Texte d'application", lieu:'Journal officiel', etat:'Publié', auteur:'', texte:t.objet}))]}
   ];
   const maj = t => t ? t.charAt(0).toUpperCase()+t.slice(1) : '';
@@ -25,7 +25,7 @@
   function squelette(el){
     el.insertAdjacentHTML('beforeend', `
     <section class="first vi">
-      <div class="sec-head"><div><h3>Rechercher par politique publique</h3>
+      <div class="sec-head"><div><h3>Choisir une politique ou saisir des mots</h3>
         <p class="hint">Choisissez une politique pour réunir les textes de loi, amendements, questions, rapports, textes du Journal officiel et mesures d'application qui la mentionnent. La recherche libre s'ajoute à ce choix.</p></div></div>
       <div class="rp-politiques" id="rpPol" role="group" aria-label="Politique publique"></div>
       <div class="glass rtools">
@@ -49,12 +49,12 @@
     $('rpPol').addEventListener('click', e => { const b=e.target.closest('button'); if(!b) return; POL = POL===b.dataset.p ? '' : b.dataset.p; adresse(); maj0(); const f=$('rpPol').querySelector(`[data-p="${b.dataset.p}"]`); if(f) f.focus({preventScroll:true}); });
     $('rpSrc').addEventListener('click', e => { const b=e.target.closest('button'); if(!b) return; SRC=b.dataset.s; maj0(); const f=$('rpSrc').querySelector(`[data-s="${SRC}"]`); if(f) f.focus({preventScroll:true}); });
     ['rpLieu','rpAn'].forEach(id => $(id).addEventListener('change', maj0));
-    let t=0; $('rpQ').addEventListener('input', () => { clearTimeout(t); t=setTimeout(maj0, 150); });
+    let t=0; $('rpQ').addEventListener('input', () => { clearTimeout(t); t=setTimeout(() => { adresse(); maj0(); }, 150); });
     $('rpMore').addEventListener('click', () => { VUS+=PAS; rendre(); });
     $('rpRaz').addEventListener('click', () => { POL=SRC=''; $('rpQ').value=$('rpLieu').value=$('rpAn').value=''; adresse(); maj0(); });
     $('rpCsv').addEventListener('click', exporter);
   }
-  function adresse(){ try{ const u=new URL(location.href); if(POL) u.searchParams.set('recherche',POL); else u.searchParams.delete('recherche'); history.replaceState(null,'',u); }catch(e){} }
+  function adresse(){ try{ const u=new URL(location.href); if(POL) u.searchParams.set('recherche',POL); else u.searchParams.delete('recherche'); const q=$('rpQ').value.trim(); if(q) u.searchParams.set('q',q); else u.searchParams.delete('q'); history.replaceState(history.state,'',u); }catch(e){} }
 
   // à la lecture, chaque résultat reçoit la liste des politiques dont un motif figure dans son texte
   function classer(r, politiques){ const t=norm([r.titre, r.sous, r.texte, r.plein].join(' ')); r.pol=politiques.filter(p => p.re.test(t)).map(p => p.id); r.t=t+' '+norm([r.auteur, r.type, r.lieu, r.etat].join(' ')); delete r.plein; return r; }
@@ -103,13 +103,23 @@
   window.RECHERCHE_PO = {
     kpis: () => PRET ? [[String(P.length),'politiques publiques'],[DON.length.toLocaleString('fr-FR'),'documents interrogés'],[String(SOURCES.length-MANQUE.length),'familles de sources']] : [],
     preparer, classer, norm,
+    // recherche du bandeau : tous les documents sauf les amendements, trop volumineux, et les fiches des politiques publiques
+    async pourBandeau(){
+      const lire = f => fetch('./data/'+f).then(r => r.ok ? r.json() : null).catch(() => null);
+      const L = await Promise.all(SOURCES.filter(x => x.k!=='amendements').map(x => Promise.all([lire(x.f), x.f2 ? lire(x.f2) : null]).then(([j,j2]) => j ? x.lire(j,j2) : [])));
+      const P0 = await lire('politiques/politiques.json'), F = (await Promise.all(((P0&&P0.fiches)||[]).map(f => lire(`politiques/fiches/${f}.json`)))).filter(Boolean);
+      return [...F.map(f => ({titre:f.titre+(f.sigle ? ` (${f.sigle})` : ''), url:`./?politique=${f.id}#politiques`, interne:true, type:'Politique publique', lieu:(P0.thematiques.find(t => t.id===f.thematique)||{}).nom, date:'', texte:f.resume})),
+        ...L.flat().sort((a,b) => String(b.date||'').localeCompare(String(a.date||'')))].filter(r => r.url).map(r => ({titre:r.titre, url:r.interne ? './'+r.url.replace(/^\.\//,'') : r.url, interne:!!r.interne, type:r.type, lieu:r.lieu, quand:r.date ? dateFr(r.date) : '', cle:[r.titre, r.sous, r.texte, r.auteur, r.type].filter(Boolean).join(' ')}));
+    },
     render(el, cb){
       if(cb) onData=cb;
-      const d=new URLSearchParams(location.search).get('recherche');
+      const u=new URLSearchParams(location.search), d=u.get('recherche'), mots=u.get('q');
       if(ROOT!==el){ ROOT=el; squelette(el); }
-      if(PRET){ adresse(); return; }
+      // l'adresse fait foi quand elle porte une demande ; sinon les derniers choix sont gardés
+      const demande = () => { if(d || mots!=null){ POL=P.some(p => p.id===d) ? d : ''; $('rpQ').value=mots||''; SRC=''; VUS=PAS; } };
+      if(PRET){ demande(); adresse(); rendre(); return; }
       charger().then(() => {
-        if(P.some(p => p.id===d)) POL=d;
+        demande();
         const ans=[...new Set(DON.map(r => String(r.date||'').slice(0,4)).filter(Boolean))].sort().reverse(); $('rpAn').insertAdjacentHTML('beforeend', ans.map(a => `<option>${a}</option>`).join(''));
         rendre(); const b=$('rpPol').querySelector('.on'); if(b) $('rpPol').scrollLeft=b.offsetLeft-$('rpPol').offsetLeft-12;      // téléphone : la politique demandée par l'adresse est amenée à l'écran
         if(onData) onData();

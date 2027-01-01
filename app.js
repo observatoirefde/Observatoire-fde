@@ -1,6 +1,14 @@
 // Chargement des données avant l’initialisation de la carte et des tableaux.
 async function demarrerObservatoire() {
   try {
+    // bandeau, menus, colonne latérale et fil d'Ariane : décrits et produits par navigation.js
+    await new Promise((ok,ko)=>{ const sc=document.createElement('script'); sc.src='./navigation.js'; sc.onload=ok; sc.onerror=()=>ko(new Error('navigation.js est introuvable.')); document.head.appendChild(sc); });
+    const NAV = window.NAVIGATION;
+    { const tete=document.querySelector('.topbar'), logo=document.getElementById('observatoire-logo'), rech=tete.querySelector('.search');
+      document.getElementById('subtabs').remove();
+      NAV.encadrer(document.querySelector('.hero'), document.querySelector('main'));
+      document.querySelector('main').id='contenu'; document.getElementById('heroTitle').tabIndex=-1;
+      logo.alt=''; await NAV.monter(tete, {recherche:rech}); tete.querySelector('.nv-logo').prepend(logo); }
     const [repConsulaires, repLegislatives, RECOURS] = await Promise.all([
       fetch('./data/consulaires-2026.json'),
       fetch('./data/legislatives-2024.json'),
@@ -391,37 +399,6 @@ async function demarrerObservatoire() {
     segs('tour22', v=>{TOUR22=+v; renderMap22();});
     document.getElementById('l22').addEventListener('click',e=>{ const c=e.target.closest('.l22card'); if(c) selectLeg22(+c.dataset.g); });
     document.getElementById('l22').addEventListener('keydown',e=>{ const c=e.target.closest('.l22card'); if(c&&(e.key==='Enter'||e.key===' ')){ e.preventDefault(); selectLeg22(+c.dataset.g); } });
-    // ---------- Navigation : deux rubriques et leurs sous-onglets ----------
-    const NAV = {
-      accueil:{label:'Accueil', items:[{k:'home', l:'Accueil'}]},
-      elections:{label:'Élections', items:[
-        {k:'leg22', l:'Législatives 2022'},
-        {k:'leg24', l:'Législatives 2024'},
-        {k:'cfde',  l:'Élections des conseillers des Français de l\'étranger 2026', short:'CFDE 2026'},
-        {k:'sim',   l:'Simulateur 2027'},
-        {k:'contentieux', l:'Contentieux électoral', short:'Contentieux'}],
-        // page indépendante, ouverte par un lien distinct des sous-onglets
-        // Lien suspendu à la demande de l'éditeur (16/12/2026) : la page vote-internet.html reste en ligne.
-        // Pour rétablir le bouton, retirer « // » au début de la ligne suivante.
-        // lien:{href:'./vote-internet.html', l:'Étude : vote par internet et résultats', short:'Étude : vote par internet'},
-      },
-      representants:{label:'Les représentants des Français de l\'étranger', items:[
-        {k:'rep-cfde', l:'Conseillers des Français de l\'étranger (CFDE)', short:'CFDE'},
-        {k:'cafe',     l:'Conseillers à l\'AFE (CAFE)', short:'CAFE'},
-        {k:'dep',      l:'Députés'},
-        {k:'sen',      l:'Sénateurs'}]},
-      politiques:{label:'Politiques publiques', items:[
-        {k:'politiques', l:'Fiches par dispositif', short:'Fiches'},
-        {k:'pol-budget', l:'Budgets et indicateurs', short:'Budgets'},
-        {k:'pol-positions', l:'Positions des acteurs', short:'Positions'},
-        {k:'pol-recherche', l:'Recherche par politique publique', short:'Recherche'}]},
-      veille:{label:"Veille", items:[
-        {k:'veille', l:'Réseaux sociaux'},
-        {k:'legislatif', l:'Activité législative'},
-        {k:'agenda', l:'Agenda législatif', short:'Agenda'},
-        {k:'questions', l:'Questions parlementaires', short:'Questions'},
-        {k:'institutionnel', l:'Veille institutionnelle', short:'Institutionnel'}]}
-    };
     // ---------- Élections : présentation de chaque scrutin (data/elections-presentations.json) ----------
     let ELEC_INTRO = null;
     function renderElecIntro(v){
@@ -438,11 +415,8 @@ async function demarrerObservatoire() {
       </section>`);
     }
     fetch('./data/elections-presentations.json').then(r=>r.ok?r.json():null).then(j=>{ ELEC_INTRO = j; if(j && j[CUR_ROUTE]) renderElecIntro(CUR_ROUTE); }).catch(()=>{});
-    const ROUTE = {}; Object.entries(NAV).forEach(([r,o])=>o.items.forEach(it=>ROUTE[it.k]=Object.assign({r},it)));
-    ROUTE['veille-comptes']={r:'veille',k:'veille-comptes',l:'Parlementaires et comptes'};
-    // page « À propos et mentions légales » : hors des onglets, ouverte par le lien du pied de page ; texte dans data/a-propos.json
-    ROUTE['apropos']={r:'accueil',k:'apropos',l:'À propos et mentions légales'};
-    { const f=document.querySelector('footer.foot'); if(f) f.insertAdjacentHTML('beforeend',' · <a href="#apropos">À propos et mentions légales</a>'); }
+    const ROUTE = Object.fromEntries(NAV.PAGES);      // pages décrites dans navigation.js : {k, l, d, r (rubrique), vue, params}
+    { const f=document.querySelector('footer.foot'); if(f) f.insertAdjacentHTML('beforeend',' · <a href="./#methode">Méthode et limites</a> · <a href="./#apropos">À propos et mentions légales</a>'); }
     let AP_LOAD=null;
     function renderApropos(){
       const el=document.getElementById('v-apropos'); if(el.dataset.ok) return;
@@ -456,11 +430,12 @@ async function demarrerObservatoire() {
       }).catch(()=>{ AP_LOAD=null; el.innerHTML='<section class="first"><div class="glass notes">La page n\'a pas pu être chargée. Rechargez la page.</div></section>'; });
     }
     // vue « Contentieux électoral » : créée ici pour ne pas alourdir index.html ; contenu rendu par contentieux.js (chargé à la demande)
-    document.getElementById('v-soon').insertAdjacentHTML('beforebegin','<div id="v-contentieux" class="view" hidden></div><div id="v-institutionnel" class="view" hidden></div><div id="v-questions" class="view" hidden></div><div id="v-politiques" class="view" hidden></div><div id="v-pol-recherche" class="view" hidden></div><div id="v-agenda" class="view" hidden></div><div id="v-apropos" class="view" hidden></div>');
+    document.getElementById('v-soon').insertAdjacentHTML('beforebegin','<div id="v-contentieux" class="view" hidden></div><div id="v-institutionnel" class="view" hidden></div><div id="v-questions" class="view" hidden></div><div id="v-politiques" class="view" hidden></div><div id="v-pol-recherche" class="view" hidden></div><div id="v-agenda" class="view" hidden></div><div id="v-apropos" class="view" hidden></div><div id="v-tableau" class="view" hidden></div><div id="v-donnees" class="view" hidden></div><div id="v-methode" class="view" hidden></div>');
+    document.getElementById('v-methode').append(document.getElementById('methode'));
     let CT_LOAD=null, VI_LOAD=null, PO_LOAD=null, QP_LOAD=null;
-    // vue « Veille institutionnelle » : même principe, contenu rendu par institutionnel.js
+    // pages « Journal officiel », « Réformes et chantiers », « Application des lois » et « Rapports et publications » : une seule vue, contenu rendu par institutionnel.js
     function renderInstitutionnel(){
-      const go=()=>window.INSTITUTIONNEL.render(document.getElementById('v-institutionnel'), ()=>{ if(CUR_ROUTE==='institutionnel') updateHero('institutionnel'); });
+      const go=()=>{ if(ROUTE[CUR_ROUTE].vue==='institutionnel') window.INSTITUTIONNEL.render(document.getElementById('v-institutionnel'), ()=>{ if(ROUTE[CUR_ROUTE].vue==='institutionnel') updateHero(CUR_ROUTE); }, CUR_ROUTE); };
       if(window.INSTITUTIONNEL){ go(); return; }
       VI_LOAD = VI_LOAD || new Promise((ok,ko)=>{ const sc=document.createElement('script'); sc.src='./institutionnel.js'; sc.onload=ok; sc.onerror=ko; document.head.appendChild(sc); });
       VI_LOAD.then(go).catch(()=>{ VI_LOAD=null; document.getElementById('v-institutionnel').innerHTML='<section class="first"><div class="glass notes">La rubrique n\'a pas pu être chargée. Rechargez la page.</div></section>'; });
@@ -472,20 +447,18 @@ async function demarrerObservatoire() {
       QP_LOAD = QP_LOAD || new Promise((ok,ko)=>{ const sc=document.createElement('script'); sc.src='./questions.js'; sc.onload=ok; sc.onerror=ko; document.head.appendChild(sc); });
       QP_LOAD.then(go).catch(()=>{ QP_LOAD=null; document.getElementById('v-questions').innerHTML='<section class="first"><div class="glass notes">La rubrique n\'a pas pu être chargée. Rechargez la page.</div></section>'; });
     }
-    // vues « Agenda législatif » (agenda.js) et « Recherche par politique publique » (recherche-politiques.js) : même principe
-    const MODULES = {agenda:['./agenda.js','AGENDA'], 'pol-recherche':['./recherche-politiques.js','RECHERCHE_PO']}, MOD_LOAD = {};
+    // vues à module unique : même principe
+    const MODULES = {agenda:['./agenda.js','AGENDA'], 'pol-recherche':['./recherche-politiques.js','RECHERCHE_PO'], tableau:['./tableau.js','TABLEAU'], donnees:['./tableau.js','DONNEES']}, MOD_LOAD = {};
     function renderModule(v){
       const [src,nom]=MODULES[v], vue=document.getElementById('v-'+v), go=()=>window[nom].render(vue, ()=>{ if(CUR_ROUTE===v) updateHero(v); });
       if(window[nom]){ go(); return; }
       MOD_LOAD[v] = MOD_LOAD[v] || new Promise((ok,ko)=>{ const sc=document.createElement('script'); sc.src=src; sc.onload=ok; sc.onerror=ko; document.head.appendChild(sc); });
       MOD_LOAD[v].then(go).catch(()=>{ MOD_LOAD[v]=null; vue.innerHTML='<section class="first"><div class="glass notes">La rubrique n\'a pas pu être chargée. Rechargez la page.</div></section>'; });
     }
-    // rubrique « Politiques publiques » : trois routes, une seule vue, contenu rendu par politiques.js ; l'onglet est ajouté ici pour ne pas modifier index.html
-    document.querySelector('#tabs [data-r="veille"]').insertAdjacentHTML('beforebegin','<button data-r="politiques" aria-label="Politiques publiques">Politiques<span class="po-long"> publiques</span></button>');
-    { const b=document.querySelector('#tabs [data-r="representants"]'); b.setAttribute('aria-label', b.textContent); b.innerHTML=`<span class="po-long">${b.textContent}</span><span class="po-court">Représentants</span>`; }   // intitulé court sur téléphone
+    // rubrique « Politiques publiques » : une seule vue pour le catalogue, les thématiques, les budgets et les positions ; contenu rendu par politiques.js
     window.showPolitiques = v => showTab(v);
     function renderPolitiques(){
-      const vue=document.getElementById('v-politiques'), go=()=>{ if(ROUTE[CUR_ROUTE].r==='politiques' && !MODULES[CUR_ROUTE]) window.POLITIQUES.render(vue, CUR_ROUTE, ()=>{ if(ROUTE[CUR_ROUTE].r==='politiques') updateHero(CUR_ROUTE); }); };
+      const vue=document.getElementById('v-politiques'), go=()=>{ if(ROUTE[CUR_ROUTE].vue==='politiques') window.POLITIQUES.render(vue, CUR_ROUTE, ()=>{ if(ROUTE[CUR_ROUTE].vue==='politiques') updateHero(CUR_ROUTE); }); };
       if(window.POLITIQUES){ go(); return; }
       PO_LOAD = PO_LOAD || Promise.all([
         new Promise(ok=>{ const l=document.createElement('link'); l.rel='stylesheet'; l.href='./politiques.css'; l.onload=l.onerror=ok; document.head.appendChild(l); }),
@@ -498,53 +471,73 @@ async function demarrerObservatoire() {
       CT_LOAD = CT_LOAD || new Promise((ok,ko)=>{ const sc=document.createElement('script'); sc.src='./contentieux.js'; sc.onload=ok; sc.onerror=ko; document.head.appendChild(sc); });
       CT_LOAD.then(go).catch(()=>{ CT_LOAD=null; document.getElementById('v-contentieux').innerHTML='<section class="first"><div class="glass notes">La rubrique n\'a pas pu être chargée. Rechargez la page.</div></section>'; });
     }
-    const VIEWS_ALL = ['home','leg22','cfde','leg24','scen','dep','sim','contentieux','rep-cfde','cafe','sen','veille','veille-comptes','legislatif','questions','institutionnel','politiques','pol-recherche','agenda','apropos','soon'];
+    const VIEWS_ALL = [...new Set([...NAV.PAGES.values()].map(p=>p.vue).concat('scen','soon'))];
     const AVEC_METHODE = ['cfde','leg22','leg24','sim','rep-cfde'];   // pages fondées sur les résultats ou le classement politique expliqués dans « Méthode et limites »
-    let CUR_ROUTE = 'cfde';
-    function renderSubtabs(r){
-      const el=document.getElementById('subtabs');
-      const activeRoute=CUR_ROUTE==='veille-comptes'?'veille':CUR_ROUTE;
-      el.innerHTML = `<span class="sub-label">${NAV[r].label}</span><div class="subtabs-row">`+NAV[r].items.map(it=>`<button data-v="${it.k}" class="${it.k===activeRoute?'on':''}" title="${it.l}">${it.short?`<span class="full">${it.l}</span><span class="short">${it.short}</span>`:it.l}${it.soon?' <span class="soon-dot" aria-label="à venir"></span>':''}</button>`).join('')+(NAV[r].lien?`<a class="sub-special" href="${NAV[r].lien.href}" title="${NAV[r].lien.l}"><span class="full">${NAV[r].lien.l}</span><span class="short">${NAV[r].lien.short}</span></a>`:'')+'</div>';
+    document.querySelector('main').insertAdjacentHTML('beforeend','<p class="hint lien-methode" id="lienMethode" hidden><a href="./#methode">Sources des résultats et classement politique : méthode et limites</a></p>');
+    let CUR_ROUTE = 'cfde', PRET = false;      // PRET : première page affichée
+    // suivi législatif : deux pages du site, quatre écrans dans un même cadre ; l'écran est indiqué par ?vue=
+    const LEGIS = {ppl:['textes',''], textes:['textes','textes'], amd:['amendements',''], simil:['amendements','similaires']};
+    function renderLegislatif(){
+      const frame=document.getElementById('legislatifFrame'), vue=new URLSearchParams(location.search).get('vue')||'';
+      const ecran=(Object.entries(LEGIS).find(([,x])=>x[0]===CUR_ROUTE && x[1]===vue) || Object.entries(LEGIS).find(([,x])=>x[0]===CUR_ROUTE))[0];
+      const envoyer=()=>frame.contentWindow.postMessage({type:'fde-legislatif-ecran', ecran}, location.origin);
+      if(!frame.getAttribute('src')) frame.src=frame.dataset.src;
+      frame.onload=envoyer; envoyer();
     }
-    function showTab(v){
-      if(v==='scen'){ showTab('cfde'); return; }
-      const rt = ROUTE[v] || ROUTE.cfde; v = rt.k; CUR_ROUTE = v;
+    // Affiche une page. histo : ajoute une entrée à l'historique du navigateur (bouton Retour) ; sans elle, l'adresse est seulement mise au propre.
+    function showTab(v, histo=true){
+      const k=NAV.resoudre(v, new URLSearchParams(location.search)) || 'cfde', rt=ROUTE[k], change=k!==CUR_ROUTE;
+      histo = histo && PRET && change;
+      try{ const u=new URL(location.href); NAV.PARAMS.forEach(p=>{ if(histo || !rt.params.includes(p)) u.searchParams.delete(p); }); u.hash=k;
+        if(histo){ memoriser(); history.pushState(null,'',u); } else if(u.href!==location.href) history.replaceState(history.state,'',u); }catch(e){}
+      v=k; CUR_ROUTE=v; PRET=true;
       updateHero(v);
       document.body.classList.toggle('is-home', v==='home');
-      document.body.classList.toggle('is-apropos', v==='apropos');
-      document.body.classList.toggle('is-veille', rt.r==='veille'||rt.r==='legislatif');
+      document.body.classList.toggle('is-veille', rt.r==='veille');
       document.body.classList.toggle('is-politiques', rt.r==='politiques');
-      document.getElementById('methode').hidden = !AVEC_METHODE.includes(v);
-      document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x.dataset.r===rt.r));
-      renderSubtabs(rt.r);
-      const show = rt.soon ? ['soon'] : rt.r==='politiques' && !MODULES[v] ? ['politiques'] : [v];
-      VIEWS_ALL.forEach(k=>{ document.getElementById('v-'+k).hidden = !show.includes(k); });
-      document.getElementById('v-soon').classList.remove('view'); void document.getElementById('v-soon').offsetWidth; document.getElementById('v-soon').classList.add('view');
-      if(rt.soon){ document.getElementById('soonTitle').textContent = rt.l; document.getElementById('soonRub').textContent = NAV[rt.r].label; }
-      try{ const u=new URL(location.href); if(rt.r!=='politiques' || MODULES[v]) ['politique','volet'].forEach(k=>u.searchParams.delete(k)); if(v!=='pol-recherche') u.searchParams.delete('recherche'); if(v!=='institutionnel') u.searchParams.delete('module'); u.hash=v; history.replaceState(null,'',u); }catch(e){}
+      document.getElementById('lienMethode').hidden = !AVEC_METHODE.includes(v);
+      VIEWS_ALL.forEach(x=>{ document.getElementById('v-'+x).hidden = x!==rt.vue; });
+      if(histo) scrollTo({top:0,behavior:'instant'});
       if(rt.r==='elections') renderElecIntro(v);
       if(v==='leg22'){ renderL22(); renderCmp2224(); setTimeout(()=>{renderMap22(); chart22&&chart22.resize();},0);}
       else if(v==='leg24'){ renderL24(); renderCmp24(); setTimeout(()=>{renderMap24(); chart24.resize();},0);}
       else if(v==='dep'){ setTimeout(()=>{ renderDep(); chartDep&&chartDep.resize(); },0); }
       else if(v==='sim'){ setTimeout(()=>{ renderSim(); chartSim&&chartSim.resize(); },0); }
       else if(v==='contentieux'){ renderContentieux(); }
-      else if(v==='institutionnel'){ renderInstitutionnel(); }
+      else if(rt.vue==='institutionnel'){ renderInstitutionnel(); }
       else if(v==='questions'){ renderQuestions(); }
       else if(MODULES[v]){ renderModule(v); }
-      else if(rt.r==='politiques'){ renderPolitiques(); }
-      else if(v==='apropos'){ renderApropos(); window.scrollTo(0,0); }
+      else if(rt.vue==='politiques'){ renderPolitiques(); }
+      else if(rt.vue==='legislatif'){ renderLegislatif(); }
+      else if(v==='apropos'){ renderApropos(); }
       else if(v==='cfde'){ renderProj(); setTimeout(()=>{ if(MAP_DIRTY||!chart) renderMap(MAP_KEEP); chart&&chart.resize(); },0); }
       else if(v==='rep-cfde'||v==='cafe'||v==='sen'){ renderDir(v); }
-      else if(v==='legislatif'){ const frame=document.getElementById('legislatifFrame'); if(!frame.getAttribute('src')) frame.src=frame.dataset.src; }
-      else if(rt.r==='veille'){ if(window.VEILLE) VEILLE.render(v); }
-      else if(v==='home'){ if(!document.body.classList.contains('home-played')) setTimeout(()=>document.body.classList.add('home-played'),800); renderHomePanel(); setTimeout(()=>{ if(!HOME_INITIALIZED){ HOME_INITIALIZED=true; setHomeMode('3d'); } renderMapHome(); chartHome&&chartHome.resize(); },0); }
+      else if(v==='veille'||v==='veille-comptes'){ if(window.VEILLE) VEILLE.render(v); }
+      else if(v==='home'){ if(!document.body.classList.contains('home-played')) setTimeout(()=>document.body.classList.add('home-played'),800); renderHomePanel(); renderHomeBlocs(); setTimeout(()=>{ if(!HOME_INITIALIZED){ HOME_INITIALIZED=true; setHomeMode('3d'); } renderMapHome(); chartHome&&chartHome.resize(); },0); }
     }
-    document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button'); if(!b) return; const r=b.dataset.r; showTab(ROUTE[CUR_ROUTE].r===r ? CUR_ROUTE : (r==='accueil'?'home':r==='elections'?'cfde':r==='veille'?'veille':r==='politiques'?'politiques':r==='legislatif'?'legislatif':'rep-cfde'));});
-    document.getElementById('subtabs').addEventListener('click',e=>{const b=e.target.closest('button'); if(!b) return; showTab(b.dataset.v);});
+    // ---------- Historique : chaque page du site est une étape du bouton Retour ; la position de lecture est gardée dans l'étape quittée ----------
+    if('scrollRestoration' in history) history.scrollRestoration='manual';
+    const memoriser = () => history.replaceState({y:scrollY}, '');
+    const titreVisible = () => { const t=document.body.classList.contains('is-home') ? document.querySelector('.home-title') : document.getElementById('heroTitle'); if(t && t.offsetParent){ t.tabIndex=-1; t.focus({preventScroll:true}); } };
+    // liens internes : même page du navigateur, sans rechargement
+    document.addEventListener('click', e=>{
+      const a=e.target.closest('a[href]'); if(!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target || a.hasAttribute('download')) return;
+      const u=new URL(a.href), ici=new URL(location.href); if(u.origin!==ici.origin || u.pathname.replace(/index\.html$/,'')!==ici.pathname.replace(/index\.html$/,'') || !u.hash) return;
+      const k=NAV.resoudre(u.hash.slice(1), u.searchParams); if(!k) return;
+      e.preventDefault(); fermerFenetres();
+      if(u.href!==ici.href){ memoriser(); history.pushState(null,'',u); }
+      showTab(k,false); scrollTo({top:0,behavior:'instant'}); titreVisible();
+    });
+    function fermerFenetres(){ if(!modal.hidden) closeFiche(); document.querySelectorAll('dialog[open]').forEach(d=>d.close()); }
     document.getElementById('rsComptes').addEventListener('click',()=>showTab('veille-comptes'));
     document.getElementById('rsRetour').addEventListener('click',()=>showTab('veille'));
-    window.addEventListener('message', e=>{const frame=document.getElementById('legislatifFrame'); if(e.source!==frame.contentWindow||e.origin!==location.origin||e.data?.type!=='fde-legislatif-height')return; const height=Number(e.data.height); if(Number.isFinite(height)&&height>=100&&height<=100000) frame.style.height=Math.ceil(height)+'px';});
-    renderSubtabs('accueil');
+    window.addEventListener('message', e=>{
+      const frame=document.getElementById('legislatifFrame'); if(e.source!==frame.contentWindow||e.origin!==location.origin) return;
+      if(e.data?.type==='fde-legislatif-height'){ const height=Number(e.data.height); if(Number.isFinite(height)&&height>=100&&height<=100000) frame.style.height=Math.ceil(height)+'px'; }
+      // le visiteur a changé d'écran dans le suivi législatif : l'adresse et le menu suivent
+      else if(e.data?.type==='fde-legislatif-vue' && Object.hasOwn(LEGIS, e.data.ecran)){ const [k,vue]=LEGIS[e.data.ecran], u=new URL(location.href); vue ? u.searchParams.set('vue',vue) : u.searchParams.delete('vue'); u.hash=k;
+        if(u.href!==location.href){ memoriser(); history.pushState(null,'',u); showTab(k,false); } }
+    });
 
 
     // =====================================================================
@@ -1175,13 +1168,32 @@ async function demarrerObservatoire() {
     AF.forEach(a=>IDX.push({type:'rcafe', label:a.prenom+' '+a.nom, sub:'Conseiller(e) AFE · '+a.circ_afe, key:norm(a.prenom+' '+a.nom+' afe '+a.circ_afe), i:a.id}));
     SEN.forEach(x=>IDX.push({type:'rsen', label:x.prenom+' '+x.nom, sub:(x.civ==='Mme'?'Sénatrice':'Sénateur')+' · '+RSE.groupes[x.groupe], key:norm(x.prenom+' '+x.nom+' senateur senatrice '+RSE.groupes[x.groupe]), i:x.slug}));
     for(let g=1;g<=11;g++) IDX.push({type:'leg', label:ORD(g)+' circonscription législative', sub:LEG[g], key:norm(ORD(g)+' '+g+'e circonscription legislative '+LEG[g]), g});
-    const q=document.getElementById('q'), qres=document.getElementById('qres'); let hits=[], act=0;
-    function drawRes(){
-      if(!hits.length){ qres.innerHTML='<div class="none">Aucun résultat</div>'; return; }
-      qres.innerHTML=hits.map((h,i)=>`<button type="button" role="option" class="${i===act?'act':''}" data-i="${i}"><span class="k">${({leg:'Législative',dep:'Député',rcfde:'CFDE',rcafe:'AFE',rsen:'Sénat'})[h.type]||'Consulat'}</span><span class="t">${h.label}<small>${h.sub}</small></span></button>`).join('');
+    // pages du site et documents : mêmes mots-clés que la recherche documentaire ; données lues au premier usage du champ
+    NAV.index().forEach(x=>IDX.push({type:'page', label:x.label, sub:x.sub, key:norm(x.cle), k:x.k}));
+    const q=document.getElementById('q'), qres=document.getElementById('qres'); let hits=[], act=0, DOCS=null, ETAT_DOCS='';
+    q.placeholder='Rechercher'; q.setAttribute('aria-label','Rechercher dans le site'); q.setAttribute('role','combobox'); q.setAttribute('aria-controls','qres'); q.setAttribute('aria-expanded','false');
+    const GENRES=[['page','Pages'],['fiche','Fiches et chantiers'],['elu','Élus'],['lieu','Lieux'],['doc','Textes et documents']];
+    const genre = h => h.type==='page'||h.type==='fiche'||h.type==='doc' ? h.type : h.type==='cons'||h.type==='leg' ? 'lieu' : 'elu';
+    function chargerDocs(){
+      if(ETAT_DOCS) return; ETAT_DOCS='attente';
+      (window.RECHERCHE_PO ? Promise.resolve() : new Promise((ok,ko)=>{ const sc=document.createElement('script'); sc.src='./recherche-politiques.js'; sc.onload=ok; sc.onerror=ko; document.head.appendChild(sc); }))
+        .then(()=>RECHERCHE_PO.pourBandeau()).then(l=>{ DOCS=l.map(d=>({type:d.interne?'fiche':'doc', label:d.titre, sub:[d.type,d.lieu,d.quand].filter(Boolean).join(' · '), key:norm(d.cle), url:d.url})); ETAT_DOCS='pret'; if(document.activeElement===q) chercher(); })
+        .catch(()=>{ ETAT_DOCS=''; });
     }
+    function drawRes(){
+      const mots=q.value.trim(); let g='';
+      qres.innerHTML=(hits.length ? '' : `<div class="none">${ETAT_DOCS==='attente'?'Recherche en cours…':'Aucune page, aucun élu ni aucun lieu'}</div>`)
+        +hits.map((h,i)=>{ const x=genre(h), t=x===g?'':`<div class="q-genre" role="presentation">${GENRES.find(y=>y[0]===x)[1]}</div>`; g=x;
+          return `${t}<button type="button" role="option" id="qr${i}" aria-selected="${i===act}" class="${i===act?'act':''}" data-i="${i}"><span class="t">${esc(h.label)}<small>${esc(h.sub)}</small></span></button>`; }).join('')
+        +`<a class="q-tout" href="./?q=${encodeURIComponent(mots)}#pol-recherche">Chercher « ${esc(mots)} » dans tous les documents, amendements compris</a>`;
+      if(hits.length) q.setAttribute('aria-activedescendant','qr'+act); else q.removeAttribute('aria-activedescendant');
+    }
+    const montrer = on => { qres.hidden=!on; q.setAttribute('aria-expanded', String(on)); };
     function goTo(h){
-      qres.hidden=true; q.value=h.label; q.blur();
+      montrer(false); q.value=''; q.blur(); NAV.fermerRecherche(); fermerFenetres();
+      if(h.type==='page'){ showTab(h.k); titreVisible(); return; }
+      if(h.type==='doc'){ window.open(h.url,'_blank','noopener'); return; }
+      if(h.type==='fiche'){ const a=document.createElement('a'); a.href=h.url; a.hidden=true; document.body.append(a); a.click(); a.remove(); return; }
       if(h.type==='dep'){ showTab('dep'); SELDEP=h.g; setTimeout(()=>{ renderDep(); document.getElementById('deppanel').scrollIntoView({behavior:'smooth',block:'center'}); },30); return; }
       if(h.type==='rcfde'||h.type==='rcafe'||h.type==='rsen'){ const v={rcfde:'rep-cfde',rcafe:'cafe',rsen:'sen'}[h.type]; showTab(v); openFiche({rcfde:'cfde',rcafe:'cafe',rsen:'sen'}[h.type], h.i); return; }
       if(h.type==='cons'){
@@ -1194,22 +1206,25 @@ async function demarrerObservatoire() {
         document.getElementById('map').scrollIntoView({behavior:'smooth',block:'center'});
       }
     }
-    q.addEventListener('input',()=>{
-      const s=norm(q.value.trim()); if(!s){ qres.hidden=true; return; }
-      const words=s.split(/\s+/);
-      hits=IDX.filter(h=>words.every(w=>h.key.includes(w))).sort((a,b)=>(a.key.startsWith(s)?0:1)-(b.key.startsWith(s)?0:1)).slice(0,10);
-      act=0; drawRes(); qres.hidden=false;
-    });
+    function chercher(){
+      const s=norm(q.value.trim()); if(!s){ montrer(false); return; }
+      const words=s.split(/\s+/), ok=h=>words.every(w=>h.key.includes(w)), rang=h=>{ const t=norm(h.label); return t.startsWith(s)?0:words.every(w=>t.includes(w))?1:2; };
+      const tous=IDX.concat(DOCS||[]).filter(ok), max={page:4,fiche:4,elu:5,lieu:4,doc:4};
+      hits=GENRES.flatMap(([g])=>tous.filter(h=>genre(h)===g).map((h,i)=>[rang(h),i,h]).sort((a,b)=>a[0]-b[0]||a[1]-b[1]).slice(0,max[g]).map(x=>x[2]));
+      act=0; drawRes(); montrer(true);
+    }
+    q.addEventListener('input',()=>{ chargerDocs(); chercher(); });
     q.addEventListener('keydown',e=>{
-      if(qres.hidden||!hits.length) return;
-      if(e.key==='ArrowDown'){ act=(act+1)%hits.length; drawRes(); e.preventDefault(); }
-      else if(e.key==='ArrowUp'){ act=(act-1+hits.length)%hits.length; drawRes(); e.preventDefault(); }
+      if(qres.hidden) return; if(e.key==='Escape'){ montrer(false); return; }
+      if(e.key==='Enter'&&!hits.length){ qres.querySelector('.q-tout').click(); q.blur(); montrer(false); return; } if(!hits.length) return;
+      if(e.key==='ArrowDown'){ act=(act+1)%hits.length; drawRes(); document.getElementById('qr'+act).scrollIntoView({block:'nearest'}); e.preventDefault(); }
+      else if(e.key==='ArrowUp'){ act=(act-1+hits.length)%hits.length; drawRes(); document.getElementById('qr'+act).scrollIntoView({block:'nearest'}); e.preventDefault(); }
       else if(e.key==='Enter'){ goTo(hits[act]); e.preventDefault(); }
-      else if(e.key==='Escape'){ qres.hidden=true; }
     });
-    qres.addEventListener('mousedown',e=>{ const b=e.target.closest('button'); if(b){ e.preventDefault(); goTo(hits[+b.dataset.i]); } });
-    q.addEventListener('blur',()=>setTimeout(()=>qres.hidden=true,120));
-    q.addEventListener('focus',()=>{ if(q.value.trim()) q.dispatchEvent(new Event('input')); });
+    qres.addEventListener('mousedown',e=>{ e.preventDefault(); });
+    qres.addEventListener('click',e=>{ const b=e.target.closest('button'); if(b) goTo(hits[+b.dataset.i]); else if(e.target.closest('.q-tout')){ montrer(false); q.value=''; q.blur(); NAV.fermerRecherche(); } });
+    q.addEventListener('blur',()=>setTimeout(()=>montrer(false),150));
+    q.addEventListener('focus',()=>{ chargerDocs(); if(q.value.trim()) q.dispatchEvent(new Event('input')); });
 
     // =====================================================================
     // ---------- Accueil ----------
@@ -1380,10 +1395,10 @@ async function demarrerObservatoire() {
     function renderHomePanel(){
       const el=document.getElementById('homePanel'), g=HOME_SEL;
       if(!g){
-        el.innerHTML = `<div class="hpn-eyebrow">Vue d'ensemble</div><h2 class="hpn-title">Les 11 circonscriptions législatives</h2>
+        el.innerHTML = `<div class="hpn-eyebrow">Chiffres clés</div><h2 class="hpn-title">Les 11 circonscriptions législatives</h2>
           <p class="hpn-lead">Sélectionnez un territoire sur la carte pour découvrir son député, ses conseils consulaires et ses derniers résultats.</p>
           <div class="hstats">${homeStat('11','circonscriptions législatives')}${homeStat('130','circonscriptions consulaires')}${homeStat(fmt(CF.length||433),'conseillers des Français de l\'étranger')}${homeStat(String(AF.length||90),'conseillers à l\'AFE')}${homeStat(String(DEP?DEP.deputes.length:11),'députés')}${homeStat(String(SEN.length||12),'sénateurs')}</div>
-          <button type="button" class="hbtn" data-go="leg24">Explorer les résultats <span aria-hidden="true">→</span></button>`;
+          <button type="button" class="hbtn" data-go="leg24">Voir les résultats <span aria-hidden="true">→</span></button>`;
         return;
       }
       const L=L24[g-1], el24=L.cands.find(c=>c.e), d=DEP&&DEP.deputes.find(x=>x.g===g);
@@ -1406,7 +1421,7 @@ async function demarrerObservatoire() {
       else if(v==='sim'){ if(g){ SIM.cur=g; saveSim(); } showTab('sim'); }
       else if(v==='dep'){ if(g) SELDEP=g; showTab('dep'); if(g) setTimeout(()=>{ try{ selectDep(g); }catch(e){} },30); }
       else showTab(v);
-      window.scrollTo({top:0,behavior:'smooth'});
+      window.scrollTo({top:0,behavior:'instant'});
     }
     document.getElementById('v-home').addEventListener('click',e=>{
       const go=e.target.closest('[data-go]'); if(go){ homeGo(go.dataset.go, go.dataset.g?+go.dataset.g:null); return; }
@@ -1414,6 +1429,12 @@ async function demarrerObservatoire() {
       const p=e.target.closest('[data-k]'); if(p) openFiche(p.dataset.k, p.dataset.i);
       const t=e.target.closest('#homePeopleTab button'); if(t){ HOME_PEOPLE=t.dataset.v; renderHomePeople(); }
     });
+    // accès aux rubriques et blocs d'actualité, sous la carte ; contenus lus par tableau.js dans les données du site
+    { const h=document.querySelector('.home-entries'); h.remove(); document.querySelector('.home-grid').insertAdjacentHTML('afterend',`<nav class="home-acces" aria-label="Accès aux rubriques">${NAV.RUBRIQUES.map(r=>`<a class="glass" href="./#${r.arrivee}"><b>${r.l}</b><span>${esc(r.d)}</span></a>`).join('')}</nav><div class="home-blocs" id="homeBlocs"></div>`); }
+    function renderHomeBlocs(){
+      const el=document.getElementById('homeBlocs'); if(el.dataset.ok) return; el.dataset.ok='1';
+      (window.TABLEAU ? Promise.resolve() : new Promise((ok,ko)=>{ const sc=document.createElement('script'); sc.src='./tableau.js'; sc.onload=ok; sc.onerror=ko; document.head.appendChild(sc); })).then(()=>TABLEAU.accueil(el)).catch(()=>{ delete el.dataset.ok; });
+    }
     renderHomePeople(); renderHomePanel();
 
     // =====================================================================
@@ -1428,20 +1449,22 @@ async function demarrerObservatoire() {
     const VEILLE_HERO = v => window.VEILLE ? VEILLE.hero(v) : {t:'Veille parlementaire', p:'', k:[]};
     const HERO = {
       home:()=>({t:'Accueil', p:'', k:[]}),
-      politiques:()=>({t:(window.POLITIQUES&&POLITIQUES.titre())||"Politiques publiques", p:"Dispositifs destinés aux Français établis hors de France : fonctionnement, droit applicable, financement, résultats et débats.", k:window.POLITIQUES?POLITIQUES.indicateurs():[]}),
-      'pol-budget':()=>({t:"Budgets et indicateurs", p:"Crédits prévus, votés et consommés, bénéficiaires et résultats, avec la source de chaque montant.", k:window.POLITIQUES?POLITIQUES.indicateurs():[]}),
-      'pol-positions':()=>({t:"Positions des acteurs", p:"Arguments et propositions du Gouvernement, des élus, des associations, des syndicats et des organismes d'évaluation.", k:window.POLITIQUES?POLITIQUES.indicateurs():[]}),
-      'pol-recherche':()=>({t:"Recherche par politique publique", p:"Textes de loi, amendements, questions, rapports et décrets réunis par politique : AEFE, CFE, fiscalité, retraites, consulats et douze autres sujets.", k:window.RECHERCHE_PO?RECHERCHE_PO.kpis():[]}),
-      agenda:()=>({t:"Agenda législatif", p:"Textes inscrits à l'ordre du jour des deux assemblées, dates d'examen et délais de dépôt des amendements.", k:window.AGENDA?AGENDA.kpis():[]}),
+      politiques:()=>({t:"Politiques publiques", p:"Dispositifs destinés aux Français établis hors de France : fonctionnement, droit applicable, financement, résultats et débats.", k:window.POLITIQUES?POLITIQUES.indicateurs():[]}),
+      'pol-budget':()=>({t:"Budgets et indicateurs", p:"Crédits prévus, votés et consommés, bénéficiaires et résultats, avec la source de chaque montant.", k:[]}),
+      'pol-positions':()=>({t:"Positions des acteurs", p:"Arguments et propositions du Gouvernement, des élus, des associations, des syndicats et des organismes d'évaluation.", k:[]}),
+      'pol-recherche':()=>({t:"Recherche documentaire", p:"Textes de loi, amendements, questions, rapports et décrets réunis par politique : AEFE, CFE, fiscalité, retraites, consulats et douze autres sujets.", k:window.RECHERCHE_PO?RECHERCHE_PO.kpis():[]}),
+      agenda:()=>({t:"Agenda et délais", p:"Textes inscrits à l'ordre du jour des deux assemblées, dates d'examen et délais de dépôt des amendements.", k:window.AGENDA?AGENDA.kpis():[]}),
       apropos:()=>({t:"À propos et mentions légales", p:"Éditeur et hébergeur du site, origine des données et protection des données personnelles.", k:[]}),
       leg22:()=>({t:"Législatives 2022", p:"Résultats officiels des deux tours de juin 2022 dans les 11 circonscriptions des Français de l'étranger : carte, voix par candidat et comparaison avec 2024.",
         k: L22 ? legKpis(L22).slice(0,4).concat([[String(L22.filter(d=>d.partielle).length),"élections annulées puis rejouées"]]) : []}),
       leg24:()=>({t:"Législatives 2024", p:"Résultats officiels des législatives anticipées de juin-juillet 2024 : carte par tour, voix des candidats et comparaison avec le vote consulaire de 2026.", k:legKpis(L24)}),
       cfde:()=>({t:"Élections des conseillers des Français de l'étranger 2026", p:"Résultats des élections des conseillers des Français de l'étranger de mai 2026, couleur politique des listes et rapports de force par circonscription législative.", k:KPI_CFDE}),
       sim:()=>({t:"Simulateur législatif 2027", p:"Simulation des 11 sièges à partir des résultats officiels de 2024 : scores, participation, désistements et reports de voix sont modifiables.", k:[]}),
-      institutionnel:()=>({t:"Veille institutionnelle", p:"Textes du Journal officiel, documents publics et chantiers institutionnels concernant les Français établis hors de France, suivis chaque jour à partir des sources officielles.",
-        k: window.INSTITUTIONNEL ? INSTITUTIONNEL.kpis() : []}),
-      questions:()=>({t:"Questions parlementaires", p:"Questions des députés et des sénateurs, de tous les groupes, sur les Français établis hors de France, et réponses du Gouvernement, d'après les données ouvertes des deux assemblées.",
+      jo:()=>({t:"Journal officiel", p:"Lois, décrets et arrêtés concernant les Français établis hors de France, relevés chaque jour dans les données ouvertes de la DILA.", k:window.INSTITUTIONNEL?INSTITUTIONNEL.kpis('jo'):[]}),
+      chantiers:()=>({t:"Réformes et chantiers", p:"Dossiers institutionnels concernant les Français établis hors de France : état d'avancement, décisions prises et échéances, avec leurs sources.", k:window.INSTITUTIONNEL?INSTITUTIONNEL.kpis('chantiers'):[]}),
+      lois:()=>({t:"Application des lois", p:"Mesures d'application prévues par les lois et décrets ou arrêtés qui les citent au Journal officiel.", k:window.INSTITUTIONNEL?INSTITUTIONNEL.kpis('lois'):[]}),
+      biblio:()=>({t:"Rapports et publications", p:"Rapports parlementaires, documents de l'Assemblée des Français de l'étranger et publications d'autres institutions.", k:window.INSTITUTIONNEL?INSTITUTIONNEL.kpis('biblio'):[]}),
+      questions:()=>({t:"Questions et réponses", p:"Questions des députés et des sénateurs, de tous les groupes, sur les Français établis hors de France, et réponses du Gouvernement, d'après les données ouvertes des deux assemblées.",
         k: window.QUESTIONS ? QUESTIONS.kpis() : []}),
       contentieux:()=>({t:"Contentieux électoral", p:"Recours contre les élections de 2026 des conseillers des Français de l'étranger et des conseillers à l'AFE, jugés par le Conseil d'État : recours vérifiés et suivi quotidien des décisions publiées.",
         k: window.CONTENTIEUX ? CONTENTIEUX.kpis() : []}),
@@ -1452,15 +1475,16 @@ async function demarrerObservatoire() {
       dep:()=>({t:"Députés des Français de l'étranger", p:"Onze députés élus au scrutin uninominal majoritaire à deux tours, un par circonscription législative, représentent les Français établis hors de France à l'Assemblée nationale.",
         k: DEP ? [[String(DEP.deputes.length),"députés en fonction"],[String(new Set(DEP.deputes.map(d=>d.groupe)).size),"groupes parlementaires"],[String(DEP.deputes.filter(d=>/^Suppléant/.test(d.mode)).length),"suppléants devenus députés"],(n=>[String(n),n>1?"députés élus en législative partielle":"député élu en législative partielle"])(DEP.deputes.filter(d=>d.partielle).length),[fmtDate(DEP.maj).replace(/ \d{4}$/,''),"dernière vérification"]] : []}),
       veille:()=>VEILLE_HERO('veille'), 'veille-comptes':()=>VEILLE_HERO('veille-comptes'),
-      legislatif:()=>({t:'Activité législative',p:"Textes et amendements concernant les Français de l'étranger, de tous les auteurs, et recherche d'amendements comparables. Parcours des textes, sort des amendements et prochaines échéances connues.",k:[]}),
+      textes:()=>({t:'Textes de loi',p:"Propositions de loi des élus des Français de l'étranger et textes de tous les auteurs qui les concernent : parcours, étapes et état.",k:[]}),
+      amendements:()=>({t:'Amendements',p:"Amendements des élus des Français de l'étranger, sort dans chaque chambre et dans le texte définitif, et recherche de rédactions proches chez tous les auteurs.",k:[]}),
       sen:()=>({t:"Sénateurs des Français de l'étranger", p:"Douze sénateurs élus pour six ans au scrutin indirect par les élus des Français de l'étranger ; le Sénat est renouvelé par moitié tous les trois ans.",
         k: RSE ? [[String(SEN.length),"sénateurs"],[String(SEN.filter(x=>x.serie===2).length),"élus ou réélus en septembre 2026"],[String(new Set(SEN.map(x=>x.groupe)).size),"groupes politiques"],[String(SEN.filter(x=>x.civ==='Mme').length),"sénatrices"]] : []})
     };
     function updateHero(v){
-      const rt=ROUTE[v]; const f=HERO[v];
-      document.getElementById('heroRub').textContent = rt ? NAV[rt.r].label : '';
-      if(!f||rt.soon){ document.getElementById('heroTitle').textContent = rt?rt.l:''; document.getElementById('heroSub').textContent='Contenu à venir.'; document.getElementById('kpis').innerHTML=''; return; }
-      const h=f();
+      const rt=ROUTE[v], h=HERO[v] ? HERO[v]() : {t:rt.l, p:rt.d, k:[]};
+      const fiche=rt.vue==='politiques' && window.POLITIQUES ? POLITIQUES.fiche() : null;      // fiche ouverte : elle porte son propre titre
+      document.body.classList.toggle('sans-hero', !!fiche);
+      NAV.rendre(v, fiche ? {fil:[fiche.titre], actif:'th-'+fiche.theme} : {});
       document.getElementById('heroTitle').textContent=h.t;
       document.getElementById('heroSub').textContent=h.p;
       const k=document.getElementById('kpis');
@@ -1470,10 +1494,13 @@ async function demarrerObservatoire() {
     if(window.VEILLE) VEILLE.init({DEP, SEN, RSE, LEG, ORD, photoHTML, senPhoto, grpColor, SGRP_COL, openFiche, closeFiche, showTab, pulse,
       refreshHero:()=>{ if(ROUTE[CUR_ROUTE] && ROUTE[CUR_ROUTE].r==='veille') updateHero(CUR_ROUTE); }});
     const veilleLink = h => { const m=/^veille\/(.+)$/.exec(h); if(!m||!window.VEILLE) return false; const id=decodeURIComponent(m[1]);
-      if(CUR_ROUTE!=='veille-comptes'&&!/^veille/.test(CUR_ROUTE)) showTab('veille-comptes');
+      if(!/^veille/.test(CUR_ROUTE)||!PRET) showTab('veille-comptes',false);
       (async()=>{ for(let i=0;i<50&&!VEILLE.has(id);i++) await new Promise(r=>setTimeout(r,100)); if(VEILLE.has(id)) openFiche('veille', id); })(); return true; };
-    window.addEventListener('hashchange',()=>{ const h=location.hash.slice(1); if(veilleLink(h)) return; if((ROUTE[h]||h==='scen')&&h!==CUR_ROUTE){ if(!modal.hidden) closeFiche(); showTab(h); } });
-    { const h=location.hash.slice(1); if(veilleLink(h)) {} else if(ROUTE[h]||h==='scen') showTab(h); else { showTab('home'); } }
+    // boutons Retour et Suivant, adresse saisie à la main
+    const suivreAdresse = y => { const h=location.hash.slice(1), k=NAV.resoudre(h||'home', new URLSearchParams(location.search)); fermerFenetres(); if(veilleLink(h)||!k) return;
+      showTab(k,false); [0,80,300].forEach(t=>setTimeout(()=>{ if(CUR_ROUTE===k && Math.abs(scrollY-y)>4) scrollTo({top:y,behavior:'instant'}); },t)); };
+    window.addEventListener('popstate',e=>suivreAdresse((e.state&&e.state.y)||0));
+    { const h=location.hash.slice(1); if(veilleLink(h)) {} else showTab(NAV.resoudre(h, new URLSearchParams(location.search)) ? h : 'home', false); }
   } catch (erreur) {
     console.error('Erreur lors du chargement de l’observatoire :', erreur);
     const message = document.createElement('div');

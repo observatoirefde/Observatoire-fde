@@ -22,7 +22,7 @@
   const PALETTE = ['#2a78d6','#1baf7a','#eda100','#008300','#4a3aa7','#e34948'];
   const ETAPES = {plf:0, lfi:1, ouverts:2, senat:3, execute:4, definitif:5};
 
-  let P=null, F=[], S=[], L=null, C=null, ELUS=[], EL=null, VUE='politiques', FICHE=null, PRET=null, ACTU=null, BUD=null, VOLET='synthese', SERIE=null, DOMAINE=null, MAJ=null, PREMIER=true, SPY=null;
+  let P=null, F=[], S=[], L=null, C=null, ELUS=[], EL=null, VUE='politiques', FICHE=null, PRET=null, ACTU=null, BUD=null, VOLET='synthese', SERIE=null, DOMAINE=null, MAJ=null, SPY=null;
   const GRAPHES = new Map();                              // conteneur → graphique ECharts
   const fiche = id => F.find(f => f.id===id), serie = id => S.find(s => s.id===id), theme = id => P.thematiques.find(t => t.id===id);
 
@@ -55,34 +55,31 @@
       .catch(e => { PRET=null; throw e; });
     el.addEventListener('click', clic);
     addEventListener('resize', () => GRAPHES.forEach(g => g.resize()));
-    // boutons Précédent et Suivant du navigateur entre le catalogue et les fiches
-    addEventListener('popstate', () => { if(EL.hidden || VUE!=='politiques' || !F.length) return; const id=demandee(); if(id!==FICHE){ FICHE=id; dessiner(); } });
     return PRET;
   }
   const liste = x => Array.isArray(x) ? x : x ? Object.values(x).find(Array.isArray) || [] : [];
   const demandee = () => { const id=new URLSearchParams(location.search).get('politique'); return id && fiche(id) ? id : null; };
   // adresse partageable : ?politique=identifiant#politiques
-  function adresse(id, pousser){ try{ const u=new URL(location.href); if(id) u.searchParams.set('politique',id); else u.searchParams.delete('politique'); if(VUE==='pol-budget' && VOLET!=='synthese') u.searchParams.set('volet',VOLET); else u.searchParams.delete('volet'); u.hash=VUE; if(u.href!==location.href) history[pousser?'pushState':'replaceState'](null,'',u); }catch(e){} }
+  function adresse(id, pousser){ try{ const u=new URL(location.href); if(id) u.searchParams.set('politique',id); else u.searchParams.delete('politique'); if(VUE==='pol-budget' && VOLET!=='synthese') u.searchParams.set('volet',VOLET); else u.searchParams.delete('volet'); u.hash=VUE; if(u.href!==location.href){ if(pousser){ history.replaceState({y:scrollY},''); history.pushState(null,'',u); } else history.replaceState(history.state,'',u); } }catch(e){} }
 
   function dessiner(){
     GRAPHES.forEach(g => g.dispose()); GRAPHES.clear(); if(SPY){ SPY.disconnect(); SPY=null; }
-    EL.classList.toggle('po-uni', VUE==='politiques');      // écran des fiches : cartes à fond uni, sans dégradé
-    if(VUE==='pol-budget') vueBudget(); else if(VUE==='pol-positions') vuePositions(); else if(FICHE) vueFiche(fiche(FICHE)); else vueAccueil();
+    EL.classList.toggle('po-uni', VUE==='politiques' || /^th-/.test(VUE));      // écran des fiches : cartes à fond uni, sans dégradé
+    if(VUE==='pol-budget') vueBudget(); else if(VUE==='pol-positions') vuePositions(); else if(/^th-/.test(VUE)) vueTheme(theme(VUE.slice(3))); else if(FICHE) vueFiche(fiche(FICHE)); else vueAccueil();
     if(MAJ) MAJ();
   }
-  function ouvrir(id){ if(!fiche(id)) return; VUE='politiques'; FICHE=id; adresse(id,true); dessiner(); haut(); const t=$('poTitre'); if(t) t.focus({preventScroll:true}); }
+  function ouvrir(id, pousser=true){ if(!fiche(id)) return; VUE='politiques'; FICHE=id; adresse(id,pousser); dessiner(); haut(); const t=$('poTitre'); if(t) t.focus({preventScroll:true}); }
   const haut = () => { const y=EL.getBoundingClientRect().top+scrollY-110; if(scrollY>y) scrollTo({top:Math.max(0,y), behavior:'auto'}); };
   function clic(e){
     const b=e.target.closest('[data-fiche],[data-theme],[data-sec],[data-somm],[data-route],[data-act],[data-volet],[data-serie],[data-domaine]'); if(!b) return;
     if(b.dataset.fiche){ if(VUE!=='politiques' && window.showPolitiques){ VOULUE=b.dataset.fiche; window.showPolitiques('politiques'); } else ouvrir(b.dataset.fiche); }
-    else if(b.dataset.theme!=null){ const s=$('poTh'); s.value = s.value===b.dataset.theme ? '' : b.dataset.theme; catalogue(); $('poCat').scrollIntoView({behavior:doux(), block:'start'}); }
+    else if(b.dataset.theme!=null) window.showPolitiques('th-'+b.dataset.theme);
     else if(b.dataset.somm!=null){ EL.querySelector('.po-somm').scrollIntoView({behavior:doux(), block:'start'}); $('poAller').focus({preventScroll:true}); }
     else if(b.dataset.sec){ $('po-s-'+b.dataset.sec).scrollIntoView({behavior:doux(), block:'start'}); $('po-s-'+b.dataset.sec).querySelector('h3').focus({preventScroll:true}); }
     else if(b.dataset.volet) volet(b.dataset.volet);
     else if(b.dataset.serie){ SERIE=b.dataset.serie; versBudget('series'); }
     else if(b.dataset.domaine){ DOMAINE=b.dataset.domaine; versBudget('synthese'); }
     else if(b.dataset.route) window.showPolitiques(b.dataset.route);
-    else if(b.dataset.act==='retour'){ FICHE=null; adresse(null,true); dessiner(); haut(); }
     else if(b.dataset.act==='lien') copier(b);
   }
   function copier(b){
@@ -95,7 +92,7 @@
   const uniques = l => [...new Set(l)].sort((a,b) => a.localeCompare(b,'fr')).map(x => [x,x]);
   function vueAccueil(){
     EL.innerHTML = `<section class="first"><div class="sh"><div><h2>Les six thématiques</h2><p class="lead">Sélectionnez une thématique pour afficher ses fiches, ses repères et les chantiers en cours.</p></div></div>
-      <div class="po-themes">${P.thematiques.map(t => { const n=t.fiches.length; return `<button type="button" class="glass po-theme" data-theme="${t.id}" aria-pressed="false"><b>${esc(t.nom)}</b><span>${esc(t.texte)}</span><em>${n ? `${n} fiche${n>1?'s':''}` : 'Fiche à venir'} · ${t.chantiers.length} chantier${t.chantiers.length>1?'s':''}</em></button>`; }).join('')}</div>
+      <div class="po-themes">${P.thematiques.map(t => { const n=t.fiches.length; return `<button type="button" class="glass po-theme" data-theme="${t.id}"><b>${esc(t.nom)}</b><span>${esc(t.texte)}</span><em>${n ? `${n} fiche${n>1?'s':''}` : 'Fiche à venir'} · ${t.chantiers.length} chantier${t.chantiers.length>1?'s':''}</em></button>`; }).join('')}</div>
       <div class="po-acces"><button type="button" class="lnk" data-route="pol-budget">Comparer les budgets par année</button><button type="button" class="lnk" data-route="pol-positions">Comparer les positions des acteurs</button></div></section>
       <section id="poCat"><div class="sh"><div><h2>Catalogue des dispositifs</h2></div></div>
       <div class="glass rtools"><input type="search" id="poQ" placeholder="Rechercher un mot dans les fiches" aria-label="Rechercher un mot dans les fiches">
@@ -112,11 +109,17 @@
   function catalogue(){
     const q=norm($('poQ').value).split(/\s+/).filter(Boolean), th=$('poTh').value, pub=$('poPub').value, ins=$('poInst').value;
     const l=F.filter(f => (!th||f.thematique===th||(f.themes_lies||[]).includes(th)) && (!pub||f.publics.includes(pub)) && (!ins||f.institutions.includes(ins)) && q.every(m => texteDe(f).includes(m)));
-    EL.querySelectorAll('[data-theme]').forEach(b => { const on=b.dataset.theme===th; b.classList.toggle('on',on); b.setAttribute('aria-pressed',on); });
     $('poRaz').hidden = !(q.length||th||pub||ins);
     $('poNb').textContent = `${l.length} fiche${l.length>1?'s':''} sur ${F.length}`;
     $('poThDetail').innerHTML = th ? detailTheme(theme(th)) : '';
     $('poListe').innerHTML = l.length ? l.map(carte).join('') : '<div class="vi-empty">Aucune fiche ne correspond à ces critères.</div>';
+  }
+  // page d'une thématique (#th-identifiant) : repères, fiches, chantiers et accès aux documents
+  function vueTheme(t){
+    const l=F.filter(f => f.thematique===t.id || (f.themes_lies||[]).includes(t.id)).concat((t.associees||[]).map(fiche).filter(Boolean)).filter((f,i,a) => a.indexOf(f)===i);
+    EL.innerHTML = `<section class="first">${t.reperes ? `<div class="glass po-detail"><h3>Repères</h3><ul class="ch-faits">${t.reperes.map(e => `<li>${esc(e.texte)} ${sources(e.source)}</li>`).join('')}</ul></div>` : ''}
+      <div class="sh"><div><h2>Dispositifs</h2></div></div><div class="ch-grille">${l.length ? l.map(carte).join('') : '<div class="vi-empty">Aucune fiche publiée à ce jour.</div>'}</div></section>
+      <section><div class="glass po-detail">${chantiers(t.chantiers, 'Réformes et chantiers en cours')}</div></section>`;
   }
   const carte = f => `<article class="glass ch-carte po-carte"><div class="ch-tete"><span class="ch-tag">${esc(f.nature)}</span></div>
       <h4><button type="button" data-fiche="${f.id}">${esc(f.titre)}${f.sigle ? ` (${esc(f.sigle)})` : ''}</button></h4><div class="vi-sub">${esc(theme(f.thematique).nom)}</div>
@@ -127,7 +130,7 @@
   }
   function chantiers(ids, titre){
     const l=ids.map(id => C && C.chantiers.find(c => c.id===id)).filter(Boolean);
-    return l.length ? `<h5>${titre}</h5><ul class="po-chantiers">${l.map(c => `<li><a href="./?chantier=${encodeURIComponent(c.id)}#institutionnel">${esc(c.titre)}</a><span class="ch-tag">${esc(c.statut)}</span><span class="vi-sub">${dateFr(c.derniere_evolution.date)} : ${esc(c.derniere_evolution.texte)}</span></li>`).join('')}</ul>` : `<p class="ch-vide">Aucun chantier suivi.</p>`;
+    return l.length ? `<h5>${titre}</h5><ul class="po-chantiers">${l.map(c => `<li><a href="./?chantier=${encodeURIComponent(c.id)}#chantiers">${esc(c.titre)}</a><span class="ch-tag">${esc(c.statut)}</span><span class="vi-sub">${dateFr(c.derniere_evolution.date)} : ${esc(c.derniere_evolution.texte)}</span></li>`).join('')}</ul>` : `<p class="ch-vide">Aucun chantier suivi.</p>`;
   }
 
   // ---------- Fiche ----------
@@ -151,7 +154,7 @@
       paras(s.indicateurs.textes)+(s.indicateurs.series.length ? `<div class="po-graphe" data-series="${s.indicateurs.series.join(' ')}"></div>` : ''),
       puces(s.limites), puces(s.debats),
       positionsFiche(f),
-      paras(s.reformes.textes)+chantiers(s.reformes.chantiers,'Chantiers suivis dans la Veille institutionnelle'),
+      paras(s.reformes.textes)+chantiers(s.reformes.chantiers,'Réformes et chantiers suivis dans la Veille'),
       [['textes','Textes juridiques'],...FAMILLES].map(([k,nom]) => { const l=parF(k); return l.length ? `<h4>${nom} (${l.length})</h4>${lignes(l)}` : ''; }).join('')
         +(n ? `<details class="ch-auto"><summary>Afficher ${n} rapprochement${n>1?'s':''} automatique${n>1?'s':''} non vérifié${n>1?'s':''}</summary><p class="hint">Repérés par mots-clés dans les données du site. Ils peuvent être hors sujet et ne modifient pas la fiche.</p>${auto.map(([k,nom]) => `<h5>${nom} (${sg[k].total}${sg[k].total>sg[k].ids.length ? `, ${sg[k].ids.length} plus récents affichés` : ''})</h5>${lignes(sg[k].ids)}`).join('')}</details>` : '')
     ];
@@ -159,8 +162,8 @@
   function vueFiche(f){
     const a=(L&&L.fiches&&L.fiches[f.id])||{a_revoir:[]}, i=F.indexOf(f), C15=corps(f);
     const voisin = (x,t) => x ? `<button type="button" class="lnk" data-fiche="${x.id}">${t} : ${esc(x.sigle||x.titre)}</button>` : '<span></span>';
-    EL.innerHTML = `<section class="first po-fiche"><nav class="po-fil" aria-label="Position dans la rubrique"><button type="button" class="lnk" data-act="retour">Revenir au catalogue</button><span>${esc(theme(f.thematique).nom)}</span></nav>
-      <header class="glass po-entete"><div class="ch-tete"><span class="ch-tag">${esc(f.nature)}</span></div><h2 id="poTitre" tabindex="-1">${esc(f.titre)}${f.sigle ? ` <span>${esc(f.sigle)}</span>` : ''}</h2><p class="ch-lead">${esc(f.resume)}</p>
+    EL.innerHTML = `<section class="first po-fiche">
+      <header class="glass po-entete"><div class="ch-tete"><span class="ch-tag">${esc(f.nature)}</span></div><h1 id="poTitre" tabindex="-1">${esc(f.titre)}${f.sigle ? ` <span>${esc(f.sigle)}</span>` : ''}</h1><p class="ch-lead">${esc(f.resume)}</p>
         <div class="po-chiffres">${f.chiffres.map(c => `<div><b>${esc(c.valeur)}</b><span>${esc(c.libelle)} (${esc(c.date)})</span>${sources(c.source)}</div>`).join('')}</div>
         <div class="po-meta"><span>Fiche vérifiée le ${dateFr(f.verifie_le)}.</span><button type="button" class="lnk" data-act="lien">Copier le lien de la fiche</button></div>
         ${(a.a_revoir||[]).length ? '<p class="ch-alerte">Un texte lié a franchi une étape ou a été publié au Journal officiel depuis la dernière vérification de la fiche.</p>' : ''}</header>
@@ -193,14 +196,16 @@
     const T=toutes(), sans=ELUS.filter(n => !T.some(p => norm(p.acteur)===norm(n)));
     EL.innerHTML = `<section class="first"><div class="sh"><div><h2>Qui s'est exprimé sur quoi</h2><p class="lead">Nombre de positions relevées par type d'acteur et par dispositif. Un tiret signale qu'aucune position n'a été trouvée dans les sources consultées.</p></div></div>
       ${defile("Positions par type d'acteur et par dispositif", `<table class="ch-table po-matrice"><thead><tr><th scope="col">Acteur</th>${F.map(f => `<th scope="col">${esc(f.sigle||f.titre)}</th>`).join('')}</tr></thead><tbody>${ACTEURS.map(([k,t]) => `<tr><th scope="row">${t}</th>${F.map(f => { const n=f.sections.positions.liste.filter(p => p.type===k).length; return `<td data-t="${esc(f.sigle||f.titre)}">${n ? `<button type="button" data-ty="${k}" data-fi="${f.id}" aria-label="Afficher ${n} position${n>1?'s':''} : ${esc(t)}, ${esc(f.titre)}">${n}</button>` : '<span aria-label="aucune">–</span>'}</td>`; }).join('')}</tr>`).join('')}</tbody></table>`)}
-      ${sans.length ? `<p class="hint">Parlementaires des Français de l'étranger sans position relevée à ce jour : ${esc(sans.join(', '))}. Leurs textes figurent dans la rubrique « Activité législative ».</p>` : ''}</section>
+      ${sans.length ? `<p class="hint">Parlementaires des Français de l'étranger sans position relevée à ce jour : ${esc(sans.join(', '))}. Leurs textes figurent dans la page « Textes de loi ».</p>` : ''}</section>
       <section id="poPosListe"><div class="sh"><div><h2>Positions des acteurs</h2></div></div>
       <div class="glass rtools"><input type="search" id="ppQ" placeholder="Rechercher un acteur ou un mot" aria-label="Rechercher un acteur ou un mot">
         <select id="ppF" aria-label="Dispositif">${options(F.map(f => [f.id,f.titre]),'Tous les dispositifs')}</select><select id="ppT" aria-label="Type d'acteur">${options(ACTEURS,"Tous les types d'acteur")}</select><select id="ppN" aria-label="Nature">${options(Object.entries(NATURES),'Toutes les natures')}</select>
         <button type="button" class="lnk ch-csv" id="ppCsv">Exporter en CSV</button></div><p class="small ch-nb" id="ppNb" aria-live="polite"></p><div id="ppListe"></div>
       <p class="hint">Une position politique engage son auteur. Une recommandation vient d'un organisme d'évaluation ou d'une assemblée consultative. Une décision officielle est prise par l'autorité compétente. Une mesure mise en œuvre est déjà appliquée.</p></section>`;
     const filtres = () => { const q=norm($('ppQ').value).split(/\s+/).filter(Boolean), v=id => $(id).value; return T.filter(p => (!v('ppF')||p.f.id===v('ppF')) && (!v('ppT')||p.type===v('ppT')) && (!v('ppN')||p.nature===v('ppN')) && q.every(m => norm([p.acteur,p.qualite,p.argument,p.proposition,p.f.titre].join(' ')).includes(m))).sort((a,b) => b.date.localeCompare(a.date)); };
-    const maj = () => { const l=filtres(); $('ppNb').textContent=`${l.length} position${l.length>1?'s':''} sur ${T.length}`; $('ppListe').innerHTML = l.length ? tableP(l, true, 'Positions des acteurs') : '<div class="vi-empty">Aucune position ne correspond à ces critères.</div>'; };
+    let vus=20;      // affichage par vingt ; l'export CSV contient toujours toute la sélection
+    const maj = e => { if(e!=='suite') vus=20; const l=filtres(); $('ppNb').textContent=`${l.length} position${l.length>1?'s':''} sur ${T.length}`; $('ppListe').innerHTML = l.length ? tableP(l.slice(0,vus), true, 'Positions des acteurs')+(l.length>vus ? `<button type="button" class="lnk" id="ppSuite">Afficher les positions suivantes (${l.length-vus})</button>` : '') : '<div class="vi-empty">Aucune position ne correspond à ces critères.</div>'; };
+    $('ppListe').addEventListener('click', e => { if(e.target.id!=='ppSuite') return; const n=vus; vus+=20; maj('suite'); const r=$('ppListe').querySelectorAll('tbody tr')[n]; if(r){ r.tabIndex=-1; r.focus({preventScroll:true}); } });
     $('ppQ').addEventListener('input', maj); ['ppF','ppT','ppN'].forEach(id => $(id).addEventListener('change', maj));
     EL.querySelector('.po-matrice').addEventListener('click', e => { const b=e.target.closest('[data-ty]'); if(!b) return; $('ppT').value=b.dataset.ty; $('ppF').value=b.dataset.fi; $('ppN').value=''; $('ppQ').value=''; maj(); $('poPosListe').scrollIntoView({behavior:doux(), block:'start'}); });
     $('ppCsv').addEventListener('click', () => exporter('positions', [['Acteur','Qualité','Type','Dispositif','Date','Nature','Argument','Proposition','Sources'], ...filtres().map(p => [p.acteur,p.qualite,ACTEURS.find(x => x[0]===p.type)[1],p.f.titre,p.date,NATURES[p.nature],p.argument,p.proposition||'',liens(p.source)])]));
@@ -267,18 +272,19 @@
     if(!ACTU) return '';
     const c=(C&&C.chantiers||[]).find(x => x.id===ACTU.chantier), k=c&&c.comparatif, der=k ? k.etapes.length-1 : 0;
     const m = v => v==null ? '–' : nombre(v/1e6,'M€')+'\u00a0M€', diff = v => v[0]==null||v[der]==null ? '–' : (v[der]>v[0]?'+':'')+m(v[der]-v[0]);
-    return `<div class="glass po-sec po-actu"><h3>${esc(ACTU.titre)}</h3>${ACTU.textes.map(t => `<p>${esc(t.texte)} ${sources(t.source)}</p>`).join('')}
+    return `<div class="glass po-sec po-actu"><h3>${esc(ACTU.titre)}</h3><div class="po-actu-duo"><div>${ACTU.textes.map(t => `<p>${esc(t.texte)} ${sources(t.source)}</p>`).join('')}${c && (c.en_attente||[]).length ? `<h4>Informations en attente</h4><ul class="ch-faits">${c.en_attente.map(e => `<li>${esc(e.texte)} ${sources(e.source)}</li>`).join('')}</ul>` : ''}</div>
+      ${c && (c.chronologie||[]).length ? `<div class="po-parcours"><h4>Calendrier du budget 2027</h4><ol>${c.chronologie.map(e => `<li><time datetime="${e.date}">${dateFr(e.date)}</time><span>${esc(e.texte)}</span></li>`).join('')}</ol></div>` : ''}</div>
       ${k ? defile('Crédits de paiement par étape', `<table class="ch-table po-etapes"><caption>Crédits de paiement par étape</caption><thead><tr><th scope="col">Crédits</th>${k.etapes.map(e => `<th scope="col">${esc(e.nom)}</th>`).join('')}<th scope="col">Écart avec le projet</th></tr></thead><tbody>${k.lignes.map(l => `<tr><th scope="row">${esc(l.programme)}</th>${l.cp.map((v,i) => `<td data-t="${esc(k.etapes[i].nom)}">${m(v)}</td>`).join('')}<td data-t="Écart avec le projet"><b>${diff(l.cp)}</b></td></tr>`).join('')}</tbody></table>`)+`<p class="hint">${esc(k.note)} ${sources(k.etapes.map(e => e.source))}</p>` : ''}
-      ${c ? `<a class="lnk" href="./?chantier=${encodeURIComponent(c.id)}#institutionnel">Ouvrir le chantier du budget dans la Veille</a>` : ''}</div>`;
+      ${c ? `<a class="lnk" href="./?chantier=${encodeURIComponent(c.id)}#chantiers">Ouvrir le chantier du budget dans la Veille</a>` : ''}</div>`;
   }
   // ---------- Budgets : quatre volets ----------
   const VOLETS=[['synthese','Budget 2027'],['series','Séries par année'],['analyses','Analyses'],['pays','Financements par pays']];
   const cherche = (l,x) => (l||[]).find(e => e.id===x);
   const chantierBudget = () => cherche(C&&C.chantiers, BUD.tableau&&BUD.tableau.chantier);
   function volet(v){ VOLET=v; adresse(null,false); dessiner(); const b=EL.querySelector(`[data-volet="${v}"]`); if(b) b.focus({preventScroll:true}); }
-  function versBudget(v){ VOLET=v; if(VUE==='pol-budget'){ adresse(null,false); dessiner(); } else window.showPolitiques('pol-budget'); if(v==='series') haut(); }
+  function versBudget(v){ VOLET=v; if(VUE==='pol-budget'){ adresse(null,false); dessiner(); } else { VOLETV=v; window.showPolitiques('pol-budget'); } if(v==='series') haut(); }
   function vueBudget(){
-    EL.innerHTML = `<section class="first"><div class="sh"><div><h2>Budgets et indicateurs</h2><p class="lead">Chaque montant est rattaché à une étape : projet, vote d'une chambre, texte définitif, loi promulguée, crédits disponibles, crédits consommés.</p></div></div>
+    EL.innerHTML = `<section class="first"><div class="sh"><div><p class="lead">Chaque montant est rattaché à une étape : projet, vote d'une chambre, texte définitif, loi promulguée, crédits disponibles, crédits consommés.</p></div></div>
       <div class="po-choix po-volets" role="group" aria-label="Choisir un écran">${VOLETS.map(([k,t]) => `<button type="button" data-volet="${k}" aria-pressed="${k===VOLET}" class="${k===VOLET?'on':''}">${t}</button>`).join('')}</div>
       <div id="pbVolet"></div></section>`;
     ({synthese:voletSynthese, series:voletSeries, analyses:voletAnalyses, pays:voletPays})[VOLET]($('pbVolet'));
@@ -286,7 +292,7 @@
 
   // ---------- Volet « Budget 2027 » : chiffres, arbitrages, conséquences par domaine ----------
   const ISSUES=[['retenue','Retenues','retenue'],['modifiee','Modifiées','modifiée'],['ecartee','Écartées','écartée']];
-  const court = l => l.total ? 'Mission « Action extérieure de l\'État »' : l.programme.split(',')[0];
+  const court = l => l.total ? 'Mission «\u00a0Action extérieure de l\'État\u00a0»' : l.programme.split(',')[0];
   const signe = (v,u) => (v>0?'+':v<0?'−':'')+avecUnite(Math.abs(v),u);
   const pluriel = (n,m) => `${n} ${m}${n>1?'s':''}`;
   // tout ce que le site sait d'un domaine, par identifiant : aucune donnée n'est recopiée
@@ -321,7 +327,7 @@
         ${d.positions.length ? `<details class="ch-plus"><summary>Afficher ${pluriel(d.positions.length,'position')} depuis le dépôt du projet</summary>${tableP(d.positions, true, `Positions : ${d.nom}`)}</details>` : ''}
         ${d.amendements.length ? `<details class="ch-plus"><summary>Afficher ${pluriel(d.amendements.length,'amendement')} et leur sort</summary><ul class="ch-docs">${d.amendements.map(ligneAmdt).join('')}</ul></details>` : ''}
         ${d.documents.length ? `<details class="ch-plus"><summary>Afficher ${pluriel(d.documents.length,'document')} officiel${d.documents.length>1?'s':''}</summary>${lignes(d.documents)}</details>` : ''}
-        ${chantiers(d.chantiers,'Chantiers suivis dans la Veille institutionnelle')}</details>`; };
+        ${chantiers(d.chantiers,'Réformes et chantiers suivis dans la Veille')}</details>`; };
     const maj = tout => { const i=$('pdI').value, x=$('pdD').value, l=D.filter(d => (!x||d.id===x) && (!i||d.mesures.some(m => m.issue===i))), n=new Set(l.flatMap(d => d.mesures.filter(m => !i||m.issue===i)));
       $('pdNb').textContent=`${pluriel(l.length,'domaine')}, ${pluriel(n.size,'mesure')}`; $('pdListe').innerHTML = l.length ? l.map((d,j) => carteD(d, tout===true||l.length===1, i)).join('') : '<div class="vi-empty">Aucune mesure ne correspond à ces critères.</div>'; $('pdTout').textContent='Ouvrir tous les domaines'; };
     ['pdI','pdD'].forEach(x => $(x).addEventListener('change', maj));
@@ -484,19 +490,23 @@
     a.download=`politiques-publiques-${nom}-${new Date().toISOString().slice(0,10)}.csv`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   }
 
+  let VOLETV = null;      // volet des budgets demandé depuis un autre écran
   let VOULUE = null;      // fiche demandée depuis un autre écran : ouverte à la fin de l'affichage
   window.POLITIQUES = {
     // route : politiques, pol-budget ou pol-positions ; maj est appelé quand le bandeau doit être actualisé
     render(el, route, maj){
       MAJ=maj; VUE=route;
       return preparer(el).then(() => { if(VUE!==route) return;
-        if(VOULUE && route==='politiques'){ const id=VOULUE; VOULUE=null; PREMIER=false; ouvrir(id); return; }
-        VOULUE=null; FICHE = PREMIER && route==='politiques' ? demandee() : null;      // l'adresse n'ouvre une fiche qu'au premier affichage
-        if(PREMIER && VOLETS.some(v => v[0]===new URLSearchParams(location.search).get('volet'))) VOLET=new URLSearchParams(location.search).get('volet');
-        PREMIER=false; adresse(FICHE,false); dessiner(); })
+        if(VOULUE && route==='politiques'){ const id=VOULUE; VOULUE=null; ouvrir(id,false); return; }
+        // l'adresse fait foi : fiche (?politique=) ou volet des budgets (?volet=)
+        VOULUE=null; FICHE = route==='politiques' ? demandee() : null;
+        if(route==='pol-budget'){ const v=VOLETV||new URLSearchParams(location.search).get('volet'); VOLET=VOLETS.some(x => x[0]===v) ? v : 'synthese'; VOLETV=null; }
+        adresse(FICHE,false); dessiner(); })
         .catch(() => { el.innerHTML='<section class="first"><div class="glass notes">Les fiches ne sont pas disponibles. Rechargez la page.</div></section>'; });
     },
     indicateurs(){ return F.length ? [[String(F.length),'dispositifs documentés'],[String(toutes().length),'positions sourcées'],[String(S.length),'séries chiffrées'],[String(new Set(F.flatMap(idsDe)).size),'sources citées']] : []; },
-    titre(){ return FICHE && VUE==='politiques' ? fiche(FICHE).titre : ''; }
+    titre: () => '',
+    // fiche affichée, pour le fil d'Ariane et le titre de page
+    fiche(){ const f=FICHE && VUE==='politiques' ? fiche(FICHE) : null; return f ? {titre:f.titre, theme:f.thematique} : null; }
   };
 })();

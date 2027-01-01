@@ -167,8 +167,8 @@
       <footer class="ch-bas"><p>Fiche vérifiée le ${dateFr(c.verifie_le)}.${L && L.controle_le ? ` Sources contrôlées automatiquement le ${dateFr(L.controle_le)}.` : ''}${c.a_verifier ? ` À vérifier : ${esc(c.a_verifier)}` : ''}</p>
         <div>${nav(suite[i-1],'Fiche précédente')}${i>=0 ? nav(suite[i+1],'Fiche suivante') : ''}<button type="button" class="lnk ch-lien">Copier le lien de la fiche</button></div></footer>`;
   }
-  // adresse partageable : ?chantier=identifiant#institutionnel
-  function adresse(id){ try{ const u=new URL(location.href); if(id) u.searchParams.set('chantier', id); else u.searchParams.delete('chantier'); if(id) u.hash='institutionnel'; history.replaceState(null,'',u); }catch(e){} }
+  // adresse partageable : ?chantier=identifiant#chantiers
+  function adresse(id){ try{ const u=new URL(location.href); if(id) u.searchParams.set('chantier', id); else u.searchParams.delete('chantier'); if(id) u.hash='chantiers'; history.replaceState(null,'',u); }catch(e){} }
   function ouvrir(id){
     const c=C && C.chantiers.find(x => x.id===id), p=$('chPanneau'); if(!c || !p) return false;
     OUVERT=id; $('chCorps').innerHTML=fiche(c); if(!p.open) p.showModal(); document.body.classList.add('modal-open'); p.scrollTop=0; $('chTitre').focus({preventScroll:true}); adresse(id); return true;

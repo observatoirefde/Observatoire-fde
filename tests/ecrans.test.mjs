@@ -54,7 +54,7 @@ test('similarité : comparaison sur la base publiée', () => {
   assert.ok(r[0].meme && r.every((x, i) => !i || x.s <= r[i - 1].s)); assert.ok(Date.now() - t0 < 15000);
 });
 test('navigation : routes, vues et scripts présents', () => {
-  const app = lire('app.js'); for (const k of ['agenda', 'pol-recherche']) { assert.ok(app.includes(`{k:'${k}'`)); assert.ok(app.includes(`id="v-${k}"`)); }
+  const app = lire('app.js'); for (const k of ['agenda', 'pol-recherche']) { assert.ok(lire('navigation.js').includes(`{k:'${k}'`)); assert.ok(app.includes(`id="v-${k}"`)); }
   assert.ok(lire('suivi-legislatif-fde.html').includes('src="./legislatif-textes.js"')); assert.ok(lire('institutionnel.js').includes('./decrets.js'));
 });
 console.log(`\n${n} tests réussis.`);
