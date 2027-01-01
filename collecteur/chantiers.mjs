@@ -65,7 +65,10 @@ export async function telecharger(url, attente = 5000) {
       const plage = r.status === 206 ? /^bytes (\d+)-\d+\/(\d+)$/.exec(r.headers.get('content-range') || '') : null;
       if (r.status === 206 && (!plage || +plage[1] !== recus)) { morceaux = []; recus = 0; etag = ''; await r.body?.cancel(); throw new Error('reprise incohérente'); }
       if (!plage) { morceaux = []; recus = 0; etag = r.headers.get('etag') || ''; if (etag.startsWith('W/')) etag = ''; }
-      const total = plage ? +plage[2] : +r.headers.get('content-length') || 0;
+      // réponse compressée à la volée (cas de la page de maintenance) : la taille annoncée est celle du contenu compressé, elle ne se compare pas
+      // aux octets reçus, et une reprise à l'octet près est impossible
+      const compresse = !plage && !!r.headers.get('content-encoding'); if (compresse) etag = '';
+      const total = plage ? +plage[2] : compresse ? 0 : +r.headers.get('content-length') || 0;
       for await (const m of r.body) { morceaux.push(m); recus += m.length; }
       if (total && recus !== total) throw new Error(`fichier incomplet (${recus} octets sur ${total})`);
       return Buffer.concat(morceaux);
@@ -203,7 +206,8 @@ async function main() {
   if (!process.argv.includes('--sans-questions')) {
     const i = process.argv.indexOf('--archives'), dossier = i > 0 && process.argv[i + 1];
     const q = await collecterQuestions(dossier ? u => { const f = path.join(dossier, path.basename(u)); return fs.existsSync(f) ? fs.readFileSync(f) : telecharger(u); } : undefined, new Set(base.chantiers.flatMap(identifiantsCites)));
-    questions = q.questions; erreurs.push(...q.erreurs); if (!q.erreurs.length) questions_le = aujourdhui;
+    questions = q.questions; erreurs.push(...new Set(q.erreurs));   // même cause pour les trois fichiers : une seule ligne
+    if (!q.erreurs.length) questions_le = aujourdhui;
   }
   const donnees = { bibliotheque: [...bib.values()], jo: lireJson(path.join(DOSSIER, 'jo.json'), {}).textes || [],
     dossiers: lireJson(path.join(ROOT, 'legislatif-data.json'), {}).dossiers || [], amendements: lireJson(path.join(ROOT, 'data/legislatif/amendements.json'), {}).amendements || [], questions };
