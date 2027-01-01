@@ -1,7 +1,10 @@
 {
  "note": "Produit par collecteur/institutionnel.mjs. Entrées manuelles : bibliotheque-editoriale.json.",
  "derniere_verification": "2027-01-01",
- "avertissements": [],
+ "avertissements": [
+  "Sénat : https://www.senat.fr/rss/rapports.rss : fetch failed",
+  "Sénat : https://www.senat.fr/themes/rss/therss4.rss : fetch failed"
+ ],
  "documents": [
   {
    "origine": "Sélection éditoriale",
@@ -354,7 +357,7 @@
   {
    "origine": "Sélection éditoriale",
    "themes": [
-    "Autres"
+    "Associations et entreprises"
    ],
    "annee": "2026",
    "id": "meae:stafe-campagne-2027",
@@ -698,7 +701,7 @@
   {
    "origine": "Sélection éditoriale",
    "themes": [
-    "Autres"
+    "Associations et entreprises"
    ],
    "annee": "2026",
    "id": "meae:oles-2026-resultats",
@@ -903,7 +906,7 @@
   {
    "origine": "Sélection éditoriale",
    "themes": [
-    "Autres"
+    "Associations et entreprises"
    ],
    "annee": "2026",
    "id": "meae:stafe-2026-resultats",

@@ -1,8 +1,12 @@
 {
  "note": "Produit par collecteur/chantiers.mjs (workflow « Veille institutionnelle »). Ne pas modifier à la main : les fiches sont dans chantiers.json.",
- "controle_le": "2026-12-31",
+ "controle_le": "2027-01-01",
  "questions_le": "2026-12-29",
- "erreurs": [],
+ "erreurs": [
+  "questions de l'Assemblée nationale : le fichier reçu n'est pas une archive ZIP (site en maintenance ?)",
+  "questions de l'Assemblée nationale : le fichier reçu n'est pas une archive ZIP (site en maintenance ?)",
+  "questions de l'Assemblée nationale : le fichier reçu n'est pas une archive ZIP (site en maintenance ?)"
+ ],
  "fiches": {
   "cfe-reforme": {
    "etapes": {
@@ -296,7 +300,9 @@
     }
    },
    "a_revoir": [],
-   "echues": [],
+   "echues": [
+    "2026-12-31"
+   ],
    "introuvables": []
   },
   "modalites-vote": {
@@ -3925,6 +3931,14 @@
   }
  },
  "alertes": [
+  {
+   "chantier": "aefe-mlf",
+   "titre": "Relations entre l'AEFE et la Mission laïque française",
+   "type": "echeance",
+   "id": "2026-12-31",
+   "message": "Échéance passée le 31/12/2026 : fiche à vérifier",
+   "le": "2027-01-01"
+  },
   {
    "chantier": "cfe-reforme",
    "titre": "Réforme de la Caisse des Français de l'étranger",
