@@ -1,17 +1,17 @@
 {
  "modules": {
   "bibliotheque": {
-   "derniere_verification": "2026-12-31",
+   "derniere_verification": "2027-01-01",
    "statut": "ok",
-   "resume": "129 documents (4 nouveaux) ; Sénat : https://www.senat.fr/rss/rapports.rss : fetch failed ; Sénat : https://www.senat.fr/themes/rss/therss4.rss : fetch failed",
+   "resume": "129 documents (0 nouveaux)",
    "total": 129
   },
   "jo": {
-   "derniere_verification": "2026-12-31",
+   "derniere_verification": "2027-01-01",
    "statut": "ok",
-   "resume": "2 fichier(s) lu(s), 898 textes examinés, 5 retenus, 0 nouveaux",
+   "resume": "2 fichier(s) lu(s), 1189 textes examinés, 5 retenus, 0 nouveaux",
    "total": 37
   }
  },
- "derniere_execution": "2026-12-31"
+ "derniere_execution": "2027-01-01"
 }
