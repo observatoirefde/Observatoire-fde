@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
 import http from 'node:http';
+import zlib from 'node:zlib';
 import { STATUTS, TYPES_EVENEMENT, lireQuestion, viseFDE, collecterQuestions, indexer, identifiantsCites, suggerer, rapprocher, recapitulatif, telecharger } from '../collecteur/chantiers.mjs';
 import { pertinenceJO } from '../collecteur/institutionnel.mjs';
 
@@ -124,11 +125,12 @@ await test('promulgation : loi publiée au Journal officiel signalée une seule 
   assert.equal(pertinenceJO({ titre: 'LOI n° 2026-1301 du 30 décembre 2026 de financement de la sécurité sociale pour 2027', nature: 'LOI' }, config), 'moyenne');
 });
 await test('téléchargement coupé : reprise au bon octet, nouveau départ si le fichier change, abandon sinon', async () => {
-  const v1 = Buffer.from(Array.from({ length: 200000 }, (_, i) => i * 7 % 251)), v2 = Buffer.from(v1).reverse(), plages = [];
+  const v1 = Buffer.from(Array.from({ length: 200000 }, (_, i) => i * 7 % 251)), v2 = Buffer.from(v1).reverse(), plages = [], page = Buffer.from('<html>' + 'Site en cours de maintenance '.repeat(20) + '</html>');
   let mode = 'coupe', n = 0;
   const serveur = http.createServer((q, r) => {
     n++; plages.push(q.headers.range || '');
     if (mode === 'panne') { r.writeHead(503); return r.end(); }
+    if (mode === 'compresse') { const z = zlib.gzipSync(page); r.writeHead(200, { etag: '"c"', 'content-encoding': 'gzip', 'content-length': z.length }); return r.end(z); }
     const corps = mode === 'change' && n > 1 ? v2 : v1, etag = corps === v1 ? '"a"' : '"b"';
     const debut = q.headers.range && q.headers['if-range'] === etag ? +/\d+/.exec(q.headers.range)[0] : 0, reste = corps.subarray(debut);
     r.writeHead(debut ? 206 : 200, { etag, 'content-length': reste.length, ...(debut ? { 'content-range': `bytes ${debut}-${corps.length - 1}/${corps.length}` } : {}) });
@@ -141,6 +143,7 @@ await test('téléchargement coupé : reprise au bon octet, nouveau départ si l
     assert.deepEqual(plages, ['', 'bytes=70000-', 'bytes=140000-']);
     mode = 'change'; n = 0; assert.ok((await telecharger(url, 1)).equals(v2), 'pas de mélange entre deux versions');
     mode = 'panne'; n = 0; await assert.rejects(telecharger(url, 1), /HTTP 503/); assert.equal(n, 3);
+    mode = 'compresse'; n = 0; assert.ok((await telecharger(url, 1)).equals(page), 'taille annoncée après compression : pas de faux « fichier incomplet »'); assert.equal(n, 1);
   } finally { serveur.closeAllConnections(); serveur.close(); }
 });
 await test('questions parlementaires : lecture, sélection, panne isolée', async () => {
