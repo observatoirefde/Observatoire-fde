@@ -413,10 +413,12 @@ async function demarrerObservatoire() {
       politiques:{label:'Politiques publiques', items:[
         {k:'politiques', l:'Fiches par dispositif', short:'Fiches'},
         {k:'pol-budget', l:'Budgets et indicateurs', short:'Budgets'},
-        {k:'pol-positions', l:'Positions des acteurs', short:'Positions'}]},
+        {k:'pol-positions', l:'Positions des acteurs', short:'Positions'},
+        {k:'pol-recherche', l:'Recherche par politique publique', short:'Recherche'}]},
       veille:{label:"Veille", items:[
         {k:'veille', l:'Réseaux sociaux'},
         {k:'legislatif', l:'Activité législative'},
+        {k:'agenda', l:'Agenda législatif', short:'Agenda'},
         {k:'questions', l:'Questions parlementaires', short:'Questions'},
         {k:'institutionnel', l:'Veille institutionnelle', short:'Institutionnel'}]}
     };
@@ -454,7 +456,7 @@ async function demarrerObservatoire() {
       }).catch(()=>{ AP_LOAD=null; el.innerHTML='<section class="first"><div class="glass notes">La page n\'a pas pu être chargée. Rechargez la page.</div></section>'; });
     }
     // vue « Contentieux électoral » : créée ici pour ne pas alourdir index.html ; contenu rendu par contentieux.js (chargé à la demande)
-    document.getElementById('v-soon').insertAdjacentHTML('beforebegin','<div id="v-contentieux" class="view" hidden></div><div id="v-institutionnel" class="view" hidden></div><div id="v-questions" class="view" hidden></div><div id="v-politiques" class="view" hidden></div><div id="v-apropos" class="view" hidden></div>');
+    document.getElementById('v-soon').insertAdjacentHTML('beforebegin','<div id="v-contentieux" class="view" hidden></div><div id="v-institutionnel" class="view" hidden></div><div id="v-questions" class="view" hidden></div><div id="v-politiques" class="view" hidden></div><div id="v-pol-recherche" class="view" hidden></div><div id="v-agenda" class="view" hidden></div><div id="v-apropos" class="view" hidden></div>');
     let CT_LOAD=null, VI_LOAD=null, PO_LOAD=null, QP_LOAD=null;
     // vue « Veille institutionnelle » : même principe, contenu rendu par institutionnel.js
     function renderInstitutionnel(){
@@ -470,12 +472,20 @@ async function demarrerObservatoire() {
       QP_LOAD = QP_LOAD || new Promise((ok,ko)=>{ const sc=document.createElement('script'); sc.src='./questions.js'; sc.onload=ok; sc.onerror=ko; document.head.appendChild(sc); });
       QP_LOAD.then(go).catch(()=>{ QP_LOAD=null; document.getElementById('v-questions').innerHTML='<section class="first"><div class="glass notes">La rubrique n\'a pas pu être chargée. Rechargez la page.</div></section>'; });
     }
+    // vues « Agenda législatif » (agenda.js) et « Recherche par politique publique » (recherche-politiques.js) : même principe
+    const MODULES = {agenda:['./agenda.js','AGENDA'], 'pol-recherche':['./recherche-politiques.js','RECHERCHE_PO']}, MOD_LOAD = {};
+    function renderModule(v){
+      const [src,nom]=MODULES[v], vue=document.getElementById('v-'+v), go=()=>window[nom].render(vue, ()=>{ if(CUR_ROUTE===v) updateHero(v); });
+      if(window[nom]){ go(); return; }
+      MOD_LOAD[v] = MOD_LOAD[v] || new Promise((ok,ko)=>{ const sc=document.createElement('script'); sc.src=src; sc.onload=ok; sc.onerror=ko; document.head.appendChild(sc); });
+      MOD_LOAD[v].then(go).catch(()=>{ MOD_LOAD[v]=null; vue.innerHTML='<section class="first"><div class="glass notes">La rubrique n\'a pas pu être chargée. Rechargez la page.</div></section>'; });
+    }
     // rubrique « Politiques publiques » : trois routes, une seule vue, contenu rendu par politiques.js ; l'onglet est ajouté ici pour ne pas modifier index.html
     document.querySelector('#tabs [data-r="veille"]').insertAdjacentHTML('beforebegin','<button data-r="politiques" aria-label="Politiques publiques">Politiques<span class="po-long"> publiques</span></button>');
     { const b=document.querySelector('#tabs [data-r="representants"]'); b.setAttribute('aria-label', b.textContent); b.innerHTML=`<span class="po-long">${b.textContent}</span><span class="po-court">Représentants</span>`; }   // intitulé court sur téléphone
     window.showPolitiques = v => showTab(v);
     function renderPolitiques(){
-      const vue=document.getElementById('v-politiques'), go=()=>{ if(ROUTE[CUR_ROUTE].r==='politiques') window.POLITIQUES.render(vue, CUR_ROUTE, ()=>{ if(ROUTE[CUR_ROUTE].r==='politiques') updateHero(CUR_ROUTE); }); };
+      const vue=document.getElementById('v-politiques'), go=()=>{ if(ROUTE[CUR_ROUTE].r==='politiques' && !MODULES[CUR_ROUTE]) window.POLITIQUES.render(vue, CUR_ROUTE, ()=>{ if(ROUTE[CUR_ROUTE].r==='politiques') updateHero(CUR_ROUTE); }); };
       if(window.POLITIQUES){ go(); return; }
       PO_LOAD = PO_LOAD || Promise.all([
         new Promise(ok=>{ const l=document.createElement('link'); l.rel='stylesheet'; l.href='./politiques.css'; l.onload=l.onerror=ok; document.head.appendChild(l); }),
@@ -488,7 +498,7 @@ async function demarrerObservatoire() {
       CT_LOAD = CT_LOAD || new Promise((ok,ko)=>{ const sc=document.createElement('script'); sc.src='./contentieux.js'; sc.onload=ok; sc.onerror=ko; document.head.appendChild(sc); });
       CT_LOAD.then(go).catch(()=>{ CT_LOAD=null; document.getElementById('v-contentieux').innerHTML='<section class="first"><div class="glass notes">La rubrique n\'a pas pu être chargée. Rechargez la page.</div></section>'; });
     }
-    const VIEWS_ALL = ['home','leg22','cfde','leg24','scen','dep','sim','contentieux','rep-cfde','cafe','sen','veille','veille-comptes','legislatif','questions','institutionnel','politiques','apropos','soon'];
+    const VIEWS_ALL = ['home','leg22','cfde','leg24','scen','dep','sim','contentieux','rep-cfde','cafe','sen','veille','veille-comptes','legislatif','questions','institutionnel','politiques','pol-recherche','agenda','apropos','soon'];
     const AVEC_METHODE = ['cfde','leg22','leg24','sim','rep-cfde'];   // pages fondées sur les résultats ou le classement politique expliqués dans « Méthode et limites »
     let CUR_ROUTE = 'cfde';
     function renderSubtabs(r){
@@ -507,11 +517,11 @@ async function demarrerObservatoire() {
       document.getElementById('methode').hidden = !AVEC_METHODE.includes(v);
       document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x.dataset.r===rt.r));
       renderSubtabs(rt.r);
-      const show = rt.soon ? ['soon'] : rt.r==='politiques' ? ['politiques'] : [v];
+      const show = rt.soon ? ['soon'] : rt.r==='politiques' && !MODULES[v] ? ['politiques'] : [v];
       VIEWS_ALL.forEach(k=>{ document.getElementById('v-'+k).hidden = !show.includes(k); });
       document.getElementById('v-soon').classList.remove('view'); void document.getElementById('v-soon').offsetWidth; document.getElementById('v-soon').classList.add('view');
       if(rt.soon){ document.getElementById('soonTitle').textContent = rt.l; document.getElementById('soonRub').textContent = NAV[rt.r].label; }
-      try{ const u=new URL(location.href); if(rt.r!=='politiques') ['politique','volet'].forEach(k=>u.searchParams.delete(k)); u.hash=v; history.replaceState(null,'',u); }catch(e){}
+      try{ const u=new URL(location.href); if(rt.r!=='politiques' || MODULES[v]) ['politique','volet'].forEach(k=>u.searchParams.delete(k)); if(v!=='pol-recherche') u.searchParams.delete('recherche'); if(v!=='institutionnel') u.searchParams.delete('module'); u.hash=v; history.replaceState(null,'',u); }catch(e){}
       if(rt.r==='elections') renderElecIntro(v);
       if(v==='leg22'){ renderL22(); renderCmp2224(); setTimeout(()=>{renderMap22(); chart22&&chart22.resize();},0);}
       else if(v==='leg24'){ renderL24(); renderCmp24(); setTimeout(()=>{renderMap24(); chart24.resize();},0);}
@@ -520,6 +530,7 @@ async function demarrerObservatoire() {
       else if(v==='contentieux'){ renderContentieux(); }
       else if(v==='institutionnel'){ renderInstitutionnel(); }
       else if(v==='questions'){ renderQuestions(); }
+      else if(MODULES[v]){ renderModule(v); }
       else if(rt.r==='politiques'){ renderPolitiques(); }
       else if(v==='apropos'){ renderApropos(); window.scrollTo(0,0); }
       else if(v==='cfde'){ renderProj(); setTimeout(()=>{ if(MAP_DIRTY||!chart) renderMap(MAP_KEEP); chart&&chart.resize(); },0); }
@@ -1420,6 +1431,8 @@ async function demarrerObservatoire() {
       politiques:()=>({t:(window.POLITIQUES&&POLITIQUES.titre())||"Politiques publiques", p:"Dispositifs destinés aux Français établis hors de France : fonctionnement, droit applicable, financement, résultats et débats.", k:window.POLITIQUES?POLITIQUES.indicateurs():[]}),
       'pol-budget':()=>({t:"Budgets et indicateurs", p:"Crédits prévus, votés et consommés, bénéficiaires et résultats, avec la source de chaque montant.", k:window.POLITIQUES?POLITIQUES.indicateurs():[]}),
       'pol-positions':()=>({t:"Positions des acteurs", p:"Arguments et propositions du Gouvernement, des élus, des associations, des syndicats et des organismes d'évaluation.", k:window.POLITIQUES?POLITIQUES.indicateurs():[]}),
+      'pol-recherche':()=>({t:"Recherche par politique publique", p:"Textes de loi, amendements, questions, rapports et décrets réunis par politique : AEFE, CFE, fiscalité, retraites, consulats et douze autres sujets.", k:window.RECHERCHE_PO?RECHERCHE_PO.kpis():[]}),
+      agenda:()=>({t:"Agenda législatif", p:"Textes inscrits à l'ordre du jour des deux assemblées, dates d'examen et délais de dépôt des amendements.", k:window.AGENDA?AGENDA.kpis():[]}),
       apropos:()=>({t:"À propos et mentions légales", p:"Éditeur et hébergeur du site, origine des données et protection des données personnelles.", k:[]}),
       leg22:()=>({t:"Législatives 2022", p:"Résultats officiels des deux tours de juin 2022 dans les 11 circonscriptions des Français de l'étranger : carte, voix par candidat et comparaison avec 2024.",
         k: L22 ? legKpis(L22).slice(0,4).concat([[String(L22.filter(d=>d.partielle).length),"élections annulées puis rejouées"]]) : []}),
@@ -1439,7 +1452,7 @@ async function demarrerObservatoire() {
       dep:()=>({t:"Députés des Français de l'étranger", p:"Onze députés élus au scrutin uninominal majoritaire à deux tours, un par circonscription législative, représentent les Français établis hors de France à l'Assemblée nationale.",
         k: DEP ? [[String(DEP.deputes.length),"députés en fonction"],[String(new Set(DEP.deputes.map(d=>d.groupe)).size),"groupes parlementaires"],[String(DEP.deputes.filter(d=>/^Suppléant/.test(d.mode)).length),"suppléants devenus députés"],(n=>[String(n),n>1?"députés élus en législative partielle":"député élu en législative partielle"])(DEP.deputes.filter(d=>d.partielle).length),[fmtDate(DEP.maj).replace(/ \d{4}$/,''),"dernière vérification"]] : []}),
       veille:()=>VEILLE_HERO('veille'), 'veille-comptes':()=>VEILLE_HERO('veille-comptes'),
-      legislatif:()=>({t:'Activité législative',p:"Propositions de loi et amendements des parlementaires des Français de l'étranger : parcours des textes, sort des amendements et prochaines échéances connues.",k:[]}),
+      legislatif:()=>({t:'Activité législative',p:"Textes et amendements concernant les Français de l'étranger, de tous les auteurs, et recherche d'amendements comparables. Parcours des textes, sort des amendements et prochaines échéances connues.",k:[]}),
       sen:()=>({t:"Sénateurs des Français de l'étranger", p:"Douze sénateurs élus pour six ans au scrutin indirect par les élus des Français de l'étranger ; le Sénat est renouvelé par moitié tous les trois ans.",
         k: RSE ? [[String(SEN.length),"sénateurs"],[String(SEN.filter(x=>x.serie===2).length),"élus ou réélus en septembre 2026"],[String(new Set(SEN.map(x=>x.groupe)).size),"groupes politiques"],[String(SEN.filter(x=>x.civ==='Mme').length),"sénatrices"]] : []})
     };

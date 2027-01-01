@@ -1,0 +1,254 @@
+{
+ "note": "Politiques publiques proposées par l'écran « Recherche par politique publique ». Fichier éditorial. « motifs » : expressions régulières appliquées aux textes en minuscules, sans accents ni apostrophes typographiques. « fiches » : identifiants de data/politiques/fiches/.",
+ "politiques": [
+  {
+   "id": "enseignement",
+   "nom": "Enseignement français à l'étranger et AEFE",
+   "motifs": [
+    "\\baefe\\b",
+    "enseignement francais (?:a|de) l'etranger",
+    "(?:etablissements?|ecoles?|lycees?|reseau) (?:d'enseignement )?(?:scolaires? )?francais(?:es)? (?:a|de) l'etranger",
+    "agence pour l'enseignement",
+    "mission laique",
+    "homologu(?:e|ation)[^.]{0,60}etranger"
+   ],
+   "fiches": [
+    "aefe"
+   ]
+  },
+  {
+   "id": "bourses",
+   "nom": "Bourses scolaires",
+   "motifs": [
+    "bourses? scolaires?",
+    "aide a la scolarite",
+    "conseils? consulaires? (?:des|de) bourses"
+   ],
+   "fiches": [
+    "bourses-scolaires"
+   ]
+  },
+  {
+   "id": "handicap",
+   "nom": "Handicap et accompagnement des élèves",
+   "motifs": [
+    "\\baesh\\b",
+    "accompagnants? (?:des|d')eleves",
+    "\\baah\\b",
+    "allocation aux adultes handicapes",
+    "handicap(?:es?|ees?)?\\b"
+   ],
+   "fiches": [
+    "aesh"
+   ]
+  },
+  {
+   "id": "cfe",
+   "nom": "Caisse des Français de l'étranger et assurance maladie",
+   "motifs": [
+    "caisse des francais (?:de l'etranger|etablis)",
+    "(?<!contribution fonciere des entreprises \\()\\bcfe\\b(?!-cgc)",
+    "\\bla cfe\\b",
+    "assurance maladie",
+    "carte vitale",
+    "delai de carence",
+    "couverture (?:sante|sociale|maladie)",
+    "soins (?:en france|a l'etranger)"
+   ],
+   "fiches": [
+    "cfe"
+   ]
+  },
+  {
+   "id": "retraites",
+   "nom": "Retraites et certificat de vie",
+   "motifs": [
+    "retraite",
+    "pensions? de (?:vieillesse|reversion)",
+    "certificats? (?:de vie|d'existence)",
+    "justificatifs? d'existence"
+   ],
+   "fiches": []
+  },
+  {
+   "id": "fiscalite",
+   "nom": "Fiscalité des non-résidents",
+   "motifs": [
+    "non[- ]residents?",
+    "residence fiscale",
+    "conventions? fiscales?",
+    "csg",
+    "prelevements? sociaux",
+    "contribution sociale generalisee",
+    "impots? sur le revenu",
+    "exit tax",
+    "taxe d'habitation",
+    "impots? des particuliers non"
+   ],
+   "fiches": [
+    "fiscalite-non-residents"
+   ]
+  },
+  {
+   "id": "consulats",
+   "nom": "Consulats et services consulaires",
+   "motifs": [
+    "consulats?\\b",
+    "postes? consulaires?",
+    "services? consulaires?",
+    "reseau consulaire",
+    "agents? consulaires?",
+    "administration consulaire",
+    "france consulaire",
+    "passeports?",
+    "cartes? nationales? d'identite",
+    "registre des francais"
+   ],
+   "fiches": [
+    "services-consulaires"
+   ]
+  },
+  {
+   "id": "etat-civil",
+   "nom": "État civil et nationalité",
+   "motifs": [
+    "etat civil",
+    "nationalite francaise",
+    "certificats? de nationalite",
+    "actes? de naissance",
+    "transcription",
+    "apostille",
+    "legalisation"
+   ],
+   "fiches": [
+    "services-consulaires"
+   ]
+  },
+  {
+   "id": "aides",
+   "nom": "Aides sociales et solidarité",
+   "motifs": [
+    "aides? sociales? (?:consulaires?|aux francais)",
+    "allocations? de solidarite",
+    "\\boles\\b",
+    "organismes? locaux d'entraide",
+    "entraide et (?:de )?solidarite",
+    "secours (?:occasionnels?|d'urgence)",
+    "fonds d'urgence",
+    "protection (?:et action )?sociale"
+   ],
+   "fiches": [
+    "aides-sociales-consulaires",
+    "oles"
+   ]
+  },
+  {
+   "id": "associations",
+   "nom": "Associations et STAFE",
+   "motifs": [
+    "\\bstafe\\b",
+    "soutien au tissu associatif",
+    "tissu associatif",
+    "reserve parlementaire",
+    "associations? (?:francaises? )?a l'etranger"
+   ],
+   "fiches": [
+    "stafe"
+   ]
+  },
+  {
+   "id": "elections",
+   "nom": "Élections et modalités de vote",
+   "motifs": [
+    "vote (?:par|sur) (?:internet|correspondance|procuration)",
+    "vote (?:electronique|a distance)",
+    "listes? electorales?",
+    "bureaux? de vote",
+    "propagande electorale",
+    "elections? (?:consulaires?|des conseillers)",
+    "plis? electora"
+   ],
+   "fiches": [
+    "representation-institutionnelle"
+   ]
+  },
+  {
+   "id": "representation",
+   "nom": "Élus et instances représentatives",
+   "motifs": [
+    "assemblee des francais de l'etranger",
+    "\\bafe\\b",
+    "conseillers? (?:consulaires?|des francais de l'etranger)",
+    "conseils? consulaires?",
+    "representation des francais"
+   ],
+   "fiches": [
+    "representation-institutionnelle"
+   ]
+  },
+  {
+   "id": "securite",
+   "nom": "Sécurité, crises et protection consulaire",
+   "motifs": [
+    "protection consulaire",
+    "rapatriement",
+    "evacuation",
+    "ressortissants? francais",
+    "detenus?\\b",
+    "incarcer",
+    "securite des (?:francais|etablissements|emprises|communautes)",
+    "crises? (?:a l'etranger|sanitaire)"
+   ],
+   "fiches": []
+  },
+  {
+   "id": "violences",
+   "nom": "Violences conjugales et intrafamiliales",
+   "motifs": [
+    "violences? (?:conjugales?|intrafamiliales?|faites aux femmes|sexistes|sexuelles)",
+    "ordonnance de protection",
+    "enlevements? (?:international|d'enfants?|parenta)",
+    "femmes victimes"
+   ],
+   "fiches": []
+  },
+  {
+   "id": "banques",
+   "nom": "Comptes bancaires",
+   "motifs": [
+    "comptes? bancaires?",
+    "droit au compte",
+    "services? bancaires?",
+    "etablissements? (?:de credit|bancaires?)",
+    "fatca",
+    "americains? accidentels?"
+   ],
+   "fiches": []
+  },
+  {
+   "id": "entreprises",
+   "nom": "Entrepreneurs et emploi à l'étranger",
+   "motifs": [
+    "entrepreneurs? francais",
+    "entreprises? francaises? (?:a|de) l'etranger",
+    "volontariat international",
+    "\\bvie\\b (?:et|en entreprise)",
+    "chambres? de commerce",
+    "business france",
+    "formation professionnelle[^.]{0,60}etranger"
+   ],
+   "fiches": []
+  },
+  {
+   "id": "retour",
+   "nom": "Retour en France",
+   "motifs": [
+    "retour (?:en|vers la) france",
+    "rentr(?:er|ant) en france",
+    "expatries? de retour",
+    "reinstallation"
+   ],
+   "fiches": []
+  }
+ ]
+}

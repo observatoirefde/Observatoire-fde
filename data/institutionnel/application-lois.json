@@ -1,0 +1,46 @@
+{
+ "note": "Réglages du suivi des décrets d'application (collecteur/decrets.mjs). Fichier éditorial, jamais réécrit par un programme. Les motifs sont des expressions régulières appliquées aux textes en minuscules, sans accents et avec l'apostrophe droite ('). « lois » : lois suivies en plus de celles dont le titre correspond aux motifs ; « portee » vaut « entiere » (tous les textes d'application) ou « partielle » (seuls les textes et mesures correspondant aux motifs). « ecartees » : mesures ou textes hors sujet, sous la forme \"identifiant\": \"raison\" (identifiant d'une mesure : JORFTEXT de la loi, dièse, numéro d'ordre).",
+ "depuis": "2011-01-01",
+ "motifs": [
+  "francais(es)? ((etablie?s|residants?|residents?|vivant|installes|expatries) )?(hors de france|de l'etranger|a l'etranger)",
+  "francais resident dans un etat",
+  "(conseillers?|listes? electorales?|elections?|conseils?) consulaires?",
+  "circonscriptions? consulaires?",
+  "(postes?|reseau) (diplomatiques? (et|ou) )?consulaires? ?(francais)?",
+  "(ambassades?|agents diplomatiques et consulaires)",
+  "caisse des francais de l'etranger",
+  "enseignement francais (a|de) l'etranger",
+  "agence pour l'enseignement francais"
+ ],
+ "exclusions": [
+  "(juges?|chambres?|delegues?|tribunaux) consulaires?",
+  "reseaux? consulaires?, au commerce",
+  "territoire francais de l'etranger",
+  "portant nomination",
+  "nomination (et|dans|au|a la)",
+  "carte de sejour"
+ ],
+ "lois": [
+  {
+   "id": "JORFTEXT000054103538",
+   "portee": "entiere",
+   "raison": "Texte issu d'une proposition de loi de Vincent Caure, député des Français établis hors de France."
+  },
+  {
+   "id": "JORFTEXT000055398620",
+   "portee": "partielle",
+   "raison": "Crédits de l'action extérieure de l'État et fiscalité des non-résidents."
+  },
+  {
+   "id": "JORFTEXT000055399939",
+   "portee": "partielle",
+   "raison": "Protection sociale des Français établis hors de France."
+  },
+  {
+   "id": "JORFTEXT000042025624",
+   "portee": "partielle",
+   "raison": "Report des élections consulaires de 2020 et droits des conseillers des Français de l'étranger."
+  }
+ ],
+ "ecartees": {}
+}

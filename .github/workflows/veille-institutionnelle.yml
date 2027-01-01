@@ -80,12 +80,24 @@ jobs:
             exit 1
           }
 
+      - name: Application des lois (échéanciers et décrets)
+        if: ${{ !cancelled() }}
+        continue-on-error: true # module isolé : son échec est signalé sans bloquer les autres
+        timeout-minutes: 15
+        env:
+          RECAP_FILE: ${{ runner.temp }}/recap.md
+        run: |
+          node tests/decrets.test.mjs && node collecteur/decrets.mjs || {
+            printf '\n- Application des lois : la collecte a échoué ; les données précédentes restent affichées. Détails : %s\n' "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" >> "$RECAP_FILE"
+            exit 1
+          }
+
       - name: Enregistrement
         if: always()            # l'état (dont les erreurs) est enregistré pour être affiché sur le site
         run: |
           git config user.name "veille-institutionnelle[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/institutionnel/jo.json data/institutionnel/bibliotheque.json data/institutionnel/etat.json data/institutionnel/chantiers-liens.json data/politiques/liens.json data/questions/questions.json 2>/dev/null || true
+          git add data/institutionnel/jo.json data/institutionnel/bibliotheque.json data/institutionnel/etat.json data/institutionnel/chantiers-liens.json data/politiques/liens.json data/questions/questions.json data/institutionnel/decrets.json 2>/dev/null || true
           if git diff --cached --quiet; then echo "Aucun changement."; exit 0; fi
           git commit -q -m "Veille institutionnelle : actualisation du $(date -u +'%Y-%m-%d')"
           for i in 1 2 3 4; do

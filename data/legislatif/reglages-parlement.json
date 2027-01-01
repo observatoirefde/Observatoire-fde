@@ -1,0 +1,32 @@
+{
+ "note": "Réglages de scripts/refresh_parlement.py (agenda, textes et amendements visant les Français de l'étranger, rapports parlementaires). Fichier éditorial, jamais réécrit par un programme. Les motifs sont des expressions régulières appliquées aux textes en minuscules, sans accents et avec l'apostrophe droite ('). Le contenu des amendements est comparé aux « motifs_forts » de data/questions/reglages.json, partagés avec les questions parlementaires ; les motifs ci-dessous complètent la lecture des titres. « ecartes » et « ajoutes » : \"identifiant\": \"raison\".",
+ "depuis": "2017-10-01",
+ "motifs_titres": [
+  "francais(es)? .{0,40}(hors de france|de l'etranger|a l'etranger)",
+  "francais(es)? residant dans",
+  "(agents?|reseau|postes?|services?|affaires) consulaires?",
+  "consulats?\\b",
+  "etat civil du ministere",
+  "non-? ?residents",
+  "(delits|crimes|violences).{0,60} a l'etranger",
+  "instituts? regionaux de formation",
+  "etablissements? d'enseignement francais",
+  "langue francaise (a l'etranger|dans le monde)"
+ ],
+ "motifs_rapports": [
+  "action exterieure de l'etat",
+  "conventions? fiscales?",
+  "diplomatie culturelle",
+  "rayonnement culturel",
+  "action culturelle exterieure",
+  "reseau diplomatique",
+  "enseignement francais",
+  "expatriation|expatries"
+ ],
+ "exclusions": [
+  "(juges?|chambres?|delegues?|tribunaux|juridictions?) consulaires?",
+  "conventions? fiscales? .{0,80}(polynesie|nouvelle-caledonie|saint-martin|saint-barthelemy|saint-pierre)"
+ ],
+ "ecartes": {},
+ "ajoutes": {}
+}
