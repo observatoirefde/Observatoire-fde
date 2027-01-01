@@ -417,6 +417,7 @@ async function demarrerObservatoire() {
       veille:{label:"Veille", items:[
         {k:'veille', l:'Réseaux sociaux'},
         {k:'legislatif', l:'Activité législative'},
+        {k:'questions', l:'Questions parlementaires', short:'Questions'},
         {k:'institutionnel', l:'Veille institutionnelle', short:'Institutionnel'}]}
     };
     // ---------- Élections : présentation de chaque scrutin (data/elections-presentations.json) ----------
@@ -453,14 +454,21 @@ async function demarrerObservatoire() {
       }).catch(()=>{ AP_LOAD=null; el.innerHTML='<section class="first"><div class="glass notes">La page n\'a pas pu être chargée. Rechargez la page.</div></section>'; });
     }
     // vue « Contentieux électoral » : créée ici pour ne pas alourdir index.html ; contenu rendu par contentieux.js (chargé à la demande)
-    document.getElementById('v-soon').insertAdjacentHTML('beforebegin','<div id="v-contentieux" class="view" hidden></div><div id="v-institutionnel" class="view" hidden></div><div id="v-politiques" class="view" hidden></div><div id="v-apropos" class="view" hidden></div>');
-    let CT_LOAD=null, VI_LOAD=null, PO_LOAD=null;
+    document.getElementById('v-soon').insertAdjacentHTML('beforebegin','<div id="v-contentieux" class="view" hidden></div><div id="v-institutionnel" class="view" hidden></div><div id="v-questions" class="view" hidden></div><div id="v-politiques" class="view" hidden></div><div id="v-apropos" class="view" hidden></div>');
+    let CT_LOAD=null, VI_LOAD=null, PO_LOAD=null, QP_LOAD=null;
     // vue « Veille institutionnelle » : même principe, contenu rendu par institutionnel.js
     function renderInstitutionnel(){
       const go=()=>window.INSTITUTIONNEL.render(document.getElementById('v-institutionnel'), ()=>{ if(CUR_ROUTE==='institutionnel') updateHero('institutionnel'); });
       if(window.INSTITUTIONNEL){ go(); return; }
       VI_LOAD = VI_LOAD || new Promise((ok,ko)=>{ const sc=document.createElement('script'); sc.src='./institutionnel.js'; sc.onload=ok; sc.onerror=ko; document.head.appendChild(sc); });
       VI_LOAD.then(go).catch(()=>{ VI_LOAD=null; document.getElementById('v-institutionnel').innerHTML='<section class="first"><div class="glass notes">La rubrique n\'a pas pu être chargée. Rechargez la page.</div></section>'; });
+    }
+    // vue « Questions parlementaires » : même principe, contenu rendu par questions.js
+    function renderQuestions(){
+      const go=()=>window.QUESTIONS.render(document.getElementById('v-questions'), ()=>{ if(CUR_ROUTE==='questions') updateHero('questions'); });
+      if(window.QUESTIONS){ go(); return; }
+      QP_LOAD = QP_LOAD || new Promise((ok,ko)=>{ const sc=document.createElement('script'); sc.src='./questions.js'; sc.onload=ok; sc.onerror=ko; document.head.appendChild(sc); });
+      QP_LOAD.then(go).catch(()=>{ QP_LOAD=null; document.getElementById('v-questions').innerHTML='<section class="first"><div class="glass notes">La rubrique n\'a pas pu être chargée. Rechargez la page.</div></section>'; });
     }
     // rubrique « Politiques publiques » : trois routes, une seule vue, contenu rendu par politiques.js ; l'onglet est ajouté ici pour ne pas modifier index.html
     document.querySelector('#tabs [data-r="veille"]').insertAdjacentHTML('beforebegin','<button data-r="politiques" aria-label="Politiques publiques">Politiques<span class="po-long"> publiques</span></button>');
@@ -480,7 +488,7 @@ async function demarrerObservatoire() {
       CT_LOAD = CT_LOAD || new Promise((ok,ko)=>{ const sc=document.createElement('script'); sc.src='./contentieux.js'; sc.onload=ok; sc.onerror=ko; document.head.appendChild(sc); });
       CT_LOAD.then(go).catch(()=>{ CT_LOAD=null; document.getElementById('v-contentieux').innerHTML='<section class="first"><div class="glass notes">La rubrique n\'a pas pu être chargée. Rechargez la page.</div></section>'; });
     }
-    const VIEWS_ALL = ['home','leg22','cfde','leg24','scen','dep','sim','contentieux','rep-cfde','cafe','sen','veille','veille-comptes','legislatif','institutionnel','politiques','apropos','soon'];
+    const VIEWS_ALL = ['home','leg22','cfde','leg24','scen','dep','sim','contentieux','rep-cfde','cafe','sen','veille','veille-comptes','legislatif','questions','institutionnel','politiques','apropos','soon'];
     const AVEC_METHODE = ['cfde','leg22','leg24','sim','rep-cfde'];   // pages fondées sur les résultats ou le classement politique expliqués dans « Méthode et limites »
     let CUR_ROUTE = 'cfde';
     function renderSubtabs(r){
@@ -511,6 +519,7 @@ async function demarrerObservatoire() {
       else if(v==='sim'){ setTimeout(()=>{ renderSim(); chartSim&&chartSim.resize(); },0); }
       else if(v==='contentieux'){ renderContentieux(); }
       else if(v==='institutionnel'){ renderInstitutionnel(); }
+      else if(v==='questions'){ renderQuestions(); }
       else if(rt.r==='politiques'){ renderPolitiques(); }
       else if(v==='apropos'){ renderApropos(); window.scrollTo(0,0); }
       else if(v==='cfde'){ renderProj(); setTimeout(()=>{ if(MAP_DIRTY||!chart) renderMap(MAP_KEEP); chart&&chart.resize(); },0); }
@@ -1419,6 +1428,8 @@ async function demarrerObservatoire() {
       sim:()=>({t:"Simulateur législatif 2027", p:"Simulation des 11 sièges à partir des résultats officiels de 2024 : scores, participation, désistements et reports de voix sont modifiables.", k:[]}),
       institutionnel:()=>({t:"Veille institutionnelle", p:"Textes du Journal officiel, documents publics et chantiers institutionnels concernant les Français établis hors de France, suivis chaque jour à partir des sources officielles.",
         k: window.INSTITUTIONNEL ? INSTITUTIONNEL.kpis() : []}),
+      questions:()=>({t:"Questions parlementaires", p:"Questions des députés et des sénateurs, de tous les groupes, sur les Français établis hors de France, et réponses du Gouvernement, d'après les données ouvertes des deux assemblées.",
+        k: window.QUESTIONS ? QUESTIONS.kpis() : []}),
       contentieux:()=>({t:"Contentieux électoral", p:"Recours contre les élections de 2026 des conseillers des Français de l'étranger et des conseillers à l'AFE, jugés par le Conseil d'État : recours vérifiés et suivi quotidien des décisions publiées.",
         k: window.CONTENTIEUX ? CONTENTIEUX.kpis() : []}),
       'rep-cfde':()=>({t:"Conseillers des Français de l'étranger", p:"Élus pour six ans au suffrage universel direct dans 130 circonscriptions consulaires, ils siègent aux conseils consulaires, élisent les conseillers à l'AFE et votent aux sénatoriales.",

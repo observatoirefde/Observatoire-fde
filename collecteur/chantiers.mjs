@@ -3,7 +3,7 @@
 // Rapproche les fiches éditoriales (data/institutionnel/chantiers.json) des documents déjà collectés par le site :
 //  • bibliothèque documentaire et Journal officiel (data/institutionnel/bibliotheque.json, bibliotheque-editoriale.json, jo.json) ;
 //  • propositions de loi (legislatif-data.json) et amendements des élus FDE (data/legislatif/amendements.json) ;
-//  • questions des députés et réponses des ministres (données ouvertes de l'Assemblée nationale), seule source téléchargée ici.
+//  • questions des députés et réponses des ministres (données ouvertes de l'Assemblée nationale), téléchargées ici seulement si collecteur/questions.mjs ne l'a pas déjà fait.
 // Résultat : data/institutionnel/chantiers-liens.json, seul fichier écrit par ce programme.
 //
 // Règles :
@@ -11,7 +11,7 @@
 //  • un rapprochement par mots-clés reste une « suggestion » à valider ; il ne modifie jamais la fiche ;
 //  • l'état d'avancement d'un chantier n'est ni calculé ni modifié ici : le programme signale, l'éditeur décide.
 //
-// Utilisation : node collecteur/chantiers.mjs [--sans-questions | --archives dossier] (archives : fichiers .zip de l'Assemblée déjà téléchargés)
+// Utilisation : node collecteur/chantiers.mjs [--sans-questions | --archives dossier] (archives : fichiers .zip de l'Assemblée déjà téléchargés, par exemple par collecteur/questions.mjs ; un fichier absent est téléchargé)
 // Variables : RECAP_FILE (les points à valider sont ajoutés à la fin du récapitulatif de la veille institutionnelle).
 
 import fs from 'node:fs';
@@ -32,7 +32,7 @@ export const TYPES_EVENEMENT = ['annonce', 'recommandation', 'proposition', 'dec
 const MAX_SUGGESTIONS = 12;                              // par fiche et par famille de documents, les plus récentes d'abord
 
 // ---------- Questions parlementaires (données ouvertes de l'Assemblée nationale) ----------
-const BASE_AN = 'https://data.assemblee-nationale.fr/static/openData/repository/17/questions/';
+export const BASE_AN = 'https://data.assemblee-nationale.fr/static/openData/repository/17/questions/';
 export const FICHIERS_QUESTIONS = ['questions_ecrites/Questions_ecrites.json.zip', 'questions_gouvernement/Questions_gouvernement.json.zip',
   'questions_orales_sans_debat/Questions_orales_sans_debat.json.zip'];
 const TYPES_Q = { QE: 'Question écrite', QG: 'Question au Gouvernement', QOSD: 'Question orale' };
@@ -76,14 +76,20 @@ export async function telecharger(url, attente = 5000) {
   throw new Error(`${url} : ${derniere.message} (${recus} octets reçus)`);
 }
 
+// en maintenance, le site de l'Assemblée renvoie une page HTML à la place du fichier, avec un code de réussite (HTTP 200)
+export function ouvrirArchive(buf, controleSeul = false) {
+  if (buf.length < 4 || buf.readUInt32LE(0) !== 0x04034b50) throw new Error("le fichier reçu n'est pas une archive ZIP (site en maintenance ?)");
+  return controleSeul ? [] : lireZip(buf);
+}
+
 // un fichier en panne n'empêche pas la lecture des autres : l'erreur est rendue avec les questions déjà lues
 // cites : identifiants inscrits dans les fiches, toujours conservés
 export async function collecterQuestions(lire = telecharger, cites = new Set()) {
   const out = [], erreurs = [];
   for (const f of FICHIERS_QUESTIONS) {
-    let zip;
-    try { zip = await lire(BASE_AN + f); } catch (e) { erreurs.push(`questions de l'Assemblée nationale : ${e.message}`); continue; }
-    for (const { nom, contenu } of lireZip(zip)) {
+    let fichiers;
+    try { fichiers = ouvrirArchive(await lire(BASE_AN + f)); } catch (e) { erreurs.push(`questions de l'Assemblée nationale : ${e.message}`); continue; }
+    for (const { nom, contenu } of fichiers) {
       if (!nom.endsWith('.json')) continue;
       const q = lireQuestion(JSON.parse(contenu.toString('utf8')));
       if (q.id && (cites.has(q.id) || viseFDE(q))) out.push(q);
@@ -196,7 +202,7 @@ async function main() {
   let questions = [], questions_le = precedent?.questions_le || null;
   if (!process.argv.includes('--sans-questions')) {
     const i = process.argv.indexOf('--archives'), dossier = i > 0 && process.argv[i + 1];
-    const q = await collecterQuestions(dossier ? u => fs.readFileSync(path.join(dossier, path.basename(u))) : undefined, new Set(base.chantiers.flatMap(identifiantsCites)));
+    const q = await collecterQuestions(dossier ? u => { const f = path.join(dossier, path.basename(u)); return fs.existsSync(f) ? fs.readFileSync(f) : telecharger(u); } : undefined, new Set(base.chantiers.flatMap(identifiantsCites)));
     questions = q.questions; erreurs.push(...q.erreurs); if (!q.erreurs.length) questions_le = aujourdhui;
   }
   const donnees = { bibliotheque: [...bib.values()], jo: lireJson(path.join(DOSSIER, 'jo.json'), {}).textes || [],

@@ -1017,3 +1017,9 @@ body.is-apropos #subtabs{display:none}
 .annul-avis{margin:10px 0;padding:10px 12px;border-radius:12px;border-left:3px solid #9b2c3a;background:rgba(246,220,224,.55);color:var(--ink);font-size:13px;line-height:1.5}
 .annul-liens{display:flex;flex-wrap:wrap;gap:2px 16px;margin-top:4px}
 .annul-liens a{color:#9b2c3a;font-weight:600;display:inline-block;min-height:24px;line-height:24px}
+
+/* questions parlementaires : état de la question */
+.qp-repondue{color:#1f5a3c;background:rgba(214,238,225,.95)}
+.qp-en_attente{color:#7a4a08;background:rgba(250,234,206,.95)}
+.vi-meta .vi-pill{white-space:normal}
+#qpPanne:empty{display:none}
