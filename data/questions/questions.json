@@ -6,12 +6,12 @@
    "statut": "erreur",
    "derniere_verification": "2026-12-23",
    "total": 218,
-   "erreur": "https://data.assemblee-nationale.fr/static/openData/repository/17/questions/questions_ecrites/Questions_ecrites.json.zip : fichier incomplet (562 octets sur 263) (562 octets reçus)",
+   "erreur": "le fichier reçu n'est pas une archive ZIP (site en maintenance ?)",
    "en_panne_depuis": "2027-01-01"
   },
   "senat": {
    "statut": "ok",
-   "derniere_verification": "2027-01-01",
+   "derniere_verification": "2027-01-02",
    "total": 717
   }
  },

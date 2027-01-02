@@ -1,10 +1,8 @@
 {
  "note": "Produit par collecteur/chantiers.mjs (workflow « Veille institutionnelle »). Ne pas modifier à la main : les fiches sont dans chantiers.json.",
- "controle_le": "2027-01-01",
+ "controle_le": "2027-01-02",
  "questions_le": "2026-12-29",
  "erreurs": [
-  "questions de l'Assemblée nationale : le fichier reçu n'est pas une archive ZIP (site en maintenance ?)",
-  "questions de l'Assemblée nationale : le fichier reçu n'est pas une archive ZIP (site en maintenance ?)",
   "questions de l'Assemblée nationale : le fichier reçu n'est pas une archive ZIP (site en maintenance ?)"
  ],
  "fiches": {

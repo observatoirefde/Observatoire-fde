@@ -3,13 +3,13 @@
  "sources": {
   "dole": {
    "statut": "ok",
-   "derniere_verification": "2027-01-01",
+   "derniere_verification": "2027-01-02",
    "fichier": "DOLE_20261231-234256.tar.gz"
   },
   "jo": {
    "statut": "ok",
-   "derniere_verification": "2027-01-01",
-   "dernier_fichier": "JORF_20270101-002514.tar.gz"
+   "derniere_verification": "2027-01-02",
+   "dernier_fichier": "JORF_20270101-210730.tar.gz"
   }
  },
  "echeanciers": {
